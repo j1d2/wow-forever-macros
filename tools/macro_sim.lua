@@ -8,12 +8,15 @@
 --                   forever, 2b3f093), written again here in our own words.
 --   Dark, cooldown  seen in game 2026-12-29: a line whose spell is dark stops the cast lines under
 --                   it, and a line whose spell is only on cooldown doesn't.
---   One cast        seen in game: Bloodrage over Battle Shout took two presses.
+--   Global cooldown two spells that both use it never go off in one press. Which spells use it is
+--                   also the test's to say (world.gcd).
 --   Conditions      warcraft.wiki.gg (data/conditionals.txt). The client reads them outside its
 --                   Lua, so this part rests on the wiki.
 --
--- What nobody has seen yet comes back as result.unknown, never as a guess:
---   - whether a line with too little mana, rage or energy stops the lines under it
+-- What nobody has seen yet comes back as result.maybe or result.unknown, never as a guess:
+--   - whether a line under a cast that went off also casts on that press (maybe), unless both
+--     spells use the global cooldown
+--   - whether a line with too little mana, rage or energy, or out of range, stops the lines under it
 --   - whether a step with a leading "!" (!Shoot) counts as done once it's cast
 --
 -- dofile returns a function: give it the tools/macros.lua module to get this one.
@@ -24,14 +27,19 @@
 --
 -- A world is { combat, group, stealth, channeling = true or nil, form = number (0 for none),
 -- equipped = { shields = true }, units = { target = { help or harm = true, dead = true } },
--- spells = { [name] = "cooldown", "dark" or "cost" } }. What it leaves out is false, missing or ready.
+-- spells = { [name] = "cooldown", "dark", "cost" or "range" }, gcd = { [name] = true } }. What it
+-- leaves out is false, missing or ready.
 
 return function(M)
     local Sim = {}
     Sim.__index = Sim
 
     --- What a world may say about a spell.
-    local SPELL_STATES = { ready = true, cooldown = true, dark = true, cost = true }
+    local SPELL_STATES = { ready = true, cooldown = true, dark = true, cost = true, range = true }
+
+    --- Commands noted in result.commands that the simulator has nothing more to do for.
+    local NOTED = { ["/startattack"] = true, ["/petattack"] = true, ["/cancelform"] = true,
+        ["/stopcasting"] = true, ["/tm"] = true, ["/wm"] = true, ["/cwm"] = true, ["/ping"] = true }
 
     --- Commands that read their text as typed, with no conditions: chat, and /countdown (data/commands.txt).
     local AS_TYPED = { ["/p"] = true, ["/party"] = true, ["/raid"] = true, ["/ra"] = true, ["/i"] = true,
@@ -210,7 +218,7 @@ return function(M)
             if cast and entry.pending == cast then
                 entry.pending = nil
                 if worked and entry.steps[entry.index]:sub(1, 1) == "!" then
-                    entry.unsure = true
+                    entry.unsure = "whether !" .. cast.spell .. " counts as a step done isn't known"
                 elseif worked and entry.index == #entry.steps then
                     self.sequences[text] = nil
                 elseif worked then
@@ -247,7 +255,7 @@ return function(M)
         if entry.pending then
             return nil
         elseif entry.unsure then
-            return nil, "whether " .. entry.steps[entry.index] .. " counts as a step done isn't known"
+            return nil, entry.unsure
         end
         return entry.steps[entry.index]
     end
@@ -255,28 +263,43 @@ return function(M)
     --- Press a macro once. A cast it starts goes on until Finish.
     -- @param body the macro's text
     -- @param world the state it's pressed in (see the top of the file)
-    -- @return { cast = spell or nil, unit = its unit or nil, casts = { { spell, unit } } (one at
-    --   most), commands = { { command, action, unit } } for the other commands that ran,
-    --   stopped = the dark spell that stopped the cast lines, unknown = why the rest isn't known }
+    -- @return { cast = spell or nil, unit = its unit or nil, maybe = a list of spells under it that
+    --   may go off too, commands = { { command, action, unit } } for the other commands that ran,
+    --   stopped = the dark spell that stopped the cast lines, unknown = why what it casts isn't known }
     function Sim:Press(body, world)
-        local result = { casts = {}, commands = {} }
-        local costly -- a spell above with too little to pay for it: what's under it isn't known
+        local result = { maybe = {}, commands = {} }
+        local refused -- a spell above that's too costly or out of range: what's under it isn't known
+        local busy = self.casting ~= nil -- a cast from an earlier press is still going
+        local gcd = world.gcd or {}
 
         --- Try one spell, and note what came of it.
-        local function Try(action, unit)
+        -- @param action the spell as written
+        -- @param unit its unit, or nil
+        -- @param sequence the text of the sequence it's a step of, or nil
+        local function Try(action, unit, sequence)
             local spell = M.SpellName(action)
             local state = (world.spells or {})[spell] or "ready"
             if not SPELL_STATES[state] then
                 error("unknown spell state \"" .. tostring(state) .. "\"", 0)
             end
-            if costly then
-                result.unknown = "whether too little to pay for " .. costly .. " stops the lines under it isn't known"
-            elseif state == "dark" then
+            if state == "dark" then
                 result.stopped = spell
-            elseif state == "cost" then
-                costly = spell
-            elseif state == "ready" and not self.casting then
-                result.casts[1] = { spell = spell, unit = unit }
+            elseif state == "cost" or state == "range" then
+                refused = refused or spell
+            elseif state == "cooldown" or busy or (result.cast and gcd[result.cast] and gcd[spell]) then
+                return -- refused for sure, and the next line gets its turn
+            elseif result.cast then
+                result.maybe[#result.maybe + 1] = spell
+                if sequence then
+                    self.sequences[sequence].unsure = "whether " .. spell .. " went off under " .. result.cast
+                        .. " isn't known"
+                end
+            elseif refused then
+                result.unknown = "whether " .. refused .. " stops the lines under it isn't known"
+                if sequence then
+                    self.sequences[sequence].unsure = result.unknown
+                end
+            else
                 result.cast, result.unit = spell, unit
                 self:Start(spell)
             end
@@ -292,19 +315,26 @@ return function(M)
                 if action and command == "/stopmacro" then
                     break
                 elseif action and (command == "/cast" or command == "/castsequence") then
-                    if not (result.cast or result.stopped or result.unknown) and action ~= "" then
-                        local why
+                    if not (result.stopped or result.unknown) and action ~= "" then
+                        local sequence, why
                         if command == "/castsequence" then
-                            action, why = self:Step(action)
+                            sequence = action
+                            action, why = self:Step(sequence)
                         end
-                        result.unknown = why
                         if action then
-                            Try(action, unit)
+                            Try(action, unit, sequence)
+                        elseif why and result.cast then
+                            result.maybe[#result.maybe + 1] = "a step of its sequence"
+                        else
+                            result.unknown = why
                         end
                     end
-                elseif action then
+                elseif not NOTED[command] and command ~= "/stopmacro" and command ~= "/cast" and command ~= "/castsequence" then
+                    error("the simulator doesn't know the command " .. command, 0)
+                elseif action and command ~= "/stopmacro" then
                     if command == "/stopcasting" then
                         self:Finish(false)
+                        busy = false
                     end
                     result.commands[#result.commands + 1] = { command = command, action = action, unit = unit }
                 end

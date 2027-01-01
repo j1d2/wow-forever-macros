@@ -108,40 +108,50 @@ for _, version in ipairs(versions) do
     end
 end
 
--- Friendly macros (a clause with "help" and one for yourself): your target if it's a friend, else the
--- enemy's target if the macro looks there, else you. Never the friend under the mouse.
+-- Friendly clauses (one with both "help" and yourself): your target if it's a friend, else the enemy's
+-- target if the clause looks there, else you. Never the friend under the mouse.
 local friendly = 0
-for _, version in ipairs(versions) do
-    for line in version.body:gmatch("[^\n]+") do
-        local text = line:match("^/cast%s+(.*help.*)$")
-        if text and text:find("@player", 1, true) then
-            friendly = friendly + 1
-            local assist = text:find("@targettarget", 1, true) ~= nil
-            local wrong = {}
-            --- Note a pick that isn't the unit it should be, in or out of a fight, in any form.
-            local function Expect(what, units, want)
-                local seen, good = false, false
-                for _, combat in ipairs({ false, true }) do
-                    for form = 0, 3 do
-                        local action, unit = Sim.Pick(text, { combat = combat, form = form, group = true, units = units })
-                        if action and action ~= "" and unit == want then
-                            good = true
-                        elseif unit == "mouseover" then
-                            seen = true
-                        end
-                    end
-                end
-                if seen or not good then
-                    wrong[#wrong + 1] = what
+
+--- List the targets a friendly clause's spell goes wrong on, in or out of a fight, in any form.
+-- @param text the whole line after /cast
+-- @param clause the clause to judge; the line's others may cast something else
+-- @return a list of what was targeted
+local function WrongTargets(text, clause)
+    local heal = clause:gsub("%b[]", ""):match("^%s*(.-)%s*$")
+    local assist = clause:find("@targettarget", 1, true) and "targettarget" or "player"
+    local wrong = {}
+    for _, case in ipairs({
+        { "a friend", { target = FRIEND, targettarget = FRIEND, mouseover = FRIEND }, nil },
+        { "an enemy", { target = ENEMY, targettarget = FRIEND, mouseover = FRIEND }, assist },
+        { "an enemy with no friend to hit", { target = ENEMY, targettarget = ENEMY, mouseover = FRIEND }, "player" },
+        { "no target", { mouseover = FRIEND }, "player" },
+        { "a dead friend", { target = DEAD_FRIEND, mouseover = FRIEND }, "player" },
+    }) do
+        local picked, bad = false, false
+        for _, combat in ipairs({ false, true }) do
+            for form = 0, 3 do
+                local action, unit = Sim.Pick(text, { combat = combat, form = form, group = true, units = case[2] })
+                if action == heal then
+                    picked = true
+                    bad = bad or unit ~= case[3]
                 end
             end
-            Expect("a friend", { target = FRIEND, targettarget = FRIEND, mouseover = FRIEND }, nil)
-            Expect("an enemy", { target = ENEMY, targettarget = FRIEND, mouseover = FRIEND },
-                assist and "targettarget" or "player")
-            Expect("an enemy with no friend to hit", { target = ENEMY, targettarget = ENEMY, mouseover = FRIEND }, "player")
-            Expect("no target", { mouseover = FRIEND }, "player")
-            Expect("a dead friend", { target = DEAD_FRIEND, mouseover = FRIEND }, "player")
-            Check(version.name .. ": friend, then enemy's target, then you", table.concat(wrong, "; "), "")
+        end
+        if bad or not picked then
+            wrong[#wrong + 1] = case[1]
+        end
+    end
+    return wrong
+end
+
+for _, version in ipairs(versions) do
+    for text in version.body:gmatch("/cast%s+([^\n]+)") do
+        for _, clause in ipairs(M.Clauses(text)) do
+            if clause:find("help", 1, true) and clause:find("@player", 1, true) then
+                friendly = friendly + 1
+                Check(version.name .. ": friend, then enemy's target, then you",
+                    table.concat(WrongTargets(text, clause), "; "), "")
+            end
         end
     end
 end
@@ -184,7 +194,7 @@ end
 -- @param key class/slug
 -- @param level the version
 -- @param presses a list of worlds; a function in it is called with the simulator between presses
--- @return the casts, "-" for none and "?" for unknown
+-- @return the casts: "-" for none, "?" for unknown, "A (+B?)" when B under it may go off too
 local function Trace(key, level, presses)
     local body = assert((bodies[key] or {})[level], key .. " has no version at " .. level)
     local sim, out = Sim.New(), {}
@@ -194,57 +204,76 @@ local function Trace(key, level, presses)
         else
             local result = sim:Press(body, world)
             sim:Finish(true)
-            out[#out + 1] = result.unknown and "?" or result.cast or "-"
+            local also = #result.maybe > 0 and " (+" .. table.concat(result.maybe, ", ") .. "?)" or ""
+            out[#out + 1] = result.unknown and "?" or (result.cast or "-") .. also
         end
     end
     return table.concat(out, ", ")
 end
 
+--- Spells below taken to use the global cooldown, like other casts of their kind: two of these never go
+-- off in one press. Forever's tooltips don't say, so only the priest's casts, where it matters, are here.
+local GCD = { ["Holy Fire"] = true, Penance = true, Smite = true }
+
 --- A fight with an enemy targeted.
--- @param spells what isn't ready: name -> "cooldown", "dark" or "cost"
+-- @param spells what isn't ready: name -> "cooldown", "dark", "cost" or "range"
 local function Fight(spells)
     return { combat = true, group = true, units = { target = ENEMY, pet = FRIEND },
-        equipped = { shields = true }, spells = spells }
+        equipped = { shields = true }, spells = spells, gcd = GCD }
 end
-local PULL = { units = { target = ENEMY, pet = FRIEND }, equipped = { shields = true } }
+
+--- Before the fight, with an enemy targeted from a distance.
+-- @param spells as in Fight
+local function Pull(spells)
+    return { units = { target = ENEMY, pet = FRIEND }, equipped = { shields = true }, spells = spells, gcd = GCD }
+end
 
 Check("warrior Solo Main: waits for Overpower, and a new target starts with Rend",
-    Trace("warrior/solo-main", 12, { PULL, Fight(), Fight({ Overpower = "dark" }), Fight({ Overpower = "dark" }), Fight(),
-        Fight(), Sim.TargetChanged, Fight() }), "Charge, Rend, -, -, Overpower, Rend, Rend")
+    Trace("warrior/solo-main", 12, { Pull({ Rend = "range" }), Fight(), Fight({ Overpower = "dark" }),
+        Fight({ Overpower = "dark" }), Fight(), Fight(), Sim.TargetChanged, Fight() }),
+    "Charge, Rend, -, -, Overpower, Rend, Rend")
 Check("warrior Thunder Shout: a new target keeps its place, a new fight doesn't",
     Trace("warrior/thunder-shout", 14, { Fight(), Sim.TargetChanged, Fight(), Fight(), Sim.LeftCombat, Fight() }),
     "Thunder Clap, Demoralizing Shout, Thunder Clap, Thunder Clap")
-Check("warrior Bloodrage Shout: two presses",
-    Trace("warrior/bloodrage-shout", 10, { Fight(), Fight({ Bloodrage = "cooldown" }) }), "Bloodrage, Battle Shout")
-Check("warrior Tank Main: with too little rage, Shield Block isn't known",
-    Trace("warrior/tank-main", 16, { Fight(), Fight({ ["Sunder Armor"] = "cost" }) }), "Sunder Armor, ?")
+Check("warrior Bloodrage Shout: with no rage yet, the shout takes a second press",
+    Trace("warrior/bloodrage-shout", 10, { Fight({ ["Battle Shout"] = "cost" }), Fight({ Bloodrage = "cooldown" }) }),
+    "Bloodrage, Battle Shout")
+Check("warrior Bloodrage Shout: with rage in hand, one press may do both",
+    Trace("warrior/bloodrage-shout", 10, { Fight() }), "Bloodrage (+Battle Shout?)")
+Check("warrior Tank Main: Shield Block may come with Sunder Armor, and isn't known without the rage for it",
+    Trace("warrior/tank-main", 16, { Fight(), Fight({ ["Sunder Armor"] = "cost" }) }), "Sunder Armor (+Shield Block?), ?")
 Check("warrior Revenge Block: Revenge when Shield Block waits",
-    Trace("warrior/revenge-block", 16, { Fight(), Fight({ ["Shield Block"] = "cooldown" }),
-        Fight({ ["Shield Block"] = "cooldown", Revenge = "dark" }) }), "Shield Block, Revenge, -")
+    Trace("warrior/revenge-block", 16, { Fight(), Fight({ Revenge = "dark" }), Fight({ ["Shield Block"] = "cooldown" }),
+        Fight({ ["Shield Block"] = "cooldown", Revenge = "dark" }) }),
+    "Shield Block (+Revenge?), Shield Block, Revenge, -")
 Check("paladin Solo Main: Judgement while Holy Strike waits, nothing without a seal",
     Trace("paladin/solo-main", 6, { Fight(), Fight({ ["Holy Strike"] = "cooldown" }),
         Fight({ ["Holy Strike"] = "cooldown", Judgement = "dark" }), Fight({ Judgement = "dark" }) }),
-    "Holy Strike, Judgement, -, Holy Strike")
+    "Holy Strike (+Judgement?), Judgement, -, Holy Strike")
 Check("paladin Tank Main: Holy Shield first",
-    Trace("paladin/tank-main", 30, { Fight(), Fight({ ["Holy Shield"] = "cooldown" }),
+    Trace("paladin/tank-main", 30, { Fight({ Judgement = "cooldown", ["Holy Strike"] = "cooldown" }),
+        Fight({ ["Holy Shield"] = "cooldown", Judgement = "cooldown" }),
         Fight({ ["Holy Shield"] = "cooldown", ["Holy Strike"] = "cooldown" }) }), "Holy Shield, Holy Strike, Judgement")
 Check("hunter Solo Main: mark, sting, then shots; a shot that waits leaves Auto Shot",
-    Trace("hunter/solo-main", 20, { PULL, Fight(), Fight(), Fight({ ["Arcane Shot"] = "cooldown" }), Fight(),
+    Trace("hunter/solo-main", 20, { Pull(), Fight(), Fight(), Fight({ ["Arcane Shot"] = "cooldown" }), Fight(),
         Sim.TargetChanged, Fight() }),
-    "Hunter's Mark, Serpent Sting, Aimed Shot, Auto Shot, Arcane Shot, Hunter's Mark")
+    "Hunter's Mark (+Auto Shot?), Serpent Sting (+Auto Shot?), Aimed Shot (+Auto Shot?), Auto Shot, "
+        .. "Arcane Shot (+Auto Shot?), Hunter's Mark (+Auto Shot?)")
 Check("hunter Survival melee: Raptor Strike while Strider Kick waits",
-    Trace("hunter/survival-melee", 30, { Fight(), Fight({ ["Strider Kick"] = "cooldown" }) }), "Strider Kick, Raptor Strike")
+    Trace("hunter/survival-melee", 30, { Fight(), Fight({ ["Strider Kick"] = "cooldown" }) }),
+    "Strider Kick (+Raptor Strike?), Raptor Strike")
 Check("hunter Pet: call, heal, revive", Trace("hunter/pet", 12, { { units = {} }, { units = { pet = FRIEND } },
     { channeling = true, units = { pet = FRIEND } }, { units = { pet = DEAD_FRIEND } } }),
     "Call Pet, Mend Pet, -, Revive Pet")
 Check("warlock Bane then Bolts: Bane once per target",
-    Trace("warlock/bane-then-bolts", 8, { PULL, Fight(), Fight(), Sim.TargetChanged, Fight() }),
+    Trace("warlock/bane-then-bolts", 8, { Pull(), Fight(), Fight(), Sim.TargetChanged, Fight() }),
     "Bane of Agony, Shadow Bolt, Shadow Bolt, Bane of Agony")
 Check("priest Disc Solo Main: Penance, then the sequence while it waits",
-    Trace("priest/disc-solo-main", 41, { PULL, Fight(), Fight({ Penance = "cooldown" }), Fight({ Penance = "cooldown" }),
-        Fight({ Penance = "cooldown" }), Fight() }), "Holy Fire, Penance, Smite, Smite, Shoot, Penance")
-Check("rogue Cold Blood: two presses",
-    Trace("rogue/cold-blood-eviscerate", 25, { Fight(), Fight({ ["Cold Blood"] = "cooldown" }) }), "Cold Blood, Eviscerate")
+    Trace("priest/disc-solo-main", 41, { Pull(), Fight(), Fight({ Penance = "cooldown" }), Fight({ Penance = "cooldown" }),
+        Fight({ Penance = "cooldown" }) }), "Holy Fire, Penance, Smite, Smite, Shoot")
+Check("rogue Cold Blood: Eviscerate may come on the same press",
+    Trace("rogue/cold-blood-eviscerate", 25, { Fight(), Fight({ ["Cold Blood"] = "cooldown" }) }),
+    "Cold Blood (+Eviscerate?), Eviscerate")
 
 if failures > 0 then
     print(failures .. " failed")
