@@ -1,0 +1,15 @@
+name: Cheetah, or Rapid Fire in combat
+button: Cheetah Rapid
+class: hunter
+races: any
+level: 20
+tree: marksmanship, survival
+use: leveling
+status: untested
+about: Out of combat, Aspect of the Cheetah; in combat (26), Rapid Fire: 40% faster attacks for 15 seconds, every 5 minutes (3 with Rapid Killing).
+---
+#showtooltip
+/cast !Aspect of the Cheetah
+--- level 26
+#showtooltip
+/cast [combat] Rapid Fire; !Aspect of the Cheetah

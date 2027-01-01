@@ -1,0 +1,15 @@
+name: Stealth, or Riposte in combat
+button: Stealth Riposte
+class: rogue
+races: any
+level: 1
+tree: combat
+use: leveling, dungeons
+status: untested
+about: Stealth out of combat. In a fight, from 22: Riposte (a talent), when it lights up after you parry a hit.
+---
+#showtooltip
+/cast [nostealth] Stealth
+--- level 22
+#showtooltip
+/cast [combat,nostealth] Riposte; [nostealth] Stealth

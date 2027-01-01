@@ -1,0 +1,114 @@
+# What the rogue's class trainer teaches in Forever, one row per rank: its name, rank number,
+# the level it's taught at, its spell ID (Playbook shows the game's own tooltip from it) and its
+# icon under Interface\Icons\. tools/macros.lua checks it against data/spells/rogue.txt, and
+# classes/rogue/trainer.txt says which to train and why.
+#
+# Source: Wowhead's Forever talent calculator data (nether.wowhead.com/forever/data/talents-classic,
+# its spell list by level) with names and icons from Wowhead's Forever spell tooltips, read on
+# 2026-12-27. Rank numbers count up by level; a talent's spell (Death Mark, Mutilate) starts at
+# rank 2, since the talent itself is rank 1.
+#
+# Mutilate's main-hand and off-hand hits have spell IDs of their own at 50 and 60 (1241585,
+# 1241588, 1241586, 1241590); only the spell you cast is a rank here.
+#
+# Left out until seen in game: the poisons (Instant, Deadly, Crippling, Wound and Mind-numbing,
+# with their II and III ranks) and Blinding Powder. They are recipes of the Poisons skill, which
+# the class quest at 20 opens, and Wowhead's spell list has none of them. data/spells/rogue.txt
+# lists them from warcraft.wiki.gg, so macros may still use them.
+#
+# rank|name|rank number|level|spell ID|icon
+rank|Sinister Strike|1|1|1752|spell_shadow_ritualofsacrifice
+rank|Stealth|1|1|1784|ability_stealth
+rank|Eviscerate|1|1|2098|ability_rogue_eviscerate
+rank|Backstab|1|4|53|ability_backstab
+rank|Pick Pocket|1|4|921|inv_misc_bag_11
+rank|Sinister Strike|2|6|1757|spell_shadow_ritualofsacrifice
+rank|Gouge|1|6|1776|ability_gouge
+rank|Evasion|1|8|5277|spell_shadow_shadowward
+rank|Eviscerate|2|8|6760|ability_rogue_eviscerate
+rank|Sprint|1|10|2983|ability_rogue_sprint
+rank|Slice and Dice|1|10|5171|ability_rogue_slicedice
+rank|Sap|1|10|6770|ability_sap
+rank|Kick|1|12|1766|ability_kick
+rank|Backstab|2|12|2589|ability_backstab
+rank|Garrote|1|14|703|ability_rogue_garrote
+rank|Sinister Strike|3|14|1758|spell_shadow_ritualofsacrifice
+rank|Expose Armor|1|14|8647|ability_warrior_riposte
+rank|Feint|1|16|1966|ability_rogue_feint
+rank|Eviscerate|3|16|6761|ability_rogue_eviscerate
+rank|Gouge|2|18|1777|ability_gouge
+rank|Ambush|1|18|8676|ability_rogue_ambush
+rank|Poised|1|18|1328825|ability_rogue_fleetfooted
+rank|Stealth|2|20|1785|ability_stealth
+rank|Rupture|1|20|1943|ability_rogue_rupture
+rank|Backstab|3|20|2590|ability_backstab
+rank|Distract|1|22|1725|ability_rogue_distract
+rank|Sinister Strike|4|22|1759|spell_shadow_ritualofsacrifice
+rank|Vanish|1|22|1856|ability_vanish
+rank|Garrote|2|22|8631|ability_rogue_garrote
+rank|Detect Traps|1|24|2836|ability_spy
+rank|Eviscerate|4|24|6762|ability_rogue_eviscerate
+rank|Shank|1|24|1329283|ability_theblackarrow
+rank|Kick|2|26|1767|ability_kick
+rank|Cheap Shot|1|26|1833|ability_cheapshot
+rank|Expose Armor|2|26|8649|ability_warrior_riposte
+rank|Ambush|2|26|8724|ability_rogue_ambush
+rank|Sap|2|28|2070|ability_sap
+rank|Backstab|4|28|2591|ability_backstab
+rank|Feint|2|28|6768|ability_rogue_feint
+rank|Rupture|2|28|8639|ability_rogue_rupture
+rank|Kidney Shot|1|30|408|ability_rogue_kidneyshot
+rank|Sinister Strike|5|30|1760|spell_shadow_ritualofsacrifice
+rank|Disarm Trap|1|30|1842|spell_shadow_grimward
+rank|Garrote|3|30|8632|ability_rogue_garrote
+rank|Eviscerate|5|32|8623|ability_rogue_eviscerate
+rank|Gouge|3|32|8629|ability_gouge
+rank|Blind|1|34|2094|spell_shadow_mindsteal
+rank|Sprint|2|34|8696|ability_rogue_sprint
+rank|Ambush|3|34|8725|ability_rogue_ambush
+rank|Rupture|3|36|8640|ability_rogue_rupture
+rank|Expose Armor|3|36|8650|ability_warrior_riposte
+rank|Backstab|5|36|8721|ability_backstab
+rank|Sinister Strike|6|38|8621|spell_shadow_ritualofsacrifice
+rank|Garrote|4|38|8633|ability_rogue_garrote
+rank|Stealth|3|40|1786|ability_stealth
+rank|Safe Fall|1|40|1860|inv_feather_01
+rank|Eviscerate|6|40|8624|ability_rogue_eviscerate
+rank|Feint|3|40|8637|ability_rogue_feint
+rank|Kick|3|42|1768|ability_kick
+rank|Vanish|2|42|1857|ability_vanish
+rank|Slice and Dice|2|42|6774|ability_rogue_slicedice
+rank|Ambush|4|42|11267|ability_rogue_ambush
+rank|Rupture|4|44|11273|ability_rogue_rupture
+rank|Backstab|6|44|11279|ability_backstab
+rank|Shank|2|44|1329549|ability_theblackarrow
+rank|Expose Armor|4|46|11197|ability_warrior_riposte
+rank|Gouge|4|46|11285|ability_gouge
+rank|Garrote|5|46|11289|ability_rogue_garrote
+rank|Sinister Strike|7|46|11293|spell_shadow_ritualofsacrifice
+rank|Sap|3|48|11297|ability_sap
+rank|Eviscerate|7|48|11299|ability_rogue_eviscerate
+rank|Death Mark|2|48|1325756|ability_creature_cursed_02
+rank|Kidney Shot|2|50|8643|ability_rogue_kidneyshot
+rank|Ambush|5|50|11268|ability_rogue_ambush
+rank|Mutilate|2|50|1241582|ability_rogue_deadlybrew
+rank|Rupture|5|52|11274|ability_rogue_rupture
+rank|Backstab|7|52|11280|ability_backstab
+rank|Feint|4|52|11303|ability_rogue_feint
+rank|Garrote|6|54|11290|ability_rogue_garrote
+rank|Sinister Strike|8|54|11294|spell_shadow_ritualofsacrifice
+rank|Expose Armor|5|56|11198|ability_warrior_riposte
+rank|Eviscerate|8|56|11300|ability_rogue_eviscerate
+rank|Death Mark|3|56|1325757|ability_creature_cursed_02
+rank|Kick|4|58|1769|ability_kick
+rank|Ambush|6|58|11269|ability_rogue_ambush
+rank|Sprint|3|58|11305|ability_rogue_sprint
+rank|Stealth|4|60|1787|ability_stealth
+rank|Rupture|6|60|11275|ability_rogue_rupture
+rank|Backstab|8|60|11281|ability_backstab
+rank|Gouge|5|60|11286|ability_gouge
+rank|Backstab|9|60|25300|ability_backstab
+rank|Feint|5|60|25302|ability_rogue_feint
+rank|Eviscerate|9|60|31016|ability_rogue_eviscerate
+rank|Mutilate|3|60|1241584|ability_rogue_deadlybrew
+rank|Death Mark|4|60|1325758|ability_creature_cursed_02

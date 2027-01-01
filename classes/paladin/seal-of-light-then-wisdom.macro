@@ -1,0 +1,15 @@
+name: Seal of Light, then Seal of Wisdom
+button: Light Wisdom
+class: paladin
+races: any
+level: 30
+tree: holy
+use: leveling, dungeons
+status: untested
+about: Seal of Light heals you as you hit. From 38, Seal of Wisdom: mana as you hit, and judged, mana for everyone hitting that enemy.
+---
+#showtooltip
+/cast Seal of Light
+--- level 38
+#showtooltip
+/cast Seal of Wisdom

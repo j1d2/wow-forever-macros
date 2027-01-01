@@ -1,0 +1,17 @@
+name: Rejuvenation, or Barkskin as a bear
+button: Rejuv Bark
+class: druid
+races: any
+level: 4
+tree: feral
+use: dungeons
+status: untested
+about: Rejuvenation on your friend, enemy's target or you. From 44, a bear in a fight: Barkskin, 20% less damage from hits for 15 seconds.
+---
+#showtooltip Rejuvenation
+/cancelform [form]
+/cast [help,nodead][@targettarget,help,nodead][@player] Rejuvenation
+--- level 44
+#showtooltip
+/cancelform [nocombat,form][form,nostance:1]
+/cast [combat,stance:1] Barkskin; [help,nodead][@targettarget,help,nodead][@player] Rejuvenation

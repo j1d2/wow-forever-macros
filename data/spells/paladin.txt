@@ -1,0 +1,58 @@
+# Spells a paladin macro may use, as the game names them, with the level each is learned at.
+# Source: Wowhead's Forever trainer data (https://nether.wowhead.com/forever/data/talents-classic,
+# fetched 2026-12-22), first rank of each spell, checked against Forever spell tooltips
+# (https://nether.wowhead.com/forever/tooltip/spell/<ID>); quest-taught spells from Wowhead's Forever
+# paladin guides and warcraft.wiki.gg. Talents have no learn level ("?"); only talents you cast are
+# here. Nobody has checked these names in game yet: checked = "no" until a Playbook scan sees them.
+#
+# name|level learned|how learned|checked
+Devotion Aura|1|trainer|no
+Holy Light|1|trainer|no
+Seal of Righteousness|1|trainer|no
+Blessing of Might|4|trainer|no
+Judgement|4|trainer|no
+Divine Protection|6|trainer|no
+Holy Strike|6|trainer|no
+Seal of the Crusader|6|trainer|no
+Hammer of Justice|8|trainer|no
+Purify|8|trainer|no
+Blessing of Protection|10|trainer|no
+Lay on Hands|10|trainer|no
+Righteous Fury|10|trainer|no
+Seal of Fury|10|trainer|no
+Redemption|12|quest|no
+Blessing of Wisdom|14|trainer|no
+Retribution Aura|16|trainer|no
+Blessing of Freedom|18|trainer|no
+Blessing of Kings|20|trainer|no
+Consecration|20|trainer|no
+Exorcism|20|trainer|no
+Flash of Light|20|trainer|no
+Voice of Truth|20|trainer|no
+Concentration Aura|22|trainer|no
+Seal of Justice|22|trainer|no
+Turn Undead|24|trainer|no
+Shadow Resistance Aura|28|trainer|no
+Divine Intervention|30|trainer|no
+Seal of Light|30|trainer|no
+Frost Resistance Aura|32|trainer|no
+Divine Shield|34|trainer|no
+Fire Resistance Aura|36|trainer|no
+Seal of Wisdom|38|trainer|no
+Cleanse|42|trainer|no
+Hammer of Wrath|44|trainer|no
+Blessing of Sacrifice|46|trainer|no
+Holy Wrath|50|trainer|no
+Greater Blessing of Might|52|trainer|no
+Greater Blessing of Wisdom|54|trainer|no
+Greater Blessing of Kings|60|trainer|no
+Summon Warhorse|40|quest|no
+Seal of Command|?|talent|no
+Divine Favor|?|talent|no
+Templar's Bulwark|?|talent|no
+Swift Judgement|?|talent|no
+Repentance|?|talent|no
+Holy Shock|?|talent|no
+Oath of Light|?|talent|no
+Holy Shield|?|talent|no
+Light's Vigil|?|talent|no

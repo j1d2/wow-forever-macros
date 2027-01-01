@@ -1,0 +1,13 @@
+name: Rejuvenation (target or you)
+button: Rejuvenation
+class: druid
+races: any
+level: 4
+tree: any
+use: leveling, dungeons
+status: untested
+about: Rejuvenation on your friend, else your enemy's target, else you. It drops your form first, so not while you tank.
+---
+#showtooltip Rejuvenation
+/cancelform [form]
+/cast [help,nodead][@targettarget,help,nodead][@player] Rejuvenation

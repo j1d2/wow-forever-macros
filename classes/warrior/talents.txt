@@ -1,0 +1,177 @@
+# The warrior's talent plan: the order to spend talent points in, one step per talent raised.
+# Playbook's Talents screen and the class page show it; tools/macros.lua checks every point
+# against data/talents/warrior.txt (row gates, what a talent needs, ranks, 51 points at most).
+#
+# Six builds to pick from. Three are Wowhead Forever leveling guides: Protection (the usual keys are
+# built for it), Arms (a two-handed weapon) and Fury (two weapons). Three more are for dungeons, one per
+# tree. Wowhead has no AoE farming build for the warrior.
+#
+# Protection follows Wowhead's Forever Protection leveling guide (updated 2026-11-06, layout
+# vkndmh, build -55000135-250033120301021351), its point order included: Shield Specialization,
+# Improved Revenge and Master of Defense first, then Defiance, Vanguard and Shield Slam, for 32
+# Protection and 19 Fury. The why lines are ours. (Until 2026-12-27 the order inside was ours,
+# written before the guide's point order could be read; the talents were the same.)
+#
+# build|slug|label
+# step|build|talent|rank it goes up to|why (one short sentence, 140 letters at most)
+
+build|protection|Protection, for leveling
+
+step|protection|Shield Specialization|5|You block 5% more, and every block gives 5 rage. Blocks also light up Revenge.
+step|protection|Improved Revenge|3|Revenge hits 60% harder. It's your cheapest big threat, so this pays off at once.
+step|protection|Improved Thunder Clap|2|Thunder Clap costs 4 less rage for holding packs, and these points open the next row.
+step|protection|Master of Defense|2|Dodges and parries with a shield give 5 rage too, so rage keeps coming while you tank.
+step|protection|Improved Thunder Clap|3|The last rank: Thunder Clap costs 6 less rage.
+step|protection|Last Stand|1|An emergency button: 30% more health for 20 sec when you're about to die. The extra goes away after.
+step|protection|Defiance|1|7% more threat in Defensive Stance with a shield on, and this point opens the next row.
+step|protection|Vanguard|1|Charge works in Defensive Stance, so you can pull without swapping stance.
+step|protection|Defiance|3|20% more threat in Defensive Stance with a shield on in all. Mobs stay on you, not the healer.
+step|protection|Improved Bloodrage|2|Bloodrage gives 50% more rage, for a faster start to each pull.
+step|protection|Concussion Blow|1|A 5 sec stun on a button, and Shield Slam needs it.
+step|protection|Focused Rage|3|Your attacks cost 3 less rage, so you can press them more often.
+step|protection|Improved Shield Wall|1|Shield Wall, your big save, comes back 5.5 minutes sooner.
+step|protection|Bastion|5|10% more physical damage with a shield on, and more damage is more threat.
+step|protection|Shield Slam|1|A big threat hit with your shield. Press it right after Revenge.
+step|protection|Improved Shield Wall|2|The last rank: Shield Wall comes back 11 minutes sooner in all.
+step|protection|Cruelty|5|5% more chance to land critical hits in melee.
+step|protection|Booming Voice|5|Shouts cost 25% less rage and reach 50% farther: Battle Shout and Demoralizing Shout.
+step|protection|Enrage|5|After a hit on you, you often deal 10% more damage (25% after a crit). Tanks get hit a lot.
+step|protection|Piercing Howl|1|Slows every enemy near you by 50%, to stop runners.
+step|protection|Blood Craze|3|Heals 3% of your health over 6 sec after a crit or a big hit on you.
+
+# Arms follows Wowhead's Forever Arms leveling guide (modified 2026-12-13, layout vkndmh, build
+# 05323213132215201-05500005), point order included: Arms down to Mortal Strike at 31 points,
+# then Fury for crits and Enrage. It wants a two-handed weapon, and Slam only once Improved Slam is in.
+build|arms|Arms, for leveling with a two-hander
+
+step|arms|Improved Rend|3|Rend bleeds 35% harder.
+step|arms|Deflection|2|2% more parry, and these points open the next row.
+step|arms|Improved Overpower|2|Overpower is 50% likelier to crit.
+step|arms|Improved Tactical Mastery|3|Keeps 15 more rage when you swap stance.
+step|arms|Deep Wounds|3|Your crits make the enemy bleed for 60% of your weapon's average damage over 12 seconds.
+step|arms|Anger Management|1|1 rage every 3 seconds in combat, and you lose rage 30% slower out of it.
+step|arms|Deflection|3|3% more parry, and this point opens the next row.
+step|arms|Spearing Strike|1|A new attack: 75% weapon damage and 15 rage.
+step|arms|Two-Handed Weapon Specialization|3|6% more damage with two-handed weapons.
+step|arms|Impale|1|Your abilities' crits hit 10% harder, and this point opens the next row.
+step|arms|Bloodthrill|1|Main-hand hits on a target with your Rend can let you Overpower (10% chance).
+step|arms|Impale|2|Your abilities' crits hit 20% harder in all.
+step|arms|Sweeping Strikes|1|Your next 5 melee attacks also hit an enemy nearby. It opens the way to Mortal Strike.
+step|arms|Bloodthrill|2|A 20% chance in all.
+step|arms|Weaponmaster|5|A bonus that depends on your weapon, such as 5% more crit with an axe or polearm.
+step|arms|Improved Slam|1|Slam's cooldown 2.5 seconds shorter, its cast faster, and it no longer delays your swing. Start using Slam now.
+step|arms|Mortal Strike|1|Your big Arms attack: 150% weapon damage, and healing on the target is halved for 10 seconds.
+step|arms|Cruelty|5|5% more crit with melee attacks.
+step|arms|Lingering Rage|5|Rage starts to decay 10 seconds later after a fight, so you start the next one with some.
+step|arms|Enrage|5|After you're hit, a chance to deal up to 25% more physical damage for a while.
+step|arms|Improved Slam|2|Slam's cooldown 5 seconds shorter and its cast 0.5 seconds faster in all.
+step|arms|Deflection|5|5% more parry in all.
+step|arms|Improved Charge|2|Charge gives 6 more rage.
+
+# Fury follows Wowhead's Forever Fury leveling guide (modified 2026-12-19, layout vkndmh, build
+# 0500321-050530355122120231), point order included: Fury down to Bloodthirst at 31 points, with
+# Gore Drinker early for healing, then Deflection in Arms. It wants two one-handed weapons.
+build|fury|Fury, for leveling with two weapons
+
+step|fury|Cruelty|5|5% more crit with melee attacks.
+step|fury|Unbridled Wrath|5|A 60% chance for 1 more rage each time your weapon hits.
+step|fury|Enrage|2|After you're hit, a chance to deal up to 10% more physical damage for a while.
+step|fury|Blood Craze|3|After a crit or a big hit on you, you heal 3% of your health over 6 seconds.
+step|fury|Reckless Swings|1|A new ability: your next 4 swings give 5 more rage each. No key until Berserker Stance (30).
+step|fury|Dual Wield Specialization|4|Your off-hand hits 20% harder and gives 40% more rage.
+step|fury|Death Wish|1|30 seconds of 20% more physical damage and no fear, but you take 5% more. It opens the way to Bloodthirst.
+step|fury|Gore Drinker|2|Enrage, Bloodrage, Berserker Rage, Death Wish and more make your next 3 hits heal you 1% each.
+step|fury|Dual Wield Specialization|5|Your off-hand hits 25% harder and gives 50% more rage in all.
+step|fury|Enrage|3|Up to 15% more damage after a hit, and this point opens the next row.
+step|fury|Flurry|3|After a crit, your next 3 swings are 30% faster.
+step|fury|Improved Whirlwind|2|Whirlwind's cooldown is 2 seconds shorter and it hits the closest enemy 30% harder.
+step|fury|Bloodthirst|1|Your big Fury attack: damage from your attack power, and 10% faster movement for 10 seconds.
+step|fury|Enrage|5|Up to 25% more damage after a hit, in all.
+step|fury|Furious Precision|3|10% more hit with your off-hand.
+step|fury|Deflection|5|5% more parry: fewer hits taken, and faster swings of your own after a parry.
+step|fury|Improved Execute|2|Execute costs 5 less rage.
+step|fury|Improved Berserker Rage|2|Berserker Rage gives 10 rage at once and frees you from slows.
+step|fury|Improved Overpower|2|Overpower is 50% likelier to crit.
+step|fury|Improved Tactical Mastery|3|Keeps 15 more rage when you swap stance.
+step|fury|Anger Management|1|1 rage every 3 seconds in combat, and you lose rage 30% slower out of it.
+
+# Protection for dungeons follows Wowhead's Forever Protection dungeon build (layout v2, build
+# 04-05050005-050233120301021351, read 2026-12-28), point order included: 4 Arms, 15 Fury, 32 Protection.
+# Its raid build takes 3 more Anticipation in place of Improved Thunder Clap.
+build|protection-group|Protection, for tanking dungeons
+
+step|protection-group|Shield Specialization|5|You block 5% more, and every block gives 5 rage. Blocks also light up Revenge.
+step|protection-group|Improved Revenge|3|Revenge hits 60% harder. It's your cheapest big threat, so this pays off at once.
+step|protection-group|Improved Thunder Clap|2|Thunder Clap costs 4 less rage for holding packs, and these points open the next row.
+step|protection-group|Master of Defense|2|Dodges and parries with a shield give 5 rage too, so rage keeps coming while you tank.
+step|protection-group|Improved Thunder Clap|3|The last rank: Thunder Clap costs 6 less rage.
+step|protection-group|Defiance|2|More threat in Defensive Stance with a shield on, and these points open the next row.
+step|protection-group|Vanguard|1|Charge works in Defensive Stance, so you can pull without swapping stance.
+step|protection-group|Defiance|3|20% more threat in Defensive Stance with a shield on in all. Mobs stay on you, not the healer.
+step|protection-group|Last Stand|1|An emergency button: 30% more health for 20 seconds when you're about to die. The extra goes away after.
+step|protection-group|Anticipation|2|4% more dodge, and every dodge gives rage and lights up Revenge.
+step|protection-group|Concussion Blow|1|A 5 second stun on a button, and Shield Slam needs it.
+step|protection-group|Focused Rage|3|Your attacks cost 3 less rage, so you can press them more often.
+step|protection-group|Improved Shield Wall|1|Shield Wall, your big save, comes back 5.5 minutes sooner.
+step|protection-group|Bastion|5|10% more physical damage with a shield on, and more damage is more threat.
+step|protection-group|Shield Slam|1|A big threat hit with your shield. Press it right after Revenge.
+step|protection-group|Improved Shield Wall|2|The last rank: Shield Wall comes back 11 minutes sooner in all.
+step|protection-group|Cruelty|5|5% more crit with melee attacks.
+step|protection-group|Unbridled Wrath|5|A 60% chance for 1 more rage each time your weapon hits.
+step|protection-group|Enrage|5|After a hit on you, a 30% chance to deal 10% more damage (25% after a crit on you). Tanks get hit a lot.
+step|protection-group|Deflection|4|4% more parry: fewer hits taken, more rage, and more Revenge.
+
+# Arms for dungeons and raids follows Wowhead's Forever Arms PvE build, its one build for both (layout
+# vgakgd, build 30303213132215201-05050005012-1, read 2026-12-28), point order included: 32 Arms, 18
+# Fury, 1 Protection. The page calls Reckless Swings optional: another point in Improved Bloodrage is simpler.
+build|arms-group|Arms, for dungeons and raids
+
+step|arms-group|Improved Heroic Strike|3|Heroic Strike costs 3 less rage: fights last longer in a group, so you press it more.
+step|arms-group|Improved Rend|3|Rend bleeds 35% harder.
+step|arms-group|Improved Overpower|2|Overpower is 50% likelier to crit.
+step|arms-group|Improved Tactical Mastery|3|Keeps 15 more rage when you swap stance.
+step|arms-group|Deep Wounds|3|Your crits make the enemy bleed for 60% of your weapon's average damage over 12 seconds.
+step|arms-group|Anger Management|1|1 rage every 3 seconds in combat, and you lose rage 30% slower out of it.
+step|arms-group|Impale|2|Your abilities' crits hit 20% harder.
+step|arms-group|Two-Handed Weapon Specialization|3|6% more damage with two-handed weapons.
+step|arms-group|Sweeping Strikes|1|Your next 5 melee attacks also hit an enemy nearby: your pack button. It opens the way to Mortal Strike.
+step|arms-group|Bloodthrill|2|Main-hand hits on a target with your Rend can let you Overpower (20% chance).
+step|arms-group|Weaponmaster|5|A bonus that depends on your weapon, such as 5% more crit with an axe or polearm.
+step|arms-group|Improved Slam|2|Slam comes back 5 seconds sooner, casts 0.5 seconds faster and no longer delays your swing. Start using it now.
+step|arms-group|Mortal Strike|1|Your big Arms attack: 150% weapon damage. Press it whenever it's ready.
+step|arms-group|Improved Bloodrage|1|Bloodrage gives 25% more rage.
+step|arms-group|Cruelty|5|5% more crit with melee attacks.
+step|arms-group|Spearing Strike|1|A new attack: 75% weapon damage and 15 rage.
+step|arms-group|Unbridled Wrath|5|A 60% chance for 1 more rage each time your weapon hits.
+step|arms-group|Enrage|5|After you're hit, a chance to deal up to 25% more physical damage for a while.
+step|arms-group|Reckless Swings|1|Your next 4 swings give 5 more rage each, for a quarter of your base health. No key: use it just before a pull.
+step|arms-group|Improved Execute|2|Execute costs 5 less rage.
+
+# Fury for dungeons takes the talents of Wowhead's Forever Fury dungeon build (layout v2, build
+# 30303213002-051530055120100231, read 2026-12-28): 17 Arms, 34 Fury. The order is ours: the guide's puts
+# Arms first, so Bloodthirst would wait until 54. Here Fury goes first, as in its leveling guide.
+# Its raid build has Improved Berserker Rage and Spearing Strike for Lingering Rage and 2 points of Enrage.
+build|fury-group|Fury, for dungeons
+
+step|fury-group|Cruelty|5|5% more crit with melee attacks.
+step|fury-group|Unbridled Wrath|5|A 60% chance for 1 more rage each time your weapon hits.
+step|fury-group|Enrage|5|After you're hit, a chance to deal up to 25% more physical damage. In a dungeon something often hits you.
+step|fury-group|Reckless Swings|1|A new ability: your next 4 swings give 5 more rage each. No key until Berserker Stance (30).
+step|fury-group|Dual Wield Specialization|4|Your off-hand hits 20% harder and gives 40% more rage.
+step|fury-group|Death Wish|1|30 seconds of 20% more physical damage and no fear, but you take 5% more. It opens the way to Bloodthirst.
+step|fury-group|Dual Wield Specialization|5|Your off-hand hits 25% harder and gives 50% more rage in all.
+step|fury-group|Furious Precision|3|10% more hit with your off-hand, and these points open the next row.
+step|fury-group|Flurry|3|After a crit, your next 3 swings are 30% faster.
+step|fury-group|Improved Whirlwind|2|Whirlwind's cooldown is 2 seconds shorter and it hits the closest enemy 30% harder.
+step|fury-group|Bloodthirst|1|Your big Fury attack: damage from your attack power, and 10% faster movement for 10 seconds.
+step|fury-group|Improved Execute|2|Execute costs 5 less rage.
+step|fury-group|Lingering Rage|1|Rage starts to decay 2 seconds later after a fight, so more is left for the next pack.
+step|fury-group|Improved Rend|3|Rend bleeds 35% harder, and Deep Wounds needs it.
+step|fury-group|Improved Heroic Strike|2|Heroic Strike costs 2 less rage, and these points open the next row.
+step|fury-group|Improved Tactical Mastery|3|Keeps 15 more rage when you swap stance.
+step|fury-group|Improved Heroic Strike|3|Heroic Strike costs 3 less rage in all.
+step|fury-group|Improved Overpower|1|Overpower is 25% likelier to crit.
+step|fury-group|Deep Wounds|3|Your crits make the enemy bleed for 60% of your weapon's average damage over 12 seconds.
+step|fury-group|Anger Management|1|1 rage every 3 seconds in combat, and you lose rage 30% slower out of it.
+step|fury-group|Improved Overpower|2|Overpower is 50% likelier to crit in all, and this point opens the next row.
+step|fury-group|Impale|2|Your abilities' crits hit 20% harder.

@@ -1,0 +1,13 @@
+name: Ground marker
+button: Ground Marker
+class: any
+category: party
+races: any
+level: 1
+tree: any
+icon: Spell_Fire_Flare
+use: dungeons, raids
+status: untested
+about: Puts world marker 1 on the ground under your mouse.
+---
+/wm [@cursor] 1

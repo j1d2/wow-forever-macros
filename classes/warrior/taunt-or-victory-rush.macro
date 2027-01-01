@@ -1,0 +1,15 @@
+name: Taunt or Victory Rush
+button: Taunt Rush
+class: warrior
+races: any
+level: 10
+tree: any
+use: leveling, dungeons
+status: untested
+about: In a group it's Taunt. From 20, when you're alone, it's Victory Rush: a free hit after a kill that heals you for 10%.
+---
+#showtooltip
+/cast Taunt
+--- level 20
+#showtooltip
+/cast [group] Taunt; Victory Rush

@@ -1,0 +1,15 @@
+name: Solo main button
+button: Solo Main
+class: priest
+races: any
+level: 10
+tree: any
+use: leveling
+status: untested
+about: Press until your wand starts, then stop: Mind Blast, Shadow Word: Pain, Smite, wand. Holy Fire opens from 20.
+---
+#showtooltip
+/castsequence reset=target/combat Mind Blast, Shadow Word: Pain, Smite, !Shoot, !Shoot, !Shoot, !Shoot
+--- level 20
+#showtooltip
+/castsequence reset=target/combat Holy Fire, Shadow Word: Pain, Smite, !Shoot, !Shoot, !Shoot, !Shoot

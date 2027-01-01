@@ -1,0 +1,92 @@
+# Key plans for the mage: which ability goes on which key. Checked by tools/macros.lua, and
+# made into the class page's Key plan section and Playbook's Key Plans screen. The format is in
+# CONTRIBUTING.md ("Add or change a key plan").
+#
+# The first plan comes from a player who uses 10 keys and no Shift or Ctrl, on one bar page
+# (2026-12-22). It follows Wowhead's Forever Frost leveling guide: Frostbolt, Ice Lance on frozen
+# targets, Cone of Cold, Frost Nova when a mob gets close, the wand to finish.
+plan|ten|13 keys, no modifiers
+ease|ten|2,3,4,1,E,F,Q,R,G,5,T,6,`
+move|ten|W,A,S,D
+bar|ten|1,2,3,4,5,6
+role|dps|Damage|none
+key|ten|all|2|spell|Frostbolt|any|Your main spell: precast it, and keep casting while the mob runs at you (it slows).
+key|ten|all|3|spell|Frost Nova|any|A mob got close? Freeze it, then step away during the global cooldown.
+key|ten|all|4|spell|Ice Lance|any|Frost talent: four times the damage on a frozen target (300% more).
+key|ten|all|1|spell|Shoot|any|Your wand: finish a mob, or keep fighting when out of mana.
+key|ten|all|E|spell|Fire Blast|any|Instant: finish a mob, or hit it as it reaches you.
+key|ten|all|F|spell|Cone of Cold|any|Slows everything in front of you; big damage on frozen targets.
+key|ten|all|Q|macro|blink|any|
+key|ten|all|R|macro|mouseover-polymorph|any|
+key|ten|all|G|macro|counterspell|any|
+key|ten|all|5|spell|Evocation|any|Refills your mana over 8 seconds: use it whenever you're low, in or out of a fight.
+
+# Keys for the other talent builds (talents.txt): a row ending in |<builds> replaces the usual row on
+# its key for those builds. Playbook's Key Plans screen follows the build picked on the Talents
+# screen. From Wowhead's Forever Arcane and Fire leveling guides' rotations (read 2026-12-27), with
+# the player's picks (2026-12-27): Arcane's main spell on 2, Fire Blast on E until Arcane Blast, and
+# Fire keeps Cone of Cold on F (Arcane Missiles only matters from 35; it's on the ` key).
+#
+# Frost for dungeons and AoE farming uses the layout of a player who runs dungeons (2026-12-28):
+# Blizzard on 4, Polymorph on 5, Blink on E, Frost Nova on Q, Cone of Cold on R, Ice Block on G.
+# Ice Lance is on 3, next to Frostbolt: every Forever guide spends Fingers of Frost on it. Fire Blast
+# shares its cooldown, so for AoE farming F has Fire Blast until Ice Lance (34), and 3 has Arcane Explosion. Evocation and
+# Counterspell are on the ` key and T in these two builds.
+key|ten|all|3|spell|Ice Lance|any|Cast it when Fingers of Frost lights up, or on a frozen target: 300% more damage.|frost-group
+key|ten|all|3|spell|Arcane Explosion|any|Instant hits around you: for a slowed or frozen pack that's nearly dead.|frost-aoe
+key|ten|all|4|spell|Blizzard|any|3 or more mobs: put it where the pack is, or where it has to walk.|frost-group,frost-aoe
+key|ten|all|5|macro|mouseover-polymorph|any||frost-group,frost-aoe
+key|ten|all|E|macro|blink|any||frost-group,frost-aoe
+key|ten|all|F|spell|Fire Blast|any|Instant: finish a mob. It shares its cooldown with Ice Lance, so save it while Fingers of Frost is up.|frost-group
+key|ten|all|F|macro|fire-blast-then-ice-lance|any||frost-aoe
+key|ten|all|Q|spell|Frost Nova|any|Freeze what's on you, then step away. In a dungeon, only when the tank has lost the mobs.|frost-group
+key|ten|all|Q|spell|Frost Nova|any|Freeze the pack when it reaches you, then step away and start Blizzard again.|frost-aoe
+key|ten|all|R|spell|Cone of Cold|any|Best at 5 Winter's Chill stacks or with Fingers of Frost; hits everything in front of you.|frost-group
+key|ten|all|R|spell|Cone of Cold|any|Hits and slows everything in front of you: best right after Frost Nova.|frost-aoe
+key|ten|all|G|macro|ice-block|any||frost-group,frost-aoe
+key|ten|all|2|spell|Arcane Missiles|any|Your main spell from 8; cast it at once when Missile Barrage lights up.|arcane
+key|ten|all|4|spell|Frostbolt|any|Pull with it: it slows the mob while your Arcane spells work.|arcane
+key|ten|all|E|macro|fire-then-arcane-blast|any||arcane
+key|ten|all|F|spell|Arcane Wrath|any|Talent from 26: a big Arcane bolt on a 6-second cooldown. Cast it whenever it's ready.|arcane
+key|ten|all|2|spell|Fireball|any|Your main spell: pull with it, and keep casting while the mob runs at you.|fire
+key|ten|all|4|spell|Pyroblast|any|Talent from 21: a slow, big opener. Cast it at 3 Heating Up stacks, when it's much faster.|fire
+
+# Arcane and Fire for dungeons and raids keep that player's layout where they can: the pack on 4,
+# Polymorph on 5, Blink on E, Fire Blast on F, Frost Nova on Q. The wand is on 1 only until a late
+# talent needs the key: Missile Barrage for Fire (50), Heating Up for Arcane (60; Pyroblast comes at
+# 55, but casts for 6 seconds without it). The rest follows Wowhead's Forever
+# rotations for these builds (read 2026-12-28). Neither has Ice Block, so G stays Counterspell.
+# Evocation, Presence of Mind, Arcane Power, Combustion and Flamestrike are on the three keys at the end
+# (Arcane has no room for Flamestrike).
+key|ten|all|4|spell|Arcane Explosion|any|3 or more mobs: instant hits around you. Stand by the pack once the tank has it.|arcane-group,fire-group
+key|ten|all|5|macro|mouseover-polymorph|any||arcane-group,fire-group
+key|ten|all|E|macro|blink|any||arcane-group,fire-group
+key|ten|all|Q|spell|Frost Nova|any|Freeze what's on you, then step away. In a dungeon, only when the tank has lost the mobs.|arcane-group,fire-group
+key|ten|all|1|macro|wand-then-pyroblast|any||arcane-group
+key|ten|all|2|macro|frostbolt-then-arcane-blast|any||arcane-group
+key|ten|all|3|spell|Arcane Missiles|any|Free and twice as fast when Missile Barrage lights up: cast it then.|arcane-group
+key|ten|all|F|spell|Fire Blast|any|Instant: finish a mob. At 60 press it whenever it's ready, as each one is a Heating Up stack.|arcane-group
+key|ten|all|R|spell|Arcane Wrath|any|Talent from 25: a big Arcane bolt on a 6-second cooldown. Cast it between Arcane Blasts.|arcane-group
+key|ten|all|1|macro|wand-then-arcane-missiles|any||fire-group
+key|ten|all|2|spell|Fireball|any|Your main spell: cast it when nothing else is ready.|fire-group
+key|ten|all|3|spell|Scorch|any|From 31, on elites and bosses: 5 casts for 15% more Fire damage, then one more before 30 seconds run out.|fire-group
+key|ten|all|F|spell|Fire Blast|any|Instant: press it whenever it's ready. From 28 each one is a Heating Up stack.|fire-group
+key|ten|all|R|spell|Pyroblast|any|Talent from 23: a slow, big opener. From 28, cast it at 3 Heating Up stacks, when it's much faster.|fire-group
+
+# Three more keys (2026-12-31): 6, T and `, as ten ran out while leveling. Nothing on the ten moved. They hold
+# long cooldowns, emergencies and spells no macro can fold in; 6 is on the main bar, so it can differ
+# per stance or page. Z, X, C, V and B stay with the game, and F1 to F4 are free. What each spell does is from its
+# Forever tooltip; the levels of talents are from talents.txt.
+key|ten|all|T|macro|ice-block|any|
+key|ten|all|6|spell|Ice Barrier|any|A talent, from about 42: a shield that takes damage for you. Put it up before a hard fight.
+key|ten|all|`|spell|Cold Snap|any|A talent: your Frost cooldowns are ready again at once. A second Frost Nova, Ice Barrier or Ice Block.
+key|ten|all|T|macro|counterspell|any||frost-group,frost-aoe
+key|ten|all|6|macro|cold-snap-then-ice-barrier|any||frost-aoe
+key|ten|all|`|spell|Evocation|any|Refills your mana over 8 seconds. Stand where nothing hits you.|frost-group,frost-aoe,arcane-group,fire-group
+key|ten|all|T|spell|Presence of Mind|any|A talent: your next spell takes no time to cast. 3 minute wait.|arcane,arcane-group
+key|ten|all|6|spell|Arcane Power|any|A talent: 30% more damage for 15 seconds, but spells cost 30% more. For a boss. 3 minute wait.|arcane,arcane-group
+key|ten|all|`|spell|Arcane Explosion|any|3 or more enemies close to you: instant hits all around you.|arcane
+key|ten|all|T|spell|Combustion|any|A talent: your big hits come more often, until you've had 3. For a boss. 3 minute wait.|fire,fire-group
+key|ten|all|6|spell|Arcane Explosion|any|3 or more enemies close to you: instant hits all around you.|fire
+key|ten|all|`|spell|Arcane Missiles|any|Free and twice as fast when Missile Barrage lights up: cast it then.|fire
+key|ten|all|6|spell|Flamestrike|any|On a pack the tank holds: burns the ground under them.|fire-group

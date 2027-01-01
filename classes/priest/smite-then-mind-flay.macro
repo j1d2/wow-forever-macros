@@ -1,0 +1,15 @@
+name: Smite, then Mind Flay
+button: Flay
+class: priest
+races: any
+level: 1
+tree: shadow
+use: leveling
+status: untested
+about: Smite until you take Mind Flay (a Shadow talent, about 22), then an Update to it: your filler, which also slows the mob by half.
+---
+#showtooltip
+/cast Smite
+--- level 22
+#showtooltip
+/cast [nochanneling] Mind Flay

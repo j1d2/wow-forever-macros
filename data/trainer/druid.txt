@@ -1,0 +1,219 @@
+# What the druid's class trainer teaches in Forever, one row per rank: its name, rank number,
+# the level it's taught at, its spell ID (Playbook shows the game's own tooltip from it) and its
+# icon under Interface\Icons\. tools/macros.lua checks it against data/spells/druid.txt, and
+# classes/druid/trainer.txt says which to train and why.
+#
+# Source: Wowhead's Forever talent calculator data (nether.wowhead.com/forever/data/talents-classic,
+# its spell list by level) with names and icons from Wowhead's Forever spell tooltips, read on
+# 2026-12-27. Rank numbers count up by level; a talent's spell (Insect Swarm, Lacerate, Primal
+# Bite, Wild Growth) starts at rank 2, since the talent itself is rank 1. Rank 1 of a quest spell
+# (Bear Form, Maul, Growl, Cure Poison, Aquatic Form, Cat Form, Claw, Prowl, Rip) isn't sold by the
+# trainer; its later ranks are.
+#
+# Left out until seen in game:
+# - Feral Charge (Bear) (16979, level 20): new in Forever. The Feral Charge talent covers Bear and
+#   Cat Form; whether the trainer also sells this one isn't known.
+# - Poised (1328829, level 32, new in Forever) and Feline Grace (20719, level 40): passive Cat Form
+#   spells; how they're learned isn't known.
+#
+# rank|name|rank number|level|spell ID|icon
+rank|Mark of the Wild|1|1|1126|spell_nature_regeneration
+rank|Wrath|1|1|5176|spell_nature_abolishmagic
+rank|Healing Touch|1|1|5185|spell_nature_healingtouch
+rank|Rejuvenation|1|4|774|spell_nature_rejuvenation
+rank|Moonfire|1|4|8921|spell_nature_starfall
+rank|Thorns|1|6|467|spell_nature_thorns
+rank|Wrath|2|6|5177|spell_nature_abolishmagic
+rank|Entangling Roots|1|8|339|spell_nature_stranglevines
+rank|Healing Touch|2|8|5186|spell_nature_healingtouch
+rank|Demoralizing Roar|1|10|99|ability_druid_demoralizingroar
+rank|Rejuvenation|2|10|1058|spell_nature_rejuvenation
+rank|Mark of the Wild|2|10|5232|spell_nature_regeneration
+rank|Bear Form|1|10|5487|ability_racial_bearform
+rank|Growl|1|10|6795|ability_physical_taunt
+rank|Maul|1|10|6807|ability_druid_maul
+rank|Moonfire|2|10|8924|spell_nature_starfall
+rank|Nature's Grasp|1|10|16689|spell_nature_natureswrath
+rank|Teleport: Moonglade|1|10|18960|spell_arcane_teleportmoonglade
+rank|Enrage|1|12|5229|ability_druid_enrage
+rank|Regrowth|1|12|8936|spell_nature_resistnature
+rank|Revive|1|12|437138|ability_druid_lunarguidance
+rank|Thorns|2|14|782|spell_nature_thorns
+rank|Wrath|3|14|5178|spell_nature_abolishmagic
+rank|Healing Touch|3|14|5187|spell_nature_healingtouch
+rank|Bash|1|14|5211|ability_druid_bash
+rank|Cure Poison|1|14|8946|spell_nature_nullifypoison
+rank|Swipe|1|16|779|inv_misc_monsterclaw_03
+rank|Aquatic Form|1|16|1066|ability_druid_aquaticform
+rank|Rejuvenation|3|16|1430|spell_nature_rejuvenation
+rank|Moonfire|3|16|8925|spell_nature_starfall
+rank|Faerie Fire|1|18|770|spell_nature_faeriefire
+rank|Entangling Roots|2|18|1062|spell_nature_stranglevines
+rank|Hibernate|1|18|2637|spell_nature_sleep
+rank|Maul|2|18|6808|ability_druid_maul
+rank|Regrowth|2|18|8938|spell_nature_resistnature
+rank|Nature's Grasp|2|18|16810|spell_nature_natureswrath
+rank|Cat Form|1|20|768|ability_druid_catform
+rank|Rip|1|20|1079|ability_ghoulfrenzy
+rank|Claw|1|20|1082|ability_druid_rake
+rank|Demoralizing Roar|2|20|1735|ability_druid_demoralizingroar
+rank|Starfire|1|20|2912|spell_arcane_starfire
+rank|Healing Touch|4|20|5188|spell_nature_healingtouch
+rank|Prowl|1|20|5215|ability_ambush
+rank|Shred|1|20|5221|spell_shadow_vampiricaura
+rank|Mark of the Wild|3|20|6756|spell_nature_regeneration
+rank|Omen of Clarity|1|20|16864|spell_nature_crystalball
+rank|Rebirth|1|20|20484|spell_nature_reincarnation
+rank|Rejuvenation|4|22|2090|spell_nature_rejuvenation
+rank|Soothe Animal|1|22|2908|ability_hunter_beastsoothe
+rank|Wrath|4|22|5179|spell_nature_abolishmagic
+rank|Moonfire|4|22|8926|spell_nature_starfall
+rank|Swipe|2|24|780|inv_misc_monsterclaw_03
+rank|Thorns|3|24|1075|spell_nature_thorns
+rank|Rake|1|24|1822|ability_druid_disembowel
+rank|Remove Curse|1|24|2782|spell_holy_removecurse
+rank|Regrowth|3|24|8939|spell_nature_resistnature
+rank|Revive|2|24|1237948|ability_druid_lunarguidance
+rank|Ferocious Bite|1|24|1328618|ability_druid_ferociousbite
+rank|Dash|1|26|1850|ability_druid_dash
+rank|Abolish Poison|1|26|2893|spell_nature_nullifypoison_02
+rank|Healing Touch|5|26|5189|spell_nature_healingtouch
+rank|Maul|3|26|6809|ability_druid_maul
+rank|Starfire|2|26|8949|spell_arcane_starfire
+rank|Rejuvenation|5|28|2091|spell_nature_rejuvenation
+rank|Claw|2|28|3029|ability_druid_rake
+rank|Entangling Roots|3|28|5195|spell_nature_stranglevines
+rank|Challenging Roar|1|28|5209|ability_druid_challangingroar
+rank|Moonfire|5|28|8927|spell_nature_starfall
+rank|Cower|1|28|8998|ability_druid_cower
+rank|Rip|2|28|9492|ability_ghoulfrenzy
+rank|Nature's Grasp|3|28|16811|spell_nature_natureswrath
+rank|Tranquility|1|30|740|spell_nature_tranquility
+rank|Faerie Fire|2|30|778|spell_nature_faeriefire
+rank|Travel Form|1|30|783|ability_druid_travelform
+rank|Wrath|5|30|5180|spell_nature_abolishmagic
+rank|Mark of the Wild|4|30|5234|spell_nature_regeneration
+rank|Bash|2|30|6798|ability_druid_bash
+rank|Shred|2|30|6800|spell_shadow_vampiricaura
+rank|Regrowth|4|30|8940|spell_nature_resistnature
+rank|Rebirth|2|30|20739|spell_nature_reincarnation
+rank|Insect Swarm|2|30|24974|spell_nature_insectswarm
+rank|Track Humanoids|1|32|5225|ability_tracking
+rank|Healing Touch|6|32|6778|spell_nature_healingtouch
+rank|Ravage|1|32|6785|ability_druid_ravage
+rank|Demoralizing Roar|3|32|9490|ability_druid_demoralizingroar
+rank|Ferocious Bite|2|32|22568|ability_druid_ferociousbite
+rank|Swipe|3|34|769|inv_misc_monsterclaw_03
+rank|Rake|2|34|1823|ability_druid_disembowel
+rank|Rejuvenation|6|34|3627|spell_nature_rejuvenation
+rank|Thorns|4|34|8914|spell_nature_thorns
+rank|Moonfire|6|34|8928|spell_nature_starfall
+rank|Starfire|3|34|8950|spell_arcane_starfire
+rank|Maul|4|34|8972|ability_druid_maul
+rank|Lacerate|2|34|1328616|ability_druid_lacerate
+rank|Regrowth|5|36|8941|spell_nature_resistnature
+rank|Pounce|1|36|9005|ability_druid_supriseattack
+rank|Rip|3|36|9493|ability_ghoulfrenzy
+rank|Frenzied Regeneration|1|36|22842|ability_bullrush
+rank|Revive|3|36|1237949|ability_druid_lunarguidance
+rank|Entangling Roots|4|38|5196|spell_nature_stranglevines
+rank|Claw|3|38|5201|ability_druid_rake
+rank|Wrath|6|38|6780|spell_nature_abolishmagic
+rank|Healing Touch|7|38|8903|spell_nature_healingtouch
+rank|Soothe Animal|2|38|8955|ability_hunter_beastsoothe
+rank|Shred|3|38|8992|spell_shadow_vampiricaura
+rank|Nature's Grasp|4|38|16812|spell_nature_natureswrath
+rank|Hibernate|2|38|18657|spell_nature_sleep
+rank|Prowl|2|40|6783|ability_ambush
+rank|Mark of the Wild|5|40|8907|spell_nature_regeneration
+rank|Rejuvenation|7|40|8910|spell_nature_rejuvenation
+rank|Tranquility|2|40|8918|spell_nature_tranquility
+rank|Moonfire|7|40|8929|spell_nature_starfall
+rank|Cower|2|40|9000|ability_druid_cower
+rank|Dire Bear Form|1|40|9634|ability_racial_bearform
+rank|Hurricane|1|40|16914|spell_nature_cyclone
+rank|Rebirth|3|40|20742|spell_nature_reincarnation
+rank|Ferocious Bite|3|40|22827|ability_druid_ferociousbite
+rank|Insect Swarm|3|40|24975|spell_nature_insectswarm
+rank|Innervate|1|40|29166|spell_nature_lightning
+rank|Ravage|2|42|6787|ability_druid_ravage
+rank|Starfire|4|42|8951|spell_arcane_starfire
+rank|Maul|5|42|9745|ability_druid_maul
+rank|Demoralizing Roar|4|42|9747|ability_druid_demoralizingroar
+rank|Faerie Fire|3|42|9749|spell_nature_faeriefire
+rank|Regrowth|6|42|9750|spell_nature_resistnature
+rank|Lacerate|3|42|414644|ability_druid_lacerate
+rank|Rake|3|44|1824|ability_druid_disembowel
+rank|Rip|4|44|9752|ability_ghoulfrenzy
+rank|Swipe|4|44|9754|inv_misc_monsterclaw_03
+rank|Thorns|5|44|9756|spell_nature_thorns
+rank|Healing Touch|8|44|9758|spell_nature_healingtouch
+rank|Barkskin|1|44|22812|spell_nature_stoneclawtotem
+rank|Wrath|7|46|8905|spell_nature_abolishmagic
+rank|Bash|3|46|8983|ability_druid_bash
+rank|Dash|2|46|9821|ability_druid_dash
+rank|Pounce|2|46|9823|ability_druid_supriseattack
+rank|Shred|4|46|9829|spell_shadow_vampiricaura
+rank|Moonfire|8|46|9833|spell_nature_starfall
+rank|Rejuvenation|8|46|9839|spell_nature_rejuvenation
+rank|Claw|4|48|9849|ability_druid_rake
+rank|Entangling Roots|5|48|9852|spell_nature_stranglevines
+rank|Regrowth|7|48|9856|spell_nature_resistnature
+rank|Nature's Grasp|5|48|16813|spell_nature_natureswrath
+rank|Ferocious Bite|4|48|22828|ability_druid_ferociousbite
+rank|Revive|4|48|1237950|ability_druid_lunarguidance
+rank|Tranquility|3|50|9862|spell_nature_tranquility
+rank|Ravage|3|50|9866|ability_druid_ravage
+rank|Starfire|5|50|9875|spell_arcane_starfire
+rank|Maul|6|50|9880|ability_druid_maul
+rank|Mark of the Wild|6|50|9884|spell_nature_regeneration
+rank|Healing Touch|9|50|9888|spell_nature_healingtouch
+rank|Hurricane|2|50|17401|spell_nature_cyclone
+rank|Rebirth|4|50|20747|spell_nature_reincarnation
+rank|Gift of the Wild|1|50|21849|spell_nature_regeneration
+rank|Insect Swarm|4|50|24976|spell_nature_insectswarm
+rank|Lacerate|4|50|1235826|ability_druid_lacerate
+rank|Primal Bite|2|50|1238069|ability_racial_cannibalize
+rank|Wild Growth|2|50|1238214|ability_druid_flourish
+rank|Moonfire|9|52|9834|spell_nature_starfall
+rank|Rejuvenation|9|52|9840|spell_nature_rejuvenation
+rank|Cower|3|52|9892|ability_druid_cower
+rank|Rip|5|52|9894|ability_ghoulfrenzy
+rank|Demoralizing Roar|5|52|9898|ability_druid_demoralizingroar
+rank|Shred|5|54|9830|spell_shadow_vampiricaura
+rank|Regrowth|8|54|9857|spell_nature_resistnature
+rank|Soothe Animal|3|54|9901|ability_hunter_beastsoothe
+rank|Rake|4|54|9904|ability_druid_disembowel
+rank|Faerie Fire|4|54|9907|spell_nature_faeriefire
+rank|Swipe|5|54|9908|inv_misc_monsterclaw_03
+rank|Thorns|6|54|9910|spell_nature_thorns
+rank|Wrath|8|54|9912|spell_nature_abolishmagic
+rank|Pounce|3|56|9827|ability_druid_supriseattack
+rank|Healing Touch|10|56|9889|spell_nature_healingtouch
+rank|Ferocious Bite|5|56|22829|ability_druid_ferociousbite
+rank|Moonfire|10|58|9835|spell_nature_starfall
+rank|Rejuvenation|10|58|9841|spell_nature_rejuvenation
+rank|Claw|5|58|9850|ability_druid_rake
+rank|Entangling Roots|6|58|9853|spell_nature_stranglevines
+rank|Ravage|4|58|9867|ability_druid_ravage
+rank|Starfire|6|58|9876|spell_arcane_starfire
+rank|Maul|7|58|9881|ability_druid_maul
+rank|Nature's Grasp|6|58|17329|spell_nature_natureswrath
+rank|Hibernate|3|58|18658|spell_nature_sleep
+rank|Lacerate|5|58|1235827|ability_druid_lacerate
+rank|Regrowth|9|60|9858|spell_nature_resistnature
+rank|Tranquility|4|60|9863|spell_nature_tranquility
+rank|Mark of the Wild|7|60|9885|spell_nature_regeneration
+rank|Rip|6|60|9896|ability_ghoulfrenzy
+rank|Prowl|3|60|9913|ability_ambush
+rank|Hurricane|3|60|17402|spell_nature_cyclone
+rank|Rebirth|5|60|20748|spell_nature_reincarnation
+rank|Gift of the Wild|2|60|21850|spell_nature_regeneration
+rank|Insect Swarm|5|60|24977|spell_nature_insectswarm
+rank|Healing Touch|11|60|25297|spell_nature_healingtouch
+rank|Starfire|7|60|25298|spell_arcane_starfire
+rank|Rejuvenation|11|60|25299|spell_nature_rejuvenation
+rank|Ferocious Bite|6|60|31018|ability_druid_ferociousbite
+rank|Revive|5|60|1237951|ability_druid_lunarguidance
+rank|Primal Bite|3|60|1238070|ability_racial_cannibalize
+rank|Wild Growth|3|60|1238215|ability_druid_flourish

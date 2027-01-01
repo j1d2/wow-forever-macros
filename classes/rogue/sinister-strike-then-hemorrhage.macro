@@ -1,0 +1,15 @@
+name: Sinister Strike, then Hemorrhage
+button: SS Hemo
+class: rogue
+races: any
+level: 1
+tree: subtlety
+use: leveling
+status: untested
+about: Your builder: Sinister Strike, then Hemorrhage once you take it (a Subtlety talent, about 34), as an Update on the same key.
+---
+#showtooltip
+/cast Sinister Strike
+--- level 34
+#showtooltip
+/cast Hemorrhage

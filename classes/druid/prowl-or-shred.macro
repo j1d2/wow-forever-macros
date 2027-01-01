@@ -1,0 +1,12 @@
+name: Prowl, or Shred in a fight
+button: Prowl Shred
+class: druid
+races: any
+level: 20
+tree: feral
+use: leveling, dungeons
+status: untested
+about: In Cat Form: Prowl before a fight; once you prowl or fight, Shred. Only from behind the enemy: in front of it, use Claw.
+---
+#showtooltip
+/cast [combat][stealth] Shred; Prowl

@@ -1,0 +1,13 @@
+name: Bane of Agony, then Shadow Bolts
+button: Bane Bolts
+class: warlock
+races: any
+level: 8
+tree: affliction
+use: dungeons
+status: untested
+about: Spam it: demon in, Bane of Agony, then 8 Shadow Bolts. By then the Bane has run out, and it starts again. A new target starts it over.
+---
+#showtooltip
+/petattack
+/castsequence reset=target/combat Bane of Agony, Shadow Bolt, Shadow Bolt, Shadow Bolt, Shadow Bolt, Shadow Bolt, Shadow Bolt, Shadow Bolt, Shadow Bolt

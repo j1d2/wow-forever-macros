@@ -1,0 +1,22 @@
+# Icons a macro may name with "icon:", for a macro that casts no spell (so #showtooltip has no
+# spell icon to show). Each is a file under Interface\Icons\ in the game; Playbook turns the name
+# into the game's file ID with GetFileIDFromPath (in Blizzard's Forever API docs,
+# ClientDocumentation.lua) and falls back to the question mark if the game doesn't know it.
+# Long-standing icons from spells and items players know. checked = "yes <build>" once seen in
+# game, else "no"; Playbook says in a row's details when the game doesn't have one. All eleven
+# below were seen on 2026-12-21: Playbook's list drew each from its file ID, and the Skull macro
+# showed the skull in the game's macro window.
+#
+# name|what it shows|checked
+INV_Misc_Bone_HumanSkull_01|a skull|yes 1.60.1.71542
+Ability_Hunter_SniperShot|crosshairs (Hunter's Mark)|yes 1.60.1.71542
+Ability_DualWield|two blades (attack)|yes 1.60.1.71542
+INV_Misc_Horn_01|a horn (warning)|yes 1.60.1.71542
+Spell_Holy_Heal|a healing light (help)|yes 1.60.1.71542
+Spell_Holy_DispelMagic|Dispel Magic (clear)|yes 1.60.1.71542
+INV_Misc_PocketWatch_01|a pocket watch (timer)|yes 1.60.1.71542
+INV_Drink_07|a water flask (drinking)|yes 1.60.1.71542
+Spell_Shadow_ManaBurn|Mana Burn (low mana)|yes 1.60.1.71542
+Spell_Fire_Flare|Flare (ground marker)|yes 1.60.1.71542
+Spell_Nature_Purge|Purge (clear the ground)|yes 1.60.1.71542
+Spell_Nature_Polymorph|Polymorph, a sheep (crowd control)|no

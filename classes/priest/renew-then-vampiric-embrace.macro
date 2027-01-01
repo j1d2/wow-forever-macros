@@ -1,0 +1,15 @@
+name: Renew, then Vampiric Embrace
+button: Vamp Embrace
+class: priest
+races: any
+level: 8
+tree: shadow
+use: leveling, dungeons
+status: untested
+about: Renew until you take Vampiric Embrace (about 30): for 30 seconds, your Shadow damage to that enemy heals you and your party.
+---
+#showtooltip Renew
+/cast [help,nodead][@targettarget,help,nodead][@player] Renew
+--- level 30
+#showtooltip
+/cast Vampiric Embrace

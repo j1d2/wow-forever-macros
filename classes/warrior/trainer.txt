@@ -1,0 +1,62 @@
+# What to buy from the warrior's class trainer, and why. One row per spell; it covers every rank
+# in data/trainer/warrior.txt. Playbook's Trainer screen and the class page show it by level.
+# tools/macros.lua checks that every spell the trainer teaches has a row, and that a spell on a
+# key (keys.txt) or in a warrior macro is "train". The how-learned of rank 1 (start, class
+# quest) comes from data/spells/warrior.txt. A talent's spell shows only in builds that take it.
+#
+# The usual verdicts follow the Protection plan in talents.txt and the 13-key plan in keys.txt: tank
+# in Defensive Stance, solo in Battle Stance, no Berserker Stance. Numbers are from the trainer
+# data's tooltips; the why lines are ours.
+#
+# A row ending in |<build slugs> is that spell's verdict for those talent builds (talents.txt), from
+# the Arms and Fury leveling guides' train lists and rotations: Arms buys Slam (with Improved Slam),
+# Whirlwind and Recklessness; Fury buys Whirlwind, Berserker Rage and Pummel. Arms also buys Pummel,
+# which its guide doesn't list: Shield Bash needs a shield, so it's a two-hander's only interrupt. The
+# Arms guide counts on Intercept between mobs, so Arms has it on a key.
+#
+# spell|name|train or skip|why (one short sentence, 140 letters at most)[|builds]
+spell|Heroic Strike|train|Your Battle Stance rage dump. Each rank adds more damage to the swing it replaces.
+spell|Battle Stance|train|Your starting stance. Charge, Overpower and Solo Main all need it.
+spell|Battle Shout|train|More attack power for you and your group. Each rank adds more.
+spell|Charge|train|Opens every solo fight. Rank 2 gives 12 rage instead of 9.
+spell|Rend|train|Solo Main puts it on each new target. Each rank bleeds for more, for longer.
+spell|Thunder Clap|train|Slows up to 4 enemies' attacks. Rank 2 lasts 14 seconds instead of 10, rank 3 18, and each hits harder.
+spell|Hamstring|train|Slows a runner. It works in Battle Stance, not Defensive. Rank 2 slows 45% instead of 40%.
+spell|Defensive Stance|train|From the level 10 class quest. Your tanking stance: less damage taken, much more threat.
+spell|Taunt|train|From the level 10 class quest. Pulls an enemy back to you when it hits someone else.
+spell|Bloodrage|train|Rage when you have none, for a little health. Good for opening a pull.
+spell|Sunder Armor|train|Rank 1 is from the level 10 quest. Rank 2 strips 180 armor per stack instead of 90, and every rank holds threat.
+spell|Shield Bash|train|Interrupts a caster for 6 seconds. Later ranks only add damage; the interrupt is what matters.
+spell|Overpower|train|Solo Main uses it after the enemy dodges. Rank 2 adds 15 damage instead of 5.
+spell|Demoralizing Shout|train|Enemies around you hit softer for 45 seconds. Each rank weakens them more.
+spell|Revenge|train|Cheap, big threat after you block, dodge or parry. Each rank hits harder.
+spell|Tactical Mastery|train|Keeps up to 10 rage when you swap stance, so Charge's rage carries into Defensive Stance.
+spell|Mocking Blow|skip|Battle Stance only, with a 2 minute cooldown. Taunt does this job from Defensive Stance.
+spell|Shield Block|train|Tank Main and Revenge Block add it at 16: more blocks, and Shield Specialization turns blocks into rage.
+spell|Disarm|train|Takes a melee enemy's weapon for 10 seconds. Use it on a hard-hitting elite.
+spell|Cleave|train|Hits two enemies at once: your rage dump when a pack is on you.
+spell|Retaliation|train|Emergency button with a 15 minute cooldown: hits back every melee attacker for 15 seconds.
+spell|Victory Rush|train|A free hit that heals you 10% after a kill. It has a key of its own: press it when it lights up.
+spell|Slam|skip|A 1.5 second cast with no place in the plan. Leave it while you level as a shield tank.
+spell|Slam|train|Once Improved Slam is in, it's part of your rotation: fast, and it no longer delays your swing.|arms,arms-group
+spell|Intimidating Shout|train|Your way out when you're alone: up to 5 enemies near you run for 8 seconds. Never in a dungeon: they bring more back.
+spell|Execute|train|Finishes an enemy under 20% health. No key: while leveling, the rage is usually better saved for the next mob.
+spell|Execute|train|Finishes an enemy under 20% health. In a group, use it on every one that gets there.|arms-group
+spell|Execute|train|Finishes an enemy under 20% health, best when your rage is low.|fury,fury-group
+spell|Challenging Shout|train|Emergency: every enemy within 10 yards attacks you for 6 seconds. Saves a pull gone wrong.
+spell|Shield Wall|train|Emergency: 60% less damage taken for 12 seconds, for when the healer falls behind.
+spell|Berserker Stance|train|From the level 30 class quest. Your plan doesn't use it while you tank.
+spell|Berserker Stance|train|From the level 30 class quest. Swap in for Whirlwind and the other Berserker Stance attacks.|arms,fury,arms-group,fury-group
+spell|Berserker Rage|skip|Berserker Stance only. Your plan tanks in Defensive Stance, so it won't get used.
+spell|Berserker Rage|train|10 seconds immune to fear, with extra rage from hits. No key: click it against an enemy that fears you.|fury,fury-group
+spell|Intercept|skip|Rank 1 is from the level 30 quest. Later ranks need Berserker Stance, which your plan doesn't use.
+spell|Intercept|train|Your gap closer in combat. Rank 1 is from the level 30 quest and is enough: later ranks only add damage.|arms,arms-group
+spell|Whirlwind|skip|Berserker Stance only. Your plan tanks in Defensive Stance.
+spell|Whirlwind|train|Hits up to 4 enemies near you: your pack attack, from Berserker Stance.|arms,fury,arms-group,fury-group
+spell|Pummel|skip|Berserker Stance only. Shield Bash is your interrupt.
+spell|Pummel|train|Your interrupt without a shield. Rank 1 is enough.|arms,fury,arms-group,fury-group
+spell|Mortal Strike|train|An Arms talent: buy its ranks only if your build takes it.
+spell|Bloodthirst|train|A Fury talent: buy its ranks only if your build takes it.
+spell|Shield Slam|train|Your plan's talent at point 31. Each rank hits harder: rank 2 does 494 to 516.
+spell|Recklessness|skip|Berserker Stance only, and you take 20% more damage: wrong for a tank.
+spell|Recklessness|train|15 seconds of double crit chance for hard fights, on a 30 minute cooldown. You take 20% more damage.|arms,arms-group

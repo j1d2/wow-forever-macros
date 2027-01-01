@@ -1,0 +1,66 @@
+# The druid's talent trees in Forever: every talent, where it sits, how many ranks it has, its
+# spell ID (Playbook shows the game's own tooltip from it) and its icon under Interface\Icons\.
+# Taken from Forever's talent data as Wowhead's Forever talent calculator lists it, read on
+# 2026-12-27. Forever changed these trees from Classic's (Genesis, Eclipse, Lacerate, Rend and Tear,
+# Primal Bite, Shifting Power, Bloom and Wild Growth are new or moved, and Furor was reworked), so
+# don't fill them in from memory of another version. Wowhead's older build layouts name a few
+# Balance talents differently (Improved Wrath is Starlight Wrath, Improved Moonfire is Moon and
+# Stars, Moonfury is Dreamstate); these are the current names.
+#
+# A row opens once its tree has 5 points per row above it (row 0 at once, row 1 at 5, row 6 at
+# 30). needs is another talent of the same tree, in its row or above, that must have that many
+# ranks first.
+#
+# talent|tree|row|column|ranks|spell ID|icon|name|needs
+talent|balance|0|1|5|16814|spell_nature_abolishmagic|Starlight Wrath|
+talent|balance|0|2|5|1223081|spell_arcane_arcane03|Genesis|
+talent|balance|1|0|3|16845|spell_nature_sentinal|Moonglow|
+talent|balance|1|1|2|16821|spell_nature_starfall|Moon and Stars|
+talent|balance|1|2|2|1223082|inv_staff_01|Nature's Majesty|
+talent|balance|1|3|2|16819|spell_nature_naturetouchgrow|Nature's Reach|
+talent|balance|2|0|3|16918|spell_nature_stranglevines|Improved Entangling Roots|
+talent|balance|2|2|1|1223083|spell_nature_natureresistancetotem|Nature's Splendor|Nature's Majesty:2
+talent|balance|3|0|1|5570|spell_nature_insectswarm|Insect Swarm|
+talent|balance|3|1|5|16909|spell_nature_purge|Vengeance|Moon and Stars:2
+talent|balance|3|2|2|16850|spell_arcane_starfire|Improved Starfire|
+talent|balance|4|0|2|17245|inv_misc_herb_15|Overgrowth|
+talent|balance|4|1|1|16880|spell_nature_naturesblessing|Nature's Grace|
+talent|balance|4|2|3|408248|ability_druid_eclipse|Eclipse|
+talent|balance|5|1|5|408258|ability_druid_dreamstate|Dreamstate|
+talent|balance|6|1|1|24858|spell_nature_forceofnature|Moonkin Form|
+talent|feral|0|1|5|16934|ability_hunter_pet_hyena|Ferocity|
+talent|feral|0|2|5|17056|spell_holy_blessingofstamina|Furor|
+talent|feral|1|0|2|17002|spell_nature_spiritwolf|Feral Swiftness|
+talent|feral|1|1|3|16947|ability_ambush|Feral Instinct|
+talent|feral|1|2|2|16940|ability_druid_bash|Brutal Impact|
+talent|feral|1|3|3|16929|inv_misc_pelt_bear_03|Thick Hide|
+talent|feral|2|0|3|16966|spell_shadow_vampiricaura|Shredding Attacks|
+talent|feral|2|1|2|16998|ability_druid_ravage|Savage Fury|
+talent|feral|2|2|1|1238122|ability_hunter_pet_bear|Feral Charge|
+talent|feral|2|3|2|16942|inv_misc_monsterclaw_04|Sharpened Claws|
+talent|feral|3|0|3|16972|ability_hunter_pet_cat|Predatory Strikes|
+talent|feral|3|1|1|1328617|ability_druid_lacerate|Lacerate|Savage Fury:2
+talent|feral|3|2|1|1328613|spell_druid_savagery|Predatory Discipline|
+talent|feral|3|3|2|16958|ability_ghoulfrenzy|Blood Frenzy|Sharpened Claws:2
+talent|feral|4|1|1|17007|spell_nature_unyeildingstamina|Leader of the Pack|
+talent|feral|4|3|2|1223242|ability_druid_predatoryinstincts|Natural Instinct|
+talent|feral|5|0|5|1223246|ability_druid_primalagression|Rend and Tear|Predatory Strikes:3
+talent|feral|5|3|5|417051|ability_bullrush|Natural Reaction|
+talent|feral|6|1|1|407995|ability_racial_cannibalize|Primal Bite|Leader of the Pack:1
+talent|feral|6|2|1|1322605|spell_druid_displacement|Shifting Power|Predatory Discipline:1
+talent|restoration|0|1|5|17063|spell_nature_healingwavegreater|Nature's Focus|
+talent|restoration|0|2|5|17003|spell_holy_blessingofagility|Heart of the Wild|
+talent|restoration|1|0|5|17069|spell_nature_healingtouch|Naturalist|
+talent|restoration|1|1|3|17106|spell_frost_windwalkon|Reflection|
+talent|restoration|1|2|3|16833|spell_nature_wispsplode|Natural Shapeshifter|
+talent|restoration|2|1|3|17118|ability_eyeoftheowl|Subtlety|
+talent|restoration|2|2|5|17104|spell_nature_protectionformnature|Gift of Nature|
+talent|restoration|2|3|1|1328621|inv_misc_herb_felblossom|Bloom|
+talent|restoration|3|1|5|24968|spell_holy_elunesgrace|Tranquil Spirit|
+talent|restoration|3|2|3|17111|spell_nature_rejuvenation|Improved Rejuvenation|
+talent|restoration|3|3|1|18562|inv_relics_idolofrejuvenation|Swiftmend|
+talent|restoration|4|0|1|17116|spell_nature_ravenform|Nature's Swiftness|Naturalist:5
+talent|restoration|4|1|3|1309631|spell_nature_giftofthewaterspirit|Living Spirit|
+talent|restoration|4|3|2|17123|spell_nature_tranquility|Improved Tranquility|
+talent|restoration|5|2|5|17074|spell_nature_resistnature|Improved Regrowth|Improved Rejuvenation:3
+talent|restoration|6|1|1|408120|ability_druid_flourish|Wild Growth|Living Spirit:3

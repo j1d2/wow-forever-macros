@@ -1,0 +1,73 @@
+# What to buy from the hunter's class trainer, and why. One row per spell; it covers every rank
+# in data/trainer/hunter.txt. Playbook's Trainer screen and the class page show it by level.
+# tools/macros.lua checks that every spell the trainer teaches has a row, and that a spell on a
+# key (keys.txt) or in a hunter macro is "train". The how-learned of rank 1 (class quest) comes
+# from data/spells/hunter.txt. A talent's spell shows only in builds that take it.
+#
+# The usual verdicts fit all three talent plans in talents.txt and the 13-key plan in keys.txt.
+# Wowhead's three Forever hunter leveling guides (modified 2026-12-17) give the same list of
+# spells every hunter should buy (the shots, stings, traps, aspects, Mend Pet, Feign Death, Volley)
+# and call the tracking spells, Aspect of the Monkey, Eagle Eye and Flare optional. Numbers are
+# from the trainer data's tooltips; the why lines are ours.
+#
+# A row ending in |<build slugs> is that spell's verdict for those talent builds only (talents.txt):
+# Survival takes Improved Tracking 5 (more damage to the kind of mob you track), and its guide
+# makes the tracking spells a must, so Survival buys every creature tracking spell.
+#
+# spell|name|train or skip|why (one short sentence, 140 letters at most)[|builds]
+spell|Auto Shot|train|Your steady ranged damage: it keeps shooting until you stop it.
+spell|Track Beasts|train|Shows beasts on the minimap: find quest mobs, or steer around them.
+spell|Raptor Strike|train|Your melee hit for when a mob reaches you, since shots can't hit within 8 yards.
+spell|Serpent Sting|train|Nature damage over 15 seconds. Put it on every mob that lives long enough. Each rank hits harder.
+spell|Aspect of the Monkey|train|More dodge before you get Aspect of the Hawk at 10, and when a mob is on you.
+spell|Hunter's Mark|train|More ranged attack power against the marked mob for you and your group. Mark first.
+spell|Arcane Shot|train|An instant shot on a short cooldown. Each rank hits harder.
+spell|Concussive Shot|train|Slows a mob by half for 4 seconds: kite it or keep it off you.
+spell|Call Pet|train|From the class quest at 10: brings your pet out.
+spell|Revive Pet|train|From the class quest at 10: brings your pet back to life after a fight.
+spell|Tame Beast|train|From the class quest at 10: tames a beast to be your pet.
+spell|Dismiss Pet|train|From the class quest at 10: sends your pet away.
+spell|Feed Pet|train|From the class quest at 10: food keeps your pet happy, and a happy pet hits harder.
+spell|Aspect of the Hawk|train|More ranged attack power: keep it on while you fight. Each rank adds more.
+spell|Track Humanoids|train|Shows humanoids on the minimap: most quest mobs are beasts or humanoids.
+spell|Mend Pet|train|Heals your pet while it tanks. Each rank heals more.
+spell|Wing Clip|train|Slows a mob in melee by half, so you can step back out and shoot.
+spell|Distracting Shot|skip|Pulls a mob's attention to you; you want it on your pet.
+spell|Eyes of the Beast|skip|You see through your pet's eyes. Fun, not needed.
+spell|Scare Beast|skip|Fears one beast for a few seconds. Freezing Trap does more.
+spell|Eagle Eye|skip|Zooms your view far ahead. Nice for scouting, not needed.
+spell|Mongoose Bite|train|A strong melee hit after you dodge (or, in Survival, after Expose Prey). Each rank hits harder.
+spell|Immolation Trap|train|Burns the first mob that steps on it. Each rank burns harder.
+spell|Multi-Shot|train|Hits three mobs at once. Shares its cooldown with Aimed Shot.
+spell|Track Undead|skip|One more tracking spell; buy it if you like.
+spell|Track Undead|train|Improved Tracking adds damage against the kind of mob you track: worth one cheap rank.|survival,survival-group,marksmanship-group
+spell|Disengage|skip|Drops a little threat in melee; Feign Death does more.
+spell|Freezing Trap|train|Freezes one mob for up to 10 seconds: a second mob waits while you kill the first.
+spell|Aspect of the Cheetah|train|Run 30% faster between fights. A hit dazes you, so switch back before you pull.
+spell|Aimed Shot|train|A big shot with a short cast. Shares its cooldown with Multi-Shot. Each rank hits harder.
+spell|Scorpid Sting|skip|Makes a mob miss a little more; Serpent Sting is the one to keep up.
+spell|Beast Lore|skip|Shows a beast's stats and diet. Handy when picking a pet, not needed.
+spell|Track Hidden|skip|Shows stealthed players and mobs. Not needed to level.
+spell|Rapid Fire|train|40% faster shots for 15 seconds. Use it on elites and tough pulls.
+spell|Track Elementals|skip|One more tracking spell; buy it if you like.
+spell|Track Elementals|train|Improved Tracking adds damage against the kind of mob you track: worth one cheap rank.|survival,survival-group,marksmanship-group
+spell|Frost Trap|train|An ice patch that slows every mob on it by 60%: kite a pack, or get away.
+spell|Feign Death|train|Drop out of combat when a fight goes wrong.
+spell|Aspect of the Beast|skip|Melee attack power; Aspect of the Hawk is the one you keep on.
+spell|Counterattack|train|A Survival talent: each rank hits harder. It lights up after a parry.
+spell|Flare|skip|Shows stealthed enemies in an area. Not needed to level.
+spell|Track Demons|skip|One more tracking spell; buy it if you like.
+spell|Track Demons|train|Improved Tracking adds damage against the kind of mob you track: worth one cheap rank.|survival,survival-group,marksmanship-group
+spell|Trueshot Aura|train|A talent in your plan: each rank adds more ranged attack power.
+spell|Explosive Trap|train|Burns every mob near it: your area damage before Volley. Each rank hits harder.
+spell|Viper Sting|skip|Drains a caster's mana. Mostly a player-versus-player tool.
+spell|Summon Hawk|train|A talent in your plan: each rank's hawk hits harder.
+spell|Volley|train|Rains arrows on an area for 6 seconds: your area damage from 40. Each rank hits harder.
+spell|Aspect of the Pack|skip|Cheetah for your whole group, but any hit dazes everyone. Not needed.
+spell|Track Giants|skip|One more tracking spell; buy it if you like.
+spell|Track Giants|train|Improved Tracking adds damage against the kind of mob you track: worth one cheap rank.|survival,survival-group,marksmanship-group
+spell|Aspect of the Wild|skip|Nature resistance for your group. Buy it later, for raids.
+spell|Sniper Shot|train|A Marksmanship talent: buy its ranks only if your build takes it.
+spell|Track Dragonkin|skip|One more tracking spell; buy it if you like.
+spell|Track Dragonkin|train|Improved Tracking adds damage against the kind of mob you track: worth one cheap rank.|survival,survival-group,marksmanship-group
+spell|Tranquilizing Shot|skip|At 60, removes a frenzy from a raid boss. Not needed to level.

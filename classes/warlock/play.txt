@@ -1,0 +1,241 @@
+# How to play a warlock: short steps for each role and situation, for Playbook's How to Play screen
+# and the class page. Checked by tools/macros.lua. A step's key isn't written here: it's looked up in
+# the key plan (keys.txt, or the player's own changes in Playbook). The row format is at the top of
+# classes/warrior/play.txt.
+#
+# Sources, all for Forever, read 2026-12-31, in our own words: Wowhead's leveling, rotation, level 20
+# and level 30 guides for Affliction, Demonology and Destruction; the spell tooltips and talent data;
+# and, where named, the leveling guides of Icy Veins and Warcraft Tavern (saved copies).
+# Demon in first, what to put on which enemy, wand before 30 and Drain Life after, the wand or Drain Soul
+# to finish, one enemy in Fear while the demon holds the other, telling the healer before Hellfire,
+# Soulstone on the healer: Wowhead's leveling guides. 2 or 3 spare shards: Warcraft Tavern.
+# Voidwalker until 20, then the Succubus or Incubus: these guides (Wowhead's beta level 30 Destruction page
+# prefers the Voidwalker, so Destruction may go back to it). Imp in dungeons: Wowhead (Destruction)
+# and Warcraft Tavern (for groups in general). Give up the Imp at 40, then call the Succubus: Wowhead.
+# Turn off Torment, Passive, no demon along when you jump down, Seduction by hand, no Fear on undead or
+# machines, a Soulstone on yourself when alone, Healthstones for the group: Icy Veins.
+# Destruction alone: its build is the dungeon one, so its solo steps follow Warcraft Tavern's guide (the
+# same talents) and Wowhead's level 30 page (wand first, Shadow Bolt with mana to spare).
+#
+# Where sources differ:
+# - Bane of Agony first (Wowhead's level 20 pages, Warcraft Tavern: it starts slowly, so the demon keeps
+#   the enemy) or Corruption first (Wowhead's leveling guides). All say demon first, and the DoT Main button
+#   sends the demon with its Bane, so we start with that button.
+# - Searing Pain before the other spells (Wowhead's leveling guide) or after them (its level 30 page): before.
+# - Demonic Brand gives 2, 4, then 6 hits (talent data and all guides); the tooltip without a rank says 3.
+# - Shadow and Flame at 5 points: 20% more damage (talent data) or 10% (the tooltip without a rank). We give no number.
+# - Curse of the Elements: 4, 6, 8, then 10% at 20, 30, 40 and 50 (tooltips), so the steps give no number.
+# - Giving up a Felhunter instead of the Imp for questing (Icy Veins): we follow Wowhead and talents.txt.
+# - The level 20 and 30 pages are from the beta. Nothing is taken from them that a newer page or tooltip contradicts.
+#
+# Left out, as trainer.txt says skip: Banish, Subjugate Demon, Rain of Fire, and Curse of Recklessness (which
+# calls a feared enemy back).
+#
+# Our own advice, from no guide: waiting 3 seconds, hitting Skull, walking to the tank, asking for a drink
+# break, telling the healer about Life Tap, stopping Life Tap and Hellfire at half health, no DoT Main
+# while Seduction holds, leaving when
+# there are three, no Fear in a dungeon (the guides only warn that it brings packs), and running back the
+# way you came. Pointing at the second enemy instead of selecting it comes from our own mouseover macros.
+role|affliction-dps|Damage: dungeons|dps|affliction
+role|affliction-group-dps|Damage: dungeons|dps|affliction-group
+role|affliction-solo|Solo: leveling|dps|affliction
+role|affliction-group-solo|Solo: leveling|dps|affliction-group
+role|demonology-dps|Damage: dungeons|dps|demonology
+role|demonology-group-dps|Damage: dungeons|dps|demonology-group
+role|demonology-solo|Solo: leveling|dps|demonology
+role|demonology-group-solo|Solo: leveling|dps|demonology-group
+role|destruction-dps|Damage: dungeons|dps|destruction
+role|destruction-group-dps|Damage: dungeons|dps|destruction-group
+role|destruction-solo|Solo: leveling|dps|destruction
+role|destruction-group-solo|Solo: leveling|dps|destruction-group
+
+# Dungeons: before the pull
+
+when|affliction-dps,demonology-dps,destruction-dps,affliction-group-dps,demonology-group-dps,destruction-group-dps|pull|Before the pull|The pull is the start of a fight. The tank does it, not you.
+tip|affliction-dps,demonology-dps,destruction-dps,affliction-group-dps,demonology-group-dps,destruction-group-dps|pull|do|Hand out Healthstones|any|From 10: Create Healthstone, one Soul Shard each. Trade one to everyone: a click heals them at once.
+tip|affliction-dps,demonology-dps,destruction-dps,affliction-group-dps,demonology-group-dps,destruction-group-dps|pull|do|Soulstone on the healer|any|From 18: Create Soulstone, then use it on the healer. If everyone dies, the healer can get up and bring you all back.
+tip|affliction-dps,affliction-group-dps|pull|do|Pick your demon|any|The Imp gives your group more health (Blood Pact, from 4). All going well? From 20 the Succubus or Incubus hits harder.
+tip|demonology-dps|pull|do|Pick your demon|any|The Imp until 20: it gives the group more health (Blood Pact). Then the Succubus or Incubus, which does more damage.
+tip|demonology-group-dps|pull|do|Pick your demon|any|The Imp until 20, then the Succubus or Incubus: more damage. From 40 the Imp again, after Demonic Sacrifice.
+tip|destruction-dps|pull|do|Pick your demon|any|The Imp, at every level: it gives the group more health (Blood Pact, from 4), and it shoots from far away.
+tip|destruction-group-dps|pull|do|Pick your demon|any|The Imp until 20: more health for the group (Blood Pact). Then the Succubus or Incubus, which hits harder.
+tip|demonology-dps|pull|spell|Demonic Sacrifice|any|A talent, but wait until 40. Then use it on your Imp and call the Succubus: 15% more Shadow damage for 2 hours.
+tip|demonology-group-dps|pull|spell|Demonic Sacrifice|any|A talent, but wait until 40. Then use it on your Succubus or Incubus and call the Imp: 15% more Fire damage for 2 hours.
+tip|demonology-dps,demonology-group-dps|pull|spell|Soul Link|any|A talent, from 30: cast it for each new demon. Then 30% of every hit on you goes to the demon, and you both do more damage.
+tip|destruction-dps|pull|spell|Fire Shield|any|Your Imp's spell, from 14: put it on the tank. Every enemy that hits the tank gets burned. It lasts 3 minutes.
+tip|destruction-group-dps|pull|spell|Amplify Curse|any|A talent, from about 53: just before a boss. It makes the next Bane of Agony 50% stronger. 3 minute wait.
+tip|affliction-dps,affliction-group-dps|pull|spell|Amplify Curse|any|A talent: press it just before a boss. It makes the next Bane of Agony 50% stronger. 3 minute wait.
+tip|affliction-dps,demonology-dps,destruction-dps,affliction-group-dps,demonology-group-dps,destruction-group-dps|pull|do|Give the tank 3 seconds|any|Let the tank hit everything first. Then attack Skull, the marked enemy: that's the one the tank holds best.
+
+# Dungeons: one enemy or a boss
+
+when|affliction-dps|one|One enemy or a boss|Start the spells that keep hurting it (damage over time), then drain.
+when|affliction-group-dps|one|One enemy or a boss|Start the spells that keep hurting it (damage over time), then Shadow Bolts.
+tip|affliction-dps|one|macro|dot-main|any|From 8, on Skull: one press sends your demon in with Bane of Agony. It starts slowly, so the tank keeps the enemy.
+tip|affliction-group-dps|one|macro|bane-then-bolts|any|From 8, on Skull: one press sends your demon in with Bane of Agony. It starts slowly, so the tank keeps the enemy.
+tip|affliction-dps,affliction-group-dps|one|macro|mouseover-corruption|any|From 4, on Skull too. From 14 it takes no time to cast, so you can walk while you do it.
+tip|affliction-dps,affliction-group-dps|one|spell|Curse of the Elements|any|A boss, from 20: all magic hurts it more, for 5 minutes. It fits next to your Bane. One warlock is enough for this.
+tip|affliction-dps,affliction-group-dps|one|spell|Siphon Life|any|A talent, for a boss: it drains health to you for 30 seconds. On weaker enemies it's a waste.
+tip|affliction-dps,affliction-group-dps|one|spell|Immolate|any|Only on a boss, or when Skull still has most of its health. Never first: its first hit can turn the enemy to you.
+tip|affliction-dps|one|macro|dot-main|any|Now your wand: press until it shoots, then stop. From 30 it's Drain Life: keep pressing, and stand within 20 yards.
+tip|affliction-dps|one|spell|Wrack|any|A talent, from about 47. No need to heal? Use it, not Drain Life: for 6 seconds, your damage over time goes twice as fast.
+tip|affliction-group-dps|one|macro|bane-then-bolts|any|Then keep pressing: Shadow Bolts until the Bane runs out, and then it starts again. Stand still for them.
+tip|affliction-group-dps|one|spell|Shadowburn|any|A talent, from 50: a last hit, with no casting time. It uses up a Soul Shard, but you get one back for a kill. 15 second wait.
+
+when|demonology-dps,demonology-group-dps|one|One enemy or a boss|Your demon does the big hits. Your spells help it.
+tip|demonology-dps,demonology-group-dps|one|macro|dot-main|any|From 8, on Skull: one press sends your demon in with Bane of Agony. It starts slowly, so the tank keeps the enemy.
+tip|demonology-dps|one|spell|Searing Pain|any|From 25, not before, and once the tank holds it well: it brands Skull, so your demon hits harder but gets more threat.
+tip|demonology-group-dps|one|spell|Searing Pain|any|Your main spell, once the tank holds it well. From 25 it also brands Skull, so your demon hits harder.
+tip|demonology-dps|one|macro|mouseover-corruption|any|From 4, on a boss, or when Skull still has most of its health. It has a casting time until about 45, so stand still.
+tip|demonology-group-dps|one|spell|Immolate|any|On Skull, when it will live 15 seconds or more. When it's gone, cast it again.
+tip|demonology-group-dps|one|macro|mouseover-corruption|any|From 4, on a boss, or when Skull still has most of its health. It has a casting time, so stand still.
+tip|demonology-dps,demonology-group-dps|one|spell|Curse of the Elements|any|A boss, from 20: all magic hurts it more, for 5 minutes. It fits next to your Bane. One warlock is enough for this.
+tip|demonology-dps|one|macro|dot-main|any|Now your wand: press until it shoots, then stop. From 30 it's Drain Life: keep pressing, and stand within 20 yards.
+tip|demonology-dps|one|do|Brand it again|any|From 27 a brand is gone after 6 hits or 10 seconds. Then cast Searing Pain again. Tank losing the enemy? Stop that.
+tip|demonology-group-dps|one|spell|Soul Fire|any|From 48, on an enemy under 35% health: right after a Searing Pain it's faster, and costs no Soul Shard.
+tip|demonology-dps,demonology-group-dps|one|spell|Blood Fury|orc|10% more spell power for 15 seconds. Best on a boss, with all your spells on it. 2 minute wait.
+
+when|destruction-dps,destruction-group-dps|one|One enemy or a boss|Keep Immolate burning on it: your other fire spells need it.
+tip|destruction-dps|one|spell|Bane of Agony|any|From 8, on a boss, or on one that will live most of its 24 seconds. It starts slowly, so it's a safe first spell.
+tip|destruction-group-dps|one|macro|bane-then-incinerate|any|From 8, on Skull: one press sends your demon in with Bane of Agony. It starts slowly, so the tank keeps the enemy.
+tip|destruction-dps,destruction-group-dps|one|spell|Curse of the Elements|any|A boss, from 20: all magic hurts it more, for 5 minutes. It fits next to your Bane. One warlock is enough for this.
+tip|destruction-dps|one|spell|Immolate|any|On Skull, once the tank holds it. It burns for 15 seconds. When it's gone, cast it again.
+tip|destruction-group-dps|one|spell|Immolate|any|On Skull, once the tank holds it. It burns for 15 seconds. When it's gone, cast it again.
+tip|destruction-group-dps|one|macro|mouseover-corruption|any|From 4, on a boss. From 47 it has no casting time: then on every enemy that will live a while, even while you walk.
+tip|destruction-dps,destruction-group-dps|one|spell|Conflagrate|any|A talent, from 25: just before Immolate ends, as it uses it up. From about 39 it doesn't: press it every 10 seconds.
+tip|destruction-dps,destruction-group-dps|one|spell|Shadowburn|any|A talent, from 20: the last hit, as a kill gives your Soul Shard back. From about 39 it always comes back: every 15 seconds.
+tip|destruction-dps|one|macro|shadow-bolt-then-incinerate|any|All the time in between. It's Shadow Bolt, and from 40 Incinerate: 25% more damage while Immolate burns.
+tip|destruction-group-dps|one|macro|bane-then-incinerate|any|All the time in between, keep pressing: Shadow Bolts, and from 40 Incinerate, which hits harder on an enemy with Immolate on it.
+tip|destruction-dps|one|spell|Blood Fury|orc|10% more spell power for 15 seconds. Best on a boss, with all your spells on it. 2 minute wait.
+
+# Dungeons: a pack
+
+when|affliction-dps,demonology-dps,destruction-dps,affliction-group-dps,demonology-group-dps,destruction-group-dps|pack|A pack|A pack is a group. Three or more: hurt them all. One or two: stay on Skull.
+tip|affliction-dps,affliction-group-dps|pack|macro|mouseover-corruption|any|Point at each enemy and press it, while Skull stays selected. Skip the ones that are nearly dead.
+tip|demonology-dps,demonology-group-dps|pack|macro|dot-main|any|Tab to each enemy, one press each: Bane of Agony. Your demon follows every press, so end on Skull.
+tip|destruction-dps,destruction-group-dps|pack|spell|Bane of Havoc|any|A talent, from 30: on another enemy than Skull. 15% of what you do to the others hits it too.
+tip|destruction-dps,destruction-group-dps|pack|spell|Bane of Agony|any|On the others that will live a while: Tab, press, Tab, press. An enemy can only have one of your Banes.
+tip|destruction-dps|pack|do|They die fast?|any|Then no Banes. Only Immolate and Conflagrate on Skull, and your main spell in between.
+tip|destruction-group-dps|pack|do|They die fast?|any|Then no Banes: only Immolate and Conflagrate on Skull, and Shadowburn for the last hit.
+tip|affliction-dps,demonology-dps,destruction-dps,affliction-group-dps,demonology-group-dps,destruction-group-dps|pack|spell|Hellfire|any|From 30, on 3 or more, once the tank has them all: stand in the middle. You burn as well, so tell the healer first.
+tip|affliction-dps,demonology-dps,destruction-dps,affliction-group-dps,demonology-group-dps,destruction-group-dps|pack|do|Stop it in time|any|Hellfire hits you as hard as it hits them. Stay where the healer can see you, and step away at half health.
+tip|destruction-group-dps|pack|spell|Blood Fury|orc|10% more spell power for 15 seconds. Use it on a big pack, or on a boss. 2 minute wait.
+tip|demonology-dps,demonology-group-dps|pack|avoid|Searing Pain|any|Not on a pack: they die too soon for it, and your demon could take them from the tank.
+tip|affliction-dps,affliction-group-dps|pack|spell|Blood Fury|orc|10% more spell power for 15 seconds. Use it on a big pack, or on a boss. 2 minute wait.
+
+# Dungeons: the demon
+
+when|affliction-dps,demonology-dps,destruction-dps,affliction-group-dps,demonology-group-dps,destruction-group-dps|demon|Your demon in a dungeon|It hits what the tank holds, and nothing else.
+tip|destruction-dps|demon|macro|shadow-bolt-then-incinerate|any|Each press also sends your demon at the enemy you've selected. So have Skull selected, and wait until the tank has hit it.
+tip|destruction-group-dps|demon|macro|bane-then-incinerate|any|Each press also sends your demon at the enemy you've selected. So have Skull selected, and wait until the tank has hit it.
+tip|affliction-dps,demonology-dps,destruction-dps,affliction-group-dps,demonology-group-dps,destruction-group-dps|demon|do|Set it to Passive|any|On its bar. Now it only attacks when you send it, so it can't start a fight by itself. Follow calls it back.
+tip|affliction-dps,demonology-dps,affliction-group-dps,demonology-group-dps|demon|do|Turn off Torment|any|Is the Voidwalker out? Turn Torment off on its bar, and leave Suffering alone. Both take enemies from the tank.
+tip|affliction-dps,demonology-dps,destruction-dps,affliction-group-dps,demonology-group-dps,destruction-group-dps|demon|do|Jumping down?|any|Send your demon away first (Dismiss). It may walk the long way round, and come back with a pack.
+tip|affliction-dps,demonology-dps,demonology-group-dps|demon|spell|Seduction|any|From 26, with the Succubus or Incubus: holds one humanoid, 15 seconds at most. Any damage ends it. Use Drain Life then, not DoT Main.
+tip|affliction-group-dps|demon|spell|Seduction|any|From 26, with the Succubus or Incubus: holds one humanoid, 15 seconds at most. Any damage ends it, so keep your spells off it.
+tip|affliction-dps,demonology-dps|demon|spell|Health Funnel|any|From 12: heals your demon for 10 seconds, but it costs your own health. Not when you're low yourself.
+
+when|affliction-dps,demonology-dps,destruction-dps,affliction-group-dps,demonology-group-dps,destruction-group-dps|trouble|When it goes wrong|You can't take many hits. Bring the enemy to the tank.
+tip|affliction-dps,demonology-dps,destruction-dps,affliction-group-dps,demonology-group-dps,destruction-group-dps|trouble|do|Walk to the tank|any|An enemy on you? Stop casting and bring it to the tank. If you run away, the tank can't reach it.
+tip|affliction-dps,demonology-dps,destruction-dps,affliction-group-dps,demonology-group-dps,destruction-group-dps|trouble|do|Use your Healthstone|any|Nearly dead? Click it. It has its own wait, so you can drink a health potion too.
+tip|affliction-dps,demonology-dps,destruction-dps,affliction-group-dps,demonology-group-dps,destruction-group-dps|trouble|spell|Death Coil|any|From 42: the enemy runs away for 3 seconds, and the damage heals you. No casting time. 2 minute wait.
+tip|demonology-dps|trouble|spell|Fel Domination|any|A talent, from about 29. Demon dead? Press this, then summon: the new one comes almost at once. 5 minute wait.
+tip|affliction-dps,demonology-dps,destruction-dps,affliction-group-dps,demonology-group-dps,destruction-group-dps|trouble|avoid|Fear|any|Not in a dungeon: the enemy runs off, and can bring the next pack back. Only when you're all about to die anyway.
+
+when|affliction-dps,demonology-dps,destruction-dps,affliction-group-dps,demonology-group-dps,destruction-group-dps|mana|Mana and Soul Shards|Your health is your spare mana, but the healer has to fill it again.
+tip|affliction-dps,demonology-dps,destruction-dps,affliction-group-dps,demonology-group-dps,destruction-group-dps|mana|spell|Life Tap|any|From 6. Low on mana, but not on health? Press it, best when nobody is in danger. Stop at half health.
+tip|affliction-dps,demonology-dps,destruction-dps,affliction-group-dps,demonology-group-dps,destruction-group-dps|mana|do|Tell the healer|any|Say once that you use Life Tap. Then your low health is no surprise, and the tank still comes first.
+tip|affliction-dps,demonology-dps,destruction-dps,affliction-group-dps,demonology-group-dps,destruction-group-dps|mana|spell|Drain Soul|any|From 10, on an enemy with little health left. If it dies while you drain, a Soul Shard is yours.
+tip|affliction-dps,demonology-dps,destruction-dps,affliction-group-dps,demonology-group-dps,destruction-group-dps|mana|do|Keep 3 shards|any|For a new demon, for stones, and for Ritual of Summoning (from 20): with 2 helpers it brings a friend to you.
+tip|affliction-dps,demonology-dps,destruction-dps,affliction-group-dps,demonology-group-dps,destruction-group-dps|mana|spell|Shoot|any|Skull is nearly dead, or your mana is gone? Your wand is free. Don't start a long spell now.
+tip|affliction-dps,demonology-dps,destruction-dps,affliction-group-dps,demonology-group-dps,destruction-group-dps|mana|do|Drink between pulls|any|When both your bars are low. Say so in chat, and the tank will wait.
+tip|affliction-dps,demonology-dps,destruction-dps,affliction-group-dps,demonology-group-dps,destruction-group-dps|mana|spell|Cannibalize|undead|Next to a dead humanoid or undead: 10 seconds, and it brings back health and mana. 2 minute wait.
+
+# Solo
+
+when|affliction-solo,demonology-solo,destruction-solo,affliction-group-solo,demonology-group-solo,destruction-group-solo|pull|Before each fight|Your demon goes first, so the enemies hit it and not you.
+tip|affliction-solo,affliction-group-solo|pull|do|Pick your demon|any|The Imp, from 10 the Voidwalker: it holds enemies best. From 20 the Succubus or Incubus: it kills faster.
+tip|demonology-solo|pull|do|Pick your demon|any|The Imp, from 10 the Voidwalker. From 20 the Succubus or Incubus: it kills faster, and from 25 you help it hold on.
+tip|demonology-group-solo|pull|do|Pick your demon|any|The Imp, from 10 the Voidwalker, from 20 the Succubus or Incubus. From 40 the Voidwalker again: it holds enemies best.
+tip|destruction-solo,destruction-group-solo|pull|do|Pick your demon|any|The Imp, then the Voidwalker from 10. From 20 the Succubus kills faster. Hit too often? Back to the Voidwalker.
+tip|demonology-solo|pull|spell|Demonic Sacrifice|any|A talent, but wait until 40. Then use it on your Imp and call the Succubus: 15% more Shadow damage for 2 hours.
+tip|demonology-group-solo|pull|spell|Demonic Sacrifice|any|A talent, but wait until 40. Then use it on your Succubus or Incubus, and call the Voidwalker: 15% more Fire damage for 2 hours.
+tip|demonology-solo,demonology-group-solo|pull|spell|Soul Link|any|A talent, from 30: cast it for each new demon. Then 30% of every hit on you goes to the demon, and you both do more damage.
+tip|affliction-solo,affliction-group-solo|pull|do|Armor and weapon|any|Demon Skin, then Demon Armor from 20: 30 minutes of armor. From 36, put a Spellstone on your weapon too.
+tip|demonology-solo,demonology-group-solo|pull|do|Armor and weapon|any|Demon Skin, then Demon Armor from 20: 30 minutes of armor. On your weapon: a Firestone from 28, a Spellstone from 36.
+tip|destruction-solo,destruction-group-solo|pull|do|Armor and weapon|any|Demon Skin, then Demon Armor from 20. On your weapon: a Firestone from 28, a Spellstone from 36, a Firestone again from 40.
+tip|affliction-solo,demonology-solo,destruction-solo,affliction-group-solo,demonology-group-solo,destruction-group-solo|pull|do|Two stones|any|A Healthstone in your bag, from 10. From 18 a Soulstone on yourself: if you die, you get up right there.
+tip|affliction-solo,affliction-group-solo|pull|spell|Amplify Curse|any|A talent: use it before a strong enemy. It makes the next Bane of Agony 50% stronger. 3 minute wait.
+
+when|affliction-solo|one|One enemy|Demon in, then spells that keep hurting it (damage over time), then drain.
+when|affliction-group-solo|one|One enemy|Demon in, then spells that keep hurting it (damage over time), then Shadow Bolts.
+tip|affliction-solo|one|macro|dot-main|any|From 8: one press sends your demon in with Bane of Agony. It starts slowly, so the enemy stays on your demon.
+tip|affliction-group-solo|one|macro|bane-then-bolts|any|From 8: one press sends your demon in with Bane of Agony. It starts slowly, so the enemy stays on your demon.
+tip|affliction-solo,affliction-group-solo|one|macro|mouseover-corruption|any|From 4, on every enemy. From 14 it takes no time to cast, so you can do it while you walk.
+tip|affliction-solo,affliction-group-solo|one|spell|Immolate|any|Only on one with lots of health. Never first: it starts with a big hit, and then the enemy may come to you.
+tip|affliction-solo,affliction-group-solo|one|spell|Siphon Life|any|A talent: it drains health to you for 30 seconds. Only on one that will live that long.
+tip|affliction-solo|one|macro|dot-main|any|Now your wand: press until it shoots, then stop. From 30 it's Drain Life: keep pressing, and stand within 20 yards.
+tip|affliction-group-solo|one|macro|bane-then-bolts|any|Keep pressing for Shadow Bolts while you have the mana. It's your strongest spell, and the enemy may come to you.
+tip|affliction-group-solo|one|spell|Shoot|any|Saving mana? Your wand does the rest for free, while your other spells keep hurting the enemy.
+tip|affliction-solo,affliction-group-solo|one|spell|Drain Life|any|From 14, when the enemy turns to you: don't stop, but drain. It hurts the enemy and gives you your health back.
+tip|affliction-solo|one|spell|Wrack|any|A talent, from about 47. Near full? Use it, not Drain Life: for 6 seconds, your damage over time goes twice as fast.
+
+when|demonology-solo,demonology-group-solo|one|One enemy|Your demon holds it and hits it. You make those hits stronger.
+tip|demonology-solo,demonology-group-solo|one|macro|dot-main|any|From 8: one press sends your demon in with Bane of Agony. It starts slowly, so the enemy stays on your demon.
+tip|demonology-solo,demonology-group-solo|one|spell|Searing Pain|any|From 25, not before: it brands the enemy, so your demon hits it harder and holds it better.
+tip|demonology-solo|one|macro|mouseover-corruption|any|From 4, on every enemy that isn't nearly dead. It has a casting time until about 45, so stand still.
+tip|demonology-group-solo|one|spell|Immolate|any|On one with lots of health, once your demon holds it. Never first: it starts with a big hit.
+tip|demonology-group-solo|one|macro|mouseover-corruption|any|From 4, on every enemy that isn't nearly dead. It has a casting time, so stand still.
+tip|demonology-solo,demonology-group-solo|one|macro|dot-main|any|Now your wand: press until it shoots, then stop. From 30 it's Drain Life: keep pressing, and stand within 20 yards.
+tip|demonology-solo,demonology-group-solo|one|do|Brand it again|any|From 27 a brand is gone after 6 hits or 10 seconds. Then cast Searing Pain again, even if it cuts off a drain.
+tip|demonology-solo,demonology-group-solo|one|spell|Drain Life|any|From 14, when the enemy turns to you: don't stop, but drain. It hurts the enemy and gives you your health back.
+
+when|destruction-solo,destruction-group-solo|one|One enemy|Demon in, set it on fire, and finish it with one big hit.
+tip|destruction-solo|one|macro|shadow-bolt-then-incinerate|any|First: it also sends your demon, which gets there while you cast. So the enemy looks at your demon, not at you.
+tip|destruction-group-solo|one|macro|bane-then-incinerate|any|From 8: one press sends your demon in with Bane of Agony. It starts slowly, so the enemy stays on your demon.
+tip|destruction-solo|one|spell|Bane of Agony|any|From 8: next, as it starts slowly. Skip it on an enemy that dies fast.
+tip|destruction-solo|one|spell|Immolate|any|On every enemy, but never first: it starts with a big hit, and then the enemy may come to you.
+tip|destruction-group-solo|one|spell|Immolate|any|On every enemy, but never first: it starts with a big hit, and then the enemy may come to you.
+tip|destruction-group-solo|one|macro|mouseover-corruption|any|From 47, on every enemy: it has no casting time then. Before that it's slow, so only on one with lots of health.
+tip|destruction-solo|one|macro|shadow-bolt-then-incinerate|any|With plenty of mana: this is Shadow Bolt, and from 40 Incinerate, which is best while Immolate burns.
+tip|destruction-group-solo|one|macro|bane-then-incinerate|any|With plenty of mana, keep pressing: Shadow Bolts, and from 40 Incinerate, which is best while Immolate burns.
+tip|destruction-solo,destruction-group-solo|one|spell|Shoot|any|Not much mana? Then your wand does the rest, for free, while your spells keep hurting the enemy.
+tip|destruction-solo,destruction-group-solo|one|spell|Conflagrate|any|A talent, from 25: just before Immolate ends, as it uses it up. From about 39 it doesn't: press it every 10 seconds.
+tip|destruction-solo,destruction-group-solo|one|spell|Drain Life|any|From 14, when the enemy turns to you: it hurts the enemy, and gives you health back.
+
+when|affliction-solo,demonology-solo,destruction-solo,affliction-group-solo,demonology-group-solo,destruction-group-solo|finish|Nearly dead|Don't start a long spell now. End it cheaply.
+tip|destruction-solo,destruction-group-solo|finish|spell|Shadowburn|any|A talent, from 20: when this hit will kill it, as a kill gives your Soul Shard back. From about 39, any time: every 15 seconds.
+tip|affliction-solo,demonology-solo,destruction-solo,affliction-group-solo,demonology-group-solo,destruction-group-solo|finish|spell|Shoot|any|Your wand is free, and your mana is for the next enemy.
+tip|affliction-solo,demonology-solo,destruction-solo,affliction-group-solo,demonology-group-solo,destruction-group-solo|finish|spell|Drain Soul|any|From 10. Short on Soul Shards? If the enemy dies while you drain, you get one. Very weak enemies give none.
+
+when|affliction-solo,demonology-solo,destruction-solo,affliction-group-solo,demonology-group-solo,destruction-group-solo|two|Two enemies|Your demon takes one. The other one runs around in fear.
+tip|affliction-solo,demonology-solo,demonology-group-solo|two|macro|dot-main|any|Select one enemy and press it: your demon takes that one. Keep it selected until it's dead. Then do the other one.
+tip|affliction-group-solo|two|macro|bane-then-bolts|any|Select one enemy and press it: your demon takes that one. Keep it selected until it's dead. Then do the other one.
+tip|destruction-solo|two|macro|shadow-bolt-then-incinerate|any|On one enemy: your demon goes for it too. Keep it selected until it's dead. Then do the other one.
+tip|destruction-group-solo|two|macro|bane-then-incinerate|any|On one enemy: your demon goes for it too. Keep it selected until it's dead. Then do the other one.
+tip|affliction-solo,demonology-solo,affliction-group-solo,demonology-group-solo|two|macro|mouseover-corruption|any|Point your mouse at the other one, and press it. You don't have to select it.
+tip|affliction-solo,demonology-solo,destruction-solo,affliction-group-solo,demonology-group-solo,destruction-group-solo|two|macro|mouseover-fear|any|From 8: point at the other one, within 20 yards. It runs for up to 10 seconds (15 at 32, 20 at 56). Comes back? Again.
+tip|demonology-solo,demonology-group-solo|two|spell|Searing Pain|any|From 25, only on your demon's enemy. It helps your demon's hits, so on the one in fear it's a waste.
+tip|affliction-solo,demonology-solo,affliction-group-solo,demonology-group-solo|two|do|Kill the first one|any|The one in fear only gets Corruption. A big hit, like Immolate or Shadow Bolt, can end its fear.
+tip|destruction-solo,destruction-group-solo|two|do|Kill the first one|any|Leave the one in fear alone. A big hit, like Shadow Bolt or Conflagrate, can end its fear.
+tip|affliction-solo,demonology-solo,destruction-solo,affliction-group-solo,demonology-group-solo,destruction-group-solo|two|do|Look where it runs|any|Fight far from other packs, or it brings them back. And Fear doesn't work on undead or machines.
+tip|affliction-solo,demonology-solo,destruction-solo,affliction-group-solo,demonology-group-solo,destruction-group-solo|two|spell|Blood Fury|orc|10% more spell power for 15 seconds. For two enemies, or one strong one. 2 minute wait.
+
+when|affliction-solo,demonology-solo,destruction-solo,affliction-group-solo,demonology-group-solo,destruction-group-solo|rest|Between fights|Turn spare health into mana, and fill up before you go on.
+tip|destruction-solo,destruction-group-solo|rest|spell|Life Tap|any|From 6. More health than mana? Press it, but keep enough health for a surprise.
+tip|affliction-solo,demonology-solo,affliction-group-solo,demonology-group-solo|rest|spell|Life Tap|any|From 6. More health than mana? Press it. From 30, Drain Life takes that health back in the next fight.
+tip|affliction-solo,demonology-solo|rest|spell|Health Funnel|any|From 12: heals your demon with your own health. A bandage, or a new demon, is often better.
+tip|affliction-group-solo|rest|do|Heal your demon|any|From 12 Health Funnel does it with your own health. A bandage, or a new demon, is often better.
+tip|demonology-solo|rest|spell|Fel Domination|any|A talent, from about 29. Demon dead, even in a fight? Press this, then summon: a new one almost at once. 5 minute wait.
+tip|affliction-solo,demonology-solo,destruction-solo,affliction-group-solo,demonology-group-solo,destruction-group-solo|rest|do|Bandage, eat, drink|any|A bandage for you, then Life Tap again. Both bars low? Sit down, eat and drink. Cooked food: 5% more experience from kills.
+tip|affliction-solo,demonology-solo,destruction-solo,affliction-group-solo,demonology-group-solo,destruction-group-solo|rest|do|Keep 3 shards|any|A new Voidwalker, Succubus or Incubus costs one, and so does each stone. The Imp costs none.
+tip|affliction-solo,demonology-solo,destruction-solo,affliction-group-solo,demonology-group-solo,destruction-group-solo|rest|do|Buy a better wand|any|It does a lot of your damage until 30. Look at the auction house at 5 and at 13.
+tip|affliction-solo,demonology-solo,destruction-solo,affliction-group-solo,demonology-group-solo,destruction-group-solo|rest|spell|Cannibalize|undead|Next to a dead humanoid or undead: 10 seconds, and it brings back health and mana. 2 minute wait.
+
+when|affliction-solo,demonology-solo,destruction-solo,affliction-group-solo,demonology-group-solo,destruction-group-solo|trouble|Getting away|Leave while you still can. A new demon only costs a Soul Shard.
+tip|affliction-solo,demonology-solo,destruction-solo,affliction-group-solo,demonology-group-solo,destruction-group-solo|trouble|macro|mouseover-fear|any|From 8. Only one after you? Fear it, don't hit it, and walk off.
+tip|affliction-solo,demonology-solo,destruction-solo,affliction-group-solo,demonology-group-solo,destruction-group-solo|trouble|spell|Howl of Terror|any|From 40: up to 5 enemies near you run for 10 seconds or more. The cast is 2 seconds. Then go, as they come back.
+tip|affliction-solo,demonology-solo,destruction-solo,affliction-group-solo,demonology-group-solo,destruction-group-solo|trouble|spell|Death Coil|any|From 42: the enemy runs away for 3 seconds, and the damage heals you. No casting time. 2 minute wait.
+tip|affliction-solo,demonology-solo,destruction-solo,affliction-group-solo,demonology-group-solo,destruction-group-solo|trouble|do|Give up the Voidwalker|any|Only if it's out, from 16: click Sacrifice on its bar. It dies, and you get a shield for 30 seconds.
+tip|affliction-solo,demonology-solo,destruction-solo,affliction-group-solo,demonology-group-solo,destruction-group-solo|trouble|do|Use your Healthstone|any|Click it when you're low. It has its own wait, so you can drink a health potion too.
+tip|affliction-solo,demonology-solo,destruction-solo,affliction-group-solo,demonology-group-solo,destruction-group-solo|trouble|do|Run early|any|Three or more, and it's going badly? Leave your demon and run back the way you came, where the enemies are dead.

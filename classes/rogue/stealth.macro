@@ -1,0 +1,12 @@
+name: Stealth that stays on
+button: Stealth
+class: rogue
+races: any
+level: 1
+tree: any
+use: any
+status: untested
+about: Start every fight from Stealth with full Energy. A second press doesn't drop it.
+---
+#showtooltip
+/cast [nostealth] Stealth

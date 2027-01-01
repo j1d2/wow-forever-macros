@@ -1,0 +1,15 @@
+name: Slice and Dice, then Death Mark
+button: Slice Mark
+class: rogue
+races: any
+level: 10
+tree: subtlety
+use: leveling
+status: untested
+about: Slice and Dice until you take Death Mark (about 44): it stores part of your damage for 6 seconds, then deals it.
+---
+#showtooltip
+/cast Slice and Dice
+--- level 44
+#showtooltip
+/cast Death Mark

@@ -1,0 +1,22 @@
+## Interface: 16001
+## Title: Playbook
+## Notes: Ready-made class macros for WoW: Forever, on your bars in one click and greyed until you can use them.
+## Author: j1d2
+## IconTexture: Interface\AddOns\Playbook\Media\Icon
+## Version: 0.5.0
+## X-License: Apache-2.0
+## SavedVariables: PlaybookDB
+## SavedVariablesPerCharacter: PlaybookCharDB
+## AllowLoadGameType: forever
+## ExcludeLoadGameType: standard, classic
+
+PlaybookData.lua
+PlaybookTalentData.lua
+PlaybookTrainerData.lua
+PlaybookSteps.lua
+PlaybookRules.lua
+Playbook.lua
+PlaybookKeys.lua
+PlaybookTalents.lua
+PlaybookTrainer.lua
+PlaybookPlay.lua

@@ -1,0 +1,15 @@
+name: Cleanse (target or you)
+button: Cleanse
+class: paladin
+races: any
+level: 8
+tree: any
+use: leveling, dungeons
+status: untested
+about: Purify, then Cleanse from 42 (magic too): on the friend you selected, else whoever your enemy is attacking, else you.
+---
+#showtooltip Purify
+/cast [help,nodead][@targettarget,help,nodead][@player] Purify
+--- level 42
+#showtooltip Cleanse
+/cast [help,nodead][@targettarget,help,nodead][@player] Cleanse

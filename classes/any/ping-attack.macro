@@ -1,0 +1,13 @@
+name: Ping attack
+button: Ping Attack
+class: any
+category: party
+races: any
+level: 1
+tree: any
+icon: Ability_DualWield
+use: dungeons, raids
+status: untested
+about: Pings the enemy under your mouse, else your target, as the one to attack.
+---
+/ping [@mouseover,harm,nodead][@target,harm,nodead] 1

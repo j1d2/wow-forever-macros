@@ -1,0 +1,15 @@
+name: Mind Blast, then Penance
+button: Blast Penance
+class: priest
+races: any
+level: 10
+tree: discipline
+use: leveling
+status: untested
+about: Mind Blast, then Penance from about 30: hits the enemy you selected for 2 seconds, or heals you with no enemy selected.
+---
+#showtooltip
+/cast Mind Blast
+--- level 30
+#showtooltip
+/cast [harm,nodead][@player] Penance

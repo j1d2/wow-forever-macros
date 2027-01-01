@@ -1,0 +1,15 @@
+name: Fire Blast, then Ice Lance
+button: Blast Lance
+class: mage
+races: any
+level: 6
+tree: frost
+use: leveling, dungeons
+status: untested
+about: Fire Blast to finish an enemy, until you take Ice Lance (a Frost talent, about 34 for AoE farming); then an Update to it on the same key.
+---
+#showtooltip
+/cast Fire Blast
+--- level 34
+#showtooltip
+/cast Ice Lance

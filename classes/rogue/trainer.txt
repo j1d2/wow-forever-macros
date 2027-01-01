@@ -1,0 +1,48 @@
+# What to buy from the rogue's class trainer, and why. One row per spell; it covers every rank
+# in data/trainer/rogue.txt. Playbook's Trainer screen and the class page show it by level.
+# tools/macros.lua checks that every spell the trainer teaches has a row, and that a spell on a
+# key (keys.txt) or in a rogue macro is "train". A talent's spell shows only in builds that take it.
+#
+# The usual verdicts fit all three talent plans in talents.txt and the 13-key plan in keys.txt.
+# Wowhead's Forever leveling guides give the same "must train" list for every spec (Stealth,
+# Sinister Strike, Eviscerate, Gouge, Evasion, Slice and Dice, Sprint, Sap, Kick, Vanish, Distract,
+# Cheap Shot, Kidney Shot, Blind; Subtlety adds Garrote and Ambush) and call the rest optional.
+# The key plan puts Pick Pocket, Garrote and Ambush on the Stealth bar, so they're train too.
+# Numbers are from the trainer data's tooltips; the why lines are ours.
+#
+# A row ending in |<build slugs> is that spell's verdict for those talent builds only (talents.txt).
+# Assassination fights with daggers, so it buys Backstab until Mutilate. Assassination (Blood
+# Splatter) and Subtlety (Serrated Blades, Hemorrhage) take talents that make Rupture hit harder,
+# so they buy it; that one is our reading of the talents, not a guide's list.
+#
+# spell|name|train or skip|why (one short sentence, 140 letters at most)[|builds]
+spell|Sinister Strike|train|Your combo point builder: spam it. Each rank hits harder.
+spell|Stealth|train|Start every fight from Stealth with full Energy. Later ranks let you move faster in it.
+spell|Eviscerate|train|Your finisher: spend combo points when the mob is nearly dead. Each rank hits harder.
+spell|Backstab|skip|Needs a dagger and the mob's back; Combat and Subtlety build with Sinister Strike or Hemorrhage.
+spell|Backstab|train|With daggers, your builder from behind until Mutilate at 40; Puncturing Wounds makes it crit more.|assassination,assassination-group
+spell|Pick Pocket|train|Free money from humanoids before you open. One rank only.
+spell|Gouge|train|Low on Energy? Gouge, step back, and come back with a full bar.
+spell|Evasion|train|Emergency: 50% more dodge for 15 seconds.
+spell|Sprint|train|Run fast: get away, or catch up. Later ranks are faster.
+spell|Slice and Dice|train|Faster attacks, when another mob is nearby or the fight will last.
+spell|Sap|train|Takes a second humanoid out of the fight. Later ranks last longer.
+spell|Kick|train|Interrupts a cast: your answer to healers and casters.
+spell|Garrote|train|A bleed opener from Stealth. Each rank bleeds more.
+spell|Expose Armor|skip|Lowers the mob's armor; a group tool, not worth the Energy alone.
+spell|Feint|skip|Lowers your threat in a group; you don't need it alone.
+spell|Ambush|train|A big opener from behind in Stealth. Each rank hits harder.
+spell|Poised|train|Out of combat at full Energy, your next ability costs 10 less: a cheaper opener. One rank only.
+spell|Rupture|skip|A bleed finisher; Eviscerate kills faster while leveling.
+spell|Rupture|train|Your talents make Rupture much stronger, so it's worth a finisher on mobs that live a while.|assassination,subtlety,assassination-group,subtlety-group
+spell|Distract|train|Turns mobs away so you can slip past them or Sap one. One rank only.
+spell|Vanish|train|Your way out of a fight gone wrong. Needs Flash Powder.
+spell|Detect Traps|skip|Only for finding traps; rarely needed while leveling.
+spell|Shank|train|From 24: use it on cooldown for its Energy back. Each rank hits harder.
+spell|Cheap Shot|train|The best opener once you have it: a 4-second stun and 2 combo points.
+spell|Kidney Shot|train|A finisher that stuns: stops a cast or a big hit.
+spell|Disarm Trap|skip|Only for disarming traps; rarely needed while leveling.
+spell|Blind|train|Takes a mob out for up to 10 seconds so you can bandage or run. Needs Blinding Powder.
+spell|Safe Fall|skip|Less falling damage. Nice, not needed.
+spell|Death Mark|train|A Subtlety talent: each trainer rank makes it stronger.
+spell|Mutilate|train|Your Assassination builder from 40: each trainer rank hits harder.

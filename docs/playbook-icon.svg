@@ -1,0 +1,61 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="400" height="400" viewBox="0 0 400 400">
+<!-- Playbook icon source. Render: rsvg-convert -w 400 -h 400 docs/playbook-icon.svg -o docs/playbook-icon-400.png, then magick docs/playbook-icon-400.png -resize 64x64 -strip -alpha on -compress none -type TrueColorAlpha addons/Playbook/Media/Icon.tga (the AddOn List icon). -->
+  <defs>
+    <radialGradient id="bg" cx="50%" cy="42%" r="70%">
+      <stop offset="0" stop-color="#1f3f78"/>
+      <stop offset="0.6" stop-color="#132a52"/>
+      <stop offset="1" stop-color="#0a1630"/>
+    </radialGradient>
+    <linearGradient id="pageL" x1="0" y1="0" x2="1" y2="0">
+      <stop offset="0" stop-color="#e9d6a6"/>
+      <stop offset="0.85" stop-color="#f6ead0"/>
+      <stop offset="1" stop-color="#cdb27a"/>
+    </linearGradient>
+    <linearGradient id="pageR" x1="0" y1="0" x2="1" y2="0">
+      <stop offset="0" stop-color="#cdb27a"/>
+      <stop offset="0.15" stop-color="#f6ead0"/>
+      <stop offset="1" stop-color="#e9d6a6"/>
+    </linearGradient>
+    <linearGradient id="cover" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0" stop-color="#9c2b22"/>
+      <stop offset="1" stop-color="#5e140f"/>
+    </linearGradient>
+    <linearGradient id="gold" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0" stop-color="#ffe27a"/>
+      <stop offset="0.5" stop-color="#f2b833"/>
+      <stop offset="1" stop-color="#b9781a"/>
+    </linearGradient>
+    <radialGradient id="glow" cx="50%" cy="50%" r="50%">
+      <stop offset="0" stop-color="#7fb4ff" stop-opacity="0.45"/>
+      <stop offset="1" stop-color="#7fb4ff" stop-opacity="0"/>
+    </radialGradient>
+  </defs>
+  <rect width="400" height="400" fill="url(#bg)"/>
+  <ellipse cx="200" cy="200" rx="175" ry="150" fill="url(#glow)"/>
+
+  <g transform="translate(200 214) scale(1.14) translate(-200 -214)">
+  <!-- book: cover behind the pages -->
+  <path d="M40 120 Q120 92 200 128 Q280 92 360 120 L360 318 Q280 292 200 330 Q120 292 40 318 Z"
+        fill="url(#cover)" stroke="#3a0b08" stroke-width="6" stroke-linejoin="round"/>
+  <!-- left and right pages -->
+  <path d="M58 112 Q130 86 196 120 L196 306 Q130 276 58 300 Z" fill="url(#pageL)"
+        stroke="#7a5a2a" stroke-width="5" stroke-linejoin="round"/>
+  <path d="M204 120 Q270 86 342 112 L342 300 Q270 276 204 306 Z" fill="url(#pageR)"
+        stroke="#7a5a2a" stroke-width="5" stroke-linejoin="round"/>
+
+  <!-- the play: a red X (start) on the left page, a green O (goal) on the right -->
+  <g stroke="#b02a20" stroke-width="15" stroke-linecap="round">
+    <line x1="88" y1="176" x2="132" y2="220"/>
+    <line x1="132" y1="176" x2="88" y2="220"/>
+  </g>
+  <circle cx="311" cy="251" r="24" fill="none" stroke="#1e8c46" stroke-width="14"/>
+
+  <!-- gold arrow from the X curving over and down to the O -->
+  <path d="M114.0 232.0 C150.0 300.0 214.0 150.0 258.0 196.0" fill="none" stroke="#3a2406" stroke-width="26"
+        stroke-linecap="round"/>
+  <path d="M114.0 232.0 C150.0 300.0 214.0 150.0 258.0 196.0" fill="none" stroke="url(#gold)" stroke-width="16"
+        stroke-linecap="round"/>
+  <path d="M239.9 213.3 L285.6 224.9 L276.1 178.7 Z" fill="url(#gold)" stroke="#3a2406" stroke-width="6"
+        stroke-linejoin="round"/>
+  </g>
+</svg>

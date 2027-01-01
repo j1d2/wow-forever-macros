@@ -1,0 +1,13 @@
+name: Ice Block
+button: Ice Block
+class: mage
+races: any
+level: 31
+tree: frost
+use: leveling, dungeons, pvp
+status: untested
+about: Stops your cast and uses Ice Block (a talent) at once: immune for 10 seconds. Press it when mobs turn on you.
+---
+#showtooltip Ice Block
+/stopcasting
+/cast Ice Block

@@ -1,0 +1,12 @@
+name: Healing Wave (target or you)
+button: Healing Wave
+class: shaman
+races: any
+level: 1
+tree: any
+use: leveling, dungeons
+status: untested
+about: Healing Wave on the friend you selected; with an enemy selected, on whoever it's attacking; else you.
+---
+#showtooltip Healing Wave
+/cast [help,nodead][@targettarget,help,nodead][@player] Healing Wave

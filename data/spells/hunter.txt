@@ -1,0 +1,68 @@
+# Spells a hunter macro may use, as the game names them, with the level each is learned at.
+# Source: Wowhead's Forever trainer data (https://nether.wowhead.com/forever/data/talents-classic,
+# fetched 2026-12-22), first rank of each spell, checked against Forever spell tooltips
+# (https://nether.wowhead.com/forever/tooltip/spell/<ID>); quest-taught spells from Wowhead's Forever
+# hunter guides and warcraft.wiki.gg. Talents have no learn level ("?"); only talents you cast are
+# here. Nobody has checked these names in game yet: checked = "no" until a Playbook scan sees them.
+#
+# Sniper Shot moved to the talents on 2026-12-27: it's a Marksmanship talent (spell 1310687,
+# "Requires level 40"); the trainer's level 48 and 58 spells are its later ranks.
+#
+# name|level learned|how learned|checked
+Auto Shot|1|trainer|no
+Raptor Strike|1|trainer|no
+Track Beasts|1|trainer|no
+Aspect of the Monkey|4|trainer|no
+Serpent Sting|4|trainer|no
+Arcane Shot|6|trainer|no
+Hunter's Mark|6|trainer|no
+Concussive Shot|8|trainer|no
+Aspect of the Hawk|10|trainer|no
+Call Pet|10|quest|no
+Dismiss Pet|10|quest|no
+Feed Pet|10|quest|no
+Revive Pet|10|quest|no
+Tame Beast|10|quest|no
+Track Humanoids|10|trainer|no
+Distracting Shot|12|trainer|no
+Mend Pet|12|trainer|no
+Wing Clip|12|trainer|no
+Eagle Eye|14|trainer|no
+Eyes of the Beast|14|trainer|no
+Scare Beast|14|trainer|no
+Immolation Trap|16|trainer|no
+Mongoose Bite|16|trainer|no
+Multi-Shot|18|trainer|no
+Track Undead|18|trainer|no
+Aimed Shot|20|trainer|no
+Aspect of the Cheetah|20|trainer|no
+Disengage|20|trainer|no
+Freezing Trap|20|trainer|no
+Scorpid Sting|22|trainer|no
+Beast Lore|24|trainer|no
+Track Hidden|24|trainer|no
+Rapid Fire|26|trainer|no
+Track Elementals|26|trainer|no
+Frost Trap|28|trainer|no
+Aspect of the Beast|30|trainer|no
+Feign Death|30|trainer|no
+Flare|32|trainer|no
+Track Demons|32|trainer|no
+Explosive Trap|34|trainer|no
+Viper Sting|36|trainer|no
+Aspect of the Pack|40|trainer|no
+Track Giants|40|trainer|no
+Volley|40|trainer|no
+Aspect of the Wild|46|trainer|no
+Thunderstomp|50|trainer|no
+Track Dragonkin|50|trainer|no
+Tranquilizing Shot|60|trainer|no
+Summon Hawk|?|talent|no
+Intimidation|?|talent|no
+Bestial Wrath|?|talent|no
+Deterrence|?|talent|no
+Counterattack|?|talent|no
+Strider Kick|?|talent|no
+Trueshot Aura|?|talent|no
+Sniper Shot|?|talent|no
+Scatter Shot|?|talent|no

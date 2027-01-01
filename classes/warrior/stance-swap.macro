@@ -1,0 +1,12 @@
+name: Stance swap
+button: Stance Swap
+class: warrior
+races: any
+level: 10
+tree: any
+use: leveling, dungeons
+status: untested
+about: Battle Stance to Defensive Stance and back. Your main bar keys change with the stance.
+---
+#showtooltip
+/cast [stance:1] Defensive Stance; Battle Stance

@@ -1,0 +1,54 @@
+# Spells a warrior macro may use, as the game names them, with the level each is learned at.
+# Source: https://warcraft.wiki.gg/wiki/Warrior_abilities_(Forever) (revision oldid 7011597, last edited
+# 2026-12-16; read 2026-12-21). Pet abilities are listed too. Talents have no learn level ("?"),
+# and only talents that look castable by name are here (a guess; passive ones are left out).
+# The wiki copies some rows from its Classic pages, so a name counts as checked only once seen
+# in game: checked = "yes <build>", else "no".
+#
+# Marked "yes 1.60.1.71542" on 2026-12-21: the Playbook test scan found the name with
+# C_Spell.GetSpellInfo on a character of this class (it finds only spells the character knows).
+#
+# name|level learned|how learned|checked
+Battle Stance|1|default|yes 1.60.1.71542
+Heroic Strike|1|default|yes 1.60.1.71542
+Charge|4|trainer|yes 1.60.1.71542
+Rend|4|trainer|yes 1.60.1.71542
+Thunder Clap|6|trainer|yes 1.60.1.71542
+Hamstring|8|trainer|yes 1.60.1.71542
+Overpower|12|trainer|yes 1.60.1.71542
+Tactical Mastery|14|trainer|no
+Mocking Blow|16|trainer|no
+Retaliation|20|trainer|no
+Victory Rush|20|trainer|no
+Battle Shout|1|trainer|yes 1.60.1.71542
+Demoralizing Shout|14|trainer|no
+Cleave|20|trainer|no
+Slam|20|trainer|no
+Intimidating Shout|22|trainer|no
+Execute|24|trainer|no
+Challenging Shout|26|trainer|no
+Berserker Rage|30|trainer|no
+Berserker Stance|30|quest|no
+Intercept|30|quest|no
+Whirlwind|36|trainer|no
+Pummel|38|trainer|no
+Recklessness|50|trainer|no
+Bloodrage|10|trainer|yes 1.60.1.71542
+Defensive Stance|10|quest|no
+Sunder Armor|10|quest|no
+Taunt|10|quest|no
+Shield Bash|12|trainer|yes 1.60.1.71542
+Revenge|14|trainer|no
+Shield Block|16|trainer|no
+Disarm|18|trainer|no
+Shield Wall|28|trainer|no
+Sweeping Strikes|?|talent|no
+Spearing Strike|?|talent|no
+Mortal Strike|?|talent|no
+Piercing Howl|?|talent|no
+Death Wish|?|talent|no
+Reckless Swings|?|talent|no
+Bloodthirst|?|talent|no
+Last Stand|?|talent|no
+Concussion Blow|?|talent|no
+Shield Slam|?|talent|no

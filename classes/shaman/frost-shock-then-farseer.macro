@@ -1,0 +1,15 @@
+name: Frost Shock, then Rage of the Farseer
+button: Shock Rage
+class: shaman
+races: any
+level: 20
+tree: enhancement
+use: dungeons
+status: untested
+about: Frost Shock slows a runner. At 40 an Update makes it Rage of the Farseer (a talent): you attack 30% faster for 25 seconds.
+---
+#showtooltip
+/cast Frost Shock
+--- level 40
+#showtooltip
+/cast Rage of the Farseer

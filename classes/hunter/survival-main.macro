@@ -1,0 +1,14 @@
+name: Survival main button
+button: Surv Main
+class: hunter
+races: any
+level: 6
+tree: survival
+use: leveling
+status: untested
+about: Spam it at range: pet, Auto Shot, Hunter's Mark, Serpent Sting, Arcane Shot. No Aimed Shot: it would hold up Strider Kick.
+---
+#showtooltip
+/petattack
+/castsequence reset=target/combat Hunter's Mark, Serpent Sting, Arcane Shot, Arcane Shot, Arcane Shot, Arcane Shot, Arcane Shot, Arcane Shot, Arcane Shot, Arcane Shot
+/cast !Auto Shot

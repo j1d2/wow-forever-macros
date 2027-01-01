@@ -1,0 +1,12 @@
+name: Holy Light (target or you)
+button: Holy Light
+class: paladin
+races: any
+level: 1
+tree: any
+use: leveling, dungeons
+status: untested
+about: Holy Light on the friend you selected; with an enemy selected, on whoever it's attacking; else you.
+---
+#showtooltip Holy Light
+/cast [help,nodead][@targettarget,help,nodead][@player] Holy Light

@@ -1,0 +1,13 @@
+name: Counterspell now
+button: Counterspell
+class: mage
+races: any
+level: 24
+tree: any
+use: leveling, dungeons, pvp
+status: untested
+about: Stops your own cast and Counterspells your target.
+---
+#showtooltip Counterspell
+/stopcasting
+/cast Counterspell

@@ -1,0 +1,15 @@
+name: Hamstring, then Slam
+button: Ham Slam
+class: warrior
+races: any
+level: 8
+tree: arms
+use: leveling, dungeons
+status: untested
+about: Hamstring slows a runner. From Improved Slam (an Arms talent, about 39), Slam: a hard hit; stand still for the short cast.
+---
+#showtooltip
+/cast Hamstring
+--- level 39
+#showtooltip
+/cast Slam

@@ -1,0 +1,75 @@
+# What to buy from the mage's class trainer, and why. One row per spell; it covers every rank
+# in data/trainer/mage.txt. Playbook's Trainer screen and the class page show it by level.
+# tools/macros.lua checks that every spell the trainer teaches has a row, and that a spell on a
+# key (keys.txt) or in a mage macro is "train". The how-learned of rank 1 (start, book) comes from
+# data/spells/mage.txt. A talent's spell shows only in builds that take it.
+#
+# The usual verdicts fit all the talent plans in talents.txt and the 13-key plan in keys.txt.
+# Wowhead's Forever leveling guides list the spells every Arcane and Fire mage should buy and the
+# ones that can wait (the wards, Mana Shield, Dampen and Amplify Magic, Slow Fall, Scorch); its
+# Frost guide says to buy damage ranks first. Numbers are from the trainer data's tooltips; the why
+# lines are ours.
+#
+# A row ending in |<build slugs> is that spell's verdict for those talent builds only (talents.txt):
+# Fire casts Fireball, not Frostbolt, so it buys Fireball's ranks. Wowhead's Frost rotation never
+# casts Arcane Missiles (the Frost plan has no Missile Barrage), so Frost skips it.
+#
+# spell|name|train or skip|why (one short sentence, 140 letters at most)[|builds]
+spell|Fireball|skip|Frost and Arcane open with Frostbolt; later Fireball ranks only matter to Fire.
+spell|Fireball|train|Your main spell: each rank hits harder.|fire,fire-group
+spell|Frost Armor|train|Armor, and a chance to slow anything that hits you in melee. Ice Armor replaces it at 30.
+spell|Arcane Intellect|train|More Intellect for you and your group: a bigger mana pool.
+spell|Frostbolt|train|Your main spell and your slow. Each rank hits harder.
+spell|Frostbolt|train|Your main spell until Arcane Blast at 20. Later ranks can wait: no key casts it after that.|arcane-group
+spell|Conjure Water|train|Free drinks: each rank makes better water.
+spell|Conjure Food|train|Free food: each rank makes better food.
+spell|Fire Blast|train|Instant: finish a mob, or hit it as it reaches you.
+spell|Polymorph|train|Takes one mob out of the fight. Each rank lasts longer.
+spell|Arcane Missiles|train|Your Missile Barrage payoff: free, fast Missiles when it triggers. Each rank hits harder.
+spell|Arcane Missiles|skip|Your Frost plan has no Missile Barrage; Frostbolt and Ice Lance do the work.|frost,frost-group,frost-aoe
+spell|Arcane Missiles|train|Wait until 50: key 1 casts it only once you have Missile Barrage. Then buy the newest ranks.|fire-group
+spell|Frost Nova|train|Freezes mobs around you so you can step away.
+spell|Slow Fall|skip|Nice for long falls, not needed to level.
+spell|Dampen Magic|skip|Little use while leveling.
+spell|Arcane Explosion|train|Your AoE in every spec, for packs that die fast.
+spell|Flamestrike|skip|A group AoE opener; Arcane Explosion does the AoE while leveling.
+spell|Flamestrike|train|Cast it as the tank gathers a pack, then Blizzard. It costs a lot of mana.|frost-group,frost-aoe
+spell|Flamestrike|train|Cast it as the tank gathers a pack, then Arcane Explosion. It costs a lot of mana.|arcane-group,fire-group
+spell|Remove Lesser Curse|train|Removes a curse from you or a friend.
+spell|Amplify Magic|skip|Little use while leveling.
+spell|Blizzard|train|AoE for groups, and a slow for kiting with Improved Blizzard.
+spell|Fire Ward|skip|Situational: buy it later if fire casters give you trouble.
+spell|Mana Shield|skip|Spends mana to absorb hits, and mana is what you run out of.
+spell|Blink|train|Your escape: a 20-yard jump that also breaks a stun or root.
+spell|Teleport: Stormwind|train|A quick trip back to the city for training and selling.
+spell|Teleport: Ironforge|train|A quick trip back to the city for training and selling.
+spell|Teleport: Undercity|train|A quick trip back to the city for training and selling.
+spell|Teleport: Orgrimmar|train|A quick trip back to the city for training and selling.
+spell|Evocation|train|Refills mana over 8 seconds. Use it whenever you're low; don't save it.
+spell|Scorch|skip|Only worth it with Improved Scorch, which only the Fire dungeon build takes.
+spell|Scorch|train|With Improved Scorch, 5 casts add 15% to your Fire damage on that target.|fire-group
+spell|Frost Ward|skip|Situational: buy it later if frost casters give you trouble.
+spell|Counterspell|train|Interrupts a cast and locks out that school of magic for 10 seconds.
+spell|Pyroblast|train|A Fire talent: each rank hits harder.
+spell|Cone of Cold|train|Slows everything in front of you; big hits with Winter's Chill.
+spell|Conjure Mana Agate|train|A mana gem: instant mana in a fight.
+spell|Ice Lance|train|A Frost talent: each rank hits harder.
+spell|Teleport: Darnassus|train|A quick trip back to the city for training and selling.
+spell|Teleport: Thunder Bluff|train|A quick trip back to the city for training and selling.
+spell|Ice Armor|train|Replaces Frost Armor at 30: much more armor.
+spell|Arcane Blast|train|An Arcane talent: each rank hits harder.
+spell|Mage Armor|train|From 34: half your mana regeneration keeps going while you cast, so less drinking.
+spell|Blast Wave|train|A Fire talent: buy its ranks only if your build takes it.
+spell|Arcane Wrath|train|An Arcane talent: each rank hits harder.
+spell|Conjure Mana Jade|train|A bigger mana gem: instant mana in a fight.
+spell|Portal: Stormwind|skip|For selling ports to other players; you don't need it yourself.
+spell|Portal: Ironforge|skip|For selling ports to other players; you don't need it yourself.
+spell|Portal: Orgrimmar|skip|For selling ports to other players; you don't need it yourself.
+spell|Portal: Undercity|skip|For selling ports to other players; you don't need it yourself.
+spell|Frostfire Bolt|skip|New in Forever at 40, but none of the leveling rotations we read cast it.
+spell|Ice Barrier|train|A Frost talent: each rank absorbs more.
+spell|Conjure Mana Citrine|train|A bigger mana gem: instant mana in a fight.
+spell|Portal: Darnassus|skip|For selling ports to other players; you don't need it yourself.
+spell|Portal: Thunder Bluff|skip|For selling ports to other players; you don't need it yourself.
+spell|Arcane Brilliance|train|From a book: Arcane Intellect on your whole group at once.
+spell|Conjure Mana Ruby|train|The biggest mana gem: instant mana in a fight.

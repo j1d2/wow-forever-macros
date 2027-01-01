@@ -1,0 +1,16 @@
+name: Interrupt, then Maelstrom Bolt
+button: Shock Bolt
+class: shaman
+races: any
+level: 4
+tree: enhancement
+use: dungeons
+status: untested
+about: Earth Shock to stop a spell. From 39, with Maelstrom Weapon: Lightning Bolt, for when you have 5 stacks. Solo Main then stops spells.
+---
+#showtooltip Earth Shock
+/stopcasting
+/cast Earth Shock
+--- level 39
+#showtooltip
+/cast Lightning Bolt

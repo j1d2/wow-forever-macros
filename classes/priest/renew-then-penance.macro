@@ -1,0 +1,15 @@
+name: Renew, then Penance
+button: Renew Penance
+class: priest
+races: any
+level: 8
+tree: discipline
+use: leveling, dungeons
+status: untested
+about: Renew, then Penance from about 30: let its 2 seconds finish before the next heal. On your friend, else your enemy's target, else you.
+---
+#showtooltip Renew
+/cast [help,nodead][@targettarget,help,nodead][@player] Renew
+--- level 30
+#showtooltip Penance
+/cast [help,nodead][@targettarget,help,nodead][@player] Penance

@@ -1,0 +1,15 @@
+name: Enrage, then Primal Bite
+button: Bite
+class: druid
+races: any
+level: 12
+tree: feral
+use: leveling, dungeons
+status: untested
+about: Bear Form: Enrage for rage until you take Primal Bite (Feral talent, 40); then an Update to it: press it whenever it's ready.
+---
+#showtooltip
+/cast Enrage
+--- level 40
+#showtooltip
+/cast Primal Bite

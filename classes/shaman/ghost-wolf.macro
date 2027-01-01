@@ -1,0 +1,12 @@
+name: Ghost Wolf that stays on
+button: Ghost Wolf
+class: shaman
+races: any
+level: 20
+tree: any
+use: leveling
+status: untested
+about: Run faster between fights. A second press doesn't turn you back.
+---
+#showtooltip
+/cast [noform] Ghost Wolf

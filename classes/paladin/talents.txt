@@ -1,0 +1,155 @@
+# The paladin's talent plan: the order to spend talent points in, one step per talent raised.
+# Playbook's Talents screen and the class page show it; tools/macros.lua checks every point
+# against data/talents/paladin.txt (row gates, what a talent needs, ranks, 51 points at most).
+#
+# Five builds. Three are from a Wowhead Forever leveling guide each, so a player can pick the one that fits:
+# Retribution (questing alone, and the one the key plan is built for), Protection (tanking
+# dungeons) and Holy (healing dungeons). Each follows its guide's point order; the why lines are
+# ours. Icy Veins, Method and Timesaver were compared (read 2026-12-27): all three call
+# Retribution the leveling pick. Warcraft Tavern's paladin page is still its beta build (level
+# 30 cap), so it wasn't used.
+#
+# Retribution follows Wowhead's Forever Retribution leveling guide (modified 2026-12-13, layout
+# vkndmh, build 050050002-503-05233011201301351): 12 Holy, 8 Protection, 31 Retribution. Method's
+# order is the same; Timesaver's swaps Holy Conduit for Reverence and Unyielding Faith for a point
+# of Deflection. Icy Veins takes Deflection 5 first and ends 18/0/33.
+#
+# build|slug|label
+# step|build|talent|rank it goes up to|why (one short sentence, 140 letters at most)
+
+build|retribution|Retribution, for questing and for groups, with a two-hander
+step|retribution|Benediction|5|Judgement, your seals, Holy Strike and other instant spells cost 10% less mana.
+step|retribution|Improved Judgement|2|Judgement comes back 2 seconds sooner.
+step|retribution|Sanctified Judgement|3|Each Judgement pays back 60% of your seal's mana cost.
+step|retribution|Seal of Command|1|Your seal for a slow two-hander: swings can add Holy damage worth 70% of a weapon hit.
+step|retribution|Pursuit of Justice|2|You run 15% faster, mounted too: less time walking between quests.
+step|retribution|Conviction|2|4% more crit with spells and attacks.
+step|retribution|Sacred Arbiter|1|Holy Strike hits 20% harder and keeps your Judgements on the target from running out.
+step|retribution|Two-Handed Weapon Specialization|3|6% more damage with a two-handed weapon, and 20% less threat.
+step|retribution|Conviction|3|6% more crit in all.
+step|retribution|Vengeance|3|Each crit gives you 3% more damage for 30 seconds, stacking up to 5 times.
+step|retribution|Repentance|1|Takes a humanoid out of the fight for up to 6 seconds; any damage wakes it.
+step|retribution|Unyielding Faith|1|Fears and disorients on you are 15% shorter, and this point opens the next row.
+step|retribution|Champion of the Light|5|Up to 60% of your Intellect is added to your spell damage, and Hammer of Wrath casts 1 second faster.
+step|retribution|Unsealed Wrath|1|Your swings store your seal (up to 3 times); swap seals and each stored copy gets its own chance to hit.
+step|retribution|Divine Strength|5|10% more Strength.
+step|retribution|Improved Seals|5|Your seals and Judgements do 15% more damage.
+step|retribution|Holy Conduit|2|Consecration, Exorcism, Holy Wrath and Hammer of Wrath cost 40% less mana.
+step|retribution|Divine Intellect|5|10% more Intellect: more mana, and more spell damage through Champion of the Light.
+step|retribution|Precision|3|3% more chance to hit, so fewer misses on mobs above your level.
+
+# Protection follows Wowhead's Forever Protection leveling guide (modified 2026-11-06, layout
+# vkndmh, build -05322102313001531-05233300201): 32 Protection, 19 Retribution, with no respec.
+# Pursuit of Justice comes first (by 21), then the tank talents. Timesaver's build takes the same
+# talents in a different order; Icy Veins' is 0/35/16 (Anticipation 5, no Vindication or
+# Guardian's Favor).
+build|protection|Protection, for tanking while you level
+
+step|protection|Benediction|5|Judgement, your seals, Holy Strike and Consecration cost 10% less mana: tanking drains mana fast.
+step|protection|Sanctified Judgement|3|Each Judgement pays back 60% of your seal's mana cost.
+step|protection|Conviction|2|4% more crit with spells and attacks, and these points open the next row.
+step|protection|Pursuit of Justice|2|You run 15% faster, mounted too: less time walking between quests.
+step|protection|Redoubt|5|Hits on you have a 10% chance to give you 30% more block chance for 10 seconds or 5 blocks.
+step|protection|Precision|3|3% more chance to hit: fewer missed swings while you build threat.
+step|protection|Guardian's Favor|2|Blessing of Protection comes back 2 minutes sooner; Blessing of Freedom lasts 6 seconds longer.
+step|protection|Templar's Bulwark|1|An instant shield that absorbs as much damage as your full health for 8 seconds.
+step|protection|Shield Specialization|2|Your shield blocks 30% more, and a block gives back 4% of your mana (at most every 3 seconds).
+step|protection|Toughness|2|4% more armor from your gear.
+step|protection|Swift Judgement|1|A second Judgement with its own cooldown: more damage and threat, and your seal stays up.
+step|protection|Improved Righteous Fury|3|While Righteous Fury is on, you take 12% less damage from everything.
+step|protection|Toughness|3|6% more armor from your gear in all.
+step|protection|Holy Shield|1|30% more block for 10 seconds; each block hits the attacker with Holy damage and extra threat.
+step|protection|Reckoning|5|Blocks (40% chance) and crits on you give you an extra attack, saved up to 4.
+step|protection|Iron Creed|3|Holy Strike makes 30% more threat; with Righteous Fury on, it also cuts your damage taken by 6% for 6 seconds.
+step|protection|Sacred Duty|1|Divine Shield, Divine Protection and Templar's Bulwark come back 30 seconds sooner.
+step|protection|Shieldsworn|1|Holy Strike comes back 4 seconds sooner and hits with your shield, setting off Holy Shield.
+step|protection|Improved Judgement|2|Judgement comes back 2 seconds sooner.
+step|protection|Vindication|1|Your hits can lower the mob's attack power for 30 seconds, so it hits you softer.
+step|protection|Sacred Arbiter|1|Holy Strike hits 20% harder and keeps your Judgements on the target from running out.
+step|protection|Vindication|3|Vindication lowers the mob's attack power more.
+step|protection|Conviction|3|6% more crit in all.
+step|protection|Sacred Duty|2|Your shields come back a minute sooner, and Forbearance is 10 seconds shorter.
+
+# Holy follows Wowhead's Forever Holy leveling guide (modified 2026-12-06, layout vgakgd). Its
+# leveling build (503200150021--052300002) runs to level 40; at 40 the guide moves to a full Holy
+# build for dungeons (50320015222121251-5-052300002, 34 Holy, 5 Protection, 12 Retribution) that
+# keeps every point of the first, so no respec is needed: our last 20 steps are that build's
+# remaining points in its order. Icy Veins' Holy build has the same 34/5/12 split. The guide's
+# other idea, a "shockadin" damage build on a second spec from 40, isn't a plan here.
+build|holy|Holy, for healing dungeons
+
+step|holy|Spiritual Focus|5|Flash of Light, Holy Light and Light's Vigil have a 70% chance not to slow down when you're hit.
+step|holy|Reverence|2|30% of your mana regeneration keeps going while you cast.
+step|holy|Benediction|5|Judgement, your seals, Holy Strike and other instant spells cost 10% less mana.
+step|holy|Conviction|3|6% more crit with spells and attacks: more crit heals for Illumination later.
+step|holy|Improved Judgement|2|Judgement comes back 2 seconds sooner.
+step|holy|Pursuit of Justice|2|You run 15% faster, mounted too: less time walking between quests.
+step|holy|Healing Light|3|Holy Light, Flash of Light and Holy Shock heal 12% more.
+step|holy|Illumination|5|Each crit heal gives back 70% of that spell's base mana cost.
+step|holy|Oath of Light|1|Swear an Oath to one ally, such as the tank, for an hour: your heals on them heal more.
+step|holy|Divine Favor|1|Your next Flash of Light, Holy Light or Holy Shock is a sure crit. Save it for an emergency.
+step|holy|Infusion of Light|2|A Holy Shock or Flash of Light crit makes Holy Light cast 1 second faster for 15 seconds.
+step|holy|Divine Precision|1|4% more hit with Holy spells, and silences on you are 10% shorter.
+step|holy|Holy Shock|1|Instant: Holy damage on an enemy, or a quick heal on an ally.
+step|holy|Boundless Light|2|Holy Shock crits 30% more often on allies who don't have your Oath of Light.
+step|holy|Divine Precision|2|8% more hit with Holy spells in all, and silences on you are 20% shorter.
+step|holy|Holy Conduit|1|Consecration, Exorcism, Holy Wrath and Hammer of Wrath cost 20% less mana.
+step|holy|Holy Power|5|Your crit heals heal more: the crit bonus on your Holy spells is 50% bigger.
+step|holy|Light's Vigil|1|Mark an ally for 30 seconds: your next Holy Shock on them has no cooldown and heals their whole party.
+step|holy|Divine Intellect|5|10% more Intellect: a bigger mana pool for long dungeons.
+step|holy|Holy Conduit|2|Consecration, Exorcism, Holy Wrath and Hammer of Wrath cost 40% less mana in all.
+step|holy|Consecrated Ground|2|Your Holy spells do 10% more damage to the first 4 enemies that walk into your Consecration.
+
+# Protection for dungeons follows the dungeon build of Wowhead's Forever Protection talent builds page
+# (layout v2, -05322102313001531-50233300201, read 2026-12-29): Deflection in place of Benediction.
+# Its order, but Guardian's Favor comes before Shieldsworn, as that row needs 30 points first. The
+# tank talents come first: Templar's Bulwark at 20 and Holy Shield at 30, sooner than while leveling.
+# Wowhead calls the gain over its raid build very small, so don't pay to switch between those.
+build|protection-group|Protection, for tanking dungeons
+step|protection-group|Redoubt|5|Hits on you have a 10% chance to give you 30% more block chance for 10 seconds or 5 blocks.
+step|protection-group|Precision|3|3% more chance to hit: fewer missed swings while you build threat.
+step|protection-group|Sacred Duty|2|Your shields come back a minute sooner, and Forbearance is 10 seconds shorter.
+step|protection-group|Templar's Bulwark|1|An instant shield that absorbs as much damage as your full health for 8 seconds.
+step|protection-group|Shield Specialization|2|Your shield blocks 30% more, and a block gives back 4% of your mana (at most every 3 seconds).
+step|protection-group|Toughness|2|4% more armor from your gear.
+step|protection-group|Swift Judgement|1|A second Judgement with its own cooldown: more damage and threat, and your seal stays up.
+step|protection-group|Improved Righteous Fury|3|While Righteous Fury is on, you take 12% less damage from everything.
+step|protection-group|Toughness|3|6% more armor from your gear in all.
+step|protection-group|Holy Shield|1|30% more block for 10 seconds; each block hits the attacker with Holy damage and extra threat.
+step|protection-group|Reckoning|5|Blocks (40% chance) and crits on you give you an extra attack, saved up to 4.
+step|protection-group|Iron Creed|3|Holy Strike makes 30% more threat; with Righteous Fury on, it also cuts your damage taken by 6% for 6 seconds.
+step|protection-group|Guardian's Favor|2|Blessing of Protection comes back 2 minutes sooner; Blessing of Freedom lasts 6 seconds longer.
+step|protection-group|Shieldsworn|1|Holy Strike comes back 4 seconds sooner and hits with your shield, setting off Holy Shield.
+step|protection-group|Deflection|5|You parry 5% more: a parried hit does nothing to you.
+step|protection-group|Improved Judgement|2|Judgement comes back 2 seconds sooner.
+step|protection-group|Conviction|3|6% more crit in all.
+step|protection-group|Sanctified Judgement|3|Each Judgement pays back 60% of your seal's mana cost.
+step|protection-group|Pursuit of Justice|2|You run 15% faster, mounted too: less time walking between quests.
+step|protection-group|Sacred Arbiter|1|Holy Strike hits 20% harder and keeps your Judgements on the target from running out.
+step|protection-group|Vindication|3|Vindication lowers the mob's attack power more.
+
+# Protection for AoE farming follows Noob to Boss's Forever paladin AoE farming guide (updated
+# 2026-12-26, read 2027-01-01), in its order by level: 31 Protection, 20 Retribution. Another Forever
+# farm build (Kami Labs, 2026-12-01: 13 Holy, 33 Protection, 5 Retribution) is for level 60 with a
+# special gear set, so it isn't the one here.
+build|protection-aoe|Protection, for AoE farming
+step|protection-aoe|Redoubt|5|Hits on you have a 10% chance to give you 30% more block chance for 10 seconds or 5 blocks.
+step|protection-aoe|Precision|3|3% more chance to hit: fewer missed swings while you build threat.
+step|protection-aoe|Sacred Duty|2|Your shields come back a minute sooner, and Forbearance is 10 seconds shorter.
+step|protection-aoe|Shield Specialization|2|Your shield blocks 30% more, and a block gives back 4% of your mana (at most every 3 seconds).
+step|protection-aoe|Templar's Bulwark|1|An instant shield that absorbs as much damage as your full health for 8 seconds.
+step|protection-aoe|Toughness|2|4% more armor from your gear.
+step|protection-aoe|Improved Righteous Fury|3|While Righteous Fury is on, you take 12% less damage from everything.
+step|protection-aoe|Toughness|4|8% more armor from your gear.
+step|protection-aoe|Holy Shield|1|30% more block for 10 seconds; each block hits the attacker with Holy damage and extra threat.
+step|protection-aoe|Reckoning|4|Blocks (32% chance) and crits on you (80%) give you an extra attack, saved up to 4.
+step|protection-aoe|Iron Creed|3|Holy Strike makes 30% more threat; with Righteous Fury on, it also cuts your damage taken by 6% for 6 seconds.
+step|protection-aoe|Reckoning|5|Blocks (40% chance) and crits on you give you an extra attack, saved up to 4.
+step|protection-aoe|Toughness|5|10% more armor from your gear in all.
+step|protection-aoe|Shieldsworn|1|Holy Strike comes back 4 seconds sooner and hits with your shield, setting off Holy Shield.
+step|protection-aoe|Benediction|5|Judgement, your seals, Holy Strike and Consecration cost 10% less mana: tanking drains mana fast.
+step|protection-aoe|Sanctified Judgement|3|Each Judgement pays back 60% of your seal's mana cost.
+step|protection-aoe|Improved Judgement|2|Judgement comes back 2 seconds sooner.
+step|protection-aoe|Pursuit of Justice|2|You run 15% faster, mounted too: less time walking between quests.
+step|protection-aoe|Conviction|3|6% more crit in all.
+step|protection-aoe|Deflection|5|You parry 5% more: a parried hit does nothing to you.

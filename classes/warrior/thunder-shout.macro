@@ -1,0 +1,17 @@
+name: Thunder Clap and Demoralizing Shout
+button: Thunder Shout
+class: warrior
+races: any
+level: 6
+tree: any
+use: leveling, dungeons
+status: untested
+about: Start of every pack: Thunder Clap. From 14, press twice: Thunder Clap, then Demoralizing Shout. Both cut enemy damage.
+---
+#showtooltip Thunder Clap
+/startattack
+/cast Thunder Clap
+--- level 14
+#showtooltip
+/startattack
+/castsequence reset=combat Thunder Clap, Demoralizing Shout

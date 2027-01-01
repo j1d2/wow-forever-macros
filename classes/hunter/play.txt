@@ -1,0 +1,184 @@
+# How to play a hunter: short steps for each role and situation, for Playbook's How to Play screen
+# and the class page. Checked by tools/macros.lua. A step's key isn't written here: it's looked up in
+# the key plan (keys.txt, or the player's own changes in Playbook).
+#
+# role|slug|label|key roles|builds    what the player is doing; the keys.txt roles its keys are looked
+#                                     up in, first one first; and the talent builds it's for
+# when|roles|slug|label|goal          a situation, for one or more roles, and its goal in one sentence
+# tip|roles|when|kind|name|races|text one step, in order (1 to 7 for each situation)
+#   kind: macro (name = a .macro file here), spell (data/spells or a racial), avoid (a spell to leave
+#   alone) or do (name = a short title); races: any, or a list for a racial; text: 140 letters at most
+#
+# Sources, all for Forever, read 2026-12-31, in our own words: the spell tooltips (every number, range
+# and wait); Wowhead's leveling and rotation guides for each tree (the order of the shots, two hawks and
+# then one Arcane Shot, Multi-Shot, Explosive Trap and Volley on packs, Survival's melee order, and
+# running out after a Strider Kick to sting again); Icy Veins' leveling guides (pet first, a few hits
+# before you shoot, sending it to the next enemy while you loot, playing dead when you take an enemy off
+# the tank); Method's guides (Serpent Sting only on what lives long enough, slowing the enemy that turns
+# to you, Intimidation to give it back to the pet, trap threat, Counterattack); RankedBoost's Hardcore
+# hunter page (Freezing Trap before the pull, no Multi-Shot beside a frozen enemy, playing dead early,
+# never Aggressive); Warcraft Tavern's pet and hunter guides (feeding, not in a fight; the gap in front of
+# 8 yards; Aspect of the Monkey before 10); Timesaver (no spells on an enemy under 30% health; the pet quest at 10; ammo).
+# Passive pets still go where a macro sends them: Endgame Tools' macro page.
+# Growl on when solo: Method and its tooltip (a taunt).
+# No steps for the troll, night elf and dwarf racials yet: data/racials.txt marks them unknown.
+#
+# Where sources differ:
+# - Traps share one wait (Method, RankedBoost) or fire and frost traps each have their own (wcfinfo's macro
+#   page). We say they share it: the safe reading, so nobody burns the one they need.
+# - Survival: stay in melee, or run in and out. We say stay in, as the key plan is built for it (its main button
+#   has no Aimed Shot), and run out only to sting again on a boss.
+# - Disengage when an enemy turns to you (Icy Veins, Method): left out, as trainer.txt skips it.
+#
+# Our own advice, from no guide we could open: Growl off in dungeons (it's a taunt, and the tank has to hold
+# them) and right-clicking it, pet on Passive there, waiting
+# 3 seconds, hitting Skull, walking to the tank, drinking, starting from so far away that only Hunter's Mark reaches (100 yards; shots reach 35), stopping the main button
+# early on weak enemies, and running back the way you came.
+role|bm-dps|Damage: dungeons|solo|beast-mastery,beast-mastery-group
+role|bm-solo|Solo: leveling|solo|beast-mastery,beast-mastery-group
+role|mm-dps|Damage: dungeons|solo|marksmanship
+role|mm-group-dps|Damage: dungeons|solo|marksmanship-group
+role|mm-solo|Solo: leveling|solo|marksmanship
+role|mm-group-solo|Solo: leveling|solo|marksmanship-group
+role|sv-dps|Damage: dungeons|solo|survival
+role|sv-group-dps|Damage: dungeons|solo|survival-group
+role|sv-solo|Solo: leveling|solo|survival
+role|sv-group-solo|Solo: leveling|solo|survival-group
+
+# Dungeons
+
+when|bm-dps,mm-dps,sv-dps,mm-group-dps,sv-group-dps|pull|Before the pull|The pull is the start of a fight. The tank does it, not you, and not your pet.
+tip|bm-dps|pull|spell|Aspect of the Hawk|any|From 10: stronger shots. Cheetah turns it off, so press it before each pull. From 25, in a fight, this key is Summon Hawk.
+tip|mm-dps,sv-dps,mm-group-dps,sv-group-dps|pull|spell|Aspect of the Hawk|any|From 10: keep it on, as it makes your shots stronger. Cheetah turns it off, so press it again before each pull.
+tip|bm-dps,mm-dps,sv-dps,mm-group-dps,sv-group-dps|pull|do|Turn Growl off|any|Growl pulls enemies to your pet, but the tank needs them. Right-click Growl on the pet bar, and check that it's off.
+tip|bm-dps,mm-dps,sv-dps,mm-group-dps,sv-group-dps|pull|do|Pet on Passive|any|Also on the pet bar. Now it only attacks what you send it to, so it brings no extra enemies.
+tip|mm-dps,mm-group-dps|pull|spell|Trueshot Aura|any|A talent, from 25: stronger shots for you and any hunter near you. It lasts 30 minutes.
+tip|mm-group-dps|pull|do|Track what you fight|any|A talent, from 51: up to 5% more damage to the kind you track. Track Beasts for animals, Track Humanoids for people.
+tip|sv-dps,sv-group-dps|pull|do|Track what you fight|any|From 10 (a talent): more damage to the kind you track, 5% by 14. Track Beasts for animals, Track Humanoids for people.
+tip|bm-dps,mm-dps,sv-dps,mm-group-dps,sv-group-dps|pull|do|Give the tank 3 seconds|any|Let the tank hit everything first. Shoot early, and the enemies turn to you.
+tip|bm-dps,mm-dps,sv-dps,mm-group-dps,sv-group-dps|pull|do|Hit Skull|any|Attack the marked enemy, or the tank's target. That's the one the tank holds best.
+
+when|bm-dps,mm-dps,mm-group-dps|one|One enemy|Stay well back, keep shooting, and keep your pet on the same enemy.
+
+when|sv-dps,sv-group-dps|one|One enemy|Until 30, stay back and shoot. From 30, shoot first, then run in and fight in melee.
+tip|bm-dps,mm-dps,mm-group-dps|one|macro|solo-main|any|From 6: marks the enemy and sends your pet, then stings and shoots. Keep pressing it. From 20, stand still for Aimed Shot.
+tip|bm-dps|one|spell|Summon Hawk|any|A talent, from 25. When Solo Main shows Arcane Shot, press this first, until 2 hawks fly (18 seconds each). Then let it shoot.
+tip|mm-dps,mm-group-dps|one|do|Keep the sting on|any|Solo Main puts Serpent Sting on. From about 21, if the enemy dies with it on, your next shot hits 20% harder.
+tip|sv-dps,sv-group-dps|one|macro|survival-main|any|From 6, from range: marks the enemy and sends your pet, then stings and shoots. From 30, run in after your first Arcane Shot.
+tip|sv-dps,sv-group-dps|one|spell|Mongoose Bite|any|From 16, in melee: press it first when it lights up. After you dodge, or from about 34 by luck on a marked enemy.
+tip|sv-dps,sv-group-dps|one|macro|survival-melee|any|In melee, keep pressing it. From 30 it's Strider Kick when that's ready, else Raptor Strike. Until 30, only if one is on you.
+tip|sv-dps,sv-group-dps|one|spell|Immolation Trap|any|From 16, next to the enemy: it burns for 15 seconds. Wait until the tank holds it well. 30 second wait.
+tip|sv-group-dps|one|spell|Summon Hawk|any|A talent, from 48: in a fight it's on your Hawk key. Press it when nothing else here is ready. A hawk flies for 18 seconds.
+tip|bm-dps,mm-dps,mm-group-dps|one|do|Mind the 8 yards|any|Your shots only work from 8 to 35 yards away. Too close? Take a few steps back.
+tip|bm-dps|one|macro|pet|any|From 12, when your pet loses health: heals it for 5 seconds. Stand still, within 20 yards of it.
+tip|bm-dps,mm-dps,sv-dps,mm-group-dps,sv-group-dps|one|do|Save your mana|any|Is it under 30% health? No more spells: Auto Shot or your weapon, and your pet, do the rest. Mana comes back after 5 seconds.
+
+when|bm-dps,mm-dps,sv-dps,mm-group-dps,sv-group-dps|boss|A boss|A long fight: now use everything with a long wait.
+tip|bm-dps|boss|spell|Bestial Wrath|any|A talent, from 40: your pet does 50% more damage for 18 seconds. Send your pet in first. 2 minute wait.
+tip|bm-dps|boss|spell|Rapid Fire|any|From 26: 40% faster shots for 15 seconds. From 40 it goes with Bestial Wrath. 5 minute wait, and 3 from about 55.
+tip|sv-dps,sv-group-dps|boss|spell|Rapid Fire|any|From 26: you attack 40% faster for 15 seconds, with shots and in melee. 5 minute wait.
+tip|mm-dps,mm-group-dps|boss|macro|cheetah-or-rapid-fire|any|In a fight, from 26, it's Rapid Fire: 40% faster shots for 15 seconds. 3 minute wait.
+tip|mm-group-dps|boss|spell|Sniper Shot|any|A talent, from 40: a very big shot, from up to 45 yards. Stand still for its 4 seconds. Ready again after 15.
+tip|bm-dps,mm-dps,mm-group-dps|boss|spell|Serpent Sting|any|It lasts 15 seconds, and Solo Main is slow to put it back. So press this one when it's gone.
+tip|sv-dps,sv-group-dps|boss|spell|Serpent Sting|any|Gone after 15 seconds? From 30, Strider Kick makes you faster: run out 8 yards, sting, run back in.
+tip|sv-dps|boss|spell|Counterattack|any|A talent. It lights up after you parry (block a hit with your weapon). Press it then: extra damage.
+tip|bm-dps,mm-dps,sv-dps,mm-group-dps,sv-group-dps|boss|spell|Blood Fury|orc|10% more attack power for 15 seconds. Press it together with your other big ones. 2 minute wait.
+
+when|bm-dps,mm-dps,sv-dps,mm-group-dps,sv-group-dps|pack|A pack|A pack is a group. Stay on Skull, and hit the rest only when the tank has them all.
+tip|bm-dps,mm-dps,mm-group-dps|pack|spell|Multi-Shot|any|From 18, once the tank has them all: hits 3. It shares a wait with Aimed Shot, so use this one on packs.
+tip|sv-dps,sv-group-dps|pack|spell|Multi-Shot|any|From 18, once the tank has them all, before you run in: hits 3. From 30 Strider Kick has to wait for it.
+tip|bm-dps,mm-dps,sv-dps,mm-group-dps,sv-group-dps|pack|spell|Explosive Trap|any|From 34: run in and drop it under the pack. It burns all within 10 yards, and can turn them to you, so not too early.
+tip|bm-dps,mm-dps,sv-dps,mm-group-dps,sv-group-dps|pack|spell|Volley|any|From 40, a big pack: arrows on the ground under them. Stand still for its 6 seconds. It costs a lot of mana.
+tip|bm-dps,mm-dps,sv-dps,mm-group-dps,sv-group-dps|pack|spell|Freezing Trap|any|From 20: lay it where you stand. One enemy that walks onto it is stuck in ice for 10 seconds (20 at level 60).
+tip|bm-dps,mm-dps,sv-dps,mm-group-dps,sv-group-dps|pack|do|Don't break the ice|any|Any damage wakes a frozen enemy. No Multi-Shot, Volley or Explosive Trap near it, and keep your pet off it.
+
+when|bm-dps,mm-dps,sv-dps,mm-group-dps,sv-group-dps|trouble|An enemy is on you|It's the tank's to fix. Help the tank get it back.
+tip|bm-dps,mm-dps,sv-dps,mm-group-dps,sv-group-dps|trouble|do|Walk to the tank|any|Stop shooting, and bring the enemy to the tank. If you run away, the tank can't reach it.
+tip|bm-dps,mm-dps,sv-dps,mm-group-dps,sv-group-dps|trouble|spell|Feign Death|any|From 30, as soon as one turns to you: you play dead, and it goes for someone else. It can fail, so do it early. 30 second wait.
+tip|bm-dps,mm-dps,sv-dps,mm-group-dps,sv-group-dps|trouble|spell|Freezing Trap|any|From 20: at your feet, during the fight. The enemy freezes, and you step away. Your traps share one 30 second wait.
+tip|bm-dps,mm-dps,mm-group-dps|trouble|spell|Concussive Shot|any|From 8, for one that runs at you or the healer: half as fast for 4 seconds. Works from 8 yards away.
+tip|bm-dps,mm-dps,mm-group-dps|trouble|spell|Wing Clip|any|From 12, when it stands next to you: half as fast for 10 seconds. Then go to the tank.
+tip|sv-dps|trouble|spell|Deterrence|any|A talent, from 20: for 10 seconds you dodge and parry 25% more. Stay in melee and fight on. 5 minute wait.
+
+when|bm-dps,mm-dps,sv-dps,mm-group-dps,sv-group-dps|rest|Between fights|Get your pet, your mana and your arrows ready before the tank goes on.
+tip|bm-dps,mm-dps,sv-dps,mm-group-dps,sv-group-dps|rest|macro|pet|any|Heals your pet (from 12), calls it, or brings it back to life. Tell the tank to wait: Revive Pet takes 10 seconds.
+tip|bm-dps,mm-dps,sv-dps,mm-group-dps,sv-group-dps|rest|do|Feed your pet|any|A happy pet hits harder. Use Feed Pet, not in a fight. Point at its happiness icon to see what it eats.
+tip|bm-dps,mm-dps,sv-dps,mm-group-dps,sv-group-dps|rest|do|Drink|any|Whenever your mana isn't near full. Say so in chat, and the tank will wait.
+tip|bm-dps,mm-dps,sv-dps,mm-group-dps,sv-group-dps|rest|do|Bring enough ammo|any|Fill up on arrows or bullets in town, before the dungeon. Without them you can't shoot.
+tip|bm-dps|rest|macro|cheetah-or-bestial-wrath|any|From 20, only when nothing can hit you: 30% faster. A hit slows you. Go back to Aspect of the Hawk before the next fight.
+tip|mm-dps,sv-dps,mm-group-dps,sv-group-dps|rest|macro|cheetah-or-rapid-fire|any|From 20, only when nothing can hit you: 30% faster. A hit slows you. Go back to Aspect of the Hawk before the next fight.
+tip|bm-dps,mm-dps,sv-dps,mm-group-dps,sv-group-dps|rest|spell|Read Leyline|skyborne-high-order|After a fight: your health and mana come back 50% faster for 15 seconds, or twice that near a ley line. 2 minute wait.
+
+# Solo
+
+when|bm-solo,mm-solo,sv-solo,mm-group-solo,sv-group-solo|early|Until 10: no pet yet|Shoot while the enemy walks to you, and finish it up close.
+tip|bm-solo,mm-solo,sv-solo,mm-group-solo,sv-group-solo|early|do|Start from far away|any|Your shots reach 35 yards. Auto Shot first, and from 4 Serpent Sting. The enemy loses health while it walks to you.
+tip|bm-solo,mm-solo,mm-group-solo|early|macro|solo-main|any|From 6: marks the enemy, stings it, then Arcane Shot each time it's ready. Auto Shot goes on by itself.
+tip|sv-solo,sv-group-solo|early|macro|survival-main|any|From 6: marks the enemy, stings it, then Arcane Shot each time it's ready. Auto Shot goes on by itself.
+tip|bm-solo,mm-solo,sv-solo,mm-group-solo,sv-group-solo|early|spell|Concussive Shot|any|From 8, when it runs at you: half as fast for 4 seconds. Walk away from it, and shoot some more.
+tip|bm-solo,mm-solo,sv-solo,mm-group-solo,sv-group-solo|early|do|Mind the 8 yards|any|Closer than 8 yards, your shots don't work. Step back if it's slowed. If not, step up to it and fight.
+tip|bm-solo,mm-solo,sv-solo,mm-group-solo,sv-group-solo|early|spell|Aspect of the Monkey|any|From 4: keep it on until 10, as you dodge more hits. At 10 you get Aspect of the Hawk.
+tip|bm-solo,mm-solo,mm-group-solo|early|spell|Raptor Strike|any|The enemy is next to you? Press this every time it's ready, until it's dead.
+tip|sv-solo,sv-group-solo|early|macro|survival-melee|any|The enemy is next to you? Keep pressing it: Raptor Strike, until it's dead.
+tip|bm-solo,mm-solo,sv-solo,mm-group-solo,sv-group-solo|early|do|Get your pet at 10|any|Go to your hunter trainer as soon as you're 10. The quest there gives you a pet, and everything gets easier.
+
+when|bm-solo,mm-solo,sv-solo,mm-group-solo,sv-group-solo|pull|Before each fight|A fed and healed pet, the right Aspect, and one enemy that stands alone.
+tip|bm-solo|pull|spell|Aspect of the Hawk|any|From 10: stronger shots. Put it on before every fight. From 25, in a fight, this key is Summon Hawk.
+tip|mm-solo,sv-solo,mm-group-solo,sv-group-solo|pull|spell|Aspect of the Hawk|any|From 10: keep it on in every fight, as it makes your shots stronger.
+tip|bm-solo,mm-solo,sv-solo,mm-group-solo,sv-group-solo|pull|macro|pet|any|Your pet is dead or hurt? Press it. A revived pet has only 15% of its health, so press again to heal it (from 12).
+tip|bm-solo,mm-solo,sv-solo,mm-group-solo,sv-group-solo|pull|do|Feed your pet|any|A happy pet hits harder. Use Feed Pet, not in a fight. Point at its happiness icon to see what it eats.
+tip|bm-solo,mm-solo,sv-solo,mm-group-solo,sv-group-solo|pull|do|Turn Growl on|any|Growl keeps the enemy on your pet. Right-click it on the pet bar if it's off. Never set your pet to Aggressive.
+tip|mm-solo,mm-group-solo|pull|spell|Trueshot Aura|any|A talent, from 25: stronger shots. It lasts 30 minutes.
+tip|sv-solo,sv-group-solo|pull|do|Track what you fight|any|From 10 (a talent): more damage to the kind you track, 5% by 14. Track Beasts for animals, Track Humanoids for people.
+tip|bm-solo,mm-solo,sv-solo,mm-group-solo,sv-group-solo|pull|do|Fill up in every town|any|Arrows or bullets, water, and food your pet likes. Out of ammo, you can't shoot.
+tip|bm-solo|pull|macro|cheetah-or-bestial-wrath|any|From 20, only when nothing can hit you: 30% faster. A hit slows you. Go back to Aspect of the Hawk before the next fight.
+tip|mm-solo,sv-solo,mm-group-solo,sv-group-solo|pull|macro|cheetah-or-rapid-fire|any|From 20, only when nothing can hit you: 30% faster. A hit slows you. Go back to Aspect of the Hawk before the next fight.
+
+when|bm-solo,mm-solo,mm-group-solo|one|One enemy, from 10|Your pet goes first and takes the hits. You stay back and shoot.
+
+when|sv-solo,sv-group-solo|one|One enemy, from 10|Your pet goes first. Until 30, stay back and shoot. From 30, run in and fight beside it.
+tip|bm-solo,mm-solo,mm-group-solo|one|macro|solo-main|any|From over 35 yards, press it once: it marks the enemy and sends your pet. You're too far to shoot yet, and that's the idea.
+tip|sv-solo,sv-group-solo|one|macro|survival-main|any|From over 35 yards, press it once: it marks the enemy and sends your pet. You're too far to shoot yet, and that's the idea.
+tip|bm-solo,mm-solo,mm-group-solo|one|do|Wait for a few hits|any|Let your pet hit it a few times. Then walk closer, and keep pressing Solo Main. Too early, and the enemy comes to you.
+tip|sv-solo,sv-group-solo|one|do|Wait for a few hits|any|Let your pet hit it a few times. Then walk closer and keep pressing Surv Main. From 30, run in after the first Arcane Shot.
+tip|bm-solo|one|spell|Summon Hawk|any|A talent, from 25. When Solo Main shows Arcane Shot, press this first, until 2 hawks fly (18 seconds each). Then let it shoot.
+tip|mm-solo,mm-group-solo|one|do|Keep the sting on|any|Solo Main puts Serpent Sting on. From about 21, if the enemy dies with it on, your next shot hits 20% harder.
+tip|sv-solo,sv-group-solo|one|spell|Mongoose Bite|any|From 16, in melee: press it first when it lights up. After you dodge, or from about 34 by luck on a marked enemy.
+tip|sv-solo,sv-group-solo|one|macro|survival-melee|any|In melee, keep pressing it. From 30 it's Strider Kick when that's ready, else Raptor Strike. Until 30, only if one is on you.
+tip|sv-solo,sv-group-solo|one|spell|Immolation Trap|any|From 16, next to the enemy: it burns for 15 seconds. Not if you may need Freezing Trap: they share a 30 second wait.
+tip|bm-solo|one|do|Weak or nearly dead?|any|Stop casting. Auto Shot and your pet do the rest, and you save mana. Serpent Sting is wasted on one that dies fast.
+tip|mm-solo,mm-group-solo|one|do|Nearly dead?|any|Under 30% health, stop casting. Auto Shot and your pet do the rest, and you save mana.
+tip|bm-solo,mm-solo,mm-group-solo|one|macro|pet|any|From 12, when your pet loses health: heals it for 5 seconds. Stand still, within 20 yards of it.
+tip|bm-solo,mm-solo,sv-solo,mm-group-solo,sv-group-solo|one|do|On to the next|any|While you loot, target the next enemy and send your pet. It has a few hits in by the time you shoot.
+tip|bm-solo,mm-solo,sv-solo,mm-group-solo,sv-group-solo|one|spell|Read Leyline|skyborne-high-order|After a fight: your health and mana come back 50% faster for 15 seconds, or twice that near a ley line. 2 minute wait.
+
+when|bm-solo,mm-solo,sv-solo,mm-group-solo,sv-group-solo|many|Two or more|Your pet holds one. Freeze the second, and kill them one at a time.
+tip|bm-solo,mm-solo,sv-solo,mm-group-solo,sv-group-solo|many|spell|Freezing Trap|any|From 20: lay it on the side they come from, before or during the fight. The first to come to you freezes for 10 seconds (20 at 60).
+tip|bm-solo,mm-solo,sv-solo,mm-group-solo,sv-group-solo|many|do|Don't break the ice|any|Any damage wakes a frozen enemy. Kill the one your pet has first, and keep your pet off the other.
+tip|bm-solo,mm-solo,sv-solo,mm-group-solo,sv-group-solo|many|spell|Multi-Shot|any|From 18: hits 3, but never next to a frozen one. Your pet can't hold them all, so be ready for one to come to you.
+tip|bm-solo,mm-solo,sv-solo,mm-group-solo,sv-group-solo|many|spell|Frost Trap|any|From 28, three or more: ice on the ground slows all within 10 yards by 60%. Walk off it and shoot. Instead of Freezing Trap.
+tip|bm-solo,mm-solo,sv-solo,mm-group-solo,sv-group-solo|many|spell|War Stomp|tauren|Stuns up to 5 enemies within 8 yards for 2 seconds: time to step away.
+tip|bm-solo,mm-solo,sv-solo,mm-group-solo,sv-group-solo|many|do|Too many? Leave|any|Go while your pet still holds some of them. Run back the way you came, not deeper in.
+
+when|bm-solo,mm-solo,sv-solo,mm-group-solo,sv-group-solo|hard|A hard one|Start with full health and mana, and use everything with a long wait.
+tip|bm-solo|hard|spell|Bestial Wrath|any|A talent, from 40: your pet does 50% more damage for 18 seconds. Once your pet is on it. 2 minute wait.
+tip|bm-solo|hard|spell|Rapid Fire|any|From 26: 40% faster shots for 15 seconds. Give your pet a head start. From 40 it goes with Bestial Wrath. 5 minute wait.
+tip|sv-solo,sv-group-solo|hard|spell|Rapid Fire|any|From 26: you attack 40% faster for 15 seconds, with shots and in melee. Give your pet a head start. 5 minute wait.
+tip|mm-solo,mm-group-solo|hard|macro|cheetah-or-rapid-fire|any|In a fight, from 26, it's Rapid Fire: 40% faster shots for 15 seconds. Give your pet a head start. 3 minute wait.
+tip|mm-group-solo|hard|spell|Sniper Shot|any|A talent, from 40: once your pet holds the enemy well, as it hits very hard. Stand still for its 4 seconds.
+tip|sv-solo|hard|spell|Deterrence|any|A talent, from 20: for 10 seconds you dodge and parry 25% more. A dodge lights up Mongoose Bite. 5 minute wait.
+tip|bm-solo,mm-solo,sv-solo,mm-group-solo,sv-group-solo|hard|macro|pet|any|From 12: heal your pet early, not when it's nearly dead. If it dies, the enemy turns to you.
+tip|bm-solo,mm-solo,sv-solo,mm-group-solo,sv-group-solo|hard|spell|Blood Fury|orc|10% more attack power for 15 seconds. Press it together with your other big ones. 2 minute wait.
+
+when|bm-solo,mm-solo,mm-group-solo|trouble|An enemy is on you|Give it back to your pet, or slow it down and step away.
+
+when|sv-solo,sv-group-solo|trouble|When it goes wrong|Close is fine for you, but leave before your health is gone.
+tip|bm-solo|trouble|spell|Intimidation|any|A talent, from 30: your pet's next hit stuns it for 3 seconds, and it turns back to your pet. 1 minute wait.
+tip|mm-solo|trouble|spell|Scatter Shot|any|A talent, from about 51, within 15 yards: it can't act for 4 seconds, unless something hits it. Step back.
+tip|bm-solo,mm-solo,mm-group-solo|trouble|spell|Wing Clip|any|From 12, when it's next to you: half as fast for 10 seconds. Walk 8 yards away, and shoot again.
+tip|bm-solo,mm-solo,mm-group-solo|trouble|spell|Concussive Shot|any|From 8, while it's still running at you: half as fast for 4 seconds. Keep walking away.
+tip|bm-solo,mm-solo,mm-group-solo|trouble|spell|Raptor Strike|any|It's nearly dead, or you can't get away? Hit it with this each time it's ready.
+tip|sv-solo|trouble|spell|Counterattack|any|A talent. It lights up after you parry (block a hit with your weapon): the enemy can't move for 5 seconds. Walk away.
+tip|sv-solo,sv-group-solo|trouble|spell|Freezing Trap|any|From 20: at your feet, during the fight. It freezes, and you walk away. Not if you just laid a fire trap.
+tip|bm-solo,mm-solo,sv-solo,mm-group-solo,sv-group-solo|trouble|spell|Feign Death|any|From 30: you play dead, and they go for your pet. Get up when they've turned away, and leave. It can fail, so do it early.
+tip|sv-solo,sv-group-solo|trouble|do|Run early|any|Run back the way you came, where the enemies are dead already. Not deeper in.

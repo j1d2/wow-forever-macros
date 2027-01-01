@@ -1,0 +1,15 @@
+name: Renew, then Greater Heal
+button: Renew Greater
+class: priest
+races: any
+level: 8
+tree: holy
+use: dungeons
+status: untested
+about: Renew until Greater Heal at 40, then an Update to it: your big, slow heal. On your friend, else your enemy's target, else you.
+---
+#showtooltip Renew
+/cast [help,nodead][@targettarget,help,nodead][@player] Renew
+--- level 40
+#showtooltip Greater Heal
+/cast [help,nodead][@targettarget,help,nodead][@player] Greater Heal

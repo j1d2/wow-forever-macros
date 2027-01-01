@@ -1,0 +1,238 @@
+# What the priest's class trainer teaches in Forever, one row per rank: its name, rank number,
+# the level it's taught at, its spell ID (Playbook shows the game's own tooltip from it) and its
+# icon under Interface\Icons\. tools/macros.lua checks it against data/spells/priest.txt, and
+# classes/priest/trainer.txt says which to train and why.
+#
+# Source: Wowhead's Forever talent calculator data (nether.wowhead.com/forever/data/talents-classic,
+# its spell list by level) with names and icons from Wowhead's Forever spell tooltips, read on
+# 2026-12-24. Rank numbers count up by level; a talent's spell (Holy Nova, Mind Flay, Penance,
+# Prayer of Mending) starts at rank 2, since the talent itself is rank 1. Rank 1 of a quest or book
+# spell isn't sold by the trainer; its later ranks are.
+#
+# Penance's healing and damage ticks have spell IDs of their own at each level (1240723, 1240727,
+# 1240724, 1240730, 1316991, 1316993); only the spell you cast is a rank here. Prayer of Healing's
+# ranks 4 and 5 are both taught at 60.
+#
+# Left out until seen in game: Chastise (1277331, new in Forever, level 20) and Lightwell (724,
+# level 40). The data lists them, but the Forever priest abilities page on warcraft.wiki.gg
+# doesn't say how either is learned.
+#
+# rank|name|rank number|level|spell ID|icon
+rank|Smite|1|1|585|spell_holy_holysmite
+rank|Power Word: Fortitude|1|1|1243|spell_holy_wordfortitude
+rank|Lesser Heal|1|1|2050|spell_holy_lesserheal
+rank|Shadow Word: Pain|1|4|589|spell_shadow_shadowwordpain
+rank|Lesser Heal|2|4|2052|spell_holy_lesserheal
+rank|Power Word: Shield|1|6|17|spell_holy_powerwordshield
+rank|Smite|2|6|591|spell_holy_holysmite
+rank|Renew|1|8|139|spell_holy_renew
+rank|Fade|1|8|586|spell_magic_lesserinvisibilty
+rank|Shadow Word: Pain|2|10|594|spell_shadow_shadowwordpain
+rank|Resurrection|1|10|2006|spell_holy_resurrection
+rank|Lesser Heal|3|10|2053|spell_holy_lesserheal
+rank|Touch of Weakness|1|10|2652|spell_shadow_deadofnight
+rank|Mind Blast|1|10|8092|spell_shadow_unholyfrenzy
+rank|Hex of Weakness|1|10|9035|spell_shadow_fingerofdeath
+rank|Starshards|1|10|10797|spell_arcane_starfire
+rank|Desperate Prayer|1|10|13908|spell_holy_restoration
+rank|Divine Grace|1|10|1277370|ability_priest_savinggrace
+rank|Confounding Flash|1|10|1277455|ability_paladin_blindinglight2
+rank|Inner Fire|1|12|588|spell_holy_innerfire
+rank|Power Word: Shield|2|12|592|spell_holy_powerwordshield
+rank|Power Word: Fortitude|2|12|1244|spell_holy_wordfortitude
+rank|Cure Disease|1|14|528|spell_holy_nullifydisease
+rank|Smite|3|14|598|spell_holy_holysmite
+rank|Renew|2|14|6074|spell_holy_renew
+rank|Psychic Scream|1|14|8122|spell_shadow_psychicscream
+rank|Heal|1|16|2054|spell_holy_heal
+rank|Mind Blast|2|16|8102|spell_shadow_unholyfrenzy
+rank|Dispel Magic|1|18|527|spell_holy_dispelmagic
+rank|Power Word: Shield|3|18|600|spell_holy_powerwordshield
+rank|Shadow Word: Pain|3|18|970|spell_shadow_shadowwordpain
+rank|Desperate Prayer|2|18|19236|spell_holy_restoration
+rank|Starshards|2|18|19296|spell_arcane_starfire
+rank|Divine Grace|2|18|1277371|ability_priest_savinggrace
+rank|Mind Soothe|1|20|453|spell_holy_mindsooth
+rank|Flash Heal|1|20|2061|spell_holy_flashheal
+rank|Elune's Grace|1|20|2651|spell_holy_elunesgrace
+rank|Devouring Plague|1|20|2944|spell_shadow_devouringplague
+rank|Renew|3|20|6075|spell_holy_renew
+rank|Fear Ward|1|20|6346|spell_holy_excorcism
+rank|Inner Fire|2|20|7128|spell_holy_innerfire
+rank|Shackle Undead|1|20|9484|spell_nature_slow
+rank|Fade|2|20|9578|spell_magic_lesserinvisibilty
+rank|Feedback|1|20|13896|spell_shadow_ritualofsacrifice
+rank|Holy Fire|1|20|14914|spell_holy_searinglight
+rank|Shadowguard|1|20|18137|spell_nature_lightningshield
+rank|Touch of Weakness|2|20|19261|spell_shadow_deadofnight
+rank|Hex of Weakness|2|20|19281|spell_shadow_fingerofdeath
+rank|Dark Sacrifice|1|20|1277324|spell_holy_powerinfusion_shadow
+rank|Contingency Plan|1|20|1277462|ability_priest_soulwarding
+rank|Smite|4|22|984|spell_holy_holysmite
+rank|Resurrection|2|22|2010|spell_holy_resurrection
+rank|Heal|2|22|2055|spell_holy_heal
+rank|Mind Vision|1|22|2096|spell_holy_mindvision
+rank|Mind Blast|3|22|8103|spell_shadow_unholyfrenzy
+rank|Power Word: Fortitude|3|24|1245|spell_holy_wordfortitude
+rank|Power Word: Shield|4|24|3747|spell_holy_powerwordshield
+rank|Mana Burn|1|24|8129|spell_shadow_manaburn
+rank|Holy Fire|2|24|15262|spell_holy_searinglight
+rank|Shadow Word: Pain|4|26|992|spell_shadow_shadowwordpain
+rank|Renew|4|26|6076|spell_holy_renew
+rank|Flash Heal|2|26|9472|spell_holy_flashheal
+rank|Desperate Prayer|3|26|19238|spell_holy_restoration
+rank|Starshards|3|26|19299|spell_arcane_starfire
+rank|Divine Grace|3|26|1277372|ability_priest_savinggrace
+rank|Heal|3|28|6063|spell_holy_heal02
+rank|Mind Blast|4|28|8104|spell_shadow_unholyfrenzy
+rank|Psychic Scream|2|28|8124|spell_shadow_psychicscream
+rank|Holy Nova|2|28|15430|spell_holy_holynova
+rank|Mind Flay|2|28|17311|spell_shadow_siphonmana
+rank|Devouring Plague|2|28|19276|spell_shadow_devouringplague
+rank|Shadowguard|2|28|19308|spell_nature_lightningshield
+rank|Prayer of Healing|1|30|596|spell_holy_prayerofhealing02
+rank|Inner Fire|3|30|602|spell_holy_innerfire
+rank|Mind Control|1|30|605|spell_shadow_shadowworddominate
+rank|Shadow Protection|1|30|976|spell_shadow_antishadow
+rank|Smite|5|30|1004|spell_holy_holysmite
+rank|Power Word: Shield|5|30|6065|spell_holy_powerwordshield
+rank|Fade|3|30|9579|spell_magic_lesserinvisibilty
+rank|Divine Spirit|1|30|14752|spell_holy_divinespirit
+rank|Holy Fire|3|30|15263|spell_holy_searinglight
+rank|Touch of Weakness|3|30|19262|spell_shadow_deadofnight
+rank|Feedback|2|30|19271|spell_shadow_ritualofsacrifice
+rank|Hex of Weakness|3|30|19282|spell_shadow_fingerofdeath
+rank|Dark Sacrifice|2|30|1277325|spell_holy_powerinfusion_shadow
+rank|Contingency Plan|2|30|1277634|ability_priest_soulwarding
+rank|Abolish Disease|1|32|552|spell_nature_nullifydisease
+rank|Renew|5|32|6077|spell_holy_renew
+rank|Mana Burn|2|32|8131|spell_shadow_manaburn
+rank|Flash Heal|3|32|9473|spell_holy_flashheal
+rank|Shadow Word: Death|1|32|1309595|spell_shadow_demonicfortitude
+rank|Levitate|1|34|1706|spell_holy_layonhands
+rank|Shadow Word: Pain|5|34|2767|spell_shadow_shadowwordpain
+rank|Heal|4|34|6064|spell_holy_heal02
+rank|Mind Blast|5|34|8105|spell_shadow_unholyfrenzy
+rank|Resurrection|3|34|10880|spell_holy_resurrection
+rank|Desperate Prayer|4|34|19240|spell_holy_restoration
+rank|Starshards|4|34|19302|spell_arcane_starfire
+rank|Divine Grace|4|34|1277374|ability_priest_savinggrace
+rank|Dispel Magic|2|36|988|spell_holy_dispelmagic
+rank|Power Word: Fortitude|4|36|2791|spell_holy_wordfortitude
+rank|Power Word: Shield|6|36|6066|spell_holy_powerwordshield
+rank|Mind Soothe|2|36|8192|spell_holy_mindsooth
+rank|Holy Fire|4|36|15264|spell_holy_searinglight
+rank|Holy Nova|3|36|15431|spell_holy_holynova
+rank|Mind Flay|3|36|17312|spell_shadow_siphonmana
+rank|Devouring Plague|3|36|19277|spell_shadow_devouringplague
+rank|Shadowguard|3|36|19309|spell_nature_lightningshield
+rank|Smite|6|38|6060|spell_holy_holysmite
+rank|Renew|6|38|6078|spell_holy_renew
+rank|Flash Heal|4|38|9474|spell_holy_flashheal
+rank|Prayer of Healing|2|40|996|spell_holy_prayerofhealing02
+rank|Inner Fire|4|40|1006|spell_holy_innerfire
+rank|Greater Heal|1|40|2060|spell_holy_greaterheal
+rank|Mind Blast|6|40|8106|spell_shadow_unholyfrenzy
+rank|Shackle Undead|2|40|9485|spell_nature_slow
+rank|Fade|4|40|9592|spell_magic_lesserinvisibilty
+rank|Mana Burn|3|40|10874|spell_shadow_manaburn
+rank|Divine Spirit|2|40|14818|spell_holy_divinespirit
+rank|Touch of Weakness|4|40|19264|spell_shadow_deadofnight
+rank|Feedback|3|40|19273|spell_shadow_ritualofsacrifice
+rank|Hex of Weakness|4|40|19283|spell_shadow_fingerofdeath
+rank|Penance|2|40|1240720|spell_holy_penance
+rank|Dark Sacrifice|3|40|1277326|spell_holy_powerinfusion_shadow
+rank|Contingency Plan|3|40|1277638|ability_priest_soulwarding
+rank|Shadow Word: Death|2|40|1309633|spell_shadow_demonicfortitude
+rank|Psychic Scream|3|42|10888|spell_shadow_psychicscream
+rank|Shadow Word: Pain|6|42|10892|spell_shadow_shadowwordpain
+rank|Power Word: Shield|7|42|10898|spell_holy_powerwordshield
+rank|Shadow Protection|2|42|10957|spell_shadow_antishadow
+rank|Holy Fire|5|42|15265|spell_holy_searinglight
+rank|Desperate Prayer|5|42|19241|spell_holy_restoration
+rank|Starshards|5|42|19303|spell_arcane_starfire
+rank|Divine Grace|5|42|1277376|ability_priest_savinggrace
+rank|Mind Vision|2|44|10909|spell_holy_mindvision
+rank|Mind Control|2|44|10911|spell_shadow_shadowworddominate
+rank|Flash Heal|5|44|10915|spell_holy_flashheal
+rank|Renew|7|44|10927|spell_holy_renew
+rank|Mind Flay|4|44|17313|spell_shadow_siphonmana
+rank|Devouring Plague|4|44|19278|spell_shadow_devouringplague
+rank|Shadowguard|4|44|19310|spell_nature_lightningshield
+rank|Holy Nova|4|44|27799|spell_holy_holynova
+rank|Resurrection|4|46|10881|spell_holy_resurrection
+rank|Smite|7|46|10933|spell_holy_holysmite
+rank|Mind Blast|7|46|10945|spell_shadow_unholyfrenzy
+rank|Greater Heal|2|46|10963|spell_holy_greaterheal
+rank|Mana Burn|4|48|10875|spell_shadow_manaburn
+rank|Power Word: Shield|8|48|10899|spell_holy_powerwordshield
+rank|Power Word: Fortitude|5|48|10937|spell_holy_wordfortitude
+rank|Holy Fire|6|48|15266|spell_holy_searinglight
+rank|Prayer of Fortitude|1|48|21562|spell_holy_prayeroffortitude
+rank|Shadow Word: Death|3|48|1309635|spell_shadow_demonicfortitude
+rank|Shadow Word: Pain|7|50|10893|spell_shadow_shadowwordpain
+rank|Flash Heal|6|50|10916|spell_holy_flashheal
+rank|Renew|8|50|10928|spell_holy_renew
+rank|Fade|5|50|10941|spell_magic_lesserinvisibilty
+rank|Inner Fire|5|50|10951|spell_holy_innerfire
+rank|Prayer of Healing|3|50|10960|spell_holy_prayerofhealing02
+rank|Divine Spirit|3|50|14819|spell_holy_divinespirit
+rank|Desperate Prayer|6|50|19242|spell_holy_restoration
+rank|Touch of Weakness|5|50|19265|spell_shadow_deadofnight
+rank|Feedback|4|50|19274|spell_shadow_ritualofsacrifice
+rank|Hex of Weakness|5|50|19284|spell_shadow_fingerofdeath
+rank|Starshards|6|50|19304|spell_arcane_starfire
+rank|Penance|3|50|1240721|spell_holy_penance
+rank|Prayer of Mending|2|50|1240826|spell_holy_prayerofmendingtga
+rank|Dark Sacrifice|4|50|1277327|spell_holy_powerinfusion_shadow
+rank|Divine Grace|6|50|1277377|ability_priest_savinggrace
+rank|Contingency Plan|4|50|1277639|ability_priest_soulwarding
+rank|Mind Blast|8|52|10946|spell_shadow_unholyfrenzy
+rank|Mind Soothe|3|52|10953|spell_holy_mindsooth
+rank|Greater Heal|3|52|10964|spell_holy_greaterheal
+rank|Mind Flay|5|52|17314|spell_shadow_siphonmana
+rank|Devouring Plague|5|52|19279|spell_shadow_devouringplague
+rank|Shadowguard|5|52|19311|spell_nature_lightningshield
+rank|Holy Nova|5|52|27800|spell_holy_holynova
+rank|Power Word: Shield|9|54|10900|spell_holy_powerwordshield
+rank|Smite|8|54|10934|spell_holy_holysmite
+rank|Holy Fire|7|54|15267|spell_holy_searinglight
+rank|Mana Burn|5|56|10876|spell_shadow_manaburn
+rank|Psychic Scream|4|56|10890|spell_shadow_psychicscream
+rank|Flash Heal|7|56|10917|spell_holy_flashheal
+rank|Renew|9|56|10929|spell_holy_renew
+rank|Shadow Protection|3|56|10958|spell_shadow_antishadow
+rank|Prayer of Shadow Protection|1|56|27683|spell_holy_prayerofshadowprotection
+rank|Shadow Word: Death|4|56|1309636|spell_shadow_demonicfortitude
+rank|Shadow Word: Pain|8|58|10894|spell_shadow_shadowwordpain
+rank|Mind Control|3|58|10912|spell_shadow_shadowworddominate
+rank|Mind Blast|9|58|10947|spell_shadow_unholyfrenzy
+rank|Greater Heal|4|58|10965|spell_holy_greaterheal
+rank|Desperate Prayer|7|58|19243|spell_holy_restoration
+rank|Starshards|7|58|19305|spell_arcane_starfire
+rank|Resurrection|5|58|20770|spell_holy_resurrection
+rank|Divine Grace|7|58|1277378|ability_priest_savinggrace
+rank|Power Word: Shield|10|60|10901|spell_holy_powerwordshield
+rank|Power Word: Fortitude|6|60|10938|spell_holy_wordfortitude
+rank|Fade|6|60|10942|spell_magic_lesserinvisibilty
+rank|Inner Fire|6|60|10952|spell_holy_innerfire
+rank|Shackle Undead|3|60|10955|spell_nature_slow
+rank|Prayer of Healing|4|60|10961|spell_holy_prayerofhealing02
+rank|Holy Fire|8|60|15261|spell_holy_searinglight
+rank|Mind Flay|6|60|18807|spell_shadow_siphonmana
+rank|Touch of Weakness|6|60|19266|spell_shadow_deadofnight
+rank|Feedback|5|60|19275|spell_shadow_ritualofsacrifice
+rank|Devouring Plague|6|60|19280|spell_shadow_devouringplague
+rank|Hex of Weakness|6|60|19285|spell_shadow_fingerofdeath
+rank|Shadowguard|6|60|19312|spell_nature_lightningshield
+rank|Prayer of Fortitude|2|60|21564|spell_holy_prayeroffortitude
+rank|Greater Heal|5|60|25314|spell_holy_greaterheal
+rank|Renew|10|60|25315|spell_holy_renew
+rank|Prayer of Healing|5|60|25316|spell_holy_prayerofhealing02
+rank|Prayer of Spirit|1|60|27681|spell_holy_prayerofspirit
+rank|Holy Nova|6|60|27801|spell_holy_holynova
+rank|Divine Spirit|4|60|27841|spell_holy_divinespirit
+rank|Prayer of Mending|3|60|1240827|spell_holy_prayerofmendingtga
+rank|Dark Sacrifice|5|60|1277328|spell_holy_powerinfusion_shadow
+rank|Contingency Plan|5|60|1277640|ability_priest_soulwarding
+rank|Penance|4|60|1316995|spell_holy_penance

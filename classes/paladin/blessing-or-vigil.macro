@@ -1,0 +1,15 @@
+name: Blessing, or Light's Vigil in combat
+button: Vigil
+class: paladin
+races: any
+level: 4
+tree: holy
+use: leveling, dungeons
+status: untested
+about: Blessing of Might. In combat from 52: Light's Vigil on friend, enemy's target or you; then Shock on them heals their party.
+---
+#showtooltip Blessing of Might
+/cast [help,nodead][@player] Blessing of Might
+--- level 52
+#showtooltip
+/cast [combat,help,nodead][combat,@targettarget,help,nodead][combat,@player] Light's Vigil; [help,nodead][@player] Blessing of Might

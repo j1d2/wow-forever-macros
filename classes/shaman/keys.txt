@@ -1,0 +1,75 @@
+# Key plans for the shaman: which ability goes on which key. Checked by tools/macros.lua, and
+# made into the class page's Key plan section and Playbook's Key Plans screen. The format is in
+# CONTRIBUTING.md ("Add or change a key plan").
+#
+# The first plan comes from a player who uses 10 keys and no Shift or Ctrl, leveling as
+# Enhancement on one bar page (2026-12-22). It follows Wowhead's Forever Enhancement leveling
+# guide: pull with Lightning Bolt (or Flame Shock), Stormstrike if talented, Earth Shock, keep
+# Lightning Shield up. F in a fight is Fire Nova (2026-12-31), as nobody imbues then: it bursts
+# from the Fire totem you have down (its Forever tooltip; WCF Info's macro page). It isn't in a sequence after
+# Searing Totem: a dead totem would leave the sequence stuck on Fire Nova.
+# Rockbiter has no key from 10: a tank casts it once an hour from the spellbook. Restoration's heals go on its own build keys below, on the same bar page.
+plan|ten|13 keys, no modifiers
+ease|ten|2,3,4,1,E,F,Q,R,G,5,T,6,`
+move|ten|W,A,S,D
+bar|ten|1,2,3,4,5,6
+role|solo|Solo and damage|none
+key|ten|all|2|macro|solo-main|any|
+key|ten|all|3|macro|interrupt-earth-shock|any|
+key|ten|all|4|spell|Lightning Shield|any|Keep it up, and recast it between pulls: your most mana-efficient spell.
+key|ten|all|1|macro|smart-healing-wave|any|
+key|ten|all|E|spell|Flame Shock|any|Pull with it instead of Lightning Bolt, or on a second mob.
+key|ten|all|F|macro|imbue-or-fire-nova|any|
+key|ten|all|Q|spell|Stormstrike|any|Enhancement talent: use it whenever it's ready.
+key|ten|all|R|spell|Earthbind Totem|any|Slows mobs near it: kite, or get away.
+key|ten|all|G|spell|Searing Totem|any|Drop it on a tough mob or a pack.
+key|ten|all|5|macro|ghost-wolf|any|
+
+# Keys for the other talent builds (talents.txt): a row ending in |<builds> replaces the usual row on
+# its key for those builds. Playbook's Key Plans screen follows the build picked on the Talents
+# screen. Stormstrike is an Enhancement talent, so the others get something else on Q.
+#
+# Elemental, from Wowhead's Forever Elemental leveling and rotation guides (read 2026-12-27): it
+# fights with Shocks and melee until Earthbound and Call of Thunder (points 24 and 29, about 33 and
+# 38), then casts Lightning Bolt from range, Lightning Mastery on cooldown, Flame Shock on mobs that
+# live long enough, and Chain Lightning on packs. Bolt Main on 2 follows that (Lightning Mastery is
+# off the global cooldown in Wowhead's Forever spell data). Lightning Shield stays on 4 (the guide
+# is fine with either shield), so Water Shield has no key, nor does Mana Tide Totem (only at 56).
+key|ten|all|2|macro|bolt-main|any||elemental
+key|ten|all|E|spell|Flame Shock|any|Put it on a mob that will live long enough for the burn, before your bolts; on up to 3 mobs in a pack.|elemental
+# F stays on Flametongue: Windfury wants a slow two-hander (Wowhead's level 30 page). 6 is Magma Totem
+# from 26, which that page drops on packs, before Fire Nova.
+key|ten|all|F|macro|flametongue-or-fire-nova|any||elemental
+key|ten|all|Q|spell|Chain Lightning|any|From 32: hits 3 enemies in a pack, and while Lightning Mastery is up it has no cooldown.|elemental
+key|ten|all|R|spell|Earthbind Totem|any|With Earthbound (about 33) it roots mobs near it for 5 seconds when you drop it: step back and cast.|elemental
+#
+# Restoration, from Wowhead's Forever Restoration leveling and rotation guides (read 2026-12-27):
+# Healing Wave most, Riptide on the most hurt friend, Chain Heal on packs (Chain Lightning only when
+# you must), Water Shield once taken (20), Nature's Swiftness with Healing Wave for emergencies
+# (30). E keeps Flame Shock until Riptide (40); F is the imbue, and from 30 Nature's
+# Swiftness with Healing Wave in combat. Chain Heal (40) is
+# a target-first macro on Q, like the other heals.
+# Ghost Wolf's 5 is Mana Tide Totem in combat from 25. Lesser Healing Wave has no key: the guide's
+# healing list doesn't use it.
+key|ten|all|4|macro|lightning-then-water-shield|any||restoration,restoration-group
+key|ten|all|E|macro|shock-then-riptide|any||restoration,restoration-group
+key|ten|all|F|macro|imbue-then-swift-heal|any||restoration,restoration-group
+key|ten|all|Q|macro|chain-heal|any||restoration,restoration-group
+key|ten|all|5|macro|wolf-or-mana-tide|any||restoration,restoration-group
+
+# Three more keys (2026-12-31): 6, T and `, as ten ran out while leveling. Nothing on the ten moved. They hold
+# long cooldowns, emergencies and spells no macro can fold in; 6 is on the main bar, so it can differ
+# per stance or page. Z, X, C, V and B stay with the game, and F1 to F4 are free. What each spell does is from its
+# Forever tooltip; the levels of talents are from talents.txt.
+key|ten|all|T|spell|Frost Shock|any|From 20: slows an enemy by half for 8 seconds, for one that runs or that follows you.
+key|ten|all|6|spell|Tremor Totem|any|From 18: frees your group from fear and sleep. Drop it before an enemy that does that.
+key|ten|all|`|spell|Cure Poison|any|From 16: takes a poison off you or a friend.
+key|ten|all|6|spell|Magma Totem|any|From 26, in the middle of a pack: burns all within 8 yards for 20 seconds. Then Fire Nova.|elemental
+key|ten|all|`|spell|Tremor Totem|any|From 18: frees your group from fear and sleep. Drop it before an enemy that does that.|elemental,restoration,restoration-group
+key|ten|all|6|spell|Fire Nova|any|From 12, with a Fire totem down: hits every enemy within 10 yards of it. It costs a lot of mana.|restoration,restoration-group
+# Enhancement for groups (2027-01-01), from Wowhead's Enhancement rotation: keep Magma Totem down, and
+# cast Lightning Bolt at 5 stacks of Maelstrom Weapon, so each has a key. From 39 the Earth Shock on 2
+# is also the interrupt. Rage of the Farseer (40) takes T, as in a group you slow fewer runners.
+key|ten|all|3|macro|interrupt-then-bolt|any||enhancement-group
+key|ten|all|G|macro|searing-then-magma|any||enhancement-group
+key|ten|all|T|macro|frost-shock-then-farseer|any||enhancement-group

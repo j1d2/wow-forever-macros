@@ -1,0 +1,13 @@
+name: Bloodrage and Battle Shout
+button: Bloodrage Shout
+class: warrior
+races: any
+level: 10
+tree: any
+use: leveling, dungeons
+status: verified 1.60.1.71542
+about: Press twice: Bloodrage for rage, then Battle Shout. One press only casts Bloodrage, as its rage comes a moment later.
+---
+#showtooltip Battle Shout
+/cast Bloodrage
+/cast Battle Shout

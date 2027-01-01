@@ -1,0 +1,15 @@
+name: Cold Snap, then Ice Barrier
+button: Snap Barrier
+class: mage
+races: any
+level: 32
+tree: frost
+use: leveling, dungeons
+status: untested
+about: Cold Snap (a talent): Frost Nova and Cone of Cold are ready again. At 52 an Update makes it Ice Barrier, a shield that takes damage for you.
+---
+#showtooltip
+/cast Cold Snap
+--- level 52
+#showtooltip
+/cast Ice Barrier

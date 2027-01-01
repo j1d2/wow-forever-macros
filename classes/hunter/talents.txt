@@ -1,0 +1,155 @@
+# The hunter's talent plan: the order to spend talent points in, one step per talent raised.
+# Playbook's Talents screen and the class page show it; tools/macros.lua checks every point
+# against data/talents/hunter.txt (row gates, what a talent needs, ranks, 51 points at most).
+#
+# Six builds. Three are from a Wowhead Forever leveling guide each, so a player can pick the one that fits:
+# Beast Mastery (the easy pick, and the one the key plan is built for), Marksmanship (more of the
+# damage from your own shots) and Survival (melee and traps, from 32). Each follows its guide's
+# point order; the why lines are ours. Icy Veins, Method, Timesaver and Warcraft Tavern were
+# compared (read 2026-12-27): all call Beast Mastery the leveling pick.
+#
+# Beast Mastery follows Wowhead's Forever Beast Mastery leveling guide (modified 2026-12-17, layout
+# v2, build 5320001505101251-0053052001-4): 31 Beast Mastery, 16 Marksmanship, 4 Survival. Up to
+# Bestial Wrath at 40 it's the order guides/hunter.md listed before. Icy Veins, Method and
+# Timesaver also go to Bestial Wrath first; they spend the 3 free points of the first rows on
+# Improved Revive Pet or Pathfinding instead of Endurance Training (Wowhead says any of the three
+# is fine).
+#
+# build|slug|label
+# step|build|talent|rank it goes up to|why (one short sentence, 140 letters at most)
+
+build|beast-mastery|Beast Mastery, for questing alone (your pet tanks)
+step|beast-mastery|Deadly Aspects|5|With Aspect of the Hawk on, Auto Shot gets a 10% chance to make your shots 30% faster for 12 seconds.
+step|beast-mastery|Focused Fire|2|You and your pet do 2% more damage while your pet is out.
+step|beast-mastery|Endurance Training|3|Your pet gets 9% more health and armor, so it tanks longer.
+step|beast-mastery|Bestial Swiftness|1|Your pet runs 30% faster, so it reaches the mob first. Intimidation needs it.
+step|beast-mastery|Unleashed Fury|4|Your pet and hawks do 12% more damage.
+step|beast-mastery|Summon Hawk|1|A hawk hits your target for 18 seconds; two can fly at once. Shares a cooldown with Arcane Shot.
+step|beast-mastery|Unleashed Fury|5|Your pet and hawks do 15% more damage in all.
+step|beast-mastery|Ferocity|3|Your pet and hawks crit 6% more often.
+step|beast-mastery|Intimidation|1|Your pet's next hit stuns for 3 seconds and draws the mob's attention: use it when a mob turns on you.
+step|beast-mastery|Bestial Discipline|2|Your pet's Focus comes back 20% faster, and half your mana regeneration keeps going while you cast.
+step|beast-mastery|Ferocity|5|Your pet and hawks crit 10% more often in all; Frenzy needs all 5.
+step|beast-mastery|Frenzy|5|Every crit your pet lands makes it attack 30% faster for 8 seconds.
+step|beast-mastery|Bestial Wrath|1|Your pet does 50% more damage for 18 seconds and can't be stopped. Use it on elites and tough pulls.
+step|beast-mastery|Lethal Attacks|5|You crit 5% more often with all attacks.
+step|beast-mastery|Careful Aim|5|You gain attack power equal to your Intellect, so every shot hits harder.
+step|beast-mastery|Improved Stings|3|Serpent Sting does 20% more damage.
+step|beast-mastery|Rapid Killing|2|Rapid Fire comes back 2 minutes sooner, and a kill makes your next shot do 20% more.
+step|beast-mastery|Trueshot Aura|1|More ranged attack power for you and your group nearby.
+step|beast-mastery|Improved Tracking|4|4% more damage to the kind of mob you're tracking: track beasts or humanoids while you quest.
+
+# Marksmanship follows Wowhead's Forever Marksmanship leveling guide (modified 2026-12-17, layout
+# v2, build 53200014-005055250152015): 36 Marksmanship, 15 Beast Mastery. The guide calls Beast
+# Mastery the better leveler and says Improved Arcane Shot can wait until last. Icy Veins' build
+# (32/19/0) takes Barrage and Sniper Shot at 40 in place of Efficiency and Scatter Shot.
+build|marksmanship|Marksmanship, for leveling with your own shots
+step|marksmanship|Lethal Attacks|5|You crit 5% more often with all attacks.
+step|marksmanship|Careful Aim|5|You gain attack power equal to your Intellect, so every shot hits harder.
+step|marksmanship|Rapid Killing|2|Rapid Fire comes back 2 minutes sooner, and a kill makes your next shot do 20% more.
+step|marksmanship|Efficiency|3|Your shots, stings and melee attacks cost 9% less mana, and these points open the next row.
+step|marksmanship|Trueshot Aura|1|More ranged attack power for you and your group nearby.
+step|marksmanship|Mortal Shots|4|Your ranged crits hit 24% harder.
+step|marksmanship|Rapid Recuperation|2|Serpent Sting lets half your mana regeneration keep going while you cast, for 15 seconds.
+step|marksmanship|Mortal Shots|5|Your ranged crits hit 30% harder in all.
+step|marksmanship|Efficiency|5|Your shots, stings and melee attacks cost 15% less mana.
+step|marksmanship|Ranged Weapon Specialization|5|Your bow, gun or crossbow does 5% more damage.
+step|marksmanship|Deadly Aspects|5|With Aspect of the Hawk on, Auto Shot gets a 10% chance to make your shots 30% faster for 12 seconds.
+step|marksmanship|Focused Fire|2|You and your pet do 2% more damage while your pet is out.
+step|marksmanship|Endurance Training|3|Your pet gets 9% more health and armor, so it tanks longer.
+step|marksmanship|Bestial Swiftness|1|Your pet runs 30% faster, so it reaches the mob first.
+step|marksmanship|Scatter Shot|1|A close-range shot that disorients a mob for 4 seconds: time to step back out of melee.
+step|marksmanship|Unleashed Fury|4|Your pet and hawks do 12% more damage.
+step|marksmanship|Improved Arcane Shot|5|Arcane Shot comes back 1.5 seconds sooner.
+
+# Survival follows Wowhead's Forever Survival leveling guide (modified 2026-12-17, layout v2, build
+# 53200014001-005004-5002301310512201): 26 Survival, 16 Beast Mastery, 9 Marksmanship. The guide
+# says Survival is the weakest of the three until Strider Kick (30) and Expose Prey (32), and
+# suggests leveling as Beast Mastery until 32. Icy Veins' build (7/10/34) goes deeper in Survival
+# (Lightning Reflexes, Lacerating Strikes) and skips Summon Hawk.
+build|survival|Survival, for melee and traps (strongest from 32)
+step|survival|Improved Tracking|5|5% more damage to the kind of mob you're tracking: track beasts or humanoids while you quest.
+step|survival|Savage Strikes|2|Your melee attacks crit 4% more often.
+step|survival|Survivalist|3|6% more health.
+step|survival|Deterrence|1|For 10 seconds you dodge and parry 25% more: a breather when a mob is on you.
+step|survival|Surefooted|3|3% more hit, and slows and roots on you end 30% sooner.
+step|survival|Clever Traps|1|Freezing and Frost Trap last 15% longer; Immolation and Explosive Trap do 15% more.
+step|survival|Counterattack|1|After you parry, strike back and root the mob for 5 seconds.
+step|survival|Predator's Edge|4|Your melee crits hit 24% harder, and your off-hand weapon does 40% more.
+step|survival|Strider Kick|1|A kick for full weapon damage that also speeds you up for 3 seconds. Shares a cooldown with Aimed Shot and Multi-Shot.
+step|survival|Resourcefulness|2|Traps and melee attacks cost 60% less mana, and crits keep half your mana regeneration going for 30 seconds.
+step|survival|Predator's Edge|5|Your melee crits hit 30% harder, and your off-hand weapon does 50% more.
+step|survival|Expose Prey|2|Hits on a mob with your Hunter's Mark can let you use Mongoose Bite: keep the mark up.
+step|survival|Deadly Aspects|5|With Aspect of the Hawk on, Auto Shot gets a 10% chance to make your shots 30% faster for 12 seconds.
+step|survival|Focused Fire|2|You and your pet do 2% more damage while your pet is out.
+step|survival|Endurance Training|3|Your pet gets 9% more health and armor, so it tanks longer.
+step|survival|Bestial Swiftness|1|Your pet runs 30% faster, so it reaches the mob first.
+step|survival|Unleashed Fury|4|Your pet and hawks do 12% more damage.
+step|survival|Summon Hawk|1|A hawk hits your target for 18 seconds; two can fly at once. Shares a cooldown with Arcane Shot.
+step|survival|Lethal Attacks|5|You crit 5% more often with all attacks.
+step|survival|Careful Aim|4|You gain attack power equal to 80% of your Intellect.
+
+# Beast Mastery for groups follows Wowhead's Forever Beast Mastery talent builds page (modified
+# 2026-12-17, read 2026-12-29): Mortal Shots in place of Improved Tracking. Its order, but with
+# Intimidation at 30, as in the leveling build.
+build|beast-mastery-group|Beast Mastery, for dungeons and raids
+step|beast-mastery-group|Deadly Aspects|5|With Aspect of the Hawk on, Auto Shot gets a 10% chance to make your shots 30% faster for 12 seconds.
+step|beast-mastery-group|Focused Fire|2|You and your pet do 2% more damage while your pet is out.
+step|beast-mastery-group|Endurance Training|3|Your pet gets 9% more health and armor, so it tanks longer.
+step|beast-mastery-group|Bestial Swiftness|1|Your pet runs 30% faster, so it reaches the mob first. Intimidation needs it.
+step|beast-mastery-group|Unleashed Fury|4|Your pet and hawks do 12% more damage.
+step|beast-mastery-group|Summon Hawk|1|A hawk hits your target for 18 seconds; two can fly at once. Shares a cooldown with Arcane Shot.
+step|beast-mastery-group|Unleashed Fury|5|Your pet and hawks do 15% more damage in all.
+step|beast-mastery-group|Ferocity|3|Your pet and hawks crit 6% more often.
+step|beast-mastery-group|Intimidation|1|Your pet's next hit stuns for 3 seconds and draws the mob's attention: use it when a mob turns on you.
+step|beast-mastery-group|Bestial Discipline|2|Your pet's Focus comes back 20% faster, and half your mana regeneration keeps going while you cast.
+step|beast-mastery-group|Ferocity|5|Your pet and hawks crit 10% more often in all; Frenzy needs all 5.
+step|beast-mastery-group|Frenzy|5|Every crit your pet lands makes it attack 30% faster for 8 seconds.
+step|beast-mastery-group|Bestial Wrath|1|Your pet does 50% more damage for 18 seconds and can't be stopped. Use it on elites and tough pulls.
+step|beast-mastery-group|Lethal Attacks|5|You crit 5% more often with all attacks.
+step|beast-mastery-group|Careful Aim|5|You gain attack power equal to your Intellect, so every shot hits harder.
+step|beast-mastery-group|Improved Stings|3|Serpent Sting does 20% more damage.
+step|beast-mastery-group|Rapid Killing|2|Rapid Fire comes back 2 minutes sooner, and a kill makes your next shot do 20% more.
+step|beast-mastery-group|Trueshot Aura|1|More ranged attack power for you and your group nearby.
+step|beast-mastery-group|Mortal Shots|4|Your ranged crits hit 24% harder.
+
+# Marksmanship for groups follows Wowhead's Forever Marksmanship talent builds page (modified
+# 2026-12-17, read 2026-12-29), in its order: Sniper Shot at 40, and no pet talents.
+build|marksmanship-group|Marksmanship, for dungeons and raids
+step|marksmanship-group|Lethal Attacks|5|You crit 5% more often with all attacks.
+step|marksmanship-group|Careful Aim|5|You gain attack power equal to your Intellect, so every shot hits harder.
+step|marksmanship-group|Rapid Killing|2|Rapid Fire comes back 2 minutes sooner, and a kill makes your next shot do 20% more.
+step|marksmanship-group|Improved Arcane Shot|3|Arcane Shot is ready again sooner.
+step|marksmanship-group|Trueshot Aura|1|More ranged attack power for you and your group nearby.
+step|marksmanship-group|Mortal Shots|5|Your ranged crits hit 30% harder in all.
+step|marksmanship-group|Rapid Recuperation|2|Serpent Sting lets half your mana regeneration keep going while you cast, for 15 seconds.
+step|marksmanship-group|Improved Arcane Shot|5|Arcane Shot comes back 1.5 seconds sooner.
+step|marksmanship-group|Ranged Weapon Specialization|5|Your bow, gun or crossbow does 5% more damage.
+step|marksmanship-group|Sniper Shot|1|A very big shot from up to 45 yards. It takes 4 seconds to cast and 15 to come back.
+step|marksmanship-group|Deadly Aspects|5|With Aspect of the Hawk on, Auto Shot gets a 10% chance to make your shots 30% faster for 12 seconds.
+step|marksmanship-group|Efficiency|5|Your shots, stings and melee attacks cost 15% less mana.
+step|marksmanship-group|Improved Tracking|5|5% more damage to the kind of mob you're tracking: track beasts or humanoids while you quest.
+step|marksmanship-group|Improved Stings|3|Serpent Sting does 20% more damage.
+step|marksmanship-group|Focused Fire|2|You and your pet do 2% more damage while your pet is out.
+
+# Survival for groups follows the melee build of Wowhead's Forever Survival talent builds page
+# (modified 2026-12-06, read 2026-12-29), in its order: no Deterrence or Counterattack.
+build|survival-group|Survival, for dungeons and raids, in melee
+step|survival-group|Improved Tracking|5|5% more damage to the kind of mob you're tracking: track beasts or humanoids while you quest.
+step|survival-group|Savage Strikes|2|Your melee attacks crit 4% more often.
+step|survival-group|Survivalist|3|6% more health.
+step|survival-group|Surefooted|3|3% more hit, and slows and roots on you end 30% sooner.
+step|survival-group|Clever Traps|2|Immolation and Explosive Trap do 30% more damage, and Freezing Trap holds 30% longer.
+step|survival-group|Predator's Edge|5|Your melee crits hit 30% harder, and your off-hand weapon does 50% more.
+step|survival-group|Strider Kick|1|A kick for full weapon damage that also speeds you up for 3 seconds. Shares a cooldown with Aimed Shot and Multi-Shot.
+step|survival-group|Expose Prey|2|Hits on a mob with your Hunter's Mark can let you use Mongoose Bite: keep the mark up.
+step|survival-group|Deadly Aspects|5|With Aspect of the Hawk on, Auto Shot gets a 10% chance to make your shots 30% faster for 12 seconds.
+step|survival-group|Focused Fire|2|You and your pet do 2% more damage while your pet is out.
+step|survival-group|Improved Revive Pet|2|Your pet is back on its feet 6 seconds faster, for less mana and with more health.
+step|survival-group|Endurance Training|1|A little more health and armor for your pet. This point opens the next row.
+step|survival-group|Unleashed Fury|5|Your pet and hawks do 15% more damage in all.
+step|survival-group|Summon Hawk|1|A hawk hits your target for 18 seconds; two can fly at once. Shares a cooldown with Arcane Shot.
+step|survival-group|Lethal Attacks|4|All your attacks crit 4% more often.
+step|survival-group|Resourcefulness|2|Traps and melee attacks cost 60% less mana, and crits keep half your mana regeneration going for 30 seconds.
+step|survival-group|Lethal Attacks|5|You crit 5% more often with all attacks.
+step|survival-group|Careful Aim|5|You gain attack power equal to your Intellect, so every shot hits harder.

@@ -1,0 +1,13 @@
+name: Clear ground markers
+button: Clear Ground
+class: any
+category: party
+races: any
+level: 1
+tree: any
+icon: Spell_Nature_Purge
+use: dungeons, raids
+status: untested
+about: Takes every world marker off the ground.
+---
+/cwm all

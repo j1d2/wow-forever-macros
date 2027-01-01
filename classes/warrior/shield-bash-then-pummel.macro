@@ -1,0 +1,15 @@
+name: Shield Bash, then Pummel
+button: Interrupt
+class: warrior
+races: any
+level: 12
+tree: arms, fury
+use: leveling, dungeons
+status: untested
+about: Stops a cast. From 38: Pummel in Berserker Stance, Shield Bash with a shield, else Battle Stance swaps to Berserker: press again.
+---
+#showtooltip Shield Bash
+/cast Shield Bash
+--- level 38
+#showtooltip
+/cast [stance:3] Pummel; [equipped:Shields] Shield Bash; [stance:1] Berserker Stance

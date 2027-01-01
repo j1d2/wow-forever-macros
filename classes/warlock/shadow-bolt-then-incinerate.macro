@@ -1,0 +1,17 @@
+name: Shadow Bolt, then Incinerate
+button: Bolt
+class: warlock
+races: any
+level: 1
+tree: destruction
+use: leveling, dungeons
+status: untested
+about: Sends your demon and casts Shadow Bolt; Incinerate once you take it (a Destruction talent, about 40), as an Update on the same key.
+---
+#showtooltip Shadow Bolt
+/petattack
+/cast Shadow Bolt
+--- level 40
+#showtooltip Incinerate
+/petattack
+/cast Incinerate

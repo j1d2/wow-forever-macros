@@ -1,0 +1,15 @@
+name: Bear Form, then Swiftmend
+button: Swiftmend
+class: druid
+races: any
+level: 10
+tree: restoration
+use: leveling, dungeons
+status: untested
+about: Bear Form until you take Swiftmend (Restoration talent, about 30); then an Update to Swiftmend on a friend, the enemy's target, or you.
+---
+#showtooltip
+/cast Bear Form
+--- level 30
+#showtooltip Swiftmend
+/cast [help,nodead][@targettarget,help,nodead][@player] Swiftmend

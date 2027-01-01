@@ -1,0 +1,13 @@
+name: Square on mouseover or target
+button: Square
+class: any
+category: party
+races: any
+level: 1
+tree: any
+icon: Spell_Nature_Polymorph
+use: dungeons, raids
+status: untested
+about: Puts the blue square, the usual crowd control mark (Polymorph, Freezing Trap), on the unit under your mouse, else your target.
+---
+/tm [@mouseover,exists][] !6

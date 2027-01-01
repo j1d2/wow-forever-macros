@@ -1,0 +1,26 @@
+# Units a condition may point at, as in [@focus] or [target=focus]. "N" stands for a number:
+# party1 to party4, raid1 to raid40. Source: https://warcraft.wiki.gg/wiki/UnitId, which now
+# redirects to UnitToken (general WoW, not Forever; read 2026-12-21). A subset: no arena, boss,
+# nameplate, vehicle or soft-target units yet. Forever may differ, so they count as checked
+# only once used in game.
+#
+# cursor: not a unit token, but a macro target, "Immediately targets the ground under the cursor"
+# (https://warcraft.wiki.gg/wiki/Macro_conditionals, oldid 6527382; added in Retail 7.1.0). Used
+# for ground spells and /wm. Unconfirmed in Forever.
+#
+# unit|checked
+player|no
+target|no
+targettarget|no
+focus|no
+focustarget|no
+mouseover|no
+mouseovertarget|no
+pet|no
+pettarget|no
+none|no
+partyN|no
+partypetN|no
+raidN|no
+raidpetN|no
+cursor|no

@@ -1,0 +1,15 @@
+name: Shadow solo main button
+button: Shadow Main
+class: priest
+races: any
+level: 10
+tree: shadow
+use: leveling
+status: untested
+about: Press until your wand starts, then stop: Mind Blast, Shadow Word: Pain, Smite, wand. Smite drops out at 22, when Mind Flay takes its key.
+---
+#showtooltip
+/castsequence reset=target/combat Mind Blast, Shadow Word: Pain, Smite, !Shoot, !Shoot, !Shoot, !Shoot
+--- level 22
+#showtooltip
+/castsequence reset=target/combat Mind Blast, Shadow Word: Pain, !Shoot, !Shoot, !Shoot, !Shoot

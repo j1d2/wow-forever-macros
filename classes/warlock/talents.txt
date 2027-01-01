@@ -1,0 +1,160 @@
+# The warlock's talent plan: the order to spend talent points in, one step per talent raised.
+# Playbook's Talents screen and the class page show it; tools/macros.lua checks every point
+# against data/talents/warlock.txt (row gates, what a talent needs, ranks, 51 points at most).
+#
+# Six builds. Three are from a Wowhead Forever leveling guide each (all modified 2026-12-22, read
+# 2026-12-27), so a player can pick the one that fits: Affliction (questing alone, the key plan's
+# build), Demonology (a strong demon) and Destruction (dungeon groups). Each follows its guide's
+# point order; the why lines are ours. Warcraft Tavern's Forever leveling guide (2026-12-23) gives
+# the same Affliction order and the same Demonology and Destruction splits.
+#
+# build|slug|label
+# step|build|talent|rank it goes up to|why (one short sentence, 140 letters at most)
+
+# Affliction follows the guide's "No Respec" build (layout vgakgd, build
+# 25500323135201351-00050002-03): Affliction down to Wrack at 38 points (level 47), with Unholy
+# Power and Demonic Energies for the demon on the way. The guide's other build respecs at 40 for
+# an earlier Wrack.
+build|affliction|Affliction, for leveling alone
+
+step|affliction|Improved Corruption|5|Corruption casts 2 seconds faster (instant at 5) and hits 10% harder, so you can DoT on the move.
+step|affliction|Suppression|3|3% more hit and 12% less threat: fewer resisted DoTs and Fears.
+step|affliction|Unholy Power|5|Your demon hits 10% harder. It lands just before the Sayaad at 20.
+step|affliction|Demonic Energies|2|Your spell damage heals your demon by 15% of it, and Life Tap fills its mana too, so it tanks longer.
+step|affliction|Improved Drains|3|Drain Life and Drain Soul do 20% more. Wanding until 30? Take the next talents first and these at 30.
+step|affliction|Amplify Curse|1|Your next Bane of Agony or Curse of Weakness is 50% stronger. Use it on a tough mob.
+step|affliction|Improved Bane of Agony|2|Bane of Agony does 10% more damage.
+step|affliction|Suppression|5|5% more hit in all, and 20% less threat.
+step|affliction|Pandemic|3|Your DoT and drain crits hit much harder: their crit bonus is 100% bigger.
+step|affliction|Improved Life Tap|1|Life Tap gives 10% more mana.
+step|affliction|Siphon Life|1|Damage over time that also heals you. Low at first, so take it late; use it on mobs that live a while.
+step|affliction|Soul Siphon|3|Drain Life hits 12% harder for each of your DoTs on the target, up to 36%.
+step|affliction|Improved Life Tap|2|Life Tap gives 20% more mana in all.
+step|affliction|Shadow Mastery|5|Your Shadow spells, DoTs and drains do 10% more.
+step|affliction|Wrack|1|A 6-second channel that makes your DoTs on the target tick twice as fast. It doesn't heal: use it when you're topped up.
+step|affliction|Malevolence|5|Your Shadow spells crit 5% more often.
+step|affliction|Fel Concentration|3|A 70% chance that a hit doesn't slow your Drain Life or Wrack.
+step|affliction|Nightfall|2|Corruption and your drains can make your next Shadow Bolt instant.
+step|affliction|Improved Shadow Bolt|3|A Shadow Bolt crit makes the target take 12% more Shadow damage from you for 12 seconds.
+
+# Demonology follows the guide's build (layout vkndmh, build 25500300131-0045003201201301351):
+# Demonology down to Demonic Pact at 31 points (level 40), then Affliction for instant Corruption,
+# Life Tap and drains. No respec.
+build|demonology|Demonology, for leveling with a strong demon
+
+step|demonology|Unholy Power|5|Your demon hits 10% harder.
+step|demonology|Demonic Energies|2|Your spell damage heals your demon by 15% of it, and Life Tap fills its mana too, so it tanks longer.
+step|demonology|Fel Vitality|3|Your demon gets 15% more health and mana, and you get 15% more mana.
+step|demonology|Master Summoner|2|Summoning a demon is 4 seconds faster and costs 40% less mana.
+step|demonology|Demonic Embrace|3|9% more Stamina, and these points open the next row for Demonic Brand.
+step|demonology|Demonic Brand|3|Searing Pain brands the target: your demon's next 6 hits on it do extra damage and threat. Your key talent.
+step|demonology|Demonic Sacrifice|1|Sacrifice a demon for a 2-hour buff. Needed for Soul Link; save it for 40, when Demonic Pact keeps the buff.
+step|demonology|Fel Domination|1|Your next summon is 6 seconds faster and half the mana: a new demon fast when yours dies mid-pull.
+step|demonology|Soul Link|1|Moves 30% of every hit on you to your demon. You also both do 3% more damage.
+step|demonology|Demonic Knowledge|3|You and your demon gain spell damage, up to your level, while your demon is out.
+step|demonology|Demonic Embrace|4|12% more Stamina, and this point opens the next row.
+step|demonology|Master Demonologist|5|With the Sayaad out, you and it deal 10% more Shadow damage (other demons give other bonuses).
+step|demonology|Demonic Pact|1|Summoning another demon no longer ends Demonic Sacrifice: sacrifice the Imp, then call the Sayaad.
+step|demonology|Improved Corruption|5|Corruption casts 2 seconds faster (instant at 5) and hits 10% harder.
+step|demonology|Improved Life Tap|2|Life Tap gives 20% more mana.
+step|demonology|Suppression|5|5% more hit, so fewer resists, and 20% less threat.
+step|demonology|Improved Drains|3|Drain Life and Drain Soul do 20% more.
+step|demonology|Pandemic|3|Your DoT and drain crits hit much harder: their crit bonus is 100% bigger.
+step|demonology|Amplify Curse|1|Your next Bane of Agony or Curse of Weakness is 50% stronger. Use it on a tough mob.
+step|demonology|Malevolence|1|Your Shadow spells crit 1% more often.
+
+# Destruction follows the guide's Dungeon Build (layout vkndmh, build
+# 25500000131-03-0050353103101351): Destruction down to Incinerate at 31 points (level 40), with the
+# Imp out. The guide's Solo Build is mostly Affliction talents, close to the Affliction plan.
+build|destruction|Destruction, for leveling in dungeons
+
+step|destruction|Bane|5|Shadow Bolt, Immolate and Incinerate cast 0.5 seconds faster.
+step|destruction|Aftermath|5|Immolate's first hit does 50% more, and Conflagrate slows the target by half for 5 seconds.
+step|destruction|Shadowburn|1|Instant damage for a Soul Shard. Kill the mob within 8 seconds and you get the shard back.
+step|destruction|Cataclysm|3|10% off the mana cost of Destruction spells.
+step|destruction|Ruin|1|Your Destruction crits do 20% more damage, and this point opens the next row.
+step|destruction|Conflagrate|1|Uses up your Immolate on the target for a big instant Fire hit.
+step|destruction|Agonizing Flames|3|Your Destruction spells do 10% more, and Searing Pain crits 10% more often.
+step|destruction|Ruin|2|Your Destruction crits do 40% more damage.
+step|destruction|Bane of Havoc|1|Put it on a second mob in a pack: it takes 15% of the damage you deal to the others.
+step|destruction|Fire and Brimstone|3|Conflagrate crits 25% more often.
+step|destruction|Ruin|3|Your Destruction crits do 60% more damage.
+step|destruction|Shadow and Flame|5|Conflagrate and Shadowburn each raise your damage 20% for 20 seconds, keep your Immolate and refund the shard.
+step|destruction|Incinerate|1|Your filler from 40: a Fire nuke that hits 25% harder on a target with your Immolate.
+step|destruction|Improved Imp|3|Your Imp's Firebolt hits 30% harder and its Fire Shield is 30% stronger.
+step|destruction|Suppression|5|5% more hit, so fewer resists, and 20% less threat.
+step|destruction|Improved Corruption|5|Corruption casts 2 seconds faster (instant at 5) and hits 10% harder.
+step|destruction|Amplify Curse|1|Your next Bane of Agony or Curse of Weakness is 50% stronger.
+step|destruction|Pandemic|3|Your DoT crits hit much harder: their crit bonus is 100% bigger.
+step|destruction|Improved Life Tap|2|Life Tap gives 20% more mana.
+step|destruction|Malevolence|1|Your Shadow spells crit 1% more often.
+
+# Affliction for dungeons follows the SM Ruin dungeon build of Wowhead's Forever Affliction talent
+# builds page (modified 2026-12-23, read 2026-12-29): Shadow Bolt between the DoTs, no Wrack. For
+# raids that page puts its Wrack build first. The page gives no point order for any warlock build:
+# ours fills the Affliction tree first.
+build|affliction-group|Affliction, for dungeons: Shadow Bolt and your DoTs
+step|affliction-group|Improved Corruption|5|Corruption casts 2 seconds faster (instant at 5) and hits 10% harder, so you can DoT on the move.
+step|affliction-group|Suppression|5|5% more hit in all, and 20% less threat.
+step|affliction-group|Amplify Curse|1|Your next Bane of Agony or Curse of Weakness is 50% stronger. Use it on a tough mob.
+step|affliction-group|Pandemic|3|Your DoT and drain crits hit much harder: their crit bonus is 100% bigger.
+step|affliction-group|Improved Bane of Agony|1|Bane of Agony does 5% more damage.
+step|affliction-group|Nightfall|2|Corruption and your drains can make your next Shadow Bolt instant.
+step|affliction-group|Malevolence|5|Your Shadow spells crit 5% more often.
+step|affliction-group|Siphon Life|1|Damage over time that also heals you. Low at first, so take it late; use it on mobs that live a while.
+step|affliction-group|Improved Life Tap|2|Life Tap gives 20% more mana in all.
+step|affliction-group|Shadow Mastery|5|Your Shadow spells, DoTs and drains do 10% more.
+step|affliction-group|Bane|5|Shadow Bolt, Immolate and Incinerate cast 0.5 seconds faster.
+step|affliction-group|Improved Shadow Bolt|5|After a Shadow Bolt crit, the target takes 20% more Shadow damage from you for 12 seconds.
+step|affliction-group|Shadowburn|1|Instant damage for a Soul Shard. Kill the mob within 8 seconds and you get the shard back.
+step|affliction-group|Ruin|5|Crits with Shadow Bolt and your fire spells do twice the extra damage.
+step|affliction-group|Cataclysm|2|Your Destruction spells, Shadow Bolt among them, cost less mana.
+step|affliction-group|Agonizing Flames|3|Your Destruction spells do 10% more, and Searing Pain crits 10% more often.
+
+# Demonology for groups follows the Fire build of Wowhead's Forever Demonology talent builds page
+# (modified 2026-12-24, read 2026-12-29). Our order: the leveling build's levels for Demonic Brand,
+# Soul Link and Demonic Pact, then Destruction.
+build|demonology-group|Demonology, for dungeons and raids: fire spells and the Imp
+step|demonology-group|Unholy Power|5|Your demon hits 10% harder.
+step|demonology-group|Demonic Energies|2|Your spell damage heals your demon by 15% of it, and Life Tap fills its mana too, so it tanks longer.
+step|demonology-group|Fel Vitality|3|Your demon gets 15% more health and mana, and you get 15% more mana.
+step|demonology-group|Master Summoner|2|Summoning a demon is 4 seconds faster and costs 40% less mana.
+step|demonology-group|Improved Imp|3|Your Imp's Firebolt hits 30% harder and its Fire Shield is 30% stronger.
+step|demonology-group|Demonic Brand|3|Searing Pain brands the target: your demon's next 6 hits on it do extra damage and threat. Your key talent.
+step|demonology-group|Demonic Sacrifice|1|Sacrifice a demon for a 2-hour buff. Needed for Soul Link; save it for 40, when Demonic Pact keeps the buff.
+step|demonology-group|Decimation|1|Soul Fire comes back much sooner. This point opens the next row.
+step|demonology-group|Soul Link|1|Moves 30% of every hit on you to your demon. You also both do 3% more damage.
+step|demonology-group|Demonic Knowledge|3|You and your demon gain spell damage, up to your level, while your demon is out.
+step|demonology-group|Decimation|2|Under 35% health: after Searing Pain, Soul Fire casts 40% faster and costs no Soul Shard.
+step|demonology-group|Master Demonologist|5|With the Sayaad out, you and it deal 10% more Shadow damage (other demons give other bonuses).
+step|demonology-group|Demonic Pact|1|Summoning another demon no longer ends Demonic Sacrifice: sacrifice the Imp, then call the Sayaad.
+step|demonology-group|Bane|5|Shadow Bolt, Immolate and Incinerate cast 0.5 seconds faster.
+step|demonology-group|Aftermath|5|Immolate's first hit does 50% more, and Conflagrate slows the target by half for 5 seconds.
+step|demonology-group|Ruin|5|Crits with Shadow Bolt and your fire spells do twice the extra damage.
+step|demonology-group|Agonizing Flames|3|Your Destruction spells do 10% more, and Searing Pain crits 10% more often.
+step|demonology-group|Improved Corruption|1|Corruption casts 0.4 seconds faster.
+step|demonology-group|Suppression|1|You hit a little more often, and make a little less threat.
+
+# Destruction for groups follows the dungeon build of Wowhead's Forever Destruction talent builds page
+# (modified 2026-12-23, read 2026-12-29). Our order is the leveling build's up to Incinerate at 40.
+build|destruction-group|Destruction, for dungeons and raids
+step|destruction-group|Bane|5|Shadow Bolt, Immolate and Incinerate cast 0.5 seconds faster.
+step|destruction-group|Aftermath|5|Immolate's first hit does 50% more, and Conflagrate slows the target by half for 5 seconds.
+step|destruction-group|Shadowburn|1|Instant damage for a Soul Shard. Kill the mob within 8 seconds and you get the shard back.
+step|destruction-group|Cataclysm|3|10% off the mana cost of Destruction spells.
+step|destruction-group|Ruin|1|Your Destruction crits do 20% more damage, and this point opens the next row.
+step|destruction-group|Conflagrate|1|Uses up your Immolate on the target for a big instant Fire hit.
+step|destruction-group|Agonizing Flames|3|Your Destruction spells do 10% more, and Searing Pain crits 10% more often.
+step|destruction-group|Ruin|2|Your Destruction crits do 40% more damage.
+step|destruction-group|Bane of Havoc|1|Put it on a second mob in a pack: it takes 15% of the damage you deal to the others.
+step|destruction-group|Fire and Brimstone|3|Conflagrate crits 25% more often.
+step|destruction-group|Ruin|3|Your Destruction crits do 60% more damage.
+step|destruction-group|Shadow and Flame|5|Conflagrate and Shadowburn each raise your damage 20% for 20 seconds, keep your Immolate and refund the shard.
+step|destruction-group|Incinerate|1|Your filler from 40: a Fire nuke that hits 25% harder on a target with your Immolate.
+step|destruction-group|Ruin|5|Crits with Shadow Bolt and your fire spells do twice the extra damage.
+step|destruction-group|Improved Corruption|5|Corruption casts 2 seconds faster (instant at 5) and hits 10% harder.
+step|destruction-group|Suppression|3|3% more hit and 12% less threat: fewer resisted DoTs and Fears.
+step|destruction-group|Improved Life Tap|2|Life Tap gives 20% more mana.
+step|destruction-group|Amplify Curse|1|Your next Bane of Agony or Curse of Weakness is 50% stronger.
+step|destruction-group|Pandemic|3|Your DoT crits hit much harder: their crit bonus is 100% bigger.
+step|destruction-group|Unholy Power|4|Your demon does more damage.

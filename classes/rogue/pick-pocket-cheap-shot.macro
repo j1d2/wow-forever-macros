@@ -1,0 +1,16 @@
+name: Pick Pocket and Cheap Shot
+button: Pick Cheap
+class: rogue
+races: any
+level: 4
+tree: any
+use: leveling
+status: untested
+about: On a humanoid, from Stealth: Pick Pocket, and from 26 Cheap Shot on the same press. On anything else, use your opener.
+---
+#showtooltip Pick Pocket
+/cast Pick Pocket
+--- level 26
+#showtooltip Cheap Shot
+/cast Pick Pocket
+/cast Cheap Shot

@@ -1,0 +1,29 @@
+name: Macro idea
+description: A macro for a class or race that isn't here yet
+title: "feat: "
+labels: ["idea"]
+body:
+  - type: input
+    id: who
+    attributes:
+      label: Class and race
+      placeholder: Undead Priest
+    validations:
+      required: true
+  - type: textarea
+    id: idea
+    attributes:
+      label: What it should do
+      description: What a press should do, and when (in combat, with Shift held, on your mouseover target).
+    validations:
+      required: true
+  - type: checkboxes
+    id: rules
+    attributes:
+      label: Rules
+      description: See RULES.md. Ideas that break it will be closed.
+      options:
+        - label: One key press does one action. It doesn't need another program or repeat by itself.
+          required: true
+        - label: It isn't copied from a guide site, video or other collection.
+          required: true

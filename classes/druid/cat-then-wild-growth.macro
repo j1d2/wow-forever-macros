@@ -1,0 +1,15 @@
+name: Cat Form, then Wild Growth
+button: Wild Growth
+class: druid
+races: any
+level: 20
+tree: restoration
+use: leveling, dungeons
+status: untested
+about: Cat Form until you take Wild Growth (Restoration talent, about 45); then an Update to it on a friend, the enemy's target, or you.
+---
+#showtooltip
+/cast Cat Form
+--- level 45
+#showtooltip Wild Growth
+/cast [help,nodead][@targettarget,help,nodead][@player] Wild Growth

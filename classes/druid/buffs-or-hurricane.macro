@@ -1,0 +1,15 @@
+name: Buffs, or Hurricane in combat
+button: Buffs Hurricane
+class: druid
+races: any
+level: 6
+tree: balance
+use: leveling, dungeons
+status: untested
+about: Mark of the Wild on your selected friend, else Thorns on you. In combat from 40: Hurricane, for packs of 4 or more.
+---
+#showtooltip
+/cast [help,nodead] Mark of the Wild; [@player] Thorns
+--- level 40
+#showtooltip
+/cast [combat] Hurricane; [help,nodead] Mark of the Wild; [@player] Thorns

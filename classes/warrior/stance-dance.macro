@@ -1,0 +1,15 @@
+name: Stance dance
+button: Stance Dance
+class: warrior
+races: any
+level: 10
+tree: arms, fury
+use: leveling, dungeons
+status: untested
+about: With a shield on: Battle Stance to Defensive and back. Without one, from 30: Battle Stance to Berserker and back.
+---
+#showtooltip
+/cast [stance:1] Defensive Stance; Battle Stance
+--- level 30
+#showtooltip
+/cast [stance:1,equipped:Shields] Defensive Stance; [stance:1] Berserker Stance; Battle Stance

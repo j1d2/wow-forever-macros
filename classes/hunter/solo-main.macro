@@ -1,0 +1,19 @@
+name: Solo main button
+button: Solo Main
+class: hunter
+races: any
+level: 6
+tree: any
+use: leveling
+status: untested
+about: Spam it on a mob: sends your pet, keeps Auto Shot on, then Hunter's Mark, Serpent Sting, Arcane Shot. Aimed Shot joins at 20.
+---
+#showtooltip
+/petattack
+/castsequence reset=target/combat Hunter's Mark, Serpent Sting, Arcane Shot, Arcane Shot, Arcane Shot, Arcane Shot, Arcane Shot, Arcane Shot, Arcane Shot, Arcane Shot
+/cast !Auto Shot
+--- level 20
+#showtooltip
+/petattack
+/castsequence reset=target/combat Hunter's Mark, Serpent Sting, Aimed Shot, Arcane Shot, Aimed Shot, Arcane Shot, Aimed Shot, Arcane Shot, Aimed Shot, Arcane Shot, Aimed Shot, Arcane Shot
+/cast !Auto Shot

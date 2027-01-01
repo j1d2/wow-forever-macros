@@ -1,0 +1,12 @@
+name: Buffs: Fortitude or Inner Fire
+button: Buffs
+class: priest
+races: any
+level: 12
+tree: any
+use: leveling, dungeons
+status: untested
+about: Fortitude on the friend you selected (select yourself for yours); with no friend selected, Inner Fire on you.
+---
+#showtooltip
+/cast [help,nodead] Power Word: Fortitude; [@player] Inner Fire

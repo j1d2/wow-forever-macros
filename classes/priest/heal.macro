@@ -1,0 +1,12 @@
+name: Heal (target or you)
+button: Heal
+class: priest
+races: any
+level: 16
+tree: any
+use: leveling, dungeons
+status: untested
+about: Your main heal from 16, on the friend you selected; with an enemy selected, on whoever it's attacking; else you.
+---
+#showtooltip Heal
+/cast [help,nodead][@targettarget,help,nodead][@player] Heal

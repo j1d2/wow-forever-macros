@@ -1,0 +1,16 @@
+name: Gouge, then Ghostly Strike and Garrote
+button: Ghost Garrote
+class: rogue
+races: any
+level: 6
+tree: subtlety
+use: dungeons
+status: untested
+about: Gouge. From 29, Ghostly Strike (a talent), and a second press within 7 seconds is Garrote, even out of Stealth.
+---
+#showtooltip
+/cast Gouge
+--- level 29
+#showtooltip
+/cast Ghostly Strike
+/cast Garrote

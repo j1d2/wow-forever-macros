@@ -1,0 +1,16 @@
+name: Cold Blood and Eviscerate
+button: Eviscerate
+class: rogue
+races: any
+level: 1
+tree: assassination
+use: leveling, dungeons
+status: untested
+about: Eviscerate. From 25 it uses Cold Blood (a talent) first when that's ready, so the hit always crits: best at 5 combo points.
+---
+#showtooltip Eviscerate
+/cast Eviscerate
+--- level 25
+#showtooltip Eviscerate
+/cast Cold Blood
+/cast Eviscerate

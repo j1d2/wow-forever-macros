@@ -1,0 +1,70 @@
+# Spells a druid macro may use, as the game names them, with the level each is learned at.
+# Source: Wowhead's Forever trainer data (https://nether.wowhead.com/forever/data/talents-classic,
+# fetched 2026-12-22), first rank of each spell, checked against Forever spell tooltips
+# (https://nether.wowhead.com/forever/tooltip/spell/<ID>); quest-taught spells from Wowhead's Forever
+# druid guides and warcraft.wiki.gg. Talents have no learn level ("?"); only talents you cast are
+# here. Nobody has checked these names in game yet: checked = "no" until a Playbook scan sees them.
+#
+# 2026-12-27: Omen of Clarity added (the trainer data teaches it at 20).
+# Wild Growth is a Restoration talent (row 7) whose later ranks the trainer sells from 50, so it's
+# a talent here, like Insect Swarm.
+#
+# name|level learned|how learned|checked
+Healing Touch|1|trainer|no
+Mark of the Wild|1|trainer|no
+Wrath|1|trainer|no
+Moonfire|4|trainer|no
+Rejuvenation|4|trainer|no
+Thorns|6|trainer|no
+Entangling Roots|8|trainer|no
+Bear Form|10|quest|no
+Demoralizing Roar|10|trainer|no
+Growl|10|quest|no
+Maul|10|quest|no
+Nature's Grasp|10|trainer|no
+Teleport: Moonglade|10|trainer|no
+Enrage|12|trainer|no
+Regrowth|12|trainer|no
+Revive|12|trainer|no
+Bash|14|trainer|no
+Cure Poison|14|quest|no
+Aquatic Form|16|quest|no
+Swipe|16|trainer|no
+Faerie Fire|18|trainer|no
+Hibernate|18|trainer|no
+Cat Form|20|quest|no
+Claw|20|quest|no
+Prowl|20|quest|no
+Rebirth|20|trainer|no
+Rip|20|quest|no
+Shred|20|trainer|no
+Starfire|20|trainer|no
+Omen of Clarity|20|trainer|no
+Soothe Animal|22|trainer|no
+Ferocious Bite|24|trainer|no
+Rake|24|trainer|no
+Remove Curse|24|trainer|no
+Abolish Poison|26|trainer|no
+Dash|26|trainer|no
+Challenging Roar|28|trainer|no
+Cower|28|trainer|no
+Tranquility|30|trainer|no
+Travel Form|30|trainer|no
+Ravage|32|trainer|no
+Track Humanoids|32|trainer|no
+Frenzied Regeneration|36|trainer|no
+Pounce|36|trainer|no
+Dire Bear Form|40|trainer|no
+Hurricane|40|trainer|no
+Innervate|40|trainer|no
+Barkskin|44|trainer|no
+Gift of the Wild|50|trainer|no
+Feral Charge|?|talent|no
+Insect Swarm|?|talent|no
+Lacerate|?|talent|no
+Primal Bite|?|talent|no
+Shifting Power|?|talent|no
+Moonkin Form|?|talent|no
+Nature's Swiftness|?|talent|no
+Swiftmend|?|talent|no
+Wild Growth|?|talent|no

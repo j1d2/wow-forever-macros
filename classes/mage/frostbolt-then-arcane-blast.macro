@@ -1,0 +1,15 @@
+name: Frostbolt, then Arcane Blast
+button: Bolt Blast
+class: mage
+races: any
+level: 4
+tree: arcane
+use: leveling, dungeons
+status: untested
+about: Frostbolt until you take Arcane Blast (an Arcane talent, level 20 in this plan); then an Update makes it Arcane Blast on the same key.
+---
+#showtooltip
+/cast Frostbolt
+--- level 20
+#showtooltip
+/cast Arcane Blast

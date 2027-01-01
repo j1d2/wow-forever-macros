@@ -1,0 +1,12 @@
+name: Buffs: Mark of the Wild or Thorns
+button: Buffs
+class: druid
+races: any
+level: 6
+tree: any
+use: leveling, dungeons
+status: untested
+about: Mark of the Wild on the friend you selected (select yourself for yours); with no friend selected, Thorns on you.
+---
+#showtooltip
+/cast [help,nodead] Mark of the Wild; [@player] Thorns

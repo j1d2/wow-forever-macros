@@ -1,0 +1,145 @@
+# The shaman's talent plan: the order to spend talent points in, one step per talent raised.
+# Playbook's Talents screen and the class page show it; tools/macros.lua checks every point
+# against data/talents/shaman.txt (row gates, what a talent needs, ranks, 51 points at most).
+#
+# Five builds. Three are from a Wowhead Forever leveling guide each, so a player can pick the one that fits:
+# Enhancement (questing alone, the key plan's build), Elemental (dungeons and area damage) and
+# Restoration (healing dungeons, or leveling with friends). Each guide's build has a point order;
+# ours follows it. The why lines are ours. Icy Veins' and Timesaver's Enhancement builds share the
+# first 20 or so points; Icy Veins' Elemental and Restoration builds differ more (read 2026-12-27).
+#
+# build|slug|label
+# step|build|talent|rank it goes up to|why (one short sentence, 140 letters at most)
+
+# Enhancement follows Wowhead's Forever Enhancement leveling guide (modified 2026-12-08, layout
+# vkndmh, build 053303102-05303031002121221-053): Enhancement to Maelstrom Weapon at 26 points
+# (Stormstrike at 16, level 25), then Restoration for hit and mana, then Elemental.
+build|enhancement|Enhancement, for questing alone
+
+step|enhancement|Thundering Strikes|5|Your spells and melee attacks crit 5% more often.
+step|enhancement|Mental Dexterity|3|Adds attack power equal to your Intellect, so Intellect on gear makes your weapon hit harder too.
+step|enhancement|Ancestral Knowledge|2|4% more Intellect: more mana, and more attack power through Mental Dexterity.
+step|enhancement|Shamanistic Focus|1|Your Shocks and Lightning Shield cost 45% less mana.
+step|enhancement|Elemental Weapons|3|Stronger imbues: Flametongue and Frostbrand hit 15% harder; Rockbiter and Windfury give more attack power.
+step|enhancement|Ancestral Knowledge|3|6% more Intellect in all, and this point opens the next row.
+step|enhancement|Stormstrike|1|An instant weapon hit that makes your next Lightning Bolt, Chain Lightning or Earth Shock on the target hit 20% harder.
+step|enhancement|Improved Ghost Wolf|2|Ghost Wolf becomes instant and works indoors: faster travel between every pull.
+step|enhancement|Flurry|2|After a melee crit, your next 3 swings are 12% faster.
+step|enhancement|Improved Stormstrike|2|After Stormstrike, half your mana regeneration keeps going while you cast; a dodge or parry resets its cooldown.
+step|enhancement|Mental Quickness|2|Adds 30% of your Intellect to your spell damage and healing.
+step|enhancement|Spirit Weapons|1|A chance to parry, and 30% less threat while Rockbiter is off (30% more with it on, for tanking).
+step|enhancement|Maelstrom Weapon|1|1% more spell hit; melee hits can make your next Lightning Bolt quicker and cheaper, stacking up to 5 times.
+step|enhancement|Tidal Focus|5|Your heals cost 10% less mana, and you hit 5% more often.
+step|enhancement|Mindfulness|3|Half your mana regeneration keeps going while you cast, so less drinking.
+step|enhancement|Concussion|5|Lightning Bolt, Chain Lightning and Earth Shock do 5% more damage.
+step|enhancement|Call of Flame|3|Fire totems, Flame Shock and Fire Nova hit 15% harder, and Flame Shock lasts 9 seconds longer.
+step|enhancement|Elemental Devastation|3|A crit with a damage spell gives your melee attacks 9% more crit chance for 10 seconds.
+step|enhancement|Elemental Focus|1|A 10% chance after a damage spell that your next one costs no mana.
+step|enhancement|Reverberation|3|Your Shocks come back 0.6 seconds sooner.
+step|enhancement|Trial by Fire|2|Fire Nova hits 20% harder and comes back 4 seconds sooner; Magma Totem lasts 20 seconds longer.
+
+# Elemental follows Wowhead's Forever Elemental leveling guide (modified 2026-12-05, layout
+# vgakgd, build 3500331023101351-04-053150001001; every talent and rank matches the current trees):
+# 8 Restoration points first for hit and mana, the Elemental tree down to Lightning Mastery, then
+# Restoration for cheaper totems and Mana Tide Totem.
+build|elemental|Elemental, for dungeons, raids and area damage
+
+step|elemental|Tidal Focus|5|You hit 5% more often (fewer resisted bolts), and your heals cost 10% less mana.
+step|elemental|Mindfulness|3|Half your mana regeneration keeps going while you cast: the key to Elemental's mana.
+step|elemental|Concussion|5|Lightning Bolt, Chain Lightning and Earth Shock do 5% more damage.
+step|elemental|Elemental Alacrity|3|Lightning Bolt and Chain Lightning cast 0.5 seconds faster.
+step|elemental|Call of Flame|3|Fire totems, Flame Shock and Fire Nova hit 15% harder, and Flame Shock lasts 9 seconds longer.
+step|elemental|Elemental Focus|1|A 10% chance after a damage spell that your next one costs no mana.
+step|elemental|Convection|3|Your Shocks, Lightning Bolt and Chain Lightning cost 6% less mana.
+step|elemental|Earthbound|1|Earthbind Totem roots enemies near it for 5 seconds when you drop it: time to step back and cast.
+step|elemental|Eye of the Storm|3|A 70% chance that a hit doesn't slow your Lightning Bolt or Chain Lightning.
+step|elemental|Trial by Fire|1|Fire Nova hits 10% harder and comes back 2 seconds sooner; Magma Totem lasts 10 seconds longer.
+step|elemental|Call of Thunder|1|Lightning Bolt and Chain Lightning crit 5% more often and cost half the mana.
+step|elemental|Lightning Overload|3|A 30% chance that Lightning Bolt or Chain Lightning casts a free second copy for half damage.
+step|elemental|Trial by Fire|2|Fire Nova hits 20% harder and comes back 4 seconds sooner, and this point opens the next row.
+step|elemental|Elemental Fury|5|Crits from your spells and your Searing and Magma Totems do twice the extra damage.
+step|elemental|Lightning Mastery|1|15 seconds of quicker Lightning Bolts (by 0.5 seconds), and Chain Lightning as often as you like.
+step|elemental|Totemic Focus|2|Your totems cost 10% less mana.
+step|elemental|Water Shield|1|Water globes that give you back 2% of your mana when you're hit or your spell crits.
+step|elemental|Totemic Focus|5|Your totems cost 25% less mana in all.
+step|elemental|Natural Grace|1|Your spells make 5% less threat, and this point opens the next row.
+step|elemental|Mana Tide Totem|1|A totem that gives your party mana every 3 seconds for 12 seconds.
+step|elemental|Thundering Strikes|4|Your spells and melee attacks crit 4% more often.
+
+# Restoration follows Wowhead's Forever Restoration leveling guide (modified 2026-11-04, layout
+# vkndmh, build -0550301100002-1530023315013151): the Restoration tree down to Riptide at 31
+# points, then Enhancement for questing alone between groups. Icy Veins' newer build (2026-11-16)
+# stays in Restoration longer, with Improved Healing Wave 5 and Restorative Totems 5.
+build|restoration|Restoration, for healing while you level
+
+step|restoration|Tidal Focus|5|Your heals cost 10% less mana, and you hit 5% more often.
+step|restoration|Mindfulness|3|Half your mana regeneration keeps going while you cast, so less drinking.
+step|restoration|Improved Reincarnation|2|4% more health; Reincarnation comes back 20 minutes sooner and brings you back with more health and mana.
+step|restoration|Water Shield|1|Water globes that give you back 2% of your mana when you're hit or your spell crits.
+step|restoration|Healing Focus|3|A 70% chance that a hit doesn't slow down your heal.
+step|restoration|Improved Healing Wave|1|Healing Wave casts 0.1 seconds faster, and this point opens the next row.
+step|restoration|Mana Tide Totem|1|A totem that gives your party mana every 3 seconds for 12 seconds.
+step|restoration|Tidal Mastery|4|Your heals crit 4% more often.
+step|restoration|Nature's Swiftness|1|Makes your next Nature spell instant: an emergency Healing Wave on a dying tank.
+step|restoration|Healing Way|3|Healing Wave heals 25% more.
+step|restoration|Tidal Mastery|5|Your heals crit 5% more often in all.
+step|restoration|Purification|5|Your heals heal 10% more, and Healing Wave and Chain Heal cast 0.5 seconds faster.
+step|restoration|Riptide|1|A heal over 15 seconds that also makes your next Chain Heal on that friend 50% stronger.
+step|restoration|Thundering Strikes|5|Your spells and melee attacks crit 5% more often: more damage when questing alone.
+step|restoration|Mental Dexterity|3|Adds attack power equal to your Intellect, so your weapon hits harder between heals.
+step|restoration|Ancestral Knowledge|2|4% more Intellect: a bigger mana pool.
+step|restoration|Shamanistic Focus|1|Your Shocks and Lightning Shield cost 45% less mana.
+step|restoration|Ancestral Knowledge|5|10% more Intellect in all.
+step|restoration|Elemental Weapons|1|Your weapon imbues are a little stronger, and this point opens the next row.
+step|restoration|Improved Ghost Wolf|2|Ghost Wolf becomes instant and works indoors: faster travel everywhere.
+step|restoration|Ancestral Healing|3|After a heal crits, the target gets 25% more armor for 15 seconds.
+
+# Enhancement for groups follows the dungeon build of Wowhead's Forever Enhancement talent builds page
+# (layout vgakgd, 053303102-053030310031202251-03, read 2026-12-29), in its order: all of Maelstrom
+# Weapon and Rage of the Farseer at 40. The raid build moves 2 points from Tidal Focus to Flurry.
+build|enhancement-group|Enhancement, for dungeons and raids
+step|enhancement-group|Thundering Strikes|5|Your spells and melee attacks crit 5% more often.
+step|enhancement-group|Mental Dexterity|3|Adds attack power equal to your Intellect, so Intellect on gear makes your weapon hit harder too.
+step|enhancement-group|Ancestral Knowledge|2|4% more Intellect: more mana, and more attack power through Mental Dexterity.
+step|enhancement-group|Shamanistic Focus|1|Your Shocks and Lightning Shield cost 45% less mana.
+step|enhancement-group|Elemental Weapons|3|Stronger imbues: Flametongue and Frostbrand hit 15% harder; Rockbiter and Windfury give more attack power.
+step|enhancement-group|Ancestral Knowledge|3|6% more Intellect in all, and this point opens the next row.
+step|enhancement-group|Stormstrike|1|An instant weapon hit that makes your next Lightning Bolt, Chain Lightning or Earth Shock on the target hit 20% harder.
+step|enhancement-group|Improved Ghost Wolf|2|Ghost Wolf becomes instant and works indoors: faster travel between every pull.
+step|enhancement-group|Flurry|2|After a melee crit, your next 3 swings are 12% faster.
+step|enhancement-group|Improved Stormstrike|2|After Stormstrike, half your mana regeneration keeps going while you cast; a dodge or parry resets its cooldown.
+step|enhancement-group|Mental Quickness|2|Adds 30% of your Intellect to your spell damage and healing.
+step|enhancement-group|Flurry|3|After a melee crit, your next 3 swings are 18% faster.
+step|enhancement-group|Maelstrom Weapon|5|9% more spell hit. Your hits make the next Lightning Bolt quicker, cheaper and 15% stronger, up to 5 times.
+step|enhancement-group|Rage of the Farseer|1|You attack 30% faster for 25 seconds. Ready again after 3 minutes, so use it on a boss.
+step|enhancement-group|Concussion|5|Lightning Bolt, Chain Lightning and Earth Shock do 5% more damage.
+step|enhancement-group|Elemental Devastation|3|A crit with a damage spell gives your melee attacks 9% more crit chance for 10 seconds.
+step|enhancement-group|Call of Flame|3|Fire totems, Flame Shock and Fire Nova hit 15% harder, and Flame Shock lasts 9 seconds longer.
+step|enhancement-group|Elemental Focus|1|A 10% chance after a damage spell that your next one costs no mana.
+step|enhancement-group|Reverberation|3|Your Shocks come back 0.6 seconds sooner.
+step|enhancement-group|Trial by Fire|2|Fire Nova hits 20% harder and comes back 4 seconds sooner; Magma Totem lasts 20 seconds longer.
+step|enhancement-group|Tidal Focus|3|You hit 3% more often, and your heals cost 6% less mana.
+
+# Restoration for groups follows the Restorative Totems build of Wowhead's Forever Restoration talent
+# builds page (layout vohgvt, -055-5530003315513151, read 2026-12-29), which it gives for dungeons
+# and raids. Our order keeps the leveling build's levels for Water Shield (20), Mana Tide Totem (25),
+# Nature's Swiftness (30) and Riptide (40).
+build|restoration-group|Restoration, for dungeons and raids
+step|restoration-group|Tidal Focus|5|Your heals cost 10% less mana, and you hit 5% more often.
+step|restoration-group|Mindfulness|3|Half your mana regeneration keeps going while you cast, so less drinking.
+step|restoration-group|Improved Healing Wave|2|Healing Wave casts 0.2 seconds faster, and this point opens the next row.
+step|restoration-group|Water Shield|1|Water globes that give you back 2% of your mana when you're hit or your spell crits.
+step|restoration-group|Healing Focus|3|A 70% chance that a hit doesn't slow down your heal.
+step|restoration-group|Improved Healing Wave|3|Healing Wave casts 0.3 seconds faster.
+step|restoration-group|Mana Tide Totem|1|A totem that gives your party mana every 3 seconds for 12 seconds.
+step|restoration-group|Tidal Mastery|4|Your heals crit 4% more often.
+step|restoration-group|Nature's Swiftness|1|Makes your next Nature spell instant: an emergency Healing Wave on a dying tank.
+step|restoration-group|Healing Way|3|Healing Wave heals 25% more.
+step|restoration-group|Tidal Mastery|5|Your heals crit 5% more often in all.
+step|restoration-group|Purification|5|Your heals heal 10% more, and Healing Wave and Chain Heal cast 0.5 seconds faster.
+step|restoration-group|Riptide|1|A heal over 15 seconds that also makes your next Chain Heal on that friend 50% stronger.
+step|restoration-group|Improved Healing Wave|5|Healing Wave casts 0.5 seconds faster in all.
+step|restoration-group|Restorative Totems|5|Healing Stream Totem heals 50% more, and Mana Spring Totem gives 25% more mana.
+step|restoration-group|Ancestral Healing|3|After a heal crits, the target gets 25% more armor for 15 seconds.
+step|restoration-group|Thundering Strikes|5|Your spells and melee attacks crit 5% more often: more damage when questing alone.
+step|restoration-group|Ancestral Knowledge|5|10% more Intellect in all.

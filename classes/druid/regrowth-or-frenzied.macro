@@ -1,0 +1,17 @@
+name: Regrowth, or Frenzied Regeneration
+button: Regrowth Frenzy
+class: druid
+races: any
+level: 12
+tree: feral
+use: dungeons
+status: untested
+about: Regrowth on your friend, enemy's target or you. From 36, a bear in a fight: Frenzied Regeneration, which turns rage into health.
+---
+#showtooltip Regrowth
+/cancelform [form]
+/cast [help,nodead][@targettarget,help,nodead][@player] Regrowth
+--- level 36
+#showtooltip
+/cancelform [nocombat,form][form,nostance:1]
+/cast [combat,stance:1] Frenzied Regeneration; [help,nodead][@targettarget,help,nodead][@player] Regrowth

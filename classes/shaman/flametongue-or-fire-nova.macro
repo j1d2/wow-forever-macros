@@ -1,0 +1,18 @@
+name: Flametongue, or Fire Nova in combat
+button: Flame Nova
+class: shaman
+races: any
+level: 1
+tree: elemental
+use: leveling, dungeons
+status: untested
+about: Your weapon's imbue: Rockbiter, then Flametongue from 10. In a fight from 12: Fire Nova, with a Fire totem down.
+---
+#showtooltip Rockbiter Weapon
+/cast Rockbiter Weapon
+--- level 10
+#showtooltip Flametongue Weapon
+/cast Flametongue Weapon
+--- level 12
+#showtooltip
+/cast [combat] Fire Nova; Flametongue Weapon

@@ -1,0 +1,281 @@
+# How to play a paladin: short steps for each role and situation, for Playbook's How to Play screen
+# and the class page. Checked by tools/macros.lua. A step's key isn't written here: it's looked up in
+# the key plan (keys.txt, or the player's own changes in Playbook). The row format is at the top of
+# classes/warrior/play.txt.
+#
+# Sources, all for Forever, read 2026-12-31, in our own words: Wowhead's leveling, rotation, level 20
+# and level 30 guides for Retribution, Protection and Holy; the spell tooltips (every number); and, where
+# named, Icy Veins' leveling guides (saved copies), Overgear's Protection guide, Warcraft Tavern's Holy
+# guide, and the endgame and Timesaver macro pages.
+# Order of the spells, Seal of Command with a slow two-hander, stun then Judge, Consecration only on
+# packs, healing up instead of eating, and pressing Holy Strike and Judgement together so mana comes back
+# in between: Wowhead's Retribution guides. No Judgement on an enemy that's nearly dead: Icy Veins.
+# Keep Hammer of Justice for the dangerous enemy in a dungeon: Wowhead's level 20 Retribution page.
+# Tank: Judgement with Seal of Fury makes an enemy attack you, corners for casters, Consecration for up to 4,
+# Bulwark before the big hits: Wowhead and Overgear. While you're immune, enemies go for someone else and
+# come back after: Wowhead's Protection rotation page.
+# Healer: Flash of Light most of the time, Holy Light for big damage, Holy Shock when there's no time,
+# Light's Vigil before group damage, Judgement of Light or Wisdom kept up by your swings, and a bubble or
+# a stun to heal in: Wowhead's Holy guides. Blessing of Protection on a caster being hit: Icy Veins and Tavern.
+# Kings when unsure, Might for melee, Wisdom for healers: Wowhead's Holy rotation page and Icy Veins.
+# Solo Protection with a two-hander until about 20, then a shield: Wowhead's level 20 and 30 pages.
+#
+# Where sources differ:
+# - Judgement and Swift Judgement don't use the global cooldown (the endgame macro page), so from 37 one
+#   press of a shared macro would spend both. They're on two keys, so Swift Judgement is a second taunt.
+# - Righteous Fury is 80% more threat (tooltip), not 33% (Overgear), and comes at 10, not 16 (Wowhead's
+#   level 20 page, from the beta).
+# - Holy Shock and Holy Shield open at 30 and Light's Vigil at 40, but our builds take them at about 42, 42 and 52.
+# - Wowhead's Holy guides also use Holy Shock for damage. The macro on the key only heals, so the steps do too.
+# - The level 20 and 30 pages are from the beta. Nothing is taken from them that a newer page or tooltip contradicts.
+#
+# Our own advice, from no guide: Skull, waiting 3 seconds, walking to the tank, watching the group, facing a boss
+# away, Tab before a Judgement, selecting the tank, who to save first, stepping aside to stop a cast, asking
+# for a drink break and drinking at about half, Righteous Fury alone once its talent cuts your damage taken, and running back the way you came.
+role|ret-dps|Damage: dungeons|solo|retribution
+role|ret-solo|Solo: leveling|solo|retribution
+role|tank|Tank: dungeons|solo|protection,protection-group
+role|prot-solo|Solo: leveling|solo|protection,protection-group
+role|farm|AoE farming|solo|protection-aoe
+role|aoe-tank|Tank: dungeons|solo|protection-aoe
+role|aoe-solo|Solo: leveling|solo|protection-aoe
+role|holy-heal|Healer: dungeons|solo|holy
+role|holy-solo|Solo: leveling|solo|holy
+
+# Tank
+
+when|tank,aoe-tank|pull|Before the pull|Turn everything on first, then bring the enemies to you.
+tip|tank,aoe-tank|pull|spell|Righteous Fury|any|From 10: 80% more threat, and more again from Holy damage. Threat keeps enemies on you. It lasts 30 minutes, so look often.
+tip|tank,aoe-tank|pull|do|Keep an aura on|any|Retribution Aura from 16: whatever hits your group gets hurt. Before that, Devotion Aura. It stays on until you change it.
+tip|tank,aoe-tank|pull|spell|Blessing of Kings|any|From 20, for you and anyone you're not sure about: 10% more of every stat for an hour. Healers can have Wisdom, from 14.
+tip|tank|pull|macro|blessing-or-swift-judgement|any|Blessing of Might, for friends who fight up close. Each friend can have only one blessing from you.
+tip|aoe-tank|pull|macro|blessing-or-hammer|any|Blessing of Might, for friends who fight up close. Each friend can have only one blessing from you.
+tip|tank,aoe-tank|pull|do|Mark a target|any|Put Skull on the enemy that should die first: a healer or caster if there is one. The group hits that one.
+tip|tank,aoe-tank|pull|spell|Seal of Fury|any|From 10, with your shield on, just before you go in. It lasts 30 seconds. With no seal up, Judgement is dark.
+tip|tank,aoe-tank|pull|do|Use a corner|any|Casters stay back and shoot. Step behind a corner, and they have to walk up to you.
+
+when|tank,aoe-tank|pack|Holding a pack|A pack is a group of enemies. Get them close together, and hit every one of them early.
+tip|tank,aoe-tank|pack|spell|Consecration|any|From 20, when they're all at your feet: Holy damage for 8 seconds, most of it to the first 4. It costs a lot of mana.
+tip|tank,aoe-tank|pack|macro|tank-main|any|Holy Strike and Judgement. Judgement makes that enemy attack you for 3 seconds, so Tab to one you could lose first.
+tip|tank|pack|spell|Swift Judgement|any|A talent: a second Judgement when the first isn't ready, so it taunts too, within 10 yards. 1 minute wait.
+tip|tank,aoe-tank|pack|spell|Seal of Fury|any|Put it back when it runs out. Each of your hits also gives you a small shield that takes damage for you.
+tip|tank,aoe-tank|pack|spell|Hammer of Justice|any|You can't interrupt (stop a spell with a hit), so stun the caster: 3 seconds, more later. 1 minute wait.
+tip|tank,aoe-tank|pack|spell|Exorcism|any|From 20, only on Undead and Demons: a big Holy hit from up to 30 yards. Good for one that stays back.
+tip|tank,aoe-tank|pack|do|Watch the group|any|Look at who the enemies face, not only at your target. A loose one often runs to the healer.
+
+when|tank,aoe-tank|boss|Boss|Keep your seal up, hit whenever you can, and don't run out of mana.
+tip|tank,aoe-tank|boss|spell|Seal of Fury|any|Keep it up the whole fight. Judgement doesn't use it up, so you only press it every 30 seconds.
+tip|tank,aoe-tank|boss|macro|tank-main|any|Whenever it's ready. Once you have Holy Shield it starts with that: more blocks, and each block hurts the boss.
+tip|tank,aoe-tank|boss|spell|Consecration|any|Only with mana to spare. It's the first thing to leave out: you need mana for Judgement.
+tip|tank,aoe-tank|boss|macro|bulwark|any|With the talent, just before the big hits: for 8 seconds it takes as much damage as your full health. 5 minute wait.
+tip|tank,aoe-tank|boss|do|Turn it around|any|Face the boss away from the group. Some hit everyone in front of them.
+
+when|tank,aoe-tank|trouble|When it goes wrong|Get the loose enemy back first, then look after yourself.
+tip|tank,aoe-tank|trouble|macro|tank-main|any|One left you? Select it, get within 10 yards, press: Judgement makes it attack you for 3 seconds. Then keep hitting it.
+tip|tank,aoe-tank|trouble|spell|Hammer of Justice|any|No Judgement ready? Stun the loose one, and stand next to it when it wakes up.
+tip|tank,aoe-tank|trouble|spell|Consecration|any|Many loose ones at the healer? Go and stand there, and press it under them.
+tip|tank,aoe-tank|trouble|spell|Blessing of Protection|any|From 10: click the friend being hit, not yourself. Nothing physical hurts them for 6 seconds or more, but they can't attack.
+tip|tank,aoe-tank|trouble|macro|bulwark|any|With the talent, before you're nearly dead. Until then it's Divine Protection: enemies leave you, so only as a last hope.
+tip|tank,aoe-tank|trouble|spell|Lay on Hands|any|From 10: heals you or a friend by your full health, at once. It takes all your mana. 20 minute wait.
+tip|tank,aoe-tank|trouble|avoid|Divine Shield|any|Not while you tank: nothing can hurt you, so they go for your friends. When it ends they come back. Use Bulwark.
+
+when|tank,aoe-tank|rest|Between pulls|You need mana to hold enemies, so don't start without it.
+tip|tank,aoe-tank|rest|do|Drink first|any|Your mana is your threat. Below about half? Say so in chat, and drink before you pull.
+tip|tank,aoe-tank|rest|macro|flash-of-light|any|From 20: a cheap heal for you or a friend while the healer drinks. Then drink too.
+tip|tank,aoe-tank|rest|spell|Righteous Fury|any|Look if it's still on: it ends after 30 minutes. Without it, enemies leave you for the others.
+tip|tank,aoe-tank|rest|spell|Cannibalize|undead|Next to a dead humanoid or undead: 10 seconds, and it brings back health and mana. 2 minute wait.
+
+# Retribution in a dungeon
+
+when|ret-dps|pull|Before the pull|Bless the group, then let the tank go first.
+tip|ret-dps|pull|do|Keep an aura on|any|Retribution Aura from 16: whatever hits your group gets hurt. Before that, Devotion Aura. It stays on until you change it.
+tip|ret-dps|pull|spell|Blessing of Kings|any|From 20, for the tank and anyone you're not sure about: 10% more of every stat, for an hour. Healers can have Wisdom, from 14.
+tip|ret-dps|pull|macro|blessing-or-hammer|any|Blessing of Might, for you and friends who fight up close. Each friend can have only one blessing from you.
+tip|ret-dps|pull|do|Give the tank 3 seconds|any|Let the tank hit everything first. Hit early, and the enemies turn to you.
+tip|ret-dps|pull|do|Hit Skull|any|Attack the marked enemy, or the tank's target. That's the one the tank holds best.
+
+when|ret-dps|one|One enemy or a boss|Keep a seal up, and press your main button every time it's ready.
+tip|ret-dps|one|spell|Seal of the Crusader|any|A boss: use it first, and press Solo Main once. The boss takes more Holy damage. Then put your usual seal on.
+tip|ret-dps|one|spell|Seal of Command|any|A talent, from 20: your seal with a slow two-hander. It lasts 30 seconds. With no seal up, Judgement is dark.
+tip|ret-dps|one|spell|Seal of Righteousness|any|Your seal until 20. From 40, for one hit only: after 3 hits with Seal of Command, press it, hit once, go back.
+tip|ret-dps|one|macro|solo-main|any|Holy Strike and Judgement: every time they're ready. Judgement doesn't use up your seal.
+tip|ret-dps|one|spell|Exorcism|any|From 20, only on Undead and Demons: whenever it's ready.
+tip|ret-dps|one|spell|Hammer of Wrath|any|From 44, when the enemy has 20% health or less: a big hit, every 6 seconds.
+
+when|ret-dps|pack|A pack|A pack is a group of enemies. You have one area spell, and it's expensive.
+tip|ret-dps|pack|spell|Consecration|any|From 20, for 3 or more, once the tank has them: stand next to them and press it. The first 4 take the most damage.
+tip|ret-dps|pack|spell|Seal of Command|any|A talent, from 20: keep it up for the whole fight, and stay on Skull.
+tip|ret-dps|pack|macro|solo-main|any|On Skull, whenever it's ready.
+tip|ret-dps|pack|do|Short of mana?|any|Leave Consecration out first. It costs far more than Holy Strike and Judgement.
+
+when|ret-dps|group|Helping the group|You can heal, stun and protect. That's half of what you bring.
+tip|ret-dps|group|spell|Hammer of Justice|any|From 8: save it for a dangerous spell or a loose enemy. You have no other way to stop a spell. 1 minute wait.
+tip|ret-dps|group|macro|flash-of-light|any|From 20, when the healer can't keep up. With an enemy selected, it heals whoever that enemy is hitting.
+tip|ret-dps|group|spell|Blessing of Protection|any|From 10, on a caster who's being hit, never the tank: nothing physical hurts them for 6 seconds or more. 5 minute wait.
+tip|ret-dps|group|spell|Purify|any|From 8: takes a poison and a disease off a friend. From 42, Cleanse takes off magic too.
+
+when|ret-dps|trouble|When it goes wrong|An enemy on you is the tank's to fix: help, don't run around.
+tip|ret-dps|trouble|do|Walk to the tank|any|An enemy on you? Stop hitting, and bring it to the tank. If you run away, the tank can't reach it.
+tip|ret-dps|trouble|macro|bubble|any|Nearly dead? Nothing can hurt you for 6 to 8 seconds, or 10 to 12 from 34. The enemy goes to someone else. 5 minute wait.
+tip|ret-dps|trouble|macro|holy-light|any|Inside your bubble, on yourself: hits can't slow it down.
+tip|ret-dps|trouble|spell|Lay on Hands|any|From 10, on the tank or healer about to die: a huge heal at once. It takes all your mana. 20 minute wait.
+
+when|ret-dps|rest|Between pulls|Heal with your mana, then drink it back.
+tip|ret-dps|rest|macro|flash-of-light|any|From 20: top yourself up, so the healer doesn't have to.
+tip|ret-dps|rest|do|Drink|any|Whenever you're not near full. Say so in chat, and the tank will wait.
+tip|ret-dps|rest|spell|Cannibalize|undead|Next to a dead humanoid or undead: 10 seconds, and it brings back health and mana. 2 minute wait.
+
+# Solo
+
+when|ret-solo,prot-solo,holy-solo,aoe-solo|pull|Before each fight|You can't fight from far away, so be ready before you walk up.
+tip|ret-solo,prot-solo,holy-solo,aoe-solo|pull|do|Keep an aura on|any|Retribution Aura from 16: it hurts whatever hits you. Before that, Devotion Aura. It stays on until you change it.
+tip|ret-solo|pull|macro|blessing-or-hammer|any|With no friend selected it's Blessing of Might on you, for an hour. Drinking a lot? Use Blessing of Wisdom, from 14.
+tip|prot-solo|pull|macro|blessing-or-swift-judgement|any|With no friend selected it's Blessing of Might on you, for an hour. Drinking a lot? Use Blessing of Wisdom, from 14.
+tip|aoe-solo|pull|macro|blessing-or-hammer|any|With no friend selected it's Blessing of Might on you, for an hour. Drinking a lot? Use Blessing of Wisdom, from 14.
+tip|holy-solo|pull|macro|blessing-or-vigil|any|With no friend selected it's Blessing of Might on you, for an hour. Drinking a lot? Use Blessing of Wisdom, from 14.
+tip|prot-solo,aoe-solo|pull|spell|Righteous Fury|any|Alone, only with Improved Righteous Fury (a talent): then you take less damage while it's on.
+tip|ret-solo|pull|spell|Seal of Command|any|A talent, from 20: put it on as you walk up. Until then, Seal of Righteousness.
+tip|prot-solo,aoe-solo|pull|spell|Seal of Fury|any|From 10: put it on as you walk up. With a shield on, each of your hits gives you a small shield that takes damage.
+tip|holy-solo|pull|spell|Seal of Righteousness|any|Put it on as you walk up: more damage with every hit. It lasts 30 seconds.
+
+when|ret-solo|one|One enemy|Seal up, main button when it's ready, and let your weapon do the rest.
+tip|ret-solo|one|spell|Seal of Command|any|A talent, from 20. Get the slowest two-hander you can find: slow, big hits work best with it.
+tip|ret-solo|one|spell|Hammer of Justice|any|With Seal of Command up, stun first: Judgement then hits twice as hard. 1 minute wait.
+tip|ret-solo|one|macro|solo-main|any|Right after the stun, then whenever it's ready: Holy Strike and Judgement. With no seal up, Judgement is dark.
+tip|ret-solo|one|spell|Seal of Righteousness|any|Your seal until 20. From 40, for one hit only: after 3 hits with Seal of Command, press it, hit once, go back.
+tip|ret-solo|one|spell|Exorcism|any|From 20, only on Undead and Demons. It reaches 30 yards, so start the fight with it.
+tip|ret-solo|one|spell|Hammer of Wrath|any|From 44, when the enemy has 20% health or less. It reaches 30 yards: good for one that runs.
+tip|ret-solo|one|do|Nearly dead? Just hit|any|If your next swing will kill it, save your mana. You need that mana to heal.
+
+when|prot-solo,aoe-solo|one|One enemy|Slow and safe. One enemy takes a while, so save your mana.
+tip|prot-solo,aoe-solo|one|macro|tank-main|any|Holy Strike and Judgement, whenever they're ready. Once you have Holy Shield, that's the first press, so press again.
+tip|prot-solo,aoe-solo|one|spell|Seal of Fury|any|Keep it up. Judgement doesn't use it up. With no seal, Judgement is dark.
+tip|prot-solo,aoe-solo|one|spell|Exorcism|any|From 20, only on Undead and Demons. It reaches 30 yards, so start the fight with it.
+tip|prot-solo,aoe-solo|one|do|Shield or two-hander?|any|Until about 20, a two-hander kills faster. After that use a one-hander and shield: you can fight more at once.
+tip|prot-solo,aoe-solo|one|do|Press, then wait|any|Your mana starts to come back 5 seconds after your last spell. So use things close together, then only swing.
+
+when|holy-solo|one|One enemy|You fight with your weapon, and heal when you need to.
+tip|holy-solo|one|macro|solo-main|any|Holy Strike and Judgement, whenever they're ready. With no seal up, Judgement is dark.
+tip|holy-solo|one|macro|seal-of-light-then-wisdom|any|From 30, instead of your damage seal: your hits can heal you. From 38 it's Wisdom: they can give you mana.
+tip|holy-solo|one|macro|exorcism-then-holy-shock|any|From 20 it's Exorcism: only Undead and Demons. From about 42 it's Holy Shock: heals you at once.
+tip|holy-solo|one|spell|Hammer of Justice|any|Losing health? Stun it for 3 seconds. That's time for one Holy Light that nothing slows down.
+tip|holy-solo|one|macro|holy-light|any|Right after the stun. It takes 2.5 seconds. With an enemy hitting you, it heals you.
+tip|holy-solo|one|do|Press, then wait|any|Your mana starts to come back 5 seconds after your last spell. So use things close together, then only swing.
+
+when|ret-solo|many|Two or more|Kill one at a time, and keep mana for a heal.
+tip|ret-solo|many|spell|Consecration|any|From 20, for 3 or more: Holy damage to all around you for 8 seconds. It's too expensive for one or two.
+tip|ret-solo|many|spell|Seal of Command|any|Keep it up, and hit the weakest one until it's dead.
+tip|ret-solo|many|spell|Hammer of Justice|any|Stun one while you heal, or a caster to stop its spell. You have no other way to stop one.
+tip|ret-solo|many|spell|Repentance|any|A talent, from about 33: a person (humanoid) stands still for 6 seconds at most. A hit frees it, so keep Consecration away.
+tip|ret-solo|many|macro|holy-light|any|At about half health, not later: hits slow it down.
+
+when|prot-solo,aoe-solo|many|Two or more|This is what you're good at. More hits on you mean more blocks, and blocks help you.
+tip|prot-solo,aoe-solo|many|spell|Consecration|any|From 20, when they're all next to you. The first 4 take the most damage. Leave it out when you're low on mana.
+tip|prot-solo,aoe-solo|many|macro|tank-main|any|Keep pressing it. Once you have Holy Shield it adds that: more blocks, and each one hurts the enemy you block.
+tip|prot-solo,aoe-solo|many|spell|Seal of Fury|any|Keep it up: small shields for you with every hit.
+tip|prot-solo,aoe-solo|many|do|Up to 4, up close|any|With Shield Specialization your blocks give you mana, so pick enemies that hit you. Casters give you no blocks.
+tip|prot-solo,aoe-solo|many|macro|flash-of-light|any|From 20: a quick heal for you when they've taken a bit off.
+
+when|holy-solo|many|Two or more|You kill slowly, so two is a lot. Stay healthy, and take them one by one.
+tip|holy-solo|many|spell|Hammer of Justice|any|Stun one, and heal or hit the other in that time. 1 minute wait.
+tip|holy-solo|many|macro|flash-of-light|any|From 20: takes 1.5 seconds, so it's easier to finish while they hit you. Use it early.
+tip|holy-solo|many|macro|seal-of-light-then-wisdom|any|A long fight: from 30 your hits can heal you, from 38 they can give you mana.
+tip|holy-solo|many|spell|Consecration|any|From 20, for 3 or more, with plenty of mana: Holy damage to all around you for 8 seconds.
+tip|holy-solo|many|macro|bubble|any|Too many? Press it and heal to full inside. From 34 it's 10 to 12 seconds. 5 minute wait.
+
+when|ret-solo,prot-solo,holy-solo,aoe-solo|hard|A hard one, or a caster|Start full, and use your long waits: that's what they're for.
+tip|ret-solo,prot-solo,holy-solo,aoe-solo|hard|spell|Seal of the Crusader|any|Use it first, press your main button once, then your usual seal. It takes more Holy damage while you keep hitting it.
+tip|ret-solo,prot-solo,holy-solo,aoe-solo|hard|spell|Hammer of Justice|any|A caster: stun it in the middle of its big spell or heal. Any other: stun it, and heal yourself.
+tip|ret-solo,holy-solo|hard|macro|bubble|any|At low health, press it, then heal. Until 34 you can't hit in it. After that you can, for half damage.
+tip|prot-solo,aoe-solo|hard|macro|bulwark|any|With the talent: takes as much damage as your full health, for 8 seconds. Keep hitting. Until then, heal up inside it.
+tip|ret-solo,prot-solo,aoe-solo|hard|macro|holy-light|any|Your big heal, 2.5 seconds: while it's stunned, or while your protection is up.
+tip|holy-solo|hard|macro|holy-light|any|While it's stunned, or inside your bubble. From about 14 your talent also helps: hits often don't slow it.
+tip|ret-solo,prot-solo,holy-solo,aoe-solo|hard|spell|Lay on Hands|any|From 10, last of all, when your mana is gone too: it takes what's left, and fills your health. 20 minute wait.
+
+when|ret-solo,prot-solo,holy-solo,aoe-solo|rest|Between fights|Heal with your mana, then drink. You hardly need food.
+tip|ret-solo,prot-solo,holy-solo,aoe-solo|rest|macro|holy-light|any|Heal yourself up with the mana you have left, then drink that back. It's quicker than eating.
+tip|ret-solo,prot-solo,holy-solo,aoe-solo|rest|macro|flash-of-light|any|From 20: for a little missing health, it costs less.
+tip|ret-solo,prot-solo,holy-solo,aoe-solo|rest|do|Always carry water|any|Out of mana, you can't heal or protect yourself. Drink at about half.
+tip|ret-solo,prot-solo,holy-solo,aoe-solo|rest|spell|Cannibalize|undead|Next to a dead humanoid or undead: 10 seconds, and it brings back health and mana. 2 minute wait.
+tip|ret-solo|rest|do|Keep your weapon new|any|A better two-hander helps you more than any other piece. Do your class quest at about 20: it gives a good one.
+tip|ret-solo,prot-solo,holy-solo,aoe-solo|rest|do|Eat cooked food|any|The food buff gives 5% more experience from kills.
+
+when|ret-solo,prot-solo,holy-solo,aoe-solo|trouble|Getting away|You have more ways to live than most. Use one before you're nearly dead.
+tip|ret-solo,prot-solo,holy-solo,aoe-solo|trouble|spell|Hammer of Justice|any|One enemy: stun it, then walk away.
+tip|ret-solo,holy-solo|trouble|macro|bubble|any|Nothing can hurt you for 6 to 8 seconds, or 10 to 12 from 34. Heal in it, or run. 5 minute wait.
+tip|prot-solo,aoe-solo|trouble|macro|bulwark|any|Run while it holds: 8 seconds with the talent. Until then it's 6 or 8 seconds when nothing can hurt you.
+tip|holy-solo|trouble|macro|exorcism-then-holy-shock|any|From about 42 it's Holy Shock: heals you at once, even while you run.
+tip|ret-solo,prot-solo,holy-solo,aoe-solo|trouble|spell|Blessing of Freedom|any|From 18: slowed or stuck in place? This frees you for 10 seconds. After the fight, put your usual blessing back.
+tip|ret-solo,prot-solo,holy-solo,aoe-solo|trouble|do|Run early|any|Run back the way you came, where the enemies are dead already. Not deeper in.
+
+# Healing a dungeon
+
+when|holy-heal|pull|Before the pull|Start with full mana, and give the tank a head start.
+tip|holy-heal|pull|do|Keep an aura on|any|Retribution Aura from 16: whatever hits your group gets hurt. Is the group dying a lot? Use Devotion Aura: more armor.
+tip|holy-heal|pull|spell|Blessing of Kings|any|From 20, for the tank and anyone you're not sure about: 10% more of every stat, for an hour. For casters, Wisdom, from 14.
+tip|holy-heal|pull|macro|blessing-or-vigil|any|Before the fight it's Blessing of Might, for friends who fight up close. Each friend can have one blessing from you.
+tip|holy-heal|pull|spell|Oath of Light|any|A talent, from about 37: on the tank. Your heals on the tank are bigger, for an hour.
+tip|holy-heal|pull|do|Select the tank|any|Click the tank's party frame once, and leave it selected. All your heal keys then go to the tank.
+
+when|holy-heal|tank|The tank is taking hits|This is your main job. Small, cheap heals first, and big ones when they're needed.
+tip|holy-heal|tank|macro|flash-of-light|any|From 20, your main heal: small, quick and cheap. Cast it again and again.
+tip|holy-heal|tank|macro|holy-light|any|Your only heal until 20. After that, for big damage: a lot of health, but slow and expensive, so start early.
+tip|holy-heal|tank|do|A fast Holy Light|any|From about 40, a crit from Flash of Light makes Holy Light 1 second faster, for 15 seconds. That's the time to use it.
+tip|holy-heal|tank|macro|exorcism-then-holy-shock|any|From about 42 it's Holy Shock: heals at once, but costs a lot. When a slower heal would be too late.
+tip|holy-heal|tank|spell|Divine Favor|any|A talent, from about 38: your next heal is a sure crit. Then Holy Light. 2 minute wait.
+tip|holy-heal|tank|do|Stop a heal you don't need|any|Is the tank full before your cast ends? Take a step: the cast stops, and you keep the mana.
+
+when|holy-heal|group|Others are hurt too|Keep the tank alive first, then whoever is closest to dying.
+tip|holy-heal|group|do|Click who you heal|any|Click the hurt player's frame, heal, then click the tank's frame again.
+tip|holy-heal|group|macro|flash-of-light|any|From 20, for one friend at a time. Then go back to the tank.
+tip|holy-heal|group|macro|blessing-or-vigil|any|From about 52, in a fight, it's Light's Vigil: put it on one friend, best just before everyone gets hurt.
+tip|holy-heal|group|macro|exorcism-then-holy-shock|any|On the friend with Light's Vigil, within 30 seconds: Holy Shock now heals their whole party.
+tip|holy-heal|group|macro|cleanse|any|From 8: takes a poison and a disease off a friend. From 42 it takes off magic too.
+
+when|holy-heal|calm|Everyone is healthy|Save your mana now, so you have it when things get hard.
+tip|holy-heal|calm|do|Stop casting for 5 seconds|any|That's when all your mana starts to come back. From about 16 a talent lets 30% of it come back while you cast, too.
+tip|holy-heal|calm|macro|seal-of-light-then-wisdom|any|From 30, then select the enemy and press Solo Main. Hits on it can heal your friends, or give mana from 38.
+tip|holy-heal|calm|macro|solo-main|any|With that seal up, once, within 10 yards: its Judgement stays on the enemy for 40 seconds, and your own swings keep it there.
+tip|holy-heal|calm|do|Drink between pulls|any|Whenever you're not near full. Say so in chat, and the tank will wait. Fill your bags with water before you go in.
+tip|holy-heal|calm|spell|Cannibalize|undead|Next to a dead humanoid or undead: 10 seconds, and it brings back health and mana. 2 minute wait.
+tip|holy-heal|calm|spell|Redemption|any|From a class quest at 12: brings a dead friend back, but only after the fight.
+
+when|holy-heal|trouble|When it goes wrong|You're tough for a healer. Stay near the tank, and keep healing.
+tip|holy-heal|trouble|do|Walk to the tank|any|An enemy on you? Bring it to the tank. If you run away, the tank can't reach it.
+tip|holy-heal|trouble|spell|Hammer of Justice|any|From 8: stuns the enemy on you, so you can finish a heal. It also stops a dangerous spell. 1 minute wait.
+tip|holy-heal|trouble|macro|bubble|any|Nothing can hurt you for 6 to 8 seconds, or 10 to 12 from 34, and you can still heal. Enemies on you go to someone else.
+tip|holy-heal|trouble|do|Who to save first|any|The tank, then yourself, then the others. With no tank or no healer, everyone dies.
+tip|holy-heal|trouble|spell|Blessing of Protection|any|From 10, on a caster who's being hit, never the tank: nothing physical hurts them for 6 seconds or more. 5 minute wait.
+tip|holy-heal|trouble|spell|Lay on Hands|any|From 10, when your mana is gone and the tank is dying: a huge heal at once. 20 minute wait.
+
+# AoE farming (2027-01-01): many weak enemies at once, alone. From Noob to Boss's Forever paladin AoE
+# farming guide (updated 2026-12-26: pairs from 20, Holy Shield at 30, when to stop) and Kami Labs'
+# Forever guide (2026-12-01: never turn your back, Holy Strike and Consecration whenever they're
+# ready, what to keep for emergencies). Spell numbers are from the Forever tooltips.
+when|farm|pull|Pick the right ones|Ones that fight up close, and no higher level than you. Two at a time from 20.
+tip|farm|pull|do|Up close only|any|Casters and shooters stay out of your circle, and you can't block a spell. Leave them, or kill them alone first.
+tip|farm|pull|do|Shield and one-hander|any|Blocks are how you live, and with Shield Specialization they give you mana. No shield, no farming.
+tip|farm|pull|spell|Righteous Fury|any|Once you have Improved Righteous Fury (a talent): you take less damage while it's on. It lasts 30 minutes.
+tip|farm|pull|do|Retribution Aura|any|From 16: everything that hits you gets hurt. Hit too hard? Use Devotion Aura: more armor.
+tip|farm|pull|macro|blessing-or-hammer|any|With no friend selected it's Blessing of Might on you. Drinking a lot? Use Blessing of Wisdom, from 14.
+tip|farm|pull|spell|Seal of Fury|any|From 10, just before you go in: with a shield on, each of your hits gives you a small shield that takes damage.
+when|farm|gather|Bring them together|Get them in front of you, then stand still.
+tip|farm|gather|do|One more, then back up|any|Hit the one on the outside, pick up the next, and walk backward until all of them are in front of you.
+tip|farm|gather|do|Never turn your back|any|You can't block, parry or dodge what's behind you. Look at them, even while you move.
+tip|farm|gather|do|Start with two|any|Healthy and with mana left at the end? Take one more next time. Most of what you do works on up to 4.
+when|farm|fight|They're all on you|Press Consecration once, then hit until it's over.
+tip|farm|fight|spell|Consecration|any|From 20, when the last one is in and you stand still. The first 4 take the most. Again only if they'll live through it.
+tip|farm|fight|macro|tank-main|any|Again and again: Holy Strike and Judgement. Once you have Holy Shield, that comes first: each block hurts the enemy.
+tip|farm|fight|spell|Seal of Fury|any|Back on when it runs out, every 30 seconds.
+tip|farm|fight|spell|Hammer of Justice|any|On one that runs away, before it brings friends. Or for a heal that nobody slows. 1 minute wait.
+tip|farm|fight|do|Only one left? Just swing|any|No more Consecration for a single one. Keep that mana for a heal.
+when|farm|trouble|Too many|Use one big button early, and heal behind it.
+tip|farm|trouble|macro|bulwark|any|With the talent: takes as much damage as your full health, for 8 seconds. 5 minute wait, or 4 with Sacred Duty.
+tip|farm|trouble|macro|holy-light|any|Your big heal, 2.5 seconds. Cast it while Bulwark takes the hits for you.
+tip|farm|trouble|spell|Lay on Hands|any|From 10, last of all: fills your health, and takes the mana you have left. 20 minute wait.
+tip|farm|trouble|do|Or run early|any|Back the way you came, where they're dead already. You run faster with Pursuit of Justice, a talent.
+when|farm|rest|Before the next ones|Time you sit and drink counts too. Smaller and faster often wins.
+tip|farm|rest|macro|flash-of-light|any|From 20: heal yourself with the mana you have left, then drink it back.
+tip|farm|rest|do|A full drink each time?|any|Then take fewer, or use Consecration once. Healthy but out of mana means too much Consecration.
+tip|farm|rest|do|Look at your shield|any|Blocks wear it out fast. Repair before you start, or carry a second one.
+tip|farm|rest|do|Green names? Move on|any|When their names turn green, they give less experience. Find the next place at your level.

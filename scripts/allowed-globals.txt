@@ -1,0 +1,8 @@
+# Globals an addon file may write (luac's SETGLOBAL), one per line.
+# Everything else must be local. Tables set through _G.Name are explicit and not listed here.
+
+# Playbook: SavedVariables tables from Playbook.toc, and the /playbook and /pb commands
+PlaybookDB
+PlaybookCharDB
+SLASH_PLAYBOOK1
+SLASH_PLAYBOOK2

@@ -1,0 +1,12 @@
+name: Blessing of Might (target or you)
+button: Blessing
+class: paladin
+races: any
+level: 4
+tree: any
+use: leveling, dungeons
+status: untested
+about: Blessing of Might on the friend you selected, else on you.
+---
+#showtooltip Blessing of Might
+/cast [help,nodead][@player] Blessing of Might

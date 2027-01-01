@@ -1,0 +1,203 @@
+# The druid's talent plan: the order to spend talent points in, one step per talent raised.
+# Playbook's Talents screen and the class page show it; tools/macros.lua checks every point
+# against data/talents/druid.txt (row gates, what a talent needs, ranks, 51 points at most).
+#
+# Seven builds. Four are from a Wowhead Forever leveling guide each, so a player can pick the one that fits:
+# Feral (Cat Form questing, the one the key plan is built for), Feral tank (Bear Form for dungeons),
+# Balance (casting and DoTs) and Restoration (healing dungeons). Each follows its guide's point
+# order; the why lines are ours. Icy Veins, Method, Timesaver and Warcraft Tavern were compared
+# (read 2026-12-27): Method and Timesaver call Feral the leveling pick, and the Feral builds share
+# their first 30 or so points.
+#
+# Feral follows Wowhead's Forever Feral leveling guide (modified 2026-12-02, layout vkndmh, build
+# -50232002123112125011-05533000001): 34 Feral, then 17 Restoration for mana and self-healing.
+# Icy Veins (9/32/10), Timesaver (7/34/10) and Warcraft Tavern (9/37/5) take the same Feral core
+# and spend the last points on Balance crit and hit instead.
+#
+# build|slug|label
+# step|build|talent|rank it goes up to|why (one short sentence, 140 letters at most)
+
+build|feral|Feral, for questing alone in Cat Form
+step|feral|Ferocity|5|Maul, Swipe, Claw and Rake cost 5 less Rage or Energy: more attacks per fight.
+step|feral|Feral Swiftness|2|30% faster in Cat Form and 4% more dodge: you run between quests much faster.
+step|feral|Feral Instinct|3|Swipe hits 30% harder, and Prowl is harder for mobs to see through.
+step|feral|Feral Charge|1|Bear Form: charge a mob and stop its cast. Cat Form: leap behind it, ready to Shred.
+step|feral|Savage Fury|2|Claw, Rake, Shred, Maul and Swipe hit 10% harder.
+step|feral|Sharpened Claws|2|6% more crit in Bear and Cat Form.
+step|feral|Predatory Discipline|1|Ferocious Bite no longer burns your spare Energy, and still hits harder with it.
+step|feral|Blood Frenzy|2|A Cat crit with Claw, Rake or Shred adds an extra combo point; a Bear crit gives 5 more Rage.
+step|feral|Lacerate|1|A stacking bleed with high threat: your Bear Form opener on a tough mob.
+step|feral|Predatory Strikes|1|More attack power in Bear and Cat Form, growing with your level.
+step|feral|Leader of the Pack|1|3% more crit for you and your party while you're in Bear or Cat Form.
+step|feral|Natural Instinct|2|Your melee crits hit 20% harder, and your heals grow with your Intellect.
+step|feral|Predatory Strikes|3|Much more attack power in Bear and Cat Form: 150% of your level.
+step|feral|Rend and Tear|5|15% more melee damage on bleeding targets: keep Rake and Rip up.
+step|feral|Shifting Power|1|Turns mana into 40 Energy at once: use it when Energy runs low.
+step|feral|Primal Bite|1|A hard Bear Form bite with lots of threat. Use it on cooldown.
+step|feral|Heart of the Wild|5|10% more Intellect, 20% more Stamina in Bear Form, 10% more Strength in Cat Form.
+step|feral|Natural Shapeshifter|3|Shifting costs 30% less mana, so you can shift out to heal more often.
+step|feral|Reflection|3|Half your mana regeneration keeps going while you cast, so less drinking.
+step|feral|Naturalist|5|You deal 10% more damage, and Healing Touch casts 0.5 seconds faster.
+step|feral|Swiftmend|1|An instant heal on a target with your Rejuvenation or Regrowth: a quick top-up between pulls.
+step|feral|Brutal Impact|2|Bash and Pounce stun 1 second longer, and Bash comes back 30 seconds sooner.
+
+# Feral tank follows the build Wowhead's Forever Feral tank leveling guide recommends for most
+# people (modified 2026-12-07, layout vkndmh, build -55200002123112125011-05533000001, the
+# Restoration version): the same Feral core with Furor for Rage, then Restoration for mana.
+build|bear|Feral tank, for tanking while you level
+
+step|bear|Ferocity|5|Maul, Swipe, Claw and Rake cost 5 less Rage or Energy: more attacks per fight.
+step|bear|Furor|3|A 60% chance of 10 Rage when you shift into Bear Form, and Energy back when you shift to Cat.
+step|bear|Feral Swiftness|2|30% faster in Cat Form and 4% more dodge: you run between quests much faster.
+step|bear|Feral Charge|1|Bear Form: charge a mob and stop its cast. Cat Form: leap behind it, ready to Shred.
+step|bear|Savage Fury|2|Claw, Rake, Shred, Maul and Swipe hit 10% harder.
+step|bear|Sharpened Claws|2|6% more crit in Bear and Cat Form.
+step|bear|Lacerate|1|A stacking bleed with high threat: stack it on the mob you're tanking.
+step|bear|Predatory Discipline|1|Ferocious Bite no longer burns your spare Energy, and still hits harder with it.
+step|bear|Predatory Strikes|3|Much more attack power in Bear and Cat Form: 150% of your level.
+step|bear|Leader of the Pack|1|3% more crit for you and your party while you're in Bear or Cat Form.
+step|bear|Natural Instinct|2|Your melee crits hit 20% harder, and your heals grow with your Intellect.
+step|bear|Blood Frenzy|1|A Bear Form crit has a 50% chance of 5 more Rage.
+step|bear|Furor|4|An 80% chance of 10 Rage when you shift into Bear Form.
+step|bear|Rend and Tear|4|12% more melee damage on bleeding targets, such as your Lacerate's.
+step|bear|Furor|5|Shifting into Bear Form always gives 10 Rage: start every pull with Rage.
+step|bear|Primal Bite|1|A hard Bear Form bite with lots of threat. Use it on cooldown.
+step|bear|Shifting Power|1|Turns mana into 40 Energy at once, for when you're in Cat Form.
+step|bear|Heart of the Wild|5|10% more Intellect, 20% more Stamina in Bear Form, 10% more Strength in Cat Form.
+step|bear|Naturalist|5|You deal 10% more damage, and Healing Touch casts 0.5 seconds faster.
+step|bear|Natural Shapeshifter|3|Shifting costs 30% less mana, so you can shift out to heal more often.
+step|bear|Reflection|3|Half your mana regeneration keeps going while you cast, so less drinking.
+step|bear|Swiftmend|1|An instant heal on a target with your Rejuvenation or Regrowth: a quick top-up between pulls.
+step|bear|Rend and Tear|5|15% more melee damage on bleeding targets.
+step|bear|Blood Frenzy|2|Every Bear Form crit gives 5 more Rage, and Cat crits add a combo point.
+
+# Balance follows Wowhead's Forever Balance leveling guide (modified 2026-12-19, layout vgakgd,
+# build 5532220115001301--5053): its 44-point core. The guide leaves the last 7 points up to you and
+# names Improved Entangling Roots, Overgrowth and Improved Starfire for safety; we take those 7, last.
+# Timesaver's Balance build is the same 44-point core. Icy Veins' (33/0/18) differs.
+build|balance|Balance, for casting and DoTs: questing and groups
+
+step|balance|Starlight Wrath|5|Wrath and Starfire cast 0.5 seconds faster, and Wrath costs half the mana.
+step|balance|Moonglow|3|Your damage spells cost 25% less mana.
+step|balance|Moon and Stars|2|Moonfire hits 10% harder and crits more; hits no longer slow your Starfire cast.
+step|balance|Nature's Majesty|2|4% more crit with spells and melee.
+step|balance|Nature's Splendor|1|Moonfire, Rejuvenation, Regrowth and Insect Swarm last longer.
+step|balance|Nature's Reach|2|Your Balance spells reach 20% farther and hit 4% more often.
+step|balance|Insect Swarm|1|A second DoT for your pulls: Nature damage over 12 seconds, and the target misses more.
+step|balance|Vengeance|5|Your Arcane and Nature crits hit much harder: their crit bonus is 100% bigger.
+step|balance|Eclipse|3|Wrath crits 20% more often, and each Wrath makes your next Starfires cast faster.
+step|balance|Nature's Grace|1|After a spell crit, you cast 10% faster for 3 seconds.
+step|balance|Genesis|5|Your DoTs and HoTs (Moonfire, Insect Swarm, Rejuvenation) do 10% more.
+step|balance|Moonkin Form|1|10% more Arcane and Nature damage, much more armor, and 3% crit for your party.
+step|balance|Nature's Focus|5|A 70% chance that a hit doesn't slow the Wrath or heal you're casting.
+step|balance|Reflection|3|Half your mana regeneration keeps going while you cast, so less drinking.
+step|balance|Naturalist|5|You deal 10% more damage, and Healing Touch casts 0.5 seconds faster.
+step|balance|Improved Entangling Roots|3|Entangling Roots hits 75% harder, and a rooted mob can take more damage before it breaks free.
+step|balance|Overgrowth|2|Entangling Roots can hold 2 more mobs at once: root a whole pull.
+step|balance|Improved Starfire|2|Starfire gets a 15% chance to stun the target for 3 seconds.
+
+# Restoration follows the Strictly Healing build of Wowhead's Forever Restoration leveling guide
+# (modified 2026-12-13, layout vkndmh, build 55002001--5553005103113051), for leveling mostly by
+# healing dungeons. The guide's other build (HoTs and DoTs) is for questing; Balance covers that
+# here. Warcraft Tavern's Restoration build is the same split (13/0/38); Icy Veins' is 18/0/33.
+build|restoration|Restoration, for leveling by healing, and for raids
+
+step|restoration|Starlight Wrath|5|Wrath casts 0.5 seconds faster and costs half the mana: your damage while questing.
+step|restoration|Nature's Focus|5|A 70% chance that a hit doesn't slow the heal you're casting.
+step|restoration|Reflection|3|Half your mana regeneration keeps going while you cast, so less drinking.
+step|restoration|Naturalist|3|Healing Touch casts 0.3 seconds faster, and you deal 6% more damage.
+step|restoration|Bloom|1|When Rejuvenation or Regrowth runs out, the target gets a free heal based on your Spirit.
+step|restoration|Naturalist|5|Healing Touch casts 0.5 seconds faster, and you deal 10% more damage.
+step|restoration|Gift of Nature|1|Your heals heal 2% more.
+step|restoration|Swiftmend|1|An instant heal on a target with your Rejuvenation or Regrowth: your emergency button.
+step|restoration|Improved Rejuvenation|3|Rejuvenation heals 15% more.
+step|restoration|Gift of Nature|2|Your heals heal 4% more.
+step|restoration|Nature's Swiftness|1|Your next Nature spell is instant: a free Healing Touch when someone is about to die.
+step|restoration|Living Spirit|3|15% more Spirit: more mana regeneration, and bigger Bloom heals.
+step|restoration|Gift of Nature|3|Your heals heal 6% more.
+step|restoration|Improved Regrowth|5|Regrowth crits 50% more often.
+step|restoration|Wild Growth|1|Heals your whole party over 7 seconds, fastest at first.
+step|restoration|Nature's Majesty|2|4% more crit with spells and melee.
+step|restoration|Genesis|3|Your HoTs heal 6% more.
+step|restoration|Nature's Splendor|1|Rejuvenation and Regrowth last longer, so they heal more per cast.
+step|restoration|Genesis|5|Your HoTs heal 10% more in all.
+step|restoration|Gift of Nature|5|Your heals heal 10% more in all.
+step|restoration|Heart of the Wild|5|10% more Intellect: a bigger mana pool.
+
+# Feral for groups follows the dungeon and raid build of Wowhead's Forever Feral talent builds page
+# (layout v2, 050022-53200032123012124001-055, read 2026-12-29). Our order takes the Feral tree first,
+# so Shifting Power still comes at 41; the page lists the Balance points first.
+build|feral-group|Feral, for damage in dungeons and raids
+step|feral-group|Ferocity|5|Maul, Swipe, Claw and Rake cost 5 less Rage or Energy: more attacks per fight.
+step|feral-group|Feral Swiftness|2|30% faster in Cat Form and 4% more dodge: you run between quests much faster.
+step|feral-group|Furor|3|A 60% chance of 10 Rage when you shift into Bear Form, and Energy back when you shift to Cat.
+step|feral-group|Shredding Attacks|3|Shred costs 18 less Energy, so you get more of them from behind.
+step|feral-group|Savage Fury|2|Claw, Rake, Shred, Maul and Swipe hit 10% harder.
+step|feral-group|Feral Charge|1|Bear Form: charge a mob and stop its cast. Cat Form: leap behind it, ready to Shred.
+step|feral-group|Sharpened Claws|2|6% more crit in Bear and Cat Form.
+step|feral-group|Predatory Strikes|3|Much more attack power in Bear and Cat Form: 150% of your level.
+step|feral-group|Predatory Discipline|1|Ferocious Bite no longer burns your spare Energy, and still hits harder with it.
+step|feral-group|Blood Frenzy|2|A Cat crit with Claw, Rake or Shred adds an extra combo point; a Bear crit gives 5 more Rage.
+step|feral-group|Leader of the Pack|1|3% more crit for you and your party while you're in Bear or Cat Form.
+step|feral-group|Natural Instinct|2|Your melee crits hit 20% harder, and your heals grow with your Intellect.
+step|feral-group|Rend and Tear|4|12% more melee damage on bleeding targets, such as your Lacerate's.
+step|feral-group|Shifting Power|1|Turns mana into 40 Energy at once: use it when Energy runs low.
+step|feral-group|Heart of the Wild|5|10% more Intellect, 20% more Stamina in Bear Form, 10% more Strength in Cat Form.
+step|feral-group|Naturalist|5|You deal 10% more damage, and Healing Touch casts 0.5 seconds faster.
+step|feral-group|Genesis|5|Your DoTs and HoTs (Moonfire, Insect Swarm, Rejuvenation) do 10% more.
+step|feral-group|Nature's Majesty|2|4% more crit with spells and melee.
+step|feral-group|Nature's Reach|2|Your Balance spells reach 20% farther and hit 4% more often.
+
+# Feral tank for groups follows the Hybrid build Wowhead's Forever Feral tank talent page recommends
+# for most people (layout v2, 050022-50230302123110124011-055, read 2026-12-29). Our order takes the
+# Feral tree first, with Feral Charge at 20 and Lacerate at 25, as in the leveling build.
+build|bear-group|Feral tank, for dungeons and raids, with cat damage
+step|bear-group|Ferocity|5|Maul, Swipe, Claw and Rake cost 5 less Rage or Energy: more attacks per fight.
+step|bear-group|Feral Swiftness|2|30% faster in Cat Form and 4% more dodge: you run between quests much faster.
+step|bear-group|Feral Instinct|3|Swipe hits 30% harder, and Prowl is harder for mobs to see through.
+step|bear-group|Feral Charge|1|Bear Form: charge a mob and stop its cast. Cat Form: leap behind it, ready to Shred.
+step|bear-group|Savage Fury|2|Claw, Rake, Shred, Maul and Swipe hit 10% harder.
+step|bear-group|Sharpened Claws|2|6% more crit in Bear and Cat Form.
+step|bear-group|Lacerate|1|A stacking bleed with high threat: stack it on the mob you're tanking.
+step|bear-group|Thick Hide|3|Much more armor in Bear Form, growing with your level, and more again from defense on your gear.
+step|bear-group|Predatory Discipline|1|Ferocious Bite no longer burns your spare Energy, and still hits harder with it.
+step|bear-group|Leader of the Pack|1|3% more crit for you and your party while you're in Bear or Cat Form.
+step|bear-group|Natural Instinct|2|Your melee crits hit 20% harder, and your heals grow with your Intellect.
+step|bear-group|Predatory Strikes|3|Much more attack power in Bear and Cat Form: 150% of your level.
+step|bear-group|Rend and Tear|4|12% more melee damage on bleeding targets, such as your Lacerate's.
+step|bear-group|Primal Bite|1|A hard Bear Form bite with lots of threat. Use it on cooldown.
+step|bear-group|Shifting Power|1|Turns mana into 40 Energy at once, for when you're in Cat Form.
+step|bear-group|Heart of the Wild|5|10% more Intellect, 20% more Stamina in Bear Form, 10% more Strength in Cat Form.
+step|bear-group|Naturalist|5|You deal 10% more damage, and Healing Touch casts 0.5 seconds faster.
+step|bear-group|Genesis|5|Your DoTs and HoTs (Moonfire, Insect Swarm, Rejuvenation) do 10% more.
+step|bear-group|Nature's Majesty|2|4% more crit with spells and melee.
+step|bear-group|Nature's Reach|2|Your Balance spells reach 20% farther and hit 4% more often.
+
+# Restoration for dungeons follows the first dungeon build of Wowhead's Forever Restoration talent
+# builds page (layout vkndmh, 552022011--0553005103113051, read 2026-12-29). The page gives no order:
+# ours keeps the leveling build's levels for Swiftmend (30), Nature's Swiftness (35) and Wild Growth
+# (45). The page's first raid build is our usual Restoration build.
+build|restoration-group|Restoration, for healing dungeons
+step|restoration-group|Starlight Wrath|5|Wrath casts 0.5 seconds faster and costs half the mana: your damage while questing.
+step|restoration-group|Heart of the Wild|5|10% more Intellect: a bigger mana pool.
+step|restoration-group|Reflection|3|Half your mana regeneration keeps going while you cast, so less drinking.
+step|restoration-group|Naturalist|3|Healing Touch casts 0.3 seconds faster, and you deal 6% more damage.
+step|restoration-group|Bloom|1|When Rejuvenation or Regrowth runs out, the target gets a free heal based on your Spirit.
+step|restoration-group|Naturalist|5|Healing Touch casts 0.5 seconds faster, and you deal 10% more damage.
+step|restoration-group|Gift of Nature|1|Your heals heal 2% more.
+step|restoration-group|Swiftmend|1|An instant heal on a target with your Rejuvenation or Regrowth: your emergency button.
+step|restoration-group|Improved Rejuvenation|3|Rejuvenation heals 15% more.
+step|restoration-group|Gift of Nature|2|Your heals heal 4% more.
+step|restoration-group|Nature's Swiftness|1|Your next Nature spell is instant: a free Healing Touch when someone is about to die.
+step|restoration-group|Living Spirit|3|15% more Spirit: more mana regeneration, and bigger Bloom heals.
+step|restoration-group|Gift of Nature|3|Your heals heal 6% more.
+step|restoration-group|Improved Regrowth|5|Regrowth crits 50% more often.
+step|restoration-group|Wild Growth|1|Heals your whole party over 7 seconds, fastest at first.
+step|restoration-group|Gift of Nature|5|Your heals heal 10% more in all.
+step|restoration-group|Nature's Majesty|2|4% more crit with spells and melee.
+step|restoration-group|Genesis|3|Your HoTs heal 6% more.
+step|restoration-group|Nature's Splendor|1|Rejuvenation and Regrowth last longer, so they heal more per cast.
+step|restoration-group|Genesis|5|Your HoTs heal 10% more in all.
+step|restoration-group|Moonglow|2|Your damage spells cost 17% less mana.
+step|restoration-group|Nature's Reach|2|Your Balance spells reach 20% farther and hit 4% more often.
+step|restoration-group|Insect Swarm|1|A second DoT for your pulls: Nature damage over 12 seconds, and the target misses more.

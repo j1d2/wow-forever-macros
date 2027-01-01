@@ -1,0 +1,15 @@
+name: Sinister Strike, then Mutilate
+button: SS Mutilate
+class: rogue
+races: any
+level: 1
+tree: assassination
+use: leveling
+status: untested
+about: Your builder: Sinister Strike, then Mutilate once you take it (an Assassination talent, about 40), as an Update on the same key.
+---
+#showtooltip
+/cast Sinister Strike
+--- level 40
+#showtooltip
+/cast Mutilate

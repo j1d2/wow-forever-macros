@@ -1,0 +1,186 @@
+# How to play a warrior: short steps for each role and situation, for Playbook's How to Play screen
+# and the class page. Checked by tools/macros.lua. A step's key isn't written here: it's looked up in
+# the key plan (keys.txt, or the player's own changes in Playbook).
+#
+# role|slug|label|key roles|builds    what the player is doing; the keys.txt roles its keys are looked
+#                                     up in, first one first; and the talent builds it's for
+# when|roles|slug|label|goal          a situation, for one or more roles, and its goal in one sentence
+# tip|roles|when|kind|name|races|text one step, in order (1 to 7 for each situation)
+#   kind: macro (name = a .macro file here), spell (data/spells or a racial), avoid (a spell to leave
+#   alone) or do (name = a short title); races: any, or a list for a racial; text: 140 letters at most
+#
+# Sources, all for Forever, read 2026-12-31, in our own words: Wowhead's warrior rotation and leveling
+# guides for each tree, and the spell tooltips. Thunder Clap first on packs, then Shield Block and
+# Revenge; Shield Wall before the damage, not after: Wowhead's Protection rotation. Retaliation, then
+# back to Defensive Stance: Method's Protection guide. Revenge on the enemy you hold least: LootGuard's.
+# One Sunder on each enemy of a pack, after Thunder Clap and Demoralizing Shout: stillsixty.com, and a
+# level 22 tank who did it in a dungeon and found it helped (2026-12-31). Wowhead's level 30 page says
+# the threat of Sunder and Demoralizing Shout has been fixed since the beta, though it still carries the old
+# line from its level 20 page against tab-Sunder. Charge comes before Bloodrage (Wowhead's level 20 order),
+# as Bloodrage may put you in combat, and then Charge doesn't work.
+# Solo Protection: Charge in Battle Stance, then fight in Defensive Stance; from 25 Vanguard means you can
+# stay there: RankedBoost's leveling page (2026-12-28), Method's and Wowhead's leveling guides. Shield Block
+# and Revenge on one key: Timesaver's macro page. Victory Rush needs no stance, and Charge, Overpower and
+# Retaliation need Battle Stance: the tooltips. Bandages, food, weapons: Timesaver and Wowhead.
+# Our own macros, on no page we found: Taunt Rush, and the Charge line in Revenge Block.
+# Our own advice, from no guide: marking a target, corners, facing, watching the group, waiting for the
+# tank, Intimidating Shout to get away, and running.
+role|tank|Tank: dungeons|defensive,battle|protection,protection-group
+role|prot-solo|Solo: leveling|battle,defensive|protection,protection-group
+role|arms-dps|Damage: dungeons|battle,berserker,defensive|arms,arms-group
+role|arms-solo|Solo: leveling|battle,berserker,defensive|arms,arms-group
+role|fury-dps|Damage: dungeons|battle,berserker,defensive|fury,fury-group
+role|fury-solo|Solo: leveling|battle,berserker,defensive|fury,fury-group
+
+# Tank
+
+when|tank|pull|Before the pull|Start with rage, and bring the enemies to you.
+tip|tank|pull|do|Mark a target|any|Put Skull on the enemy that should die first: a healer or caster if there is one. The group hits that one.
+tip|tank|pull|macro|solo-main|any|One way in: Charge from 8 to 25 yards, for rage and a short stun. Do it first: it only works before the fight.
+tip|tank|pull|macro|bloodrage-shout|any|Right after you Charge, press it twice: Bloodrage for rage, then Battle Shout. No Charge? Press it just before you pull.
+tip|tank|pull|macro|stance-swap|any|Be in Defensive Stance when they reach you: 80% more threat, and you take 10% less damage.
+tip|tank|pull|do|Use a corner|any|Casters stay back and shoot. Step behind a corner, and they have to walk up to you.
+
+when|tank|pack|Holding a pack|Hit every enemy early, so none of them looks at the healer.
+tip|tank|pack|macro|thunder-shout|any|First, and again every time it's ready: Thunder Clap hits up to 4. The next press is Demoralizing Shout: softer hits.
+tip|tank|pack|spell|Revenge|any|Every time it lights up: big threat for 5 rage. Tab to the enemy you're about to lose, and use it there.
+tip|tank|pack|macro|tank-main|any|After Thunder Shout, Tab to each enemy and give it one Sunder. Then stay on Skull. From 16 it raises Shield Block too.
+tip|tank|pack|macro|rage-dump|any|Only above about 30 rage. From 20 it's Cleave, which hits two enemies.
+tip|tank|pack|spell|Taunt|any|For an enemy that's hitting someone else. It does nothing to one that's already on you.
+tip|tank|pack|do|Watch the group|any|Look at who the enemies face, not only at your target. A loose one often runs to the healer.
+tip|tank|pack|avoid|Intimidating Shout|any|It's a fear, not a taunt: they run off, and can bring more back with them.
+
+when|tank|boss|Boss|Build threat on one enemy, and take less damage.
+tip|tank|boss|spell|Revenge|any|Every time it lights up. It's your best threat for the rage.
+tip|tank|boss|macro|tank-main|any|Sunder Armor up to 5 stacks, then keep them up. From 16 it raises Shield Block too.
+tip|tank|boss|macro|thunder-shout|any|Keep both on the boss: it attacks slower and hits softer.
+tip|tank|boss|spell|Shield Bash|any|Stops a spell and blocks that kind of magic for 6 seconds. Save it for the spell that hurts most.
+tip|tank|boss|spell|Shield Wall|any|60% less damage for 12 seconds. Press it just before the big hits, not when you're nearly dead.
+tip|tank|boss|do|Turn it around|any|Face the boss away from the group. Some hit everyone in front of them.
+
+when|tank|trouble|When it goes wrong|Get loose enemies off the healer first.
+tip|tank|trouble|spell|Taunt|any|One loose enemy: Taunt it, then hit it so it stays. Ready again after 8 seconds.
+tip|tank|trouble|spell|Challenging Shout|any|Many loose enemies: all within 10 yards attack you for 6 seconds. Use them to build threat. 10 minute wait.
+tip|tank|trouble|spell|War Stomp|tauren|Stuns up to 5 enemies near you for 2 seconds: time to pick up a loose one.
+tip|tank|trouble|spell|Last Stand|any|30% more health for 20 seconds, then it goes away. It gives the healer time to catch up.
+tip|tank|trouble|spell|Shield Wall|any|60% less damage for 12 seconds, when there are more enemies than you meant to pull.
+tip|tank|trouble|spell|Retaliation|any|Go to Battle Stance, press it, go back: it stays on. For 15 seconds you hit back at everything in front of you.
+
+# Damage and solo. A role's situations show in this order, so the usual one comes first.
+
+when|arms-dps,fury-dps|pull|Before the pull|Let the tank go first, and start with rage.
+tip|arms-dps,fury-dps|pull|do|Give the tank 3 seconds|any|Let the tank hit everything first. Hit early, and the enemies turn to you.
+tip|arms-dps,fury-dps|pull|macro|solo-main|any|Then Charge in, from 8 to 25 yards. It gives rage, and only works before you're in the fight.
+tip|arms-dps,fury-dps|pull|macro|bloodrage-shout|any|Right after the Charge, press it twice: Bloodrage for rage, then Battle Shout for the group.
+tip|arms-dps,fury-dps|pull|do|Hit Skull|any|Attack the marked enemy, or the tank's target. That's the one the tank holds best.
+
+when|prot-solo|one|One enemy, until 25|Charge in Battle Stance, then fight in Defensive Stance with your shield on.
+tip|prot-solo|one|do|Two stances|any|Battle Stance is only for the start. Defensive Stance is for the fight: you take less damage, and Revenge works there.
+tip|prot-solo|one|macro|solo-main|any|Charge from 8 to 25 yards. Press it again for Rend, on an enemy that will live a while.
+tip|prot-solo|one|spell|Victory Rush|any|Lit from your last kill? Press it now: a free hit that heals you for 10%.
+tip|prot-solo|one|macro|stance-swap|any|Now go to Defensive Stance, and stay there until it's dead. From 14 you keep 10 rage when you swap.
+tip|prot-solo|one|macro|bloodrage-shout|any|Short of rage? One press is Bloodrage: 20 rage for some of your health. Leave it when your health is low.
+tip|prot-solo|one|macro|revenge-block|any|Keep pressing it. Shield Block gives you blocks, blocks give rage and light up Revenge, and Revenge is your damage.
+tip|prot-solo|one|macro|tank-main|any|Rage to spare? Sunder Armor makes your next hits stronger. Save some rage when it's nearly dead.
+
+when|prot-solo|later|One enemy, from 25|Stay in Defensive Stance: with Vanguard, Charge works there too.
+tip|prot-solo|later|do|Take Vanguard|any|It's your level 25 talent point. Until you have it, play the way it says for "until 25".
+tip|prot-solo|later|macro|revenge-block|any|Before the fight it Charges, from 8 to 25 yards. Then keep pressing it: Shield Block and Revenge.
+tip|prot-solo|later|macro|taunt-or-victory-rush|any|When you're alone it's Victory Rush: it lights up for 20 seconds after a kill, and heals you for 10%.
+tip|prot-solo|later|spell|Shield Slam|any|From 40, whenever it's ready: your biggest hit.
+tip|prot-solo|later|macro|bloodrage-shout|any|Short of rage? One press is Bloodrage. Leave it when your health is low.
+tip|prot-solo|later|macro|tank-main|any|Rage to spare? Sunder Armor makes your next hits stronger. Save some rage when it's nearly dead.
+
+when|arms-dps|one|One enemy|Keep Rend on it, and press your big hits when they're ready.
+tip|arms-dps|one|macro|solo-main|any|Rend, then Overpower each time it lights up after a dodge. In a group, wait for the tank before you Charge.
+tip|arms-dps|one|macro|heroic-strike-then-mortal-strike|any|From 40 it's Mortal Strike: press it whenever it's ready. Before that it's Heroic Strike: only above about 40 rage.
+tip|arms-dps|one|macro|hamstring-then-slam|any|From about 39 (Improved Slam) it's Slam: whenever it's ready. Stand still for the short cast.
+tip|arms-dps|one|spell|Spearing Strike|any|A talent. It gives you 15 rage, so press it when you're short.
+tip|arms-dps|one|spell|Execute|any|Under 20% health. In a group the kill is worth the rage.
+tip|arms-dps|one|spell|Recklessness|any|From 50, Berserker Stance: a boss's last 20%. You take 20% more damage, so tell the healer.
+
+when|arms-solo|one|One enemy|Keep Rend on it, and save rage for the big hits.
+tip|arms-solo|one|do|Stay in Battle Stance|any|Charge and Overpower only work there. From 36, go to Berserker Stance just for Whirlwind, then come back.
+tip|arms-solo|one|macro|solo-main|any|Charge from 8 to 25 yards, then Rend. Overpower whenever it lights up.
+tip|arms-solo|one|spell|Victory Rush|any|For 20 seconds after a kill: a free hit that heals you for 10%. Best when you're under 90% health.
+tip|arms-solo|one|spell|Spearing Strike|any|A talent. A hit that gives you 15 rage: press it whenever it's ready.
+tip|arms-solo|one|macro|heroic-strike-then-mortal-strike|any|From 40 it's Mortal Strike: whenever it's ready. Before that it's Heroic Strike: only above about 40 rage.
+tip|arms-solo|one|macro|hamstring-then-slam|any|From about 39 (Improved Slam) it's Slam: whenever it's ready. Before that, slow an enemy that runs.
+tip|arms-solo|one|avoid|Execute|any|Usually. Solo, the rage does more good on the next enemy.
+
+when|fury-dps|one|One enemy|Until 36 stay in Battle Stance. From then on, fight in Berserker Stance.
+tip|fury-dps|one|spell|Whirlwind|any|From 36, first whenever it's ready, even on one enemy.
+tip|fury-dps|one|macro|heroic-strike-then-bloodthirst|any|From 40 it's Bloodthirst: whenever it's ready. Before that it's Heroic Strike: only above about 60 rage.
+tip|fury-dps|one|spell|Execute|any|From 24, for an enemy under 20% health.
+tip|fury-dps|one|macro|solo-main|any|In Battle Stance: Rend, and Overpower when it lights up. Wait for the tank before you Charge.
+tip|fury-dps|one|spell|Reckless Swings|any|A talent: more rage from your next 4 hits, for a quarter of your base health. Watch your health.
+tip|fury-dps|one|spell|Death Wish|any|A talent: 20% more damage for 30 seconds. Best on a boss's last 20%.
+
+when|fury-solo|one|One enemy|Charge in, keep hitting, and go straight to the next one.
+tip|fury-solo|one|do|Mostly Battle Stance|any|You take less damage there. From 36, Berserker Stance for two or more. A swap keeps only 10 rage, so don't go back and forth.
+tip|fury-solo|one|macro|solo-main|any|Charge from 8 to 25 yards, then Rend. Overpower whenever it lights up.
+tip|fury-solo|one|macro|heroic-strike-then-bloodthirst|any|From 40 it's Bloodthirst: whenever it's ready. Before that it's Heroic Strike: only when you have rage to spare.
+tip|fury-solo|one|spell|Victory Rush|any|For 20 seconds after a kill: a free hit that heals you for 10%.
+tip|fury-solo|one|spell|Execute|any|From 24, to finish an enemy off when you have less than 20 rage.
+tip|fury-solo|one|macro|bloodrage-shout|any|If you have the Gore Drinker talent, Bloodrage makes your next 3 hits heal you a little.
+tip|fury-solo|one|spell|Reckless Swings|any|A talent: more rage from your next 4 hits, for a quarter of your base health. Only above 30%.
+
+when|arms-dps|pack|A pack|Save rage for Sweeping Strikes: that's your big moment.
+tip|arms-dps|pack|do|Save rage|any|Stop pressing Cleave a few seconds before Sweeping Strikes is ready. It costs 30 rage.
+tip|arms-dps|pack|spell|Sweeping Strikes|any|Once the tank has them all. Your next 5 hits each strike a second enemy. Battle Stance only.
+tip|arms-dps|pack|spell|Whirlwind|any|Right after it: swap to Berserker Stance and hit up to 4. A swap keeps up to 25 rage, just what it costs.
+tip|arms-dps|pack|macro|solo-main|any|Back in Battle Stance: Rend on Skull, and Overpower when it lights up.
+tip|arms-dps|pack|spell|Cleave|any|Only above about 60 rage.
+
+when|fury-dps|pack|A pack|This is where Fury is strong: hit as many as you can.
+tip|fury-dps|pack|spell|Whirlwind|any|From 36, whenever it's ready: up to 4 enemies near you. Let the tank hit them first.
+tip|fury-dps|pack|spell|Death Wish|any|A talent: on a big pack, just before Whirlwind.
+tip|fury-dps|pack|spell|Bloodthirst|any|A talent, from 40: on Skull, whenever it's ready.
+tip|fury-dps|pack|spell|Cleave|any|Only above about 60 rage. Until 36 it's your one button for two enemies.
+
+when|arms-solo,fury-solo,prot-solo|many|Two or more|Make them hit softer first, then kill one at a time.
+tip|arms-solo,fury-solo,prot-solo|many|spell|Thunder Clap|any|Early in the fight: slower hits for the rest of it. From 14 press the button twice: Demoralizing Shout makes them softer too.
+tip|prot-solo|many|spell|Revenge|any|In Defensive Stance, every time it lights up. More enemies mean more blocks, so it lights up more.
+tip|prot-solo|many|macro|rage-dump|any|Only above about 30 rage. From 20 it's Cleave, which hits two enemies.
+tip|prot-solo|many|spell|Retaliation|any|Battle Stance: for 15 seconds you hit back at everything in front of you. Best with three or more on you.
+tip|arms-solo|many|spell|Sweeping Strikes|any|A talent. Your next 5 hits each strike a second enemy. Battle Stance only.
+tip|arms-solo|many|spell|Whirlwind|any|From 36, right after Sweeping Strikes: swap to Berserker Stance and hit up to 4.
+tip|arms-solo|many|spell|Cleave|any|Only above about 50 rage, so there's enough left for the rest.
+tip|fury-solo|many|spell|Death Wish|any|A talent: 20% more damage for 30 seconds. Two enemies at once is a good time for it.
+tip|fury-solo|many|spell|Whirlwind|any|From 36: after the Charge, swap to Berserker Stance and stay for this fight. It hits up to 4 enemies near you.
+tip|fury-solo|many|spell|Cleave|any|Only above about 60 rage.
+
+when|arms-solo,fury-solo,prot-solo|hard|A hard one, or a caster|Start with full health, and use your long cooldowns: that's what they're for.
+tip|arms-solo,fury-solo,prot-solo|hard|do|Your level or lower|any|You miss higher ones more, and a miss gives no rage. For an elite, bring a friend if you can.
+tip|arms-solo,fury-solo|hard|do|Put a shield on|any|One-hander, shield and Defensive Stance: you take less damage, and Shield Block and Revenge work.
+tip|arms-solo,fury-solo,prot-solo|hard|spell|Thunder Clap|any|Early, and again when it runs out. From 14 press it twice, for Demoralizing Shout: both make it hurt less.
+tip|arms-solo,fury-solo,prot-solo|hard|spell|Shield Bash|any|A caster: stop its spell with this. It needs a shield. Casters don't give you blocks, so save rage for it.
+tip|arms-solo,fury-solo,prot-solo|hard|spell|Disarm|any|An enemy with a weapon: takes it away for 10 seconds, in Defensive Stance.
+tip|prot-solo|hard|spell|Last Stand|any|A talent: 30% more health for 20 seconds. Press it before you're nearly dead.
+tip|prot-solo|hard|spell|Shield Wall|any|From 28, Defensive Stance: 60% less damage for 12 seconds. Press it at about half health.
+tip|arms-solo|hard|spell|Recklessness|any|From 50, Berserker Stance: far more crits for 15 seconds, but you take 20% more damage. To finish it off.
+tip|fury-solo|hard|spell|Death Wish|any|A talent: 20% more damage for 30 seconds, and you can't be feared.
+
+when|arms-solo,fury-solo,prot-solo|rest|Between fights|Less sitting down is what makes a warrior fast.
+tip|prot-solo|rest|macro|stance-swap|any|Until 25: back to Battle Stance, so you can Charge the next one.
+tip|arms-solo,fury-solo,prot-solo|rest|do|Go straight on|any|With enough health, Charge the next one at once: you keep your rage, and Victory Rush is still lit.
+tip|arms-solo,fury-solo,prot-solo|rest|do|Bandage first, then eat|any|Learn First Aid: bandages heal faster than food, and the cloth drops from what you kill.
+tip|arms-solo,fury-solo,prot-solo|rest|do|Eat cooked food|any|The food buff gives 5% more experience from kills.
+tip|arms-solo,fury-solo,prot-solo|rest|do|Keep your weapon new|any|A better weapon helps a warrior more than any other piece. Dungeon quests give good ones.
+
+when|arms-solo,fury-solo,prot-solo|trouble|Getting away|Leave while you still have health to do it.
+tip|arms-solo,fury-solo,prot-solo|trouble|spell|Intimidating Shout|any|Solo it's good: your target freezes, and up to 5 others near you run for 8 seconds. Go the other way.
+tip|prot-solo|trouble|macro|hamstring-then-challenging-shout|any|In Battle Stance it's Hamstring: slow the enemy, then walk away from it.
+tip|prot-solo|trouble|spell|War Stomp|tauren|Stuns everything near you for 2 seconds: a head start.
+tip|prot-solo|trouble|spell|Shield Wall|any|60% less damage for 12 seconds in Defensive Stance: enough to finish a close fight.
+tip|arms-solo|trouble|macro|hamstring-then-slam|any|Hamstring until about 39: slow the enemy, then walk away from it.
+tip|arms-solo,fury-solo|trouble|spell|Retaliation|any|Or fight on: in Battle Stance, 15 seconds of hitting back at everything in front of you.
+tip|fury-solo|trouble|macro|hamstring-then-execute|any|Hamstring until 24: slow the enemy, then walk away from it. After that, finish the one that's nearly dead.
+tip|arms-solo,fury-solo,prot-solo|trouble|do|Run early|any|Run back the way you came, where the enemies are dead already. Not deeper in.
+
+when|arms-dps,fury-dps|trouble|When it goes wrong|An enemy on you is the tank's to fix: help, don't run around.
+tip|arms-dps,fury-dps|trouble|do|Enemy on you?|any|Stop hitting and walk it to the tank. Running away keeps it out of the tank's reach.
+tip|arms-dps,fury-dps|trouble|do|Healer in trouble?|any|Hit the enemy that's on the healer, even if it isn't Skull.
+tip|arms-dps,fury-dps|trouble|macro|shield-bash-then-pummel|any|Stops a spell. Shield Bash needs a shield; from 38 it's Pummel in Berserker Stance.
+tip|arms-dps,fury-dps|trouble|spell|Taunt|any|Only if the tank is down: Defensive Stance and Taunt can save the healer.
+tip|arms-dps,fury-dps|trouble|avoid|Intimidating Shout|any|Not in a dungeon: they run off, and can bring more back with them.

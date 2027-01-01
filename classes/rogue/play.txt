@@ -1,0 +1,193 @@
+# How to play a rogue: short steps for each role and situation, for Playbook's How to Play screen
+# and the class page. Checked by tools/macros.lua. A step's key isn't written here: it's looked up in
+# the key plan (keys.txt, or the player's own changes in Playbook). The row format is at the top of
+# classes/warrior/play.txt.
+#
+# Sources, all for Forever, read 2026-12-31, in our own words: Wowhead's leveling, rotation, level 20
+# and level 30 guides for Combat, Assassination and Subtlety; the spell and item tooltips; and, where
+# named, the leveling guides of Icy Veins, Method, Warcraft Tavern and Timesaver, and the macro pages
+# of Timesaver and endgametools (saved copies).
+# Slice and Dice always running in a dungeon, at few points, and Eviscerate with what is left; points
+# into Slice and Dice when one enemy dies and the next is healthy; Kick, then Gouge and Kidney Shot
+# against casts; Sprint to a far caster: Wowhead's rotation, level 30 and leveling pages.
+# Death Mark before Rupture, both at 4 or 5 points, and no Slice and Dice then: Wowhead's Subtlety rotation page.
+# Alone: Eviscerate when the enemy is nearly dead, Slice and Dice when another is near, Shank whenever
+# it's ready, a slow weapon that isn't a dagger, bandages, and Crippling Poison for enemies that run: Wowhead.
+# Garrote if the enemy lives through it, Ambush if it doesn't, and Vanish to drop all threat: Method.
+# Coming from behind, stepping back when one turns, enemies with an eye, 10 Energy a second, Evasion
+# early, and Blind to bandage: Icy Veins. Blade Flurry next to a sapped enemy: Timesaver and endgametools.
+# Dual Wield at 10: Method and Timesaver. Walking up to weak enemies without Stealth, and points lost
+# on a switch: Warcraft Tavern. Waits of "up to 5 minutes": some builds take talents that shorten them.
+# Making poisons: Icy Veins. Putting them on: Timesaver and endgametools.
+# Cannibalize, Blood Fury and Read Leyline: their tooltips.
+#
+# Where sources differ:
+# - Talent levels are our build's (talents.txt), not a guide's: Mutilate comes at 40 (its tooltip too), not at
+#   30 as Wowhead's leveling and level 30 pages have it; Blade Flurry at 32 and Hemorrhage at 34, not 30.
+# - Two daggers for Mutilate: Icy Veins. The tooltip only says it hits with both weapons.
+# - Hemorrhage adds 40% to Garrote and Rupture (tooltip), not 15% to Rupture (Wowhead's level 30 page).
+# - Subtlety's opener: Garrote (Icy Veins, Wowhead's level 30 and rotation pages) or Ambush (Method). We
+#   say Garrote first, as it needs no dagger, and works from the front with Dirty Deeds.
+# - Deadly Poison in dungeons: on the second weapon from 30, as Wowhead's rotation pages. Alone: Instant
+#   Poison on both, and for Assassination Deadly Poison on the second from Mutilate, as its leveling page.
+#
+# No step for Feint and Expose Armor, as trainer.txt says to skip them.
+#
+# Our own advice, from no guide: hitting Skull from behind, waiting 3 seconds, asking the tank who to
+# sap, stopping and walking to the tank, Gouge on a loose enemy, checking your poisons and powders, and running back the way you came.
+role|combat-dps|Damage: dungeons|fight,stealth|combat
+role|combat-group-dps|Damage: dungeons|fight,stealth|combat-group
+role|combat-solo|Solo: leveling|fight,stealth|combat
+role|combat-group-solo|Solo: leveling|fight,stealth|combat-group
+role|assassination-dps|Damage: dungeons|fight,stealth|assassination,assassination-group
+role|assassination-solo|Solo: leveling|fight,stealth|assassination,assassination-group
+role|subtlety-dps|Damage: dungeons|fight,stealth|subtlety
+role|subtlety-group-dps|Damage: dungeons|fight,stealth|subtlety-group
+role|subtlety-solo|Solo: leveling|fight,stealth|subtlety
+role|subtlety-group-solo|Solo: leveling|fight,stealth|subtlety-group
+
+# Dungeons: before the pull
+
+when|combat-dps,assassination-dps,subtlety-dps,combat-group-dps,subtlety-group-dps|pull|Before the pull|The pull is the start of a fight. The tank does it, not you.
+tip|combat-dps,assassination-dps,subtlety-dps,combat-group-dps,subtlety-group-dps|pull|do|Poison both weapons|any|From 20, after your class quest: Instant Poison on both. From 30, Deadly Poison on the second one. It lasts 30 minutes.
+tip|assassination-dps|pull|macro|stealth|any|As the tank gets ready. You walk slowly in it, so start early. Your number keys change while you're in Stealth.
+tip|combat-dps|pull|macro|stealth-or-riposte|any|As the tank gets ready. You walk slowly in it, so start early. Your number keys change while you're in Stealth.
+tip|combat-group-dps|pull|macro|stealth|any|As the tank gets ready. You walk slowly in it, so start early. Your number keys change while you're in Stealth.
+tip|subtlety-dps,subtlety-group-dps|pull|macro|stealth-or-rupture|any|As the tank gets ready: you walk slowly in Stealth, so start early. Your number keys change while you're in it.
+tip|combat-dps,assassination-dps,subtlety-dps,combat-group-dps,subtlety-group-dps|pull|spell|Sap|any|From 10, before the fight: takes one person (a humanoid) out for 25 seconds, up to 45 at level 48. You stay in Stealth.
+tip|combat-dps,assassination-dps,subtlety-dps,combat-group-dps,subtlety-group-dps|pull|do|Ask who to sap|any|Let the tank pick, and not Skull. Then the tank pulls the others. Any damage wakes the sapped one.
+tip|subtlety-dps,subtlety-group-dps|pull|macro|pick-pocket-then-premeditation|any|From 27, on Skull: 2 combo points before your first hit. Use them within 20 seconds. 2 minute wait. Until 27 it's Pick Pocket.
+tip|combat-dps,assassination-dps,subtlety-dps,combat-group-dps,subtlety-group-dps|pull|do|Give the tank 3 seconds|any|Let the tank hit everything first. Hit early, and the enemies turn to you.
+
+# Dungeons: one enemy or a boss
+
+when|combat-dps,assassination-dps,subtlety-dps,combat-group-dps,subtlety-group-dps|one|One enemy or a boss|Small hits build combo points. Big hits, called finishers, spend them.
+tip|combat-dps,assassination-dps,subtlety-dps,combat-group-dps,subtlety-group-dps|one|do|Get behind Skull|any|Skull is the marked enemy: it dies first. Stay at its back, away from the hits the tank takes.
+tip|combat-dps,combat-group-dps|one|spell|Garrote|any|From 14, in Stealth and behind it: your first hit on a boss. It does damage for 18 seconds.
+tip|assassination-dps|one|spell|Garrote|any|From 14, in Stealth and behind it: your first hit on a boss. It does damage for 18 seconds, and longer from about 20.
+tip|subtlety-dps,subtlety-group-dps|one|spell|Garrote|any|From 14, in Stealth: your first hit. It does damage for 18 seconds. From about 20 it works from the front too.
+tip|combat-dps,combat-group-dps|one|spell|Sinister Strike|any|Your builder: each hit puts 1 combo point on that enemy, up to 5. Press it whenever nothing else here fits.
+tip|assassination-dps|one|macro|sinister-strike-then-mutilate|any|Your builder: 1 combo point a hit, up to 5. From 40 it's Mutilate: 2 points, so don't press it when you have 4 or 5.
+tip|subtlety-dps,subtlety-group-dps|one|macro|sinister-strike-then-hemorrhage|any|Your builder: 1 combo point a hit, up to 5. From 34 it's Hemorrhage: your Garrote and Rupture then do 40% more damage.
+tip|assassination-dps|one|spell|Backstab|any|Until 40, with a dagger and behind it: a stronger builder than Sinister Strike.
+tip|combat-dps,assassination-dps,combat-group-dps|one|spell|Slice and Dice|any|From 10: you attack faster. Press it at 1 or 2 points, and again each time it runs out. This comes before Eviscerate.
+tip|subtlety-dps,subtlety-group-dps|one|macro|slice-then-death-mark|any|Until 44, Slice and Dice at 1 or 2 points: faster attacks. Then it's Death Mark, at 4 or 5: 6 seconds of your damage partly hits again.
+tip|subtlety-dps,subtlety-group-dps|one|macro|stealth-or-rupture|any|In a fight it's Rupture, from 26: damage over time. At 4 or 5 points, on an enemy that lives a while. Death Mark goes first.
+tip|combat-dps,combat-group-dps|one|spell|Eviscerate|any|Slice and Dice is running? Then 4 or 5 points go here. With fewer points, only when the enemy is nearly dead.
+tip|assassination-dps|one|macro|cold-blood-eviscerate|any|Slice and Dice is running? Then 4 or 5 points go here. From 25, Cold Blood makes it a sure crit (a big hit) every 3 minutes.
+tip|subtlety-dps|one|spell|Eviscerate|any|Until 26, for 4 or 5 points when Slice and Dice is running. After that, only when the enemy is nearly dead.
+tip|subtlety-group-dps|one|macro|gouge-then-ghostly|any|From 29, when Garrote has run out: Ghostly Strike, then press again within 7 seconds for a new Garrote.
+tip|combat-dps,combat-group-dps|one|spell|Shank|any|From 24, whenever it's ready: it gives you Energy back. Not when your Energy is nearly full.
+tip|assassination-dps|one|spell|Shank|any|From 24, whenever it's ready: it gives Energy back. From 30, with Venom, your poisons also hit harder for 6 seconds.
+tip|subtlety-dps,subtlety-group-dps|one|spell|Shank|any|From 24, whenever it's ready: it gives Energy back. From about 43 it adds 2 combo points too, so not at 4 or 5.
+tip|combat-dps,combat-group-dps|one|spell|Adrenaline Rush|any|A talent, from about 42, for a boss: Energy comes back twice as fast. It goes with Blade Flurry, on the same press. 5 minute wait.
+
+# Dungeons: a pack
+
+when|combat-dps,combat-group-dps|pack|A pack|A pack is a group of enemies. Kill Skull first, and hit a second one with Blade Flurry.
+when|assassination-dps,subtlety-dps,subtlety-group-dps|pack|A pack|A pack is a group of enemies. You hit one at a time, so kill Skull, then the next.
+tip|combat-dps,combat-group-dps|pack|spell|Blade Flurry|any|A talent, from about 32: for 15 seconds you also hit a second enemy. Start it with a lot of Energy. 2 minute wait.
+tip|combat-dps,combat-group-dps|pack|spell|Blood Fury|orc|10% more attack power for 15 seconds. Good with Blade Flurry, or on a boss. 2 minute wait.
+tip|assassination-dps,subtlety-dps,subtlety-group-dps|pack|spell|Blood Fury|orc|10% more attack power for 15 seconds. Good on a big pack, or on a boss. 2 minute wait.
+tip|combat-dps,assassination-dps,subtlety-dps,combat-group-dps,subtlety-group-dps|pack|do|Points stay behind|any|Combo points stay on the enemy you hit. Build on another one, and they're lost. So spend them before you switch.
+tip|combat-dps,assassination-dps,combat-group-dps|pack|spell|Slice and Dice|any|Skull is nearly dead, and the next one is healthy? Spend your points here: you stay fast for the next one.
+tip|subtlety-dps,subtlety-group-dps|pack|macro|slice-then-death-mark|any|Until 44, when Skull is nearly dead: spend your points here, and you stay fast for the next one.
+tip|subtlety-dps,subtlety-group-dps|pack|spell|Eviscerate|any|From 44, when Skull is nearly dead: spend your points here. It's too late for Death Mark or Rupture then.
+tip|combat-dps,combat-group-dps|pack|do|Don't wake the sapped one|any|Any damage ends a Sap or a sheep. No Blade Flurry when one of them is near you.
+tip|assassination-dps,subtlety-dps,subtlety-group-dps|pack|do|Don't wake the sapped one|any|Any damage ends a Sap or a sheep. Leave it until the others are dead.
+
+# Dungeons: casters, trouble and rest
+
+when|combat-dps,assassination-dps,subtlety-dps,combat-group-dps,subtlety-group-dps|cast|Stopping spells|This is your best help to the group: fewer spells land, so there's less to heal.
+tip|combat-dps,assassination-dps,subtlety-dps,combat-group-dps,subtlety-group-dps|cast|spell|Kick|any|From 12, while an enemy casts: stops the spell, and that kind of magic for 5 seconds. Keep 25 Energy ready for it.
+tip|combat-dps,assassination-dps,subtlety-dps,combat-group-dps,subtlety-group-dps|cast|spell|Gouge|any|Kick isn't ready? This stops a cast too. The enemy must face you. It then stands still for 4 seconds, if nobody hits it.
+tip|combat-dps,assassination-dps,subtlety-dps,combat-group-dps,subtlety-group-dps|cast|spell|Kidney Shot|any|From 30, a finisher: a stun, and longer with more points. It stops a cast too, but some enemies can't be stunned.
+tip|combat-dps,assassination-dps,subtlety-dps,combat-group-dps,subtlety-group-dps|cast|macro|opener|any|From 26, in Stealth, it's Cheap Shot: a 4 second stun, good on a caster. Until then it's Sinister Strike.
+tip|combat-dps,assassination-dps,subtlety-dps,combat-group-dps,subtlety-group-dps|cast|spell|Sprint|any|From 10: is a caster standing far back? Run to it, and Kick. A long wait, up to 5 minutes.
+
+when|combat-dps,assassination-dps,subtlety-dps,combat-group-dps,subtlety-group-dps|trouble|An enemy is on you|Threat decides who they attack, and you make a lot of it. Let the tank take it back.
+tip|combat-dps,assassination-dps,subtlety-dps,combat-group-dps,subtlety-group-dps|trouble|do|Stop, and go to the tank|any|Stop attacking, and walk to the tank. If you run away, the tank can't reach the enemy.
+tip|combat-dps,assassination-dps,subtlety-dps,combat-group-dps,subtlety-group-dps|trouble|spell|Evasion|any|From 8: you dodge many more hits for 15 seconds, while the tank takes the enemy back. A long wait, up to 5 minutes.
+tip|combat-dps,assassination-dps,subtlety-dps,combat-group-dps,subtlety-group-dps|trouble|spell|Vanish|any|From 22: you hide, and your threat is gone. Start again once the tank has them. Uses Flash Powder. Up to 5 minutes' wait.
+tip|combat-dps,assassination-dps,subtlety-dps,combat-group-dps,subtlety-group-dps|trouble|spell|Gouge|any|Is one hitting the healer? Get in front of it and press this: it stands still for 4 seconds, if nobody hits it.
+tip|combat-dps,assassination-dps,subtlety-dps,combat-group-dps,subtlety-group-dps|trouble|spell|Blind|any|From 34: one enemy near you wanders for 10 seconds. Any damage ends it. Uses Blinding Powder. Up to 5 minutes' wait.
+tip|subtlety-dps,subtlety-group-dps|trouble|spell|Preparation|any|A talent, from about 35: Vanish, Evasion and Sprint are ready again at once. 10 minute wait.
+
+when|combat-dps,assassination-dps,subtlety-dps,combat-group-dps,subtlety-group-dps|rest|Between pulls|Heal yourself when you can, so the healer has mana for the tank.
+tip|combat-dps,assassination-dps,subtlety-dps,combat-group-dps,subtlety-group-dps|rest|do|Bandage yourself|any|You have no heal of your own. Learn First Aid: a bandage is quicker than food.
+tip|combat-dps,assassination-dps,subtlety-dps,combat-group-dps,subtlety-group-dps|rest|spell|Cannibalize|undead|Next to a dead humanoid or undead: 10 seconds, and it brings back health. Don't move. 2 minute wait.
+tip|combat-dps,assassination-dps,subtlety-dps,combat-group-dps,subtlety-group-dps|rest|spell|Read Leyline|skyborne-high-order|Your health comes back faster for 15 seconds. Twice as good near a ley line. 2 minute wait.
+tip|combat-dps,assassination-dps,subtlety-dps,combat-group-dps,subtlety-group-dps|rest|do|Open the locks|any|Learn Pick Lock. It opens locked chests for the group, and some locked doors in dungeons.
+tip|combat-dps,assassination-dps,subtlety-dps,combat-group-dps,subtlety-group-dps|rest|do|Put poison on again|any|Is it gone? Click the poison in your bag, then the weapon. Vanish and Blind need powders: do you still have some?
+
+# Solo
+
+when|combat-solo,assassination-solo,subtlety-solo,combat-group-solo,subtlety-group-solo|pull|Before each fight|Pick one enemy, hide, and wait for full Energy. Your first hit is your best one.
+tip|assassination-solo|pull|macro|stealth|any|Wait for full Energy first: from 18, your next attack then costs less. A weak enemy? Just walk up and hit it.
+tip|combat-solo|pull|macro|stealth-or-riposte|any|Wait for full Energy first: from 18, your next attack then costs less. A weak enemy? Just walk up and hit it.
+tip|combat-group-solo|pull|macro|stealth|any|Wait for full Energy first: from 18, your next attack then costs less. A weak enemy? Just walk up and hit it.
+tip|subtlety-solo,subtlety-group-solo|pull|macro|stealth-or-rupture|any|Out of a fight it's Stealth. Wait for full Energy first: from 18, your next attack then costs less.
+tip|combat-solo,assassination-solo,subtlety-solo,combat-group-solo,subtlety-group-solo|pull|do|Come from behind|any|Enemies see you later from there. Does one turn to you? Step back, and try from another side.
+tip|combat-solo,assassination-solo,subtlety-solo,combat-group-solo,subtlety-group-solo|pull|do|Look for an eye|any|An enemy with an eye over its head finds you in Stealth. Leave Stealth, or go around it.
+tip|combat-solo,assassination-solo,combat-group-solo|pull|macro|pick-pocket-cheap-shot|any|On a person (a humanoid): takes some money first. From 26, the same press is Cheap Shot, a 4 second stun.
+tip|subtlety-solo,subtlety-group-solo|pull|macro|pick-pocket-then-premeditation|any|Until 27, on a person: takes some money. Then it's Premeditation: 2 combo points before your first hit. 2 minute wait.
+tip|subtlety-solo,subtlety-group-solo|pull|spell|Garrote|any|From 14: your usual first hit. Damage for 18 seconds. From about 20 it works from the front too.
+tip|combat-solo,assassination-solo,combat-group-solo|pull|macro|opener|any|On anything else. From 26, Cheap Shot: a 4 second stun and 2 combo points. Until 26 it's Sinister Strike.
+tip|subtlety-solo,subtlety-group-solo|pull|macro|opener|any|Does it hit hard? From 26, start with Cheap Shot: a 4 second stun and extra combo points. Until 26 it's Sinister Strike.
+tip|combat-solo,assassination-solo,combat-group-solo|pull|spell|Garrote|any|From 14, behind it: damage for at least 18 seconds. For an enemy with a lot of health. After 26, Cheap Shot is safer.
+tip|assassination-solo|pull|spell|Ambush|any|From 18, behind it, with a dagger: a very big hit. For an enemy that will die fast.
+tip|subtlety-solo,subtlety-group-solo|pull|spell|Ambush|any|From 18, behind it, only with a dagger: a very big hit. For an enemy that will die fast.
+
+when|combat-solo,assassination-solo,subtlety-solo,combat-group-solo,subtlety-group-solo|one|One enemy|Small hits build combo points. Big hits, called finishers, spend them.
+tip|combat-solo,combat-group-solo|one|spell|Sinister Strike|any|Your builder: each hit puts 1 combo point on that enemy, up to 5. Press it whenever nothing else here fits.
+tip|assassination-solo|one|macro|sinister-strike-then-mutilate|any|Your builder: 1 combo point a hit, up to 5. From 40 it's Mutilate: 2 points, so don't press it when you have 4 or 5.
+tip|subtlety-solo,subtlety-group-solo|one|macro|sinister-strike-then-hemorrhage|any|Your builder: 1 combo point a hit, up to 5. From 34 it's Hemorrhage: your Garrote and Rupture then do 40% more damage.
+tip|combat-solo|one|spell|Riposte|any|A talent, from 22: ready after you parry a hit. Cheap and strong, and the enemy loses its weapon for 6 seconds.
+tip|combat-solo,combat-group-solo|one|spell|Shank|any|From 24, whenever it's ready: it gives you Energy back. Not when your Energy is nearly full.
+tip|assassination-solo|one|spell|Shank|any|From 24, whenever it's ready: it gives Energy back. From 30, with Venom, your poisons also hit harder for 6 seconds.
+tip|subtlety-solo,subtlety-group-solo|one|spell|Shank|any|From 24, whenever it's ready: it gives Energy back. From about 43 it adds 2 combo points too, so not at 4 or 5.
+tip|subtlety-solo,subtlety-group-solo|one|macro|slice-then-death-mark|any|From 44, Death Mark at 4 or 5 points: part of your next 6 seconds of damage hits again. Until then, Slice and Dice: faster attacks.
+tip|subtlety-solo,subtlety-group-solo|one|macro|stealth-or-rupture|any|In a fight it's Rupture, from 26: damage over time. At 4 or 5 points, only on an enemy with a lot of health.
+tip|combat-solo,combat-group-solo|one|spell|Eviscerate|any|At 5 points, or with fewer when the enemy is nearly dead. More points hit harder.
+tip|assassination-solo|one|macro|cold-blood-eviscerate|any|At 5 points, or fewer when it's nearly dead. From 25, Cold Blood makes it a sure crit (a big hit) every 3 minutes.
+tip|subtlety-solo,subtlety-group-solo|one|spell|Eviscerate|any|With any points, when the enemy is nearly dead. Until 26, at 5 points too.
+tip|combat-solo,assassination-solo,combat-group-solo|one|spell|Slice and Dice|any|From 10: you attack faster. Use it at 1 or 2 points when another enemy is near, so it helps on both.
+tip|combat-solo,assassination-solo,subtlety-solo,combat-group-solo,subtlety-group-solo|one|do|Let Energy come back|any|You get about 10 a second. Out of Energy? Keep hitting with your weapons, and wait. A full bar is wasted.
+tip|combat-solo,combat-group-solo|one|spell|Adrenaline Rush|any|A talent, from about 42, for a strong enemy: Energy comes back twice as fast. Blade Flurry goes with it. 5 minute wait.
+
+when|combat-solo,assassination-solo,subtlety-solo,combat-group-solo,subtlety-group-solo|cast|A caster, or one that runs|Stop the spell, and don't let it bring its friends.
+tip|combat-solo,assassination-solo,subtlety-solo,combat-group-solo,subtlety-group-solo|cast|spell|Kick|any|From 12, while it casts: stops the spell, and that kind of magic for 5 seconds. Keep 25 Energy ready for it.
+tip|combat-solo,assassination-solo,subtlety-solo,combat-group-solo,subtlety-group-solo|cast|spell|Gouge|any|Kick isn't ready? This stops a cast too. It must face you. Then it stands still for 4 seconds, until something hurts it.
+tip|combat-solo,assassination-solo,subtlety-solo,combat-group-solo,subtlety-group-solo|cast|spell|Kidney Shot|any|From 30, a finisher: a stun, and longer with more points. Good against a cast, or one that hits hard.
+tip|combat-solo,assassination-solo,subtlety-solo,combat-group-solo,subtlety-group-solo|cast|do|Crippling Poison|any|From 20, on one weapon, where enemies run away when they're nearly dead. It can make them half as fast.
+
+when|combat-solo,assassination-solo,subtlety-solo,combat-group-solo,subtlety-group-solo|many|Two or more|Take one out of the fight, and kill the other.
+tip|combat-solo,assassination-solo,combat-group-solo|many|spell|Sap|any|From 10, in Stealth: takes one person (a humanoid) out for 25 seconds, up to 45 at level 48. Now attack the other.
+tip|subtlety-solo|many|spell|Sap|any|From 10, in Stealth: takes a person (a humanoid) out for 25 seconds, up to 45 at level 48. From about 38 you can sap two.
+tip|subtlety-group-solo|many|spell|Sap|any|From 10, in Stealth: takes one person (a humanoid) out for 25 seconds, up to 45 at level 48. Now attack the other.
+tip|combat-solo,combat-group-solo|many|spell|Blade Flurry|any|A talent, from about 32: for 15 seconds you also hit a second enemy. Not next to one you sapped. 2 minute wait.
+tip|combat-solo,assassination-solo,subtlety-solo,combat-group-solo,subtlety-group-solo|many|spell|Evasion|any|From 8, two on you: press it early, not when you're nearly dead. You dodge many more hits for 15 seconds.
+tip|combat-solo,assassination-solo,combat-group-solo|many|spell|Slice and Dice|any|The first one is nearly dead? Spend your points here: you stay fast for the next one. Points don't move with you.
+tip|subtlety-solo,subtlety-group-solo|many|do|Spend your points|any|Combo points stay on the enemy you hit. Build on another one, and they're lost. So use them before you switch.
+tip|combat-solo,assassination-solo,subtlety-solo,combat-group-solo,subtlety-group-solo|many|spell|Gouge|any|On the second one: it stands still for 4 seconds, if you don't hit it. It must face you.
+
+when|combat-solo,assassination-solo,subtlety-solo,combat-group-solo,subtlety-group-solo|rest|Between fights|You have no heal of your own, so always carry bandages and food.
+tip|combat-solo,assassination-solo,subtlety-solo,combat-group-solo,subtlety-group-solo|rest|do|Bandage first, then eat|any|Learn First Aid: a bandage heals faster than food. It teaches you to make healing potions too.
+tip|combat-solo,assassination-solo,subtlety-solo,combat-group-solo,subtlety-group-solo|rest|spell|Cannibalize|undead|Next to a dead humanoid or undead: 10 seconds, and it brings back health. Don't move. 2 minute wait.
+tip|combat-solo,assassination-solo,subtlety-solo,combat-group-solo,subtlety-group-solo|rest|spell|Read Leyline|skyborne-high-order|Your health comes back faster for 15 seconds. Twice as good near a ley line. 2 minute wait.
+tip|combat-solo,subtlety-solo,combat-group-solo,subtlety-group-solo|rest|do|Poison both weapons|any|From 20, after your class quest: Instant Poison on both. It lasts 30 minutes, so look now and then.
+tip|assassination-solo|rest|do|Poison both weapons|any|From 20, after your class quest: Instant Poison, for 30 minutes. From 40, Deadly Poison on the second: Mutilate likes poison.
+tip|combat-solo,combat-group-solo|rest|do|Keep a good weapon|any|Learn Dual Wield at 10: a weapon in each hand. A slow one in your main hand, not a dagger: Sinister Strike hits harder.
+tip|assassination-solo|rest|do|Which weapons|any|Learn Dual Wield at 10. A slow main weapon suits Sinister Strike. For Ambush, and Mutilate at 40, change to daggers.
+tip|subtlety-solo,subtlety-group-solo|rest|do|Keep a good weapon|any|Learn Dual Wield at 10. A slow main weapon is best until 34, then Hemorrhage is good with any. Only Ambush needs a dagger.
+tip|combat-solo,assassination-solo,subtlety-solo,combat-group-solo,subtlety-group-solo|rest|do|How to put poison on|any|Make it yourself. Click the poison in your bag, then the weapon. Still some old poison on it? Say yes to replace it.
+tip|combat-solo,assassination-solo,subtlety-solo,combat-group-solo,subtlety-group-solo|rest|do|Eat cooked food|any|Learn Cooking: food that makes you stronger also gives you more experience for a while.
+
+when|combat-solo,assassination-solo,subtlety-solo,combat-group-solo,subtlety-group-solo|trouble|Getting away|Leave early. You have more ways out than any enemy has ways to stop you.
+tip|combat-solo,assassination-solo,subtlety-solo,combat-group-solo,subtlety-group-solo|trouble|spell|Gouge|any|Face it and press this, then bandage or run for 4 seconds. A bleed or Deadly Poison on it ends it early.
+tip|combat-solo,assassination-solo,subtlety-solo,combat-group-solo,subtlety-group-solo|trouble|spell|Vanish|any|From 22: you hide, even in a fight, and nothing holds your feet. Walk away at once. Uses Flash Powder. Up to 5 minutes' wait.
+tip|combat-solo,assassination-solo,subtlety-solo,combat-group-solo,subtlety-group-solo|trouble|spell|Sprint|any|From 10: you run much faster for 15 seconds. It works in Stealth too, so use it after Vanish. Up to 5 minutes' wait.
+tip|combat-solo,assassination-solo,subtlety-solo,combat-group-solo,subtlety-group-solo|trouble|spell|Blind|any|From 34: it wanders for up to 10 seconds, so you can bandage. Damage ends it. Uses Blinding Powder. Up to 5 minutes' wait.
+tip|subtlety-solo,subtlety-group-solo|trouble|spell|Preparation|any|A talent, from about 35: Vanish, Evasion and Sprint are ready again at once. 10 minute wait.
+tip|combat-solo,assassination-solo,subtlety-solo,combat-group-solo,subtlety-group-solo|trouble|do|Drink Thistle Tea|any|You learn to make it in your class quest at 20. It gives 100 Energy at once. 5 minute wait.
+tip|combat-solo,assassination-solo,subtlety-solo,combat-group-solo,subtlety-group-solo|trouble|do|Run early|any|Run back the way you came, where the enemies are dead already. Not deeper in.

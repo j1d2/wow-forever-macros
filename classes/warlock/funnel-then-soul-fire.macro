@@ -1,0 +1,15 @@
+name: Health Funnel, then Soul Fire
+button: Funnel Fire
+class: warlock
+races: any
+level: 12
+tree: demonology
+use: dungeons
+status: untested
+about: Health Funnel heals your demon. From 48 it's Soul Fire, for an enemy under 35% health with Decimation (a talent).
+---
+#showtooltip
+/cast Health Funnel
+--- level 48
+#showtooltip
+/cast Soul Fire

@@ -1,0 +1,13 @@
+name: Solo main button
+button: Solo Main
+class: shaman
+races: any
+level: 4
+tree: any
+use: leveling
+status: untested
+about: Out of combat, Lightning Bolt to pull; in combat, Earth Shock. Skip Earth Shock when mana is short.
+---
+#showtooltip
+/startattack
+/cast [nocombat] Lightning Bolt; Earth Shock

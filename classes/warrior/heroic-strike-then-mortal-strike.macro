@@ -1,0 +1,15 @@
+name: Heroic Strike, then Mortal Strike
+button: Arms Strike
+class: warrior
+races: any
+level: 1
+tree: arms
+use: leveling, dungeons
+status: untested
+about: Heroic Strike as a rage dump until you take Mortal Strike (an Arms talent, 40); then an Update makes it Mortal Strike: press it when ready.
+---
+#showtooltip
+/cast Heroic Strike
+--- level 40
+#showtooltip
+/cast Mortal Strike

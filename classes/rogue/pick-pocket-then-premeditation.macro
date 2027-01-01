@@ -1,0 +1,15 @@
+name: Pick Pocket, then Premeditation
+button: Premed
+class: rogue
+races: any
+level: 4
+tree: subtlety
+use: leveling
+status: untested
+about: Pick Pocket until you take Premeditation (about 27): 2 free combo points just before you open, every 2 minutes.
+---
+#showtooltip
+/cast Pick Pocket
+--- level 27
+#showtooltip
+/cast Premeditation

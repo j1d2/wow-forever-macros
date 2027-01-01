@@ -1,0 +1,67 @@
+# What to buy from the paladin's class trainer, and why. One row per spell; it covers every rank
+# in data/trainer/paladin.txt. Playbook's Trainer screen and the class page show it by level.
+# tools/macros.lua checks that every spell the trainer teaches has a row, and that a spell on a
+# key (keys.txt) or in a paladin macro is "train". The how-learned of rank 1 (trainer, class
+# quest) comes from data/spells/paladin.txt. A talent's spell shows only in builds that take it.
+#
+# The usual verdicts fit all three talent plans in talents.txt and the 13-key plan in keys.txt.
+# Wowhead's Forever leveling guides list the spells to buy: Retribution buys every rank of its
+# damage spells and seals, and only the first rank of utility like Blessing of Protection,
+# Blessing of Freedom, Purify, Cleanse and Divine Protection; Seal of Justice, Concentration Aura,
+# Turn Undead, Blessing of Sacrifice and Holy Wrath can be skipped. Numbers are from the trainer
+# data's tooltips; the why lines are ours.
+#
+# A row ending in |<build slugs> is that spell's verdict for those talent builds only (talents.txt):
+# Protection tanks with Righteous Fury and Seal of Fury (Wowhead's Protection guide buys every
+# rank of Seal of Fury) and uses Holy Wrath on packs of Undead; Holy buys Seal of Light at 30.
+#
+# spell|name|train or skip|why (one short sentence, 140 letters at most)[|builds]
+spell|Devotion Aura|skip|Armor for your party. Retribution Aura does more while you level; the first rank is plenty.
+spell|Holy Light|train|Your big heal: top yourself up between pulls instead of eating. Each rank heals more.
+spell|Seal of Righteousness|train|Your seal until 20, and still the better one with a fast weapon or a shield. Each rank hits harder.
+spell|Blessing of Might|train|More attack power for you or a melee friend for an hour. Each rank adds more.
+spell|Judgement|train|Unleashes your seal on the target without using it up. Use it every time it's ready.
+spell|Divine Protection|train|Immune to all damage for a few seconds when a pull goes wrong; heal yourself while it lasts.
+spell|Holy Strike|train|New in Forever: an instant weapon strike with extra Holy damage. Use it every time it's ready.
+spell|Seal of the Crusader|train|Judge it once on a mob that lives a while: the target takes more Holy damage. Then switch seals.
+spell|Hammer of Justice|train|Stuns a mob: stop a runner or a caster, or buy time for a heal. Each rank stuns longer.
+spell|Purify|train|Removes a disease and a poison from a friend. The first rank does it all.
+spell|Lay on Hands|train|Heals a friend or you to full but drains all your mana. Your last-resort button.
+spell|Blessing of Protection|train|Shields a friend from physical hits for a few seconds. The first rank is enough while leveling.
+spell|Righteous Fury|skip|Only for tanking: much more threat from your Holy damage.
+spell|Righteous Fury|train|Keep it on while you tank: much more threat, and Improved Righteous Fury cuts the damage you take.|protection,protection-group,protection-aoe
+spell|Seal of Fury|skip|Your tanking seal. Not needed unless you tank.
+spell|Seal of Fury|train|Your tanking seal: Holy damage on each hit, and with a shield each hit adds an absorb shield.|protection,protection-group,protection-aoe
+spell|Redemption|train|Brings a dead player back to life, out of combat. Rank 1 is from a class quest at 12.
+spell|Blessing of Wisdom|train|Mana back every few seconds for you or a caster friend, for an hour.
+spell|Retribution Aura|train|Damages anything that hits your party: your aura while you level.
+spell|Blessing of Freedom|train|Frees a friend from roots and slows for 10 seconds. The first rank is enough while leveling.
+spell|Exorcism|train|Big Holy damage, but only on Undead and Demons.
+spell|Flash of Light|train|A fast, cheap heal for you or a friend. Each rank heals more.
+spell|Blessing of Kings|train|10% more of every stat for a friend for an hour: the best blessing in a group.
+spell|Consecration|train|Holy damage to everything standing in it: for packs. Costs a lot of mana.
+spell|Voice of Truth|skip|New in Forever: six seconds immune to silences and interrupts. Rarely needed while leveling.
+spell|Concentration Aura|skip|Helps your party's casts not slow down when hit. Retribution Aura is the leveling aura.
+spell|Seal of Justice|skip|A chance to stun with each hit. Your damage seals kill faster.
+spell|Turn Undead|skip|Makes an Undead flee for a while. Rarely worth a button.
+spell|Shadow Resistance Aura|skip|Shadow resistance for your party: for raid fights, not leveling.
+spell|Divine Intervention|skip|Saves a party member by sacrificing yourself: a raid tool, not needed to level.
+spell|Seal of Light|skip|Heals you on some hits. A damage seal kills faster while leveling.
+spell|Seal of Light|train|Heals you as you hit while you quest, so less drinking. Wowhead's Holy guide buys it at 30.|holy
+spell|Seal of Command|train|Your Retribution talent seal: each rank hits harder. Use it with a slow two-hander.
+spell|Frost Resistance Aura|skip|Frost resistance for your party: for raid fights, not leveling.
+spell|Divine Shield|train|Immune to everything for 10 seconds (you deal half damage): your bubble from 34.
+spell|Fire Resistance Aura|skip|Fire resistance for your party: for raid fights, not leveling.
+spell|Seal of Wisdom|skip|Mana back on some hits. Seal of the Crusader is the seal to judge while leveling.
+spell|Seal of Wisdom|train|Mana for you as you hit, and for everyone hitting the enemy you judge.|holy
+spell|Holy Shock|train|Your Holy talent: each rank heals and hits harder.
+spell|Holy Shield|train|Your Protection talent: each rank does more Holy damage on each block.
+spell|Cleanse|train|Removes a poison, a disease and a magic effect from a friend. The first rank does it all.
+spell|Hammer of Wrath|train|Your finisher: a big Holy hit on a mob at 20% health or less.
+spell|Blessing of Sacrifice|skip|Moves some of a friend's damage onto you. Rarely needed while leveling.
+spell|Holy Wrath|skip|Hits only Undead and Demons around you. Consecration does the job on other packs.
+spell|Holy Wrath|train|Hits every Undead and Demon around you: for packs of them while you tank.|protection,protection-group,protection-aoe
+spell|Light's Vigil|train|Your Holy capstone talent: each rank heals your party more.
+spell|Greater Blessing of Might|skip|Needs a reagent: a blessing for a whole raid. The single blessing does while leveling.
+spell|Greater Blessing of Wisdom|skip|Needs a reagent: a blessing for a whole raid. The single blessing does while leveling.
+spell|Greater Blessing of Kings|skip|Needs a reagent: a blessing for a whole raid. The single blessing does while leveling.

@@ -1,0 +1,15 @@
+name: Buffs, or Feral Charge in a fight
+button: Buffs Charge
+class: druid
+races: any
+level: 6
+tree: feral
+use: dungeons
+status: untested
+about: Mark of the Wild on a friend, else Thorns on you. From 20, a bear in a fight: Feral Charge (a talent) stops a caster 8 to 25 yards away.
+---
+#showtooltip
+/cast [help,nodead] Mark of the Wild; [@player] Thorns
+--- level 20
+#showtooltip
+/cast [combat,stance:1] Feral Charge; [help,nodead] Mark of the Wild; [@player] Thorns

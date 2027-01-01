@@ -1,0 +1,185 @@
+# The rogue's talent plan: the order to spend talent points in, one step per talent raised.
+# Playbook's Talents screen and the class page show it; tools/macros.lua checks every point
+# against data/talents/rogue.txt (row gates, what a talent needs, ranks, 51 points at most).
+#
+# Six builds. Three are for leveling, so a player can pick the one that fits: Combat (the safe pick for questing alone,
+# and the one the key plan is built for), Assassination (daggers and poisons, Mutilate at 40) and
+# Subtlety (big openers from Stealth). The why lines are ours. Wowhead, Icy Veins, Method,
+# Timesaver and Warcraft Tavern were compared (read 2026-12-27): all call Combat the leveling pick.
+#
+# Combat follows Wowhead's Forever Combat leveling guide (modified 2026-12-02, layout vkndmh, build
+# 02510320201-3200330112012321551): 16 Assassination, 35 Combat. Timesaver's Combat build is the
+# same split; Icy Veins' is 16/35/0 too, with Combat's talents in a slightly different order.
+#
+# build|slug|label
+# step|build|talent|rank it goes up to|why (one short sentence, 140 letters at most)
+
+build|combat|Combat, for questing alone (the safe pick)
+step|combat|Efficient Strikes|2|Sinister Strike costs 5 less Energy: more strikes per fight.
+step|combat|Remorseless Attacks|2|After a kill, your next Sinister Strike gets 40% more crit chance: a strong start on the next mob.
+step|combat|Coup de Grace|3|Eviscerate does 20% more damage.
+step|combat|Precision|2|2% more hit, so fewer misses on mobs your level.
+step|combat|Deflection|3|6% more parry, and it opens Riposte.
+step|combat|Riposte|1|After you parry: a cheap, hard hit off the global cooldown that disarms the mob for 6 seconds.
+step|combat|Composure|2|Poised takes 10 more Energy off your opener when you start a fight at full Energy.
+step|combat|Precision|3|3% more hit in all.
+step|combat|Endurance|1|Sprint and Evasion come back 30% sooner.
+step|combat|Weapon Expertise|2|Your attacks are dodged or parried 2% less often.
+step|combat|Aggression|3|Sinister Strike and Eviscerate do 30% more damage.
+step|combat|Blade Flurry|1|For 15 seconds you attack 20% faster and every hit also strikes a second mob nearby.
+step|combat|Dual Wield Specialization|2|Your off-hand weapon does twice the damage.
+step|combat|Flawless Execution|1|Eviscerate costs 15 less Energy.
+step|combat|Hack and Slash|1|A bonus that depends on your weapon type: extra attacks, crit or armor ignored.
+step|combat|Flash of Steel|5|Shank gives 15 more Energy back and comes back 2 seconds sooner.
+step|combat|Adrenaline Rush|1|Double Energy regeneration for 15 seconds: a burst of strikes on a hard mob.
+step|combat|Hack and Slash|5|Your weapon-type bonus at full strength.
+step|combat|Malice|3|3% more crit with all attacks and poisons.
+step|combat|Improved Slice and Dice|3|Slice and Dice lasts 45% longer.
+step|combat|Malice|5|5% more crit in all.
+step|combat|Vigor|2|10 more maximum Energy: a bigger opening burst.
+step|combat|Lethality|2|Your Sinister Strike crits hit 20% harder.
+step|combat|Ruthlessness|1|Your finishing moves have a 20% chance to leave a combo point on the target.
+step|combat|Cold Blood|1|Your next Sinister Strike or Eviscerate is a sure crit. Save it for a tough mob.
+
+# Assassination follows Icy Veins' Forever Assassination leveling guide (updated 2026-11-30, its
+# talent calculator's build by level): 31 Assassination for Mutilate at 40, then 15 Combat and 5
+# Subtlety. Wowhead's Assassination page (modified 2026-12-02) builds like Combat until 30 and takes
+# no Mutilate; it calls Assassination the slowest of the three to level.
+build|assassination|Assassination, for daggers and poisons (Mutilate at 40)
+step|assassination|Remorseless Attacks|2|After a kill, your next strike gets 40% more crit chance: a strong start on the next mob.
+step|assassination|Malice|3|3% more crit with all attacks and poisons.
+step|assassination|Ruthlessness|3|Your finishing moves have a 60% chance to leave a combo point on the target.
+step|assassination|Malice|5|5% more crit in all, and it opens Lethality.
+step|assassination|Blood Splatter|1|Rupture lasts 6 seconds longer and Garrote 9 seconds longer.
+step|assassination|Lethality|2|Crits from your strikes (Sinister Strike, Backstab, Mutilate) hit 20% harder.
+step|assassination|Improved Slice and Dice|2|Slice and Dice lasts 30% longer.
+step|assassination|Cold Blood|1|Your next strike or Eviscerate is a sure crit. Save it for a tough mob.
+step|assassination|Vile Poisons|4|Your poisons do 16% more damage. Poisons come from the class quest at 20.
+step|assassination|Venom|1|Shank makes your poisons hit 30% harder and land 20% more often for 6 seconds.
+step|assassination|Relentless Strikes|4|Finishing moves can give 25 Energy back: 16% chance per combo point.
+step|assassination|Seal Fate|3|A crit with a combo-point strike adds an extra combo point.
+step|assassination|Relentless Strikes|5|A 20% chance per combo point to get 25 Energy back.
+step|assassination|Vile Poisons|5|Your poisons do 20% more damage in all.
+step|assassination|Mutilate|1|Your new builder: hits with both weapons for 2 combo points, and 50% harder on a poisoned target.
+step|assassination|Opportunity|5|Backstab, Garrote, Ambush and Mutilate do 20% more damage.
+step|assassination|Coup de Grace|3|Eviscerate does 20% more damage.
+step|assassination|Lightning Reflexes|2|2% more dodge.
+step|assassination|Precision|3|3% more hit, so fewer misses.
+step|assassination|Puncturing Wounds|3|Backstab crits 30% more often (Mutilate 15%) and can add an extra combo point.
+step|assassination|Composure|2|Poised takes 10 more Energy off your opener when you start a fight at full Energy.
+step|assassination|Endurance|2|Sprint and Evasion come back 60% sooner.
+
+# Subtlety follows Wowhead's Forever Subtlety leveling guide (modified 2026-12-24, the current
+# layout vohgvt, build 025-322030021-005230231321101151): 7 Assassination, 13 Combat, 31 Subtlety.
+# Icy Veins (updated 2026-11-04) also goes 31 Subtlety for Death Mark; Timesaver's Subtlety build
+# stops at 21 and takes Combat's Blade Flurry instead.
+build|subtlety|Subtlety, for big openers from Stealth
+step|subtlety|Efficient Strikes|2|Sinister Strike and Hemorrhage cost 5 less Energy.
+step|subtlety|Remorseless Attacks|2|After a kill, your next strike gets 40% more crit chance: a strong start on the next mob.
+step|subtlety|Opportunity|5|Backstab, Garrote, Ambush and Mutilate do 20% more damage: your openers hit hard.
+step|subtlety|Dirty Deeds|2|Cheap Shot and Garrote cost 20 less Energy, and Garrote works from the front.
+step|subtlety|Camouflage|3|You move 15% faster in Stealth, and Stealth comes back 6 seconds sooner.
+step|subtlety|Serrated Blades|3|Your attacks ignore 9% of the target's armor, and Rupture does 30% more.
+step|subtlety|Premeditation|1|Puts 2 combo points on your target at once; spend them within 20 seconds.
+step|subtlety|Initiative|1|Ambush, Garrote and Cheap Shot get a 33% chance to add an extra combo point.
+step|subtlety|Ghostly Strike|1|A strike that raises your dodge, and lets you Ambush or Garrote within 7 seconds without Stealth.
+step|subtlety|Initiative|3|Ambush, Garrote and Cheap Shot always add an extra combo point.
+step|subtlety|Elusiveness|2|Vanish and Blind come back 90 seconds sooner.
+step|subtlety|Hemorrhage|1|Your builder from here: a hard hit that makes your Rupture and Garrote do 40% more.
+step|subtlety|Preparation|1|Finishes the cooldown on your other rogue abilities: a second Vanish, Evasion or Sprint.
+step|subtlety|Dirty Tricks|2|Sap and Blind cost half the Energy.
+step|subtlety|Quick Getaway|1|You can keep 2 mobs Sapped, and you move faster for a moment after a Sap.
+step|subtlety|Boot Knife|5|Shank adds 2 combo points, and your next finishing move costs 10 less Energy.
+step|subtlety|Death Mark|1|A finisher that stores part of your damage for 6 seconds, then deals it at once.
+step|subtlety|Coup de Grace|3|Eviscerate and Death Mark do 20% more.
+step|subtlety|Malice|5|5% more crit with all attacks and poisons.
+step|subtlety|Deflection|3|6% more parry, and it opens Riposte.
+step|subtlety|Lightning Reflexes|2|2% more dodge.
+step|subtlety|Riposte|1|After you parry: a cheap, hard hit that disarms the mob for 6 seconds.
+step|subtlety|Endurance|2|Sprint and Evasion come back 60% sooner.
+
+# Assassination for groups follows Wowhead's Forever Assassination talent builds page (modified
+# 2026-11-24, read 2026-12-29). That page gives no point order for any rogue build: ours keeps the
+# leveling build's levels for Cold Blood (25), Venom (30) and Mutilate (40).
+build|assassination-group|Assassination, for dungeons and raids
+step|assassination-group|Malice|5|5% more crit in all, and it opens Lethality.
+step|assassination-group|Ruthlessness|3|Your finishing moves have a 60% chance to leave a combo point on the target.
+step|assassination-group|Improved Slice and Dice|2|Slice and Dice lasts 30% longer.
+step|assassination-group|Blood Splatter|1|Rupture lasts 6 seconds longer and Garrote 9 seconds longer.
+step|assassination-group|Lethality|2|Crits from your strikes (Sinister Strike, Backstab, Mutilate) hit 20% harder.
+step|assassination-group|Improved Slice and Dice|3|Slice and Dice lasts 45% longer.
+step|assassination-group|Vigor|1|Your Energy bar is a little longer.
+step|assassination-group|Cold Blood|1|Your next strike or Eviscerate is a sure crit. Save it for a tough mob.
+step|assassination-group|Vile Poisons|3|Your poisons do more damage.
+step|assassination-group|Improved Poisons|1|Your poisons land a little more often.
+step|assassination-group|Venom|1|Shank makes your poisons hit 30% harder and land 20% more often for 6 seconds.
+step|assassination-group|Relentless Strikes|5|A 20% chance per combo point to get 25 Energy back.
+step|assassination-group|Seal Fate|3|A crit with a combo-point strike adds an extra combo point.
+step|assassination-group|Improved Poisons|2|Your poisons land more often again, and run out more slowly.
+step|assassination-group|Mutilate|1|Your new builder: hits with both weapons for 2 combo points, and 50% harder on a poisoned target.
+step|assassination-group|Efficient Strikes|2|Sinister Strike costs 5 less Energy: more strikes per fight.
+step|assassination-group|Coup de Grace|3|Eviscerate does 20% more damage.
+step|assassination-group|Precision|3|3% more hit, so fewer misses.
+step|assassination-group|Puncturing Wounds|3|Backstab crits 30% more often (Mutilate 15%) and can add an extra combo point.
+step|assassination-group|Endurance|2|Sprint and Evasion come back 60% sooner.
+step|assassination-group|Composure|2|Poised takes 10 more Energy off your opener when you start a fight at full Energy.
+step|assassination-group|Aggression|3|Sinister Strike and Eviscerate do 30% more damage.
+step|assassination-group|Flawless Execution|1|Eviscerate costs 15 less Energy.
+step|assassination-group|Opportunity|1|Mutilate, Garrote and Ambush do a little more damage.
+
+# Combat for groups follows the Sinister Strike build of Wowhead's Forever Combat talent builds page
+# (modified 2026-11-24, read 2026-12-29). Our order keeps the leveling build's levels for Blade Flurry
+# (32) and Adrenaline Rush (42). It takes no Riposte.
+build|combat-group|Combat, for dungeons and raids
+step|combat-group|Efficient Strikes|2|Sinister Strike costs 5 less Energy: more strikes per fight.
+step|combat-group|Coup de Grace|3|Eviscerate does 20% more damage.
+step|combat-group|Precision|3|3% more hit in all.
+step|combat-group|Improved Sprint|2|Sprint also frees you from anything that holds or slows you.
+step|combat-group|Endurance|2|Sprint and Evasion come back 60% sooner.
+step|combat-group|Composure|2|Poised takes 10 more Energy off your opener when you start a fight at full Energy.
+step|combat-group|Deflection|1|You parry a little more often. This point opens the next row.
+step|combat-group|Weapon Expertise|2|Your attacks are dodged or parried 2% less often.
+step|combat-group|Aggression|3|Sinister Strike and Eviscerate do 30% more damage.
+step|combat-group|Flawless Execution|1|Eviscerate costs 15 less Energy.
+step|combat-group|Dual Wield Specialization|1|Your second weapon hits much harder.
+step|combat-group|Blade Flurry|1|For 15 seconds you attack 20% faster and every hit also strikes a second mob nearby.
+step|combat-group|Dual Wield Specialization|2|Your off-hand weapon does twice the damage.
+step|combat-group|Hack and Slash|1|A bonus that depends on your weapon type: extra attacks, crit or armor ignored.
+step|combat-group|Flash of Steel|5|Shank gives 15 more Energy back and comes back 2 seconds sooner.
+step|combat-group|Hack and Slash|3|Better with any weapon: extra swings, more crits, or less armor in the way.
+step|combat-group|Adrenaline Rush|1|Double Energy regeneration for 15 seconds: a burst of strikes on a hard mob.
+step|combat-group|Hack and Slash|5|Your weapon-type bonus at full strength.
+step|combat-group|Malice|5|5% more crit in all.
+step|combat-group|Improved Slice and Dice|3|Slice and Dice lasts 45% longer.
+step|combat-group|Ruthlessness|3|Your finishing moves have a 60% chance to leave a combo point on the target.
+step|combat-group|Vigor|2|10 more maximum Energy: a bigger opening burst.
+step|combat-group|Lethality|2|Your Sinister Strike crits hit 20% harder.
+step|combat-group|Cold Blood|1|Your next Sinister Strike or Eviscerate is a sure crit. Save it for a tough mob.
+
+# Subtlety for groups follows the Deep Subtlety build of Wowhead's Forever Subtlety talent builds page
+# (modified 2026-12-27, read 2026-12-29). Our order keeps the leveling build's levels for
+# Premeditation (27), Ghostly Strike (29), Hemorrhage (34), Preparation (35) and Death Mark (44).
+build|subtlety-group|Subtlety, for dungeons and raids
+step|subtlety-group|Efficient Strikes|2|Sinister Strike and Hemorrhage cost 5 less Energy.
+step|subtlety-group|Coup de Grace|2|Eviscerate hits harder, and later Death Mark does too.
+step|subtlety-group|Opportunity|5|Backstab, Garrote, Ambush and Mutilate do 20% more damage: your openers hit hard.
+step|subtlety-group|Dirty Deeds|2|Cheap Shot and Garrote cost 20 less Energy, and Garrote works from the front.
+step|subtlety-group|Camouflage|3|You move 15% faster in Stealth, and Stealth comes back 6 seconds sooner.
+step|subtlety-group|Serrated Blades|3|Your attacks ignore 9% of the target's armor, and Rupture does 30% more.
+step|subtlety-group|Premeditation|1|Puts 2 combo points on your target at once; spend them within 20 seconds.
+step|subtlety-group|Initiative|1|Ambush, Garrote and Cheap Shot get a 33% chance to add an extra combo point.
+step|subtlety-group|Ghostly Strike|1|A strike that raises your dodge, and lets you Ambush or Garrote within 7 seconds without Stealth.
+step|subtlety-group|Initiative|3|Ambush, Garrote and Cheap Shot always add an extra combo point.
+step|subtlety-group|Elusiveness|2|Vanish and Blind come back 90 seconds sooner.
+step|subtlety-group|Hemorrhage|1|Your builder from here: a hard hit that makes your Rupture and Garrote do 40% more.
+step|subtlety-group|Preparation|1|Finishes the cooldown on your other rogue abilities: a second Vanish, Evasion or Sprint.
+step|subtlety-group|Master of Deception|3|Enemies notice you later in Stealth, as if you were 3 levels higher.
+step|subtlety-group|Boot Knife|5|Shank adds 2 combo points, and your next finishing move costs 10 less Energy.
+step|subtlety-group|Death Mark|1|A finisher that stores part of your damage for 6 seconds, then deals it at once.
+step|subtlety-group|Coup de Grace|3|Eviscerate and Death Mark do 20% more.
+step|subtlety-group|Malice|5|5% more crit with all attacks and poisons.
+step|subtlety-group|Ruthlessness|3|Your finishing moves have a 60% chance to leave a combo point on the target.
+step|subtlety-group|Improved Expose Armor|2|Expose Armor costs 10 less Energy. Mostly these points open the next row.
+step|subtlety-group|Blood Splatter|1|Rupture lasts 6 seconds longer and Garrote 9 seconds longer.
+step|subtlety-group|Lethality|1|Crits with Hemorrhage and Ghostly Strike do more damage.
+step|subtlety-group|Precision|3|3% more hit in all.

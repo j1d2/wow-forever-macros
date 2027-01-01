@@ -1,0 +1,15 @@
+name: Hamstring, then Challenging Shout
+button: Ham Challenge
+class: warrior
+races: any
+level: 8
+tree: protection
+use: leveling, dungeons
+status: untested
+about: Hamstring slows a runner. From 26, in Defensive Stance: Challenging Shout, every enemy within 10 yards attacks you for 6 seconds.
+---
+#showtooltip
+/cast Hamstring
+--- level 26
+#showtooltip
+/cast [stance:2] Challenging Shout; Hamstring

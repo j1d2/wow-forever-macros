@@ -1,0 +1,12 @@
+name: Power Word: Shield (target or you)
+button: Shield
+class: priest
+races: any
+level: 6
+tree: any
+use: leveling, dungeons
+status: untested
+about: Shields the friend you selected; with an enemy selected, whoever it's attacking; else you.
+---
+#showtooltip Power Word: Shield
+/cast [help,nodead][@targettarget,help,nodead][@player] Power Word: Shield

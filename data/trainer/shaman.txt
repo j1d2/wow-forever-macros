@@ -1,0 +1,187 @@
+# What the shaman's class trainer teaches in Forever, one row per rank: its name, rank number,
+# the level it's taught at, its spell ID (Playbook shows the game's own tooltip from it) and its
+# icon under Interface\Icons\. tools/macros.lua checks it against data/spells/shaman.txt, and
+# classes/shaman/trainer.txt says which to train and why.
+#
+# Source: Wowhead's Forever talent calculator data (nether.wowhead.com/forever/data/talents-classic,
+# its spell list by level) with names and icons from Wowhead's Forever spell tooltips, read on
+# 2026-12-27. Rank numbers count up by level; a talent's spell (Mana Tide Totem, Riptide) starts
+# at rank 2, since the talent itself is rank 1. Rank 1 of a quest totem (Stoneskin, Searing and
+# Healing Stream Totem) isn't sold by the trainer; its later ranks are.
+#
+# Left out until seen in game: Totemic Call (437009, new in Forever, level 22). The data lists it,
+# but the Forever shaman abilities page on warcraft.wiki.gg doesn't say how it's learned.
+#
+# rank|name|rank number|level|spell ID|icon
+rank|Healing Wave|1|1|331|spell_nature_magicimmunity
+rank|Lightning Bolt|1|1|403|spell_nature_lightning
+rank|Rockbiter Weapon|1|1|8017|spell_nature_rockbiter
+rank|Earth Shock|1|4|8042|spell_nature_earthshock
+rank|Stoneskin Totem|1|4|8071|spell_nature_stoneskintotem
+rank|Healing Wave|2|6|332|spell_nature_magicimmunity
+rank|Earthbind Totem|1|6|2484|spell_nature_strengthofearthtotem02
+rank|Lightning Shield|1|8|324|spell_nature_lightningshield
+rank|Lightning Bolt|2|8|529|spell_nature_lightning
+rank|Stoneclaw Totem|1|8|5730|spell_nature_stoneclawtotem
+rank|Rockbiter Weapon|2|8|8018|spell_nature_rockbiter
+rank|Earth Shock|2|8|8044|spell_nature_earthshock
+rank|Searing Totem|1|10|3599|spell_fire_searingtotem
+rank|Flametongue Weapon|1|10|8024|spell_fire_flametounge
+rank|Flame Shock|1|10|8050|spell_fire_flameshock
+rank|Strength of Earth Totem|1|10|8075|spell_nature_earthbindtotem
+rank|Purge|1|12|370|spell_nature_purge
+rank|Healing Wave|3|12|547|spell_nature_magicimmunity
+rank|Ancestral Spirit|1|12|2008|spell_nature_regenerate
+rank|Fire Nova|1|12|408341|spell_fire_sealoffire
+rank|Lightning Bolt|3|14|548|spell_nature_lightning
+rank|Earth Shock|3|14|8045|spell_nature_earthshock
+rank|Stoneskin Totem|2|14|8154|spell_nature_stoneskintotem
+rank|Lightning Shield|2|16|325|spell_nature_lightningshield
+rank|Cure Poison|1|16|526|spell_nature_nullifypoison
+rank|Rockbiter Weapon|3|16|8019|spell_nature_rockbiter
+rank|Healing Wave|4|18|913|spell_nature_magicimmunity
+rank|Stoneclaw Totem|2|18|6390|spell_nature_stoneclawtotem
+rank|Flametongue Weapon|2|18|8027|spell_fire_flametounge
+rank|Flame Shock|2|18|8052|spell_fire_flameshock
+rank|Tremor Totem|1|18|8143|spell_nature_tremortotem
+rank|Lightning Bolt|4|20|915|spell_nature_lightning
+rank|Ghost Wolf|1|20|2645|spell_nature_spiritwolf
+rank|Healing Stream Totem|1|20|5394|inv_spear_04
+rank|Searing Totem|2|20|6363|spell_fire_searingtotem
+rank|Lesser Healing Wave|1|20|8004|spell_nature_healingwavelesser
+rank|Frostbrand Weapon|1|20|8033|spell_frost_frostbrand
+rank|Frost Shock|1|20|8056|spell_frost_frostshock
+rank|Totemic Recall|1|20|36936|spell_shaman_totemrecall
+rank|Call of the Elements|1|20|66842|spell_shaman_dropall_01
+rank|Water Breathing|1|22|131|spell_shadow_demonbreath
+rank|Cure Disease|1|22|2870|spell_nature_removedisease
+rank|Poison Cleansing Totem|1|22|8166|spell_nature_poisoncleansingtotem
+rank|Fire Nova|2|22|408342|spell_fire_sealoffire
+rank|Lightning Shield|3|24|905|spell_nature_lightningshield
+rank|Healing Wave|5|24|939|spell_nature_magicimmunity
+rank|Earth Shock|4|24|8046|spell_nature_earthshock
+rank|Stoneskin Totem|3|24|8155|spell_nature_stoneskintotem
+rank|Strength of Earth Totem|2|24|8160|spell_nature_earthbindtotem
+rank|Frost Resistance Totem|1|24|8181|spell_frostresistancetotem_01
+rank|Rockbiter Weapon|4|24|10399|spell_nature_rockbiter
+rank|Ancestral Spirit|2|24|20609|spell_nature_regenerate
+rank|Lightning Bolt|5|26|943|spell_nature_lightning
+rank|Mana Spring Totem|1|26|5675|spell_nature_manaregentotem
+rank|Far Sight|1|26|6196|spell_nature_farsight
+rank|Flametongue Weapon|3|26|8030|spell_fire_flametounge
+rank|Magma Totem|1|26|8190|spell_fire_selfdestruct
+rank|Water Walking|1|28|546|spell_frost_windwalkon
+rank|Stoneclaw Totem|3|28|6391|spell_nature_stoneclawtotem
+rank|Lesser Healing Wave|2|28|8008|spell_nature_healingwavelesser
+rank|Frostbrand Weapon|2|28|8038|spell_frost_frostbrand
+rank|Flame Shock|3|28|8053|spell_fire_flameshock
+rank|Fire Resistance Totem|1|28|8184|spell_fireresistancetotem_01
+rank|Flametongue Totem|1|28|8227|spell_nature_guardianward
+rank|Astral Recall|1|30|556|spell_nature_astralrecal
+rank|Searing Totem|3|30|6364|spell_fire_searingtotem
+rank|Healing Stream Totem|2|30|6375|inv_spear_04
+rank|Grounding Totem|1|30|8177|spell_nature_groundingtotem
+rank|Windfury Weapon|1|30|8232|spell_nature_cyclone
+rank|Nature Resistance Totem|1|30|10595|spell_nature_natureresistancetotem
+rank|Reincarnation|1|30|20608|spell_nature_reincarnation
+rank|Call of the Ancestors|1|30|66843|spell_shaman_dropall_02
+rank|Chain Lightning|1|32|421|spell_nature_chainlightning
+rank|Lightning Shield|4|32|945|spell_nature_lightningshield
+rank|Healing Wave|6|32|959|spell_nature_magicimmunity
+rank|Lightning Bolt|6|32|6041|spell_nature_lightning
+rank|Purge|2|32|8012|spell_nature_purge
+rank|Windfury Totem|1|32|8512|spell_nature_windfury
+rank|Fire Nova|3|32|408343|spell_fire_sealoffire
+rank|Sentry Totem|1|34|6495|spell_nature_removecurse
+rank|Frost Shock|2|34|8058|spell_frost_frostshock
+rank|Stoneskin Totem|4|34|10406|spell_nature_stoneskintotem
+rank|Rockbiter Weapon|5|34|16314|spell_nature_rockbiter
+rank|Lesser Healing Wave|3|36|8010|spell_nature_healingwavelesser
+rank|Earth Shock|5|36|10412|spell_nature_earthshock
+rank|Mana Spring Totem|2|36|10495|spell_nature_manaregentotem
+rank|Magma Totem|2|36|10585|spell_fire_selfdestruct
+rank|Windwall Totem|1|36|15107|spell_nature_earthbind
+rank|Flametongue Weapon|4|36|16339|spell_fire_flametounge
+rank|Ancestral Spirit|3|36|20610|spell_nature_regenerate
+rank|Stoneclaw Totem|4|38|6392|spell_nature_stoneclawtotem
+rank|Strength of Earth Totem|3|38|8161|spell_nature_earthbindtotem
+rank|Disease Cleansing Totem|1|38|8170|spell_nature_diseasecleansingtotem
+rank|Flametongue Totem|2|38|8249|spell_nature_guardianward
+rank|Lightning Bolt|7|38|10391|spell_nature_lightning
+rank|Frostbrand Weapon|3|38|10456|spell_frost_frostbrand
+rank|Frost Resistance Totem|2|38|10478|spell_frostresistancetotem_01
+rank|Mana Tide Totem|2|38|17354|spell_frost_summonwaterelemental
+rank|Chain Lightning|2|40|930|spell_nature_chainlightning
+rank|Chain Heal|1|40|1064|spell_nature_healingwavegreater
+rank|Searing Totem|4|40|6365|spell_fire_searingtotem
+rank|Healing Stream Totem|3|40|6377|inv_spear_04
+rank|Healing Wave|7|40|8005|spell_nature_magicimmunity
+rank|Lightning Shield|5|40|8134|spell_nature_lightningshield
+rank|Windfury Weapon|2|40|8235|spell_nature_cyclone
+rank|Flame Shock|4|40|10447|spell_fire_flameshock
+rank|Call of the Spirits|1|40|66844|spell_shaman_dropall_03
+rank|Grace of Air Totem|1|42|8835|spell_nature_invisibilitytotem
+rank|Fire Resistance Totem|2|42|10537|spell_fireresistancetotem_01
+rank|Windfury Totem|2|42|10613|spell_nature_windfury
+rank|Fire Nova|4|42|408344|spell_fire_sealoffire
+rank|Lightning Bolt|8|44|10392|spell_nature_lightning
+rank|Stoneskin Totem|5|44|10407|spell_nature_stoneskintotem
+rank|Lesser Healing Wave|4|44|10466|spell_nature_healingwavelesser
+rank|Nature Resistance Totem|2|44|10600|spell_nature_natureresistancetotem
+rank|Rockbiter Weapon|6|44|16315|spell_nature_rockbiter
+rank|Frost Shock|3|46|10472|spell_frost_frostshock
+rank|Mana Spring Totem|3|46|10496|spell_nature_manaregentotem
+rank|Magma Totem|3|46|10586|spell_fire_selfdestruct
+rank|Chain Heal|2|46|10622|spell_nature_healingwavegreater
+rank|Windwall Totem|2|46|15111|spell_nature_earthbind
+rank|Flametongue Weapon|5|46|16341|spell_fire_flametounge
+rank|Chain Lightning|3|48|2860|spell_nature_chainlightning
+rank|Healing Wave|8|48|10395|spell_nature_magicimmunity
+rank|Earth Shock|6|48|10413|spell_nature_earthshock
+rank|Stoneclaw Totem|5|48|10427|spell_nature_stoneclawtotem
+rank|Lightning Shield|6|48|10431|spell_nature_lightningshield
+rank|Flametongue Totem|3|48|10526|spell_nature_guardianward
+rank|Frostbrand Weapon|4|48|16355|spell_frost_frostbrand
+rank|Mana Tide Totem|3|48|17359|spell_frost_summonwaterelemental
+rank|Ancestral Spirit|4|48|20776|spell_nature_regenerate
+rank|Searing Totem|5|50|10437|spell_fire_searingtotem
+rank|Healing Stream Totem|4|50|10462|inv_spear_04
+rank|Windfury Weapon|3|50|10486|spell_nature_cyclone
+rank|Lightning Bolt|9|50|15207|spell_nature_lightning
+rank|Riptide|2|50|1239242|spell_nature_riptide
+rank|Strength of Earth Totem|4|52|10442|spell_nature_earthbindtotem
+rank|Flame Shock|5|52|10448|spell_fire_flameshock
+rank|Lesser Healing Wave|5|52|10467|spell_nature_healingwavelesser
+rank|Windfury Totem|3|52|10614|spell_nature_windfury
+rank|Fire Nova|5|52|408345|spell_fire_sealoffire
+rank|Stoneskin Totem|6|54|10408|spell_nature_stoneskintotem
+rank|Frost Resistance Totem|3|54|10479|spell_frostresistancetotem_01
+rank|Chain Heal|3|54|10623|spell_nature_healingwavegreater
+rank|Rockbiter Weapon|7|54|16316|spell_nature_rockbiter
+rank|Healing Wave|9|56|10396|spell_nature_magicimmunity
+rank|Lightning Shield|7|56|10432|spell_nature_lightningshield
+rank|Mana Spring Totem|4|56|10497|spell_nature_manaregentotem
+rank|Magma Totem|4|56|10587|spell_fire_selfdestruct
+rank|Chain Lightning|4|56|10605|spell_nature_chainlightning
+rank|Grace of Air Totem|2|56|10627|spell_nature_invisibilitytotem
+rank|Windwall Totem|3|56|15112|spell_nature_earthbind
+rank|Lightning Bolt|10|56|15208|spell_nature_lightning
+rank|Flametongue Weapon|6|56|16342|spell_fire_flametounge
+rank|Stoneclaw Totem|6|58|10428|spell_nature_stoneclawtotem
+rank|Frost Shock|4|58|10473|spell_frost_frostshock
+rank|Fire Resistance Totem|3|58|10538|spell_fireresistancetotem_01
+rank|Frostbrand Weapon|5|58|16356|spell_frost_frostbrand
+rank|Flametongue Totem|4|58|16387|spell_nature_guardianward
+rank|Mana Tide Totem|4|58|1325256|spell_frost_summonwaterelemental
+rank|Earth Shock|7|60|10414|spell_nature_earthshock
+rank|Searing Totem|6|60|10438|spell_fire_searingtotem
+rank|Healing Stream Totem|5|60|10463|inv_spear_04
+rank|Lesser Healing Wave|6|60|10468|spell_nature_healingwavelesser
+rank|Nature Resistance Totem|3|60|10601|spell_nature_natureresistancetotem
+rank|Windfury Weapon|4|60|16362|spell_nature_cyclone
+rank|Ancestral Spirit|5|60|20777|spell_nature_regenerate
+rank|Healing Wave|10|60|25357|spell_nature_magicimmunity
+rank|Grace of Air Totem|3|60|25359|spell_nature_invisibilitytotem
+rank|Strength of Earth Totem|5|60|25361|spell_nature_earthbindtotem
+rank|Flame Shock|6|60|29228|spell_fire_flameshock
+rank|Riptide|3|60|1239243|spell_nature_riptide

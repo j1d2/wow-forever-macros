@@ -1,0 +1,24 @@
+name: Discipline solo main button
+button: Disc Main
+class: priest
+races: any
+level: 10
+tree: discipline
+use: leveling
+status: untested
+about: Press until your wand starts, then stop. From 30, Penance opens, then Shadow Word: Pain; from 41, Holy Fire, Penance and two Smites.
+---
+#showtooltip
+/castsequence reset=target/combat Mind Blast, Shadow Word: Pain, Smite, !Shoot, !Shoot, !Shoot, !Shoot
+--- level 20
+#showtooltip
+/castsequence reset=target/combat Holy Fire, Shadow Word: Pain, Smite, !Shoot, !Shoot, !Shoot, !Shoot
+--- level 30
+#showtooltip
+/cast [harm,nodead,nochanneling] Penance
+/castsequence [nochanneling] reset=target/combat Shadow Word: Pain, !Shoot, !Shoot, !Shoot, !Shoot
+--- level 41
+#showtooltip
+/cast [nocombat,harm,nodead] Holy Fire
+/cast [harm,nodead,nochanneling] Penance
+/castsequence [nochanneling] reset=target/combat Smite, Smite, !Shoot, !Shoot, !Shoot, !Shoot

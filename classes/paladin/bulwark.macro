@@ -1,0 +1,15 @@
+name: Bulwark (Divine Protection until 32)
+button: Bulwark
+class: paladin
+races: any
+level: 6
+tree: protection
+use: leveling, dungeons
+status: untested
+about: Emergency: Divine Protection, then Templar's Bulwark (a talent), a shield that absorbs as much damage as your full health for 8 seconds.
+---
+#showtooltip Divine Protection
+/cast Divine Protection
+--- level 20
+#showtooltip Templar's Bulwark
+/cast Templar's Bulwark

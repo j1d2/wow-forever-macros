@@ -1,0 +1,15 @@
+name: Aspect of the Hawk, or Summon Hawk
+button: Hawk
+class: hunter
+races: any
+level: 10
+tree: beast-mastery
+use: leveling, dungeons
+status: untested
+about: Aspect of the Hawk; a second press keeps it on. In a fight, from 25: Summon Hawk (a talent), up to 2 hawks at once.
+---
+#showtooltip
+/cast !Aspect of the Hawk
+--- level 25
+#showtooltip
+/cast [combat] Summon Hawk; !Aspect of the Hawk

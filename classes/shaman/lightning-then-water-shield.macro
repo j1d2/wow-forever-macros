@@ -1,0 +1,15 @@
+name: Lightning Shield, then Water Shield
+button: Shield
+class: shaman
+races: any
+level: 8
+tree: restoration
+use: leveling, dungeons
+status: untested
+about: Lightning Shield until you take Water Shield (a Restoration talent, about 20); then an Update to it: mana back when you're hit or crit.
+---
+#showtooltip
+/cast Lightning Shield
+--- level 20
+#showtooltip
+/cast Water Shield

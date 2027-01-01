@@ -1,0 +1,12 @@
+name: Mouseover Polymorph
+button: Mouseover Poly
+class: mage
+races: any
+level: 8
+tree: any
+use: leveling, dungeons
+status: untested
+about: Polymorph on the enemy under your mouse, or on your target.
+---
+#showtooltip Polymorph
+/cast [@mouseover,harm,nodead][] Polymorph

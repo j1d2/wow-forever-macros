@@ -1,0 +1,165 @@
+# How to play a priest: short steps for each role and situation, for Playbook's How to Play screen
+# and the class page. Checked by tools/macros.lua. A step's key isn't written here: it's looked up in
+# the key plan (keys.txt, or the player's own changes in Playbook). The row format is at the top of
+# classes/warrior/play.txt.
+#
+# Sources, all for Forever, read 2026-12-31, in our own words: Wowhead's rotation, leveling, level 20
+# and level 30 guides for Discipline, Holy and Shadow, and the spell tooltips. Shield, Renew, Heal,
+# Flash Heal only in danger, Prayer of Healing when most are low, wand while all is well: those guides.
+# Shield on a warrior or druid tank: Wowhead's level 30 Holy page (written for the beta) says to skip it, as
+# it could cost the tank rage. Blizzard's priest and warrior class notes say absorbed damage gives rage
+# all the same in Forever, so we say shield them.
+# Desperate Prayer is for dwarves and Dark Sacrifice for the undead: the same Blizzard notes.
+# Solo: start with Pain when others want the same enemy: Wowhead and Method. Keep mana for a way out,
+# fear only in open ground, and no Pain on an enemy you want to fear, as damage can end the fear:
+# RankedBoost's Discipline leveling page. Stop casting when the enemy is nearly dead: noobtoboss.com.
+# Healing dungeons as Shadow: Method. Devouring Plague on the enemy that dies first, and Vampiric
+# Embrace on a dying one for Spirit Tap: Wowhead's Shadow guides.
+# Our own advice, from no guide: selecting the tank, stepping aside to stop a cast, walking to the tank,
+# who to save first, the 3 second wait, pulling from far away, and Fade doing nothing when you're alone.
+role|disc-heal|Healer: dungeons|heal,solo|discipline,discipline-group
+role|disc-solo|Solo: leveling|solo,heal|discipline,discipline-group
+role|holy-heal|Healer: dungeons|heal,solo|holy
+role|holy-group-heal|Healer: dungeons|heal,solo|holy-group
+role|holy-solo|Solo: leveling|solo,heal|holy,holy-group
+role|shadow-dps|Damage: dungeons|solo,heal|shadow,shadow-group
+role|shadow-solo|Solo: leveling|solo,heal|shadow,shadow-group
+role|shadow-heal|Healer: dungeons|heal,solo|shadow,shadow-group
+
+# Healing a dungeon
+
+when|disc-heal,holy-heal,holy-group-heal,shadow-heal|pull|Before the pull|Start with full mana, and give the tank a head start.
+tip|shadow-heal|pull|do|Leave Shadowform|any|You can't heal in it. Shadow can heal leveling dungeons, but your mana runs out sooner than a healer's.
+tip|disc-heal,holy-heal,holy-group-heal,shadow-heal|pull|do|Select the tank|any|Click the tank's party frame once, and leave it selected. All your heal keys then go to the tank.
+tip|disc-heal,holy-heal,holy-group-heal,shadow-heal|pull|macro|buffs|any|Fortitude on everyone: it lasts an hour. With no friend selected it's Inner Fire, your own armor.
+tip|disc-heal|pull|macro|mouseover-shield|any|On the tank, just before the pull: it takes the first hits. A warrior still gets rage from them.
+tip|holy-heal,holy-group-heal,shadow-heal|pull|macro|mouseover-shield|any|On the tank before a big pull. It costs you a lot of mana, so not on every one. A warrior still gets rage.
+tip|disc-heal,holy-heal,holy-group-heal,shadow-heal|pull|macro|mouseover-renew|any|On the tank as the pull starts. It heals for 15 seconds while you do something else.
+tip|disc-heal,holy-heal,holy-group-heal,shadow-heal|pull|spell|Fear Ward|any|From 20, on the tank, when these enemies can fear. It stops the next fear, for up to 3 minutes.
+
+when|disc-heal,holy-heal,holy-group-heal,shadow-heal|tank|The tank is taking hits|This is your main job. Slow, cheap heals first, and fast ones only in danger.
+tip|disc-heal,holy-heal,holy-group-heal,shadow-heal|tank|macro|mouseover-renew|any|Keep it on the tank all fight. It has no cast time, so it works on the move too.
+tip|disc-heal|tank|spell|Penance|any|A talent, from 30: your best heal, whenever it's ready and the tank is hurt. Stand still for its 2 seconds.
+tip|holy-heal|tank|spell|Prayer of Mending|any|A talent, from about 43: whenever it's ready. It heals the tank at the next hit, then jumps to someone else.
+tip|holy-group-heal|tank|spell|Greater Heal|any|From 40, for a tank who takes big hits. It's slow, so start it early.
+tip|disc-heal,holy-heal,holy-group-heal,shadow-heal|tank|macro|heal|any|Your main heal from 16. It takes 3 seconds, so start it before the tank is low.
+tip|disc-heal,holy-heal,holy-group-heal,shadow-heal|tank|macro|quick-heal|any|Your main heal until 16. From 20 it's Flash Heal: quick but expensive, so only when the tank could die.
+tip|disc-heal,holy-heal,holy-group-heal,shadow-heal|tank|macro|mouseover-shield|any|Before a hard hit, not after it. Then you can't shield that person again for 15 seconds.
+tip|disc-heal,holy-heal,holy-group-heal,shadow-heal|tank|do|Stop a heal you don't need|any|Is the tank full before your cast ends? Take a step: the cast stops, and you keep the mana.
+
+when|disc-heal,holy-heal,holy-group-heal,shadow-heal|group|Others are hurt too|Keep the tank alive first, then whoever is closest to dying.
+tip|disc-heal,holy-heal,holy-group-heal,shadow-heal|group|do|Click who you heal|any|Click the hurt player's frame, heal, then click the tank's frame again.
+tip|disc-heal,holy-heal,holy-group-heal,shadow-heal|group|macro|mouseover-renew|any|For someone who lost a little health. It's often all they need.
+tip|disc-heal,holy-heal,holy-group-heal,shadow-heal|group|macro|quick-heal|any|For someone who is low. Then go back to the tank.
+tip|disc-heal,holy-heal,holy-group-heal,shadow-heal|group|macro|mouseover-shield|any|For someone about to die: it works at once, and buys time for a heal.
+tip|disc-heal,holy-heal,holy-group-heal|group|spell|Prayer of Healing|any|From 30, when three or more are low: it heals the whole party. It takes 3 seconds and a lot of mana.
+tip|disc-heal,holy-heal,holy-group-heal,shadow-heal|group|macro|dispel-magic|any|From 18: takes a harmful magic effect off a friend. They don't always wear off quickly, and some kill.
+tip|disc-heal,holy-heal,holy-group-heal|group|macro|cure-disease|any|From 14: takes a disease off a friend. Until 30, Group Heal on your heal page does the same.
+tip|shadow-heal|group|macro|cure-disease|any|From 14: takes a disease off a friend. From 32 it keeps curing for 20 seconds.
+
+when|disc-heal,holy-heal,holy-group-heal,shadow-heal|calm|Everyone is healthy|Save your mana now, so you have it when things get hard.
+tip|disc-heal,holy-heal,holy-group-heal,shadow-heal|calm|do|Stop casting for 5 seconds|any|That's when your mana starts to come back. The Meditation talent lets half of it come back while you cast, too.
+tip|disc-heal,holy-heal,holy-group-heal,shadow-heal|calm|spell|Shoot|any|Select an enemy and use your wand: it's free, and your mana still comes back. Heal keys go to whoever that enemy hits.
+tip|disc-heal,holy-heal,holy-group-heal,shadow-heal|calm|spell|Shadow Word: Pain|any|Only with plenty of mana, on enemies that will live a while. It costs mana and starts the 5 seconds again.
+tip|disc-heal,holy-heal,holy-group-heal|calm|spell|Inner Focus|any|A talent: your next spell is free. Use it often, with your biggest heal, not only in an emergency.
+tip|disc-heal,holy-heal,holy-group-heal,shadow-heal|calm|spell|Dark Sacrifice|undead|From 20: gives you mana for your own health, over 15 seconds. Use it when nothing is hitting you. 10 minute wait.
+tip|disc-heal,holy-heal,holy-group-heal,shadow-heal|calm|do|Drink between pulls|any|Whenever you're not near full. Say so in chat, and the tank will wait. Fill your bags with water before you go in.
+
+when|disc-heal,holy-heal,holy-group-heal,shadow-heal|trouble|When it goes wrong|Get enemies off you, and don't run away from the tank.
+tip|disc-heal,holy-heal,holy-group-heal,shadow-heal|trouble|spell|Fade|any|An enemy comes for you? Press it. It goes back to the tank for 10 seconds, and the tank has to hold it by then.
+tip|disc-heal,holy-heal,holy-group-heal,shadow-heal|trouble|do|Walk to the tank|any|Bring the enemy to the tank. If you run away, the tank can't reach it.
+tip|disc-heal,holy-heal,holy-group-heal,shadow-heal|trouble|macro|mouseover-shield|any|On yourself: click your own frame first. While it holds, hits don't slow your heals.
+tip|disc-heal,holy-heal,holy-group-heal,shadow-heal|trouble|do|Who to save first|any|The tank, then yourself, then the others. With no tank or no healer, everyone dies.
+tip|disc-heal,holy-heal,holy-group-heal,shadow-heal|trouble|spell|Shackle Undead|any|From 20: holds one undead enemy for 30 seconds. Tell the group: any damage sets it free.
+tip|disc-heal,holy-heal,holy-group-heal,shadow-heal|trouble|spell|Desperate Prayer|dwarf|Heals you at once, for no mana. 10 minute wait.
+tip|disc-heal,holy-heal,holy-group-heal,shadow-heal|trouble|avoid|Psychic Scream|any|Not in a dungeon: they run off, and can bring more back with them. Only when you're all about to die anyway.
+
+# Shadow damage in a dungeon
+
+when|shadow-dps|pull|Before the pull|Let the tank go first: your spells make a lot of threat.
+tip|shadow-dps|pull|macro|buffs|any|Fortitude on everyone: it lasts an hour. With no friend selected it's Inner Fire, your own armor.
+tip|shadow-dps|pull|spell|Shadowform|any|A talent, from about 41: turn it on and leave it on. More Shadow damage for half the mana, but no heals.
+tip|shadow-dps|pull|do|Give the tank 3 seconds|any|Let the tank hit everything first. Hit early, and the enemies turn to you.
+tip|shadow-dps|pull|do|Hit Skull|any|Attack the marked enemy, or the tank's target. That's the one the tank holds best.
+
+when|shadow-dps|one|One enemy or a boss|Keep your damage over time on it, and fill the gaps.
+tip|shadow-dps|one|macro|shadow-solo-main|any|Two presses to start: Mind Blast, then Shadow Word: Pain.
+tip|shadow-dps|one|spell|Devouring Plague|any|From 20, after Pain, and again when it's ready. Low on mana? Leave it out until Devouring Contagion halves its cost.
+tip|shadow-dps|one|spell|Vampiric Embrace|any|A talent, from about 30: for 30 seconds your Shadow damage heals the whole party. Good on a boss.
+tip|shadow-dps|one|spell|Mind Blast|any|Whenever it's ready. It makes a lot of threat: wait a little if the enemy turns to you.
+tip|shadow-dps|one|spell|Mind Flay|any|A talent, from about 22: between the others. Let it finish: each part hits harder than the one before.
+tip|shadow-dps|one|spell|Shadow Word: Pain|any|Put it back when it runs out, not before.
+tip|shadow-dps|one|spell|Shoot|any|Low on mana? Use your wand until some comes back.
+
+when|shadow-dps|pack|A pack|You have no big area spell: put Pain on each enemy instead.
+tip|shadow-dps|pack|spell|Shadow Word: Pain|any|On each enemy that will live a while: press it, Tab, press it again. It costs mana, so not when you're low.
+tip|shadow-dps|pack|spell|Devouring Plague|any|On the enemy that dies first. With Devouring Contagion it then jumps to 2 others.
+tip|shadow-dps|pack|spell|Mind Flay|any|A talent, from about 22: then stay on Skull with this, and Mind Blast whenever it's ready.
+tip|shadow-dps|pack|spell|Vampiric Embrace|any|The party is hurt: on Skull. You need mana: on one that's nearly dead, for Spirit Tap.
+tip|shadow-dps|pack|spell|Shoot|any|Finish enemies with your wand. A kill by you sets off Spirit Tap: your mana comes back faster.
+
+when|shadow-dps|trouble|When it goes wrong|Stop the enemy that's on you, or help the healer.
+tip|shadow-dps|trouble|spell|Fade|any|An enemy comes for you? Press it, and stop casting. After 10 seconds it comes back, unless the tank has it.
+tip|shadow-dps|trouble|do|Walk to the tank|any|Bring the enemy to the tank. If you run away, the tank can't reach it.
+tip|shadow-dps|trouble|macro|quick-heal|any|Is the healer down? Leave Shadowform, and heal the tank from your heal page.
+tip|shadow-dps|trouble|spell|Silence|any|A talent, close to 60: stops a caster's spell, and it can't cast for 5 seconds.
+tip|shadow-dps|trouble|avoid|Psychic Scream|any|Not in a dungeon: they run off, and can bring more back with them.
+
+# Solo. The wand does most of the work until about 40.
+
+when|disc-solo,holy-solo,shadow-solo|pull|Before each fight|One enemy at a time, from far away, with at least half your mana.
+tip|disc-solo,holy-solo,shadow-solo|pull|macro|buffs|any|Inner Fire on you, from 12: a lot of armor. Select yourself, and it's Fortitude.
+tip|shadow-solo|pull|spell|Shadowform|any|A talent, from about 41: turn it on and leave it on. More Shadow damage for half the mana, but no heals.
+tip|disc-solo,holy-solo,shadow-solo|pull|macro|mouseover-shield|any|On yourself, just before you start. While it holds, hits don't slow your casts. An easy enemy? Leave it out.
+tip|disc-solo,holy-solo,shadow-solo|pull|do|Start from far away|any|Your spells reach 30 yards. The enemy loses health while it walks to you.
+
+when|disc-solo|one|One enemy|A few spells to start, then let your wand finish it.
+tip|disc-solo|one|macro|disc-solo-main|any|Press it until your wand starts, then stop. Holy Fire opens from 20, and Penance from 30.
+tip|disc-solo|one|spell|Shoot|any|If your wand stops, press this once. It's free, and your mana comes back while you shoot.
+tip|disc-solo|one|macro|mind-blast-then-penance|any|A longer fight: again whenever it's ready. From 30 it's Penance.
+tip|disc-solo|one|spell|Smite|any|Until 40, only when the enemy has a lot of health left, or you have no wand. After that, between Penances.
+tip|disc-solo|one|spell|Shadow Word: Pain|any|Is someone else after the same enemy? Start with this: it's instant, so the kill counts for you.
+tip|disc-solo|one|macro|mouseover-renew|any|Losing health? Put it on yourself, then go on with your wand.
+tip|disc-solo|one|do|Nearly dead? No spells|any|Let the wand do it. A spell now costs mana, and you wait 5 seconds longer for more.
+
+when|holy-solo|one|One enemy|A few spells to start, then let your wand finish it.
+tip|holy-solo|one|macro|solo-main|any|Press it until your wand starts, then stop: a big spell, Shadow Word: Pain, Smite, wand. Holy Fire opens from 20.
+tip|holy-solo|one|spell|Shoot|any|If your wand stops, press this once. It's free, and your mana comes back while you shoot.
+tip|holy-solo|one|spell|Mind Blast|any|A longer fight: again whenever it's ready.
+tip|holy-solo|one|spell|Shadow Word: Pain|any|Is someone else after the same enemy? Start with this: it's instant, so the kill counts for you.
+tip|holy-solo|one|macro|mouseover-renew|any|Losing health? Put it on yourself, then go on with your wand.
+tip|holy-solo|one|do|Nearly dead? No spells|any|Let the wand do it. A spell now costs mana, and you wait 5 seconds longer for more.
+
+when|shadow-solo|one|One enemy|Damage over time first, then your wand. From about 41, Mind Flay takes over from the wand.
+tip|shadow-solo|one|macro|shadow-solo-main|any|Press it until Shadow Word: Pain is on. Keep pressing for your wand, then stop.
+tip|shadow-solo|one|spell|Devouring Plague|any|From 20, on an enemy with a lot of health: it heals you too. Expensive until Devouring Contagion.
+tip|shadow-solo|one|spell|Mind Flay|any|A talent, from about 22: it slows the enemy too. Until Shadowform, only when you have mana to spare.
+tip|shadow-solo|one|macro|renew-then-vampiric-embrace|any|Until about 30 it's Renew, for you. Then Vampiric Embrace: your Shadow damage heals you for 30 seconds.
+tip|shadow-solo|one|spell|Mind Blast|any|A longer fight: again whenever it's ready.
+tip|shadow-solo|one|spell|Shoot|any|Finish with your wand. It's free, and your mana comes back while you shoot.
+tip|shadow-solo|one|spell|Shadow Word: Pain|any|Is someone else after the same enemy? Start with this: it's instant, so the kill counts for you.
+
+when|disc-solo,holy-solo,shadow-solo|many|Two or more|Stay behind your shield, and kill one at a time.
+tip|disc-solo,holy-solo,shadow-solo|many|macro|mouseover-shield|any|First, and again when it's allowed: 15 seconds after the last one.
+tip|disc-solo,holy-solo,shadow-solo|many|spell|Shadow Word: Pain|any|On each one, if you mean to fight them all. Then use your wand on the weakest.
+tip|disc-solo,holy-solo|many|macro|mouseover-renew|any|Keep it on yourself the whole fight.
+tip|shadow-solo|many|macro|renew-then-vampiric-embrace|any|Renew on yourself. From about 30, Vampiric Embrace on the enemy you're killing.
+tip|disc-solo,holy-solo,shadow-solo|many|spell|Psychic Scream|any|From 14, too many: 2 of them run for 8 seconds, and more from 28. Open ground only. Pain on them can end it early.
+tip|disc-solo,holy-solo,shadow-solo|many|spell|Shackle Undead|any|From 20: holds one undead enemy for 30 seconds, while you kill the other. Don't hit it.
+tip|disc-solo,holy-solo,shadow-solo|many|avoid|Fade|any|It's for groups. When you're alone, there's nobody else for them to go to.
+
+when|disc-solo,holy-solo,shadow-solo|rest|Between fights|A full mana bar is your best protection.
+tip|disc-solo,holy-solo,shadow-solo|rest|do|Drink at half mana|any|That's every fight or two. With no mana you can't shield, heal or fear. Always carry water.
+tip|disc-solo,holy-solo,shadow-solo|rest|spell|Cannibalize|undead|Next to a dead humanoid or undead: 10 seconds, and it brings back health and mana. 2 minute wait.
+tip|disc-solo,shadow-solo|rest|do|Spirit Tap? Go on|any|With this talent, a kill makes your mana come back faster for 15 seconds. Walk to the next enemy, don't cast.
+tip|disc-solo,holy-solo,shadow-solo|rest|do|Buy a better wand|any|It's your most important item until about 40. Look at the auction house at 5, 13 and 26.
+tip|disc-solo,holy-solo,shadow-solo|rest|do|Eat cooked food|any|The food buff gives 5% more experience from kills.
+
+when|disc-solo,holy-solo,shadow-solo|trouble|Getting away|Leave while you still have mana for two spells.
+tip|disc-solo,holy-solo,shadow-solo|trouble|spell|Psychic Scream|any|From 14, first: they run for 8 seconds, and you go the other way. Don't hit them.
+tip|disc-solo|trouble|macro|mind-blast-then-penance|any|From 30: press Escape so nothing is selected, then this. Penance heals you, a lot, in 2 seconds. Stand still.
+tip|disc-solo,holy-solo,shadow-solo|trouble|macro|mouseover-shield|any|On yourself, before you turn and run.
+tip|disc-solo,holy-solo|trouble|macro|mouseover-renew|any|On yourself while you run: it's instant.
+tip|disc-solo,holy-solo,shadow-solo|trouble|spell|Desperate Prayer|dwarf|Heals you at once, for no mana. 10 minute wait.
+tip|disc-solo,holy-solo,shadow-solo|trouble|do|Drink a health potion|any|Always carry some. It works even when you have no mana left.
+tip|disc-solo,holy-solo,shadow-solo|trouble|do|Run early|any|Run back the way you came, where the enemies are dead already. Not deeper in.

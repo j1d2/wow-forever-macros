@@ -1,0 +1,13 @@
+name: Ping warning
+button: Ping Warning
+class: any
+category: party
+races: any
+level: 1
+tree: any
+icon: INV_Misc_Horn_01
+use: dungeons, raids
+status: untested
+about: Pings a warning on the unit under your mouse, else your target.
+---
+/ping [@mouseover,exists][@target,exists] 2

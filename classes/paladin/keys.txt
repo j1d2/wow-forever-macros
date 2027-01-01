@@ -1,0 +1,59 @@
+# Key plans for the paladin: which ability goes on which key. Checked by tools/macros.lua, and
+# made into the class page's Key plan section and Playbook's Key Plans screen. The format is in
+# CONTRIBUTING.md ("Add or change a key plan").
+#
+# A starting plan for 10 keys and no Shift or Ctrl, the same layout as the other classes
+# (2026-12-22), from Wowhead's Forever Retribution leveling guide. No player has tried it yet.
+plan|ten|13 keys, no modifiers
+ease|ten|2,3,4,1,E,F,Q,R,G,5,T,6,`
+move|ten|W,A,S,D
+bar|ten|1,2,3,4,5,6
+role|solo|Solo and damage|none
+key|ten|all|2|macro|solo-main|any|
+key|ten|all|3|spell|Seal of Righteousness|any|Keep a seal up: it lasts 30 seconds, and Judgement no longer uses it up.
+key|ten|all|4|spell|Hammer of Justice|any|Stun a mob, then Judge it. With Seal of Command, its Judgement does double to a stunned target.
+key|ten|all|1|macro|holy-light|any|
+key|ten|all|E|spell|Exorcism|any|Only on Undead and Demons.
+key|ten|all|F|spell|Seal of Command|any|Retribution talent at 20: your seal with a slow two-hander.
+key|ten|all|Q|spell|Consecration|any|Only when you fight several mobs at once; drop it first when mana runs short.
+key|ten|all|R|macro|flash-of-light|any|
+key|ten|all|G|macro|blessing-or-hammer|any|
+key|ten|all|5|macro|bubble|any|
+
+# Keys for the other talent builds (talents.txt): a row ending in |<builds> replaces the usual row on
+# its key for those builds. Playbook's Key Plans screen follows the build picked on the Talents
+# screen. Seal of Command is a Retribution talent, so Holy gets its own seal on F. From Wowhead's
+# Forever Protection and Holy leveling and rotation pages (read 2026-12-27) and Forever's tooltips:
+# Protection keeps Seal of Fury up (its Judgement taunts for 3 seconds), Holy Shield on cooldown
+# and Holy Strike after it, Righteous Fury on, and Templar's Bulwark as its one defensive. So
+# Seal of Fury moves to 3 (the seal key; both it and Righteous Fury come at 10), Righteous Fury
+# takes F, a Tank Main on 2 adds Holy Shield (42), and Bulwark takes 5. Swift Judgement (37) is G in a
+# fight, not in Tank Main: neither Judgement uses the global cooldown, so one press spent both taunts (2026-12-31).
+# Retribution's G in a fight is Hammer of Wrath (44); blessings last an hour, so they're cast before it.
+# Protection has no interrupt, so Hammer of Justice stays on 4 as the stun for casters.
+# Holy heals dungeons: a Cleanse macro (Purify until 42) takes Consecration's Q, and E turns from
+# Exorcism into a Holy Shock heal at 42. F is Seal of Light (30), then Seal of
+# Wisdom (38): mana for you, and judged, for the group. G is the blessing (1 hour), and in combat
+# Light's Vigil from 52, the guide's group heal with Holy Shock. Divine Favor (a 2 minute cooldown)
+# and Oath of Light (a 1 hour buff) are cast from the spellbook. Protection has no Divine Shield key:
+# Bulwark is its defensive, and the shield has a 5 minute cooldown.
+key|ten|all|G|macro|blessing-or-swift-judgement|any||protection,protection-group
+key|ten|all|2|macro|tank-main|any||protection,protection-group,protection-aoe
+key|ten|all|3|spell|Seal of Fury|any|Your tanking seal from 10: keep it up, and each Judgement makes the mob attack you for 3 seconds.|protection,protection-group,protection-aoe
+key|ten|all|4|spell|Hammer of Justice|any|Stun a mob for 3 seconds: you have no interrupt, so this is how you stop a caster or a runner.|protection,protection-group,protection-aoe
+key|ten|all|5|macro|bulwark|any||protection,protection-group,protection-aoe
+key|ten|all|F|spell|Righteous Fury|any|Turn it on before you tank: 80% more threat, and more again from Holy damage, for 30 minutes.|protection,protection-group,protection-aoe
+key|ten|all|Q|spell|Consecration|any|Holy damage to every mob that walks in, big threat with Righteous Fury on; skip it when mana runs short.|protection,protection-group,protection-aoe
+key|ten|all|4|spell|Hammer of Justice|any|Stun a mob for 3 seconds, then cast Holy Light without its hits slowing the cast.|holy
+key|ten|all|E|macro|exorcism-then-holy-shock|any||holy
+key|ten|all|F|macro|seal-of-light-then-wisdom|any||holy
+key|ten|all|Q|macro|cleanse|any||holy
+key|ten|all|G|macro|blessing-or-vigil|any||holy
+
+# Three more keys (2026-12-31): 6, T and `, as ten ran out while leveling. Nothing on the ten moved. They hold
+# long cooldowns, emergencies and spells no macro can fold in; 6 is on the main bar, so it can differ
+# per stance or page. Z, X, C, V and B stay with the game, and F1 to F4 are free. What each spell does is from its
+# Forever tooltip; the levels of talents are from talents.txt.
+key|ten|all|T|spell|Lay on Hands|any|From 10, nearly dead: heals by your full health, for all your mana. For a friend, select them first. 20 minute wait.
+key|ten|all|6|spell|Blessing of Protection|any|From 10: select the friend first. Nothing physical hurts them for 6 seconds or more, but they can't attack. Not the tank.
+key|ten|all|`|spell|Blessing of Freedom|any|From 18: frees you from a slow or a root for 10 seconds. For a friend, select them first.

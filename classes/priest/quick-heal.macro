@@ -1,0 +1,15 @@
+name: Quick heal (target or you)
+button: Quick Heal
+class: priest
+races: any
+level: 1
+tree: any
+use: leveling, dungeons
+status: untested
+about: Lesser Heal, then Flash Heal from 20: on the friend you selected, else whoever your enemy is attacking, else you.
+---
+#showtooltip Lesser Heal
+/cast [help,nodead][@targettarget,help,nodead][@player] Lesser Heal
+--- level 20
+#showtooltip Flash Heal
+/cast [help,nodead][@targettarget,help,nodead][@player] Flash Heal

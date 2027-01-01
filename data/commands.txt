@@ -1,0 +1,79 @@
+# Slash commands a macro in this repo may use.
+#
+# where = "lua": Blizzard's Forever interface code registers the command under "key", in
+# Interface/AddOns/Blizzard_ChatFrameBase/Shared/SlashCommands.lua or Mainline/
+# SlashCommandsOverrides.lua on the "forever" branch of github.com/Gethe/wow-ui-source (build
+# 1.60.1.71542). That code allows commands by game mode (COMMANDS_BY_GAME_MODE); Forever runs
+# game mode Standard, which allows every category (Playbook test scan, 2026-12-21).
+# where = "game": not registered in that Lua code; the game handles it itself.
+# where = "chat": a chat channel (party, raid, instance, raid warning), sent by the chat frame.
+# RULES.md allows these and no others; the line is sent as typed, conditions included.
+#
+# checked = "yes <build>": the word is the game's own. The Playbook test scan read every
+# SLASH_<KEY><n> string in game on 2026-12-21, and each word here was among them under "key".
+#
+# Not allowed in this repo: /run and /script, and public chat such as /say, /yell or /1 (see RULES.md).
+#
+# word|key|where|checked
+/cast|CAST|lua|yes 1.60.1.71542
+/spell|CAST|lua|yes 1.60.1.71542
+/use|USE|lua|yes 1.60.1.71542
+/castsequence|CASTSEQUENCE|game|yes 1.60.1.71542
+/castrandom|CASTRANDOM|game|yes 1.60.1.71542
+/userandom|USERANDOM|game|yes 1.60.1.71542
+/startattack|STARTATTACK|lua|yes 1.60.1.71542
+/stopattack|STOPATTACK|lua|yes 1.60.1.71542
+/stopcasting|STOPCASTING|lua|yes 1.60.1.71542
+/stopspelltarget|STOPSPELLTARGET|lua|yes 1.60.1.71542
+/cancelqueuedspell|CANCELQUEUEDSPELL|lua|yes 1.60.1.71542
+/cancelaura|CANCELAURA|lua|yes 1.60.1.71542
+/cancelform|CANCELFORM|lua|yes 1.60.1.71542
+/stopmacro|STOPMACRO|lua|yes 1.60.1.71542
+/equip|EQUIP|lua|yes 1.60.1.71542
+/equipslot|EQUIP_TO_SLOT|lua|yes 1.60.1.71542
+/equipset|EQUIP_SET|lua|yes 1.60.1.71542
+/target|TARGET|lua|yes 1.60.1.71542
+/targetexact|TARGET_EXACT|lua|yes 1.60.1.71542
+/targetenemy|TARGET_NEAREST_ENEMY|lua|yes 1.60.1.71542
+/targetenemyplayer|TARGET_NEAREST_ENEMY_PLAYER|lua|yes 1.60.1.71542
+/targetfriend|TARGET_NEAREST_FRIEND|lua|yes 1.60.1.71542
+/targetfriendplayer|TARGET_NEAREST_FRIEND_PLAYER|lua|yes 1.60.1.71542
+/targetparty|TARGET_NEAREST_PARTY|lua|yes 1.60.1.71542
+/targetraid|TARGET_NEAREST_RAID|lua|yes 1.60.1.71542
+/cleartarget|CLEARTARGET|lua|yes 1.60.1.71542
+/targetlasttarget|TARGET_LAST_TARGET|lua|yes 1.60.1.71542
+/targetlastenemy|TARGET_LAST_ENEMY|lua|yes 1.60.1.71542
+/targetlastfriend|TARGET_LAST_FRIEND|lua|yes 1.60.1.71542
+/assist|ASSIST|lua|yes 1.60.1.71542
+/focus|FOCUS|lua|yes 1.60.1.71542
+/clearfocus|CLEARFOCUS|lua|yes 1.60.1.71542
+/petattack|PET_ATTACK|lua|yes 1.60.1.71542
+/petfollow|PET_FOLLOW|lua|yes 1.60.1.71542
+/petmoveto|PET_MOVE_TO|lua|yes 1.60.1.71542
+/petstay|PET_STAY|lua|yes 1.60.1.71542
+/petpassive|PET_PASSIVE|lua|yes 1.60.1.71542
+/petdefensive|PET_DEFENSIVE|lua|yes 1.60.1.71542
+/petaggressive|PET_AGGRESSIVE|lua|yes 1.60.1.71542
+/petassist|PET_ASSIST|lua|yes 1.60.1.71542
+/petautocaston|PET_AUTOCASTON|lua|yes 1.60.1.71542
+/petautocastoff|PET_AUTOCASTOFF|lua|yes 1.60.1.71542
+/petautocasttoggle|PET_AUTOCASTTOGGLE|lua|yes 1.60.1.71542
+/petdismiss|PET_DISMISS|lua|yes 1.60.1.71542
+/click|CLICK|lua|yes 1.60.1.71542
+/dismount|DISMOUNT|lua|yes 1.60.1.71542
+/ping|PING|lua|yes 1.60.1.71542
+/tm|TARGET_MARKER|lua|yes 1.60.1.71542
+/targetmarker|TARGET_MARKER|lua|yes 1.60.1.71542
+/wm|WORLD_MARKER|lua|yes 1.60.1.71542
+/worldmarker|WORLD_MARKER|lua|yes 1.60.1.71542
+/cwm|CLEAR_WORLD_MARKER|lua|yes 1.60.1.71542
+/clearworldmarker|CLEAR_WORLD_MARKER|lua|yes 1.60.1.71542
+/countdown|COUNTDOWN|lua|yes 1.60.1.71542
+/cd|COUNTDOWN|lua|yes 1.60.1.71542
+/p|PARTY|chat|yes 1.60.1.71542
+/party|PARTY|chat|yes 1.60.1.71542
+/raid|RAID|chat|yes 1.60.1.71542
+/ra|RAID|chat|yes 1.60.1.71542
+/i|INSTANCE_CHAT|chat|yes 1.60.1.71542
+/instance|INSTANCE_CHAT|chat|yes 1.60.1.71542
+/rw|RAID_WARNING|chat|yes 1.60.1.71542

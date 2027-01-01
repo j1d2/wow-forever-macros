@@ -1,0 +1,12 @@
+name: Aspect of the Cheetah that stays on
+button: Cheetah
+class: hunter
+races: any
+level: 20
+tree: any
+use: leveling
+status: untested
+about: Run faster between fights (you're dazed if hit). A second press doesn't turn it off.
+---
+#showtooltip
+/cast !Aspect of the Cheetah

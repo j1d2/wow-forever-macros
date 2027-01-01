@@ -1,0 +1,18 @@
+name: Buffs: Arcane Intellect or armor
+button: Buffs
+class: mage
+races: any
+level: 1
+tree: any
+use: leveling, dungeons
+status: untested
+about: Arcane Intellect on the friend you selected; with no friend selected, your armor on you (Ice Armor at 30, Mage Armor at 34).
+---
+#showtooltip
+/cast [help,nodead] Arcane Intellect; Frost Armor
+--- level 30
+#showtooltip
+/cast [help,nodead] Arcane Intellect; Ice Armor
+--- level 34
+#showtooltip
+/cast [help,nodead] Arcane Intellect; Mage Armor

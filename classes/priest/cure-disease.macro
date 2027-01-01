@@ -1,0 +1,15 @@
+name: Cure Disease (target or you)
+button: Cure Disease
+class: priest
+races: any
+level: 14
+tree: any
+use: dungeons
+status: untested
+about: Cures a disease on the friend you selected, else on whoever your enemy is attacking, else on you. Abolish Disease at 32.
+---
+#showtooltip Cure Disease
+/cast [help,nodead][@targettarget,help,nodead][@player] Cure Disease
+--- level 32
+#showtooltip Abolish Disease
+/cast [help,nodead][@targettarget,help,nodead][@player] Abolish Disease

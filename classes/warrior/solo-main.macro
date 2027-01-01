@@ -1,0 +1,14 @@
+name: Solo main button
+button: Solo Main
+class: warrior
+races: any
+level: 12
+tree: any
+use: leveling
+status: untested
+about: Spam it in Battle Stance: Charge from range, Rend once per target, then it waits for Overpower, which lights up after a dodge.
+---
+#showtooltip
+/startattack
+/cast [nocombat] Charge
+/castsequence reset=target/combat Rend, Overpower

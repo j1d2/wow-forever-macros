@@ -1,0 +1,21 @@
+name: Weapon imbue, or Fire Nova in combat
+button: Weapon Nova
+class: shaman
+races: any
+level: 1
+tree: enhancement
+use: leveling, dungeons
+status: untested
+about: Your weapon's imbue: Rockbiter, Flametongue from 10, Windfury from 30. In a fight from 12: Fire Nova, with a Fire totem down.
+---
+#showtooltip Rockbiter Weapon
+/cast Rockbiter Weapon
+--- level 10
+#showtooltip Flametongue Weapon
+/cast Flametongue Weapon
+--- level 12
+#showtooltip
+/cast [combat] Fire Nova; Flametongue Weapon
+--- level 30
+#showtooltip
+/cast [combat] Fire Nova; Windfury Weapon

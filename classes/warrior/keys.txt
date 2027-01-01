@@ -1,0 +1,106 @@
+# Key plans for the warrior: which ability goes on which key. Checked by tools/macros.lua, and
+# made into the class page's Key plan section and Playbook's Key Plans screen.
+#
+# plan|slug|label                     a plan (a way to lay out keys)
+# ease|plan|keys                      its keys, easiest to press first
+# move|plan|keys                      keys it leaves for moving
+# bar|plan|keys                       keys on the main action bar, which changes with the stance
+# role|slug|label|switch              what the player is doing, and how the game switches the main
+#                                     action bar to it: stance:N (that stance's own bar, the
+#                                     [stance:N] number), page:N (the bar's page arrows), or none
+# key|plan|role|key|kind|name|races|how
+#   role: a role slug, or "all" for every role (keys off the main bar must be "all")
+#   kind: macro (name = a .macro file in this folder) or spell (name = data/spells or a racial)
+#   races: any, or the races it's for; how: one sentence for a spell (a macro uses its about:)
+#
+# The first plan comes from a player who uses 10 keys and no Shift or Ctrl (2026-12-22).
+plan|ten|13 keys, no modifiers
+ease|ten|2,3,4,1,E,F,Q,R,G,5,T,6,`
+move|ten|W,A,S,D
+bar|ten|1,2,3,4,5,6
+role|battle|Battle Stance: solo|stance:1
+role|defensive|Defensive Stance: tank|stance:2
+role|berserker|Berserker Stance: Arms and Fury|stance:3
+key|ten|battle|2|macro|solo-main|any|
+key|ten|defensive|2|macro|tank-main|any|
+key|ten|battle|3|spell|Heroic Strike|any|Rage dump: only when rage is about 30 or more, as it replaces your next swing.
+key|ten|battle|4|macro|thunder-shout|any|
+key|ten|battle|1|spell|Victory Rush|any|From 20: lights up for 20 seconds after a kill. A free hit that heals you for 10% of your health.
+key|ten|defensive|4|macro|thunder-shout|any|
+key|ten|battle|5|spell|Cleave|any|Like Heroic Strike, but hits two enemies: a rage dump when two or more are on you.
+key|ten|defensive|1|macro|taunt-or-victory-rush|any|
+key|ten|defensive|3|macro|revenge-block|any|
+key|ten|defensive|5|macro|rage-dump|any|
+key|ten|all|E|spell|Shield Bash|any|Interrupt a caster. Needs a shield on.
+key|ten|all|F|macro|bloodrage-shout|any|
+key|ten|all|Q|macro|stance-swap|any|
+# R is one macro: Hamstring doesn't work in Defensive Stance, so from 26 that stance gets Challenging Shout
+# there, the emergency "everything on me" (Wowhead's Protection guide). It isn't on a 1 to 5 key, as those are
+# pressed all fight and this one has a 10 minute cooldown.
+key|ten|all|R|macro|hamstring-then-challenging-shout|any|
+key|ten|all|G|spell|War Stomp|tauren|Emergency: stuns everything around you.
+
+# Keys for the other talent builds (talents.txt): a row ending in |<builds> replaces the usual row on
+# its key for those builds. Playbook's Key Plans screen follows the build picked on the Talents
+# screen. The 1 to 5 keys of Defensive Stance stay the same, so tanking does too. From Wowhead's
+# Forever Arms and Fury leveling and rotation guides (read 2026-12-27): Mortal Strike and
+# Bloodthirst (talents at 40) are pressed whenever ready, and Heroic Strike comes last, so key 3 holds
+# Heroic Strike until 40, then the talent (Cleave stays your rage dump for packs). Key 1
+# is Victory Rush, as in the usual plan: both leveling guides rank it near the top, and it's pressed after
+# every kill, far more than Cleave, so it gets the easier key (a player's pick, 2026-12-31). (It was a line in Solo Main
+# until a player found the button stuck on it, 2026-12-29: it's dark until a kill, and a dark spell's
+# line stops the lines under it, as Revenge did above Sunder Armor.) So Arms gets Spearing Strike on 4 of Battle Stance at 25, as its guide
+# ranks it far above Thunder Clap (still on 4 of Defensive Stance), and Fury's Reckless Swings is on 4 of
+# Berserker Stance only: from 25 to 30 it has no key. G is
+# Sweeping Strikes (Arms, packs) or Death Wish (Fury, hard fights, in any stance), so a tauren's War
+# Stomp leaves the keys for these builds. R becomes Slam for Arms at 39 (Improved Slam) and Execute
+# for Fury at 24. Arms has no Execute key: its guide says to save the rage for the next mob while leveling.
+#
+# Berserker Stance (30) is its own set of 1 to 5 for Arms and Fury (2026-12-27). Protection doesn't
+# fight in it, so those keys are free there. The 40 talent stays on 3, and Whirlwind gets 2.
+# An ability that works in both stances keeps its key: Victory Rush on 1 and Cleave on 5 (Arms for dungeons:
+# Cleave on 1). Key 4 is Intercept for Arms (its guide counts on it between mobs) and Reckless Swings for Fury.
+# Recklessness is on 5 for Arms in dungeons only: when leveling, 5 is Cleave in Battle Stance, and a 30 minute
+# cooldown shouldn't share a key with it. Thunder Clap doesn't work there, so Thunder Shout isn't on it.
+# Q and E are one macro each for every stance: with a shield on, Q still goes to Defensive Stance and E is Shield Bash; without one, Q goes to Berserker Stance and E is Pummel. E never leaves
+# Defensive Stance: Berserker Stance takes 10% more damage, so a tank shouldn't land there by accident.
+key|ten|battle|3|macro|heroic-strike-then-mortal-strike|any||arms,arms-group
+key|ten|battle|4|macro|thunder-shout-then-spearing-strike|any||arms
+key|ten|battle|3|macro|heroic-strike-then-bloodthirst|any||fury,fury-group
+key|ten|all|Q|macro|stance-dance|any||arms,fury,fury-group,arms-group
+key|ten|all|E|macro|shield-bash-then-pummel|any||arms,fury,fury-group,arms-group
+key|ten|berserker|2|spell|Whirlwind|any|Hits up to 4 enemies near you. On a pack, use Sweeping Strikes in Battle Stance first, then swap: you keep up to 25 rage, just enough.|arms,arms-group
+key|ten|berserker|2|spell|Whirlwind|any|Hits up to 4 enemies near you. On a pack, use it whenever it's ready; on one mob, Bloodthirst comes first.|fury,fury-group
+key|ten|berserker|3|macro|heroic-strike-then-mortal-strike|any||arms,arms-group
+key|ten|berserker|3|macro|heroic-strike-then-bloodthirst|any||fury,fury-group
+key|ten|berserker|1|spell|Cleave|any|The same rage dump as in Battle Stance: two or more enemies on you, and rage to spare after Whirlwind.|arms-group
+key|ten|berserker|5|spell|Cleave|any|The same rage dump as in Battle Stance: two or more enemies on you, and rage to spare after Whirlwind.|arms,fury,fury-group
+key|ten|berserker|4|spell|Intercept|any|A Charge that works in combat, for 10 rage: jump to the next mob 8 to 25 yards away and stun it for 3 seconds.|arms,arms-group
+key|ten|berserker|1|spell|Victory Rush|any|Lights up for 20 seconds after a kill: a free hit that heals you for 10% of your health.|arms,fury,fury-group
+key|ten|berserker|5|spell|Recklessness|any|From 50: double your crit chance for 15 seconds in a hard fight, but you take 20% more damage. Ready again after 30 minutes.|arms-group
+key|ten|berserker|4|spell|Reckless Swings|any|A talent (25): more rage from your next 4 hits, for a quarter of your base health. Only above 30%.|fury,fury-group
+key|ten|all|R|macro|hamstring-then-slam|any||arms,arms-group
+key|ten|all|R|macro|hamstring-then-execute|any||fury,fury-group
+key|ten|all|G|spell|Sweeping Strikes|any|Talent from about 32, Battle Stance only: on a pack, your next 5 melee attacks each hit one more enemy nearby.|arms
+key|ten|all|G|spell|Death Wish|any|Talent from about 30: 20% more physical damage for 30 seconds, but you take 5% more. For a hard mob or two at once.|fury,fury-group
+
+# The dungeon builds (2026-12-29) keep their tree's keys, from the same guides' dungeon builds and
+# rotations. Protection's needs no rows. Arms takes Spearing Strike late (47) and its rotation casts Execute
+# below 20%, so 5 is Execute in Battle Stance and Cleave takes 1; Spearing Strike is on T, and Victory Rush goes on a spare key.
+key|ten|battle|1|spell|Cleave|any|Like Heroic Strike, but hits two enemies: a rage dump when two or more are on you.|arms-group
+key|ten|battle|5|spell|Execute|any|From 24: finishes an enemy under 20% health. In a group, the kill is worth the rage.|arms-group
+key|ten|all|G|spell|Sweeping Strikes|any|Talent from 30, Battle Stance only: on a pack, your next 5 melee attacks each hit one more enemy nearby.|arms-group
+
+# Three more keys (2026-12-31): 6, T and `, as ten ran out while leveling. Nothing on the ten moved. They hold
+# long cooldowns, emergencies and spells no macro can fold in; 6 is on the main bar, so it can differ
+# per stance or page. Z, X, C, V and B stay with the game, and F1 to F4 are free. What each spell does is from its
+# Forever tooltip; the levels of talents are from talents.txt.
+# T is Disarm until Shield Slam (40), so the key isn't empty while leveling.
+key|ten|all|T|macro|disarm-then-shield-slam|any|
+key|ten|all|`|spell|Shield Wall|any|From 28, in Defensive Stance: 60% less damage for 12 seconds. Just before the big hits. 15 minute wait.
+key|ten|defensive|6|spell|Last Stand|any|A talent: 30% more health for 20 seconds, so the healer can catch up. Press it before you're nearly dead.
+key|ten|battle|6|spell|Retaliation|any|From 20, with several enemies in front of you: for 15 seconds you hit back at each hit. 15 minute wait.
+key|ten|all|T|spell|Intimidating Shout|any|From 22: enemies next to you run in fear. Your way out when you're alone. In a dungeon they bring more back.|arms,fury,fury-group
+key|ten|all|T|spell|Spearing Strike|any|A talent, from about 47, Battle Stance: a hit that gives you 15 rage. Press it when you're short of rage.|arms-group
+key|ten|defensive|6|spell|Disarm|any|From 18: takes an enemy's weapon away for 10 seconds, so it hits softer.|arms,arms-group,fury,fury-group
+key|ten|berserker|6|spell|Recklessness|any|From 50: double your crit chance for 15 seconds in a hard fight, but you take 20% more damage. Ready again after 30 minutes.|arms

@@ -1,0 +1,15 @@
+name: Blessing, or Hammer of Wrath in combat
+button: Blessing Hammer
+class: paladin
+races: any
+level: 4
+tree: retribution
+use: leveling, dungeons
+status: untested
+about: Blessing of Might on your friend, else you. In a fight, from 44: Hammer of Wrath, once the enemy has 20% health or less.
+---
+#showtooltip Blessing of Might
+/cast [help,nodead][@player] Blessing of Might
+--- level 44
+#showtooltip
+/cast [combat] Hammer of Wrath; [help,nodead][@player] Blessing of Might

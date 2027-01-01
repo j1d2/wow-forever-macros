@@ -1,0 +1,58 @@
+# Key plans for the warlock: which ability goes on which key. Checked by tools/macros.lua, and
+# made into the class page's Key plan section and Playbook's Key Plans screen. The format is in
+# CONTRIBUTING.md ("Add or change a key plan").
+#
+# The first plan comes from a player who uses 10 keys and no Shift or Ctrl, leveling as
+# Affliction with one bar page (2026-12-22). Order follows Wowhead's Forever Affliction leveling
+# guide: demon in, Corruption, Bane of Agony, Immolate on big mobs, wand (Drain Life from 30),
+# Life Tap when low on mana, Drain Soul to finish for a shard.
+plan|ten|13 keys, no modifiers
+ease|ten|2,3,4,1,E,F,Q,R,G,5,T,6,`
+move|ten|W,A,S,D
+bar|ten|1,2,3,4,5,6
+role|dps|Damage|none
+key|ten|all|2|macro|dot-main|any|
+key|ten|all|3|spell|Life Tap|any|Low on mana but high on health? Trade health for mana.
+key|ten|all|4|macro|mouseover-fear|any|
+key|ten|all|1|spell|Shoot|any|Your wand: finish a mob without starting a new DoT or channel.
+key|ten|all|E|spell|Drain Soul|any|Finish a mob with it: a kill under Drain Soul gives a Soul Shard.
+key|ten|all|F|spell|Drain Life|any|Heals you while it hurts the mob; your filler from 30.
+key|ten|all|Q|spell|Immolate|any|On mobs with a lot of health, after your other DoTs.
+key|ten|all|R|spell|Health Funnel|any|Heals your demon. Between pulls a bandage or a new demon is often better.
+key|ten|all|G|macro|mouseover-corruption|any|
+key|ten|all|5|spell|Blood Fury|orc|More spell power for 15 seconds: use it on a tough mob.
+# The other races have no racial for damage here, so 5 is a second escape.
+key|ten|all|5|spell|Howl of Terror|human,gnome,undead,troll|From 40: up to 5 enemies near you run for 10 seconds or more. The cast is 2 seconds. Then go, as they come back.
+
+# Keys for the other talent builds (talents.txt): a row ending in |<builds> replaces the usual row on
+# its key for those builds. Playbook's Key Plans screen follows the build picked on the Talents
+# screen. From Wowhead's Forever Demonology and Destruction leveling guides (read 2026-12-27):
+# Demonology brands the demon's target with Searing Pain once it has Demonic Brand (about 27), so
+# Searing Pain takes Immolate's key. Destruction (dungeons, Imp out) fills with Shadow Bolt, then
+# Incinerate from 40 (2 also sends the demon, 2026-12-31), with Conflagrate after Immolate and Shadowburn to finish; Bane of Agony takes G
+# (the guide skips Corruption without Improved Corruption, and on trash that dies fast), and
+# Hellfire (packs) is on 6.
+key|ten|all|Q|spell|Searing Pain|any|With Demonic Brand (about 27): brand your demon's target, and its next 6 hits on it do extra damage.|demonology,demonology-group
+key|ten|all|2|macro|shadow-bolt-then-incinerate|any||destruction
+key|ten|all|F|spell|Conflagrate|any|Talent from 25: a big hit on a target with your Immolate, which it uses up. Immolate again after.|destruction,destruction-group
+key|ten|all|R|spell|Shadowburn|any|Talent from 20: an instant Shadow hit to finish a mob; if it dies within 8 seconds, you get a Soul Shard.|destruction,destruction-group
+key|ten|all|G|spell|Bane of Agony|any|On a mob that will live a while: damage that builds up over 24 seconds. Skip it on trash that dies fast.|destruction
+
+# Three more keys (2026-12-31): 6, T and `, as ten ran out while leveling. Nothing on the ten moved. They hold
+# long cooldowns, emergencies and spells no macro can fold in; 6 is on the main bar, so it can differ
+# per stance or page. Z, X, C, V and B stay with the game, and F1 to F4 are free. What each spell does is from its
+# Forever tooltip; the levels of talents are from talents.txt.
+key|ten|all|T|spell|Death Coil|any|From 42: the mob runs for 3 seconds, and you heal for the damage.
+key|ten|all|6|spell|Siphon Life|any|A talent: drains health to you for 30 seconds. For a boss or a very strong enemy.
+key|ten|all|`|spell|Curse of the Elements|any|From 20, on a boss: all magic hurts it more, for 5 minutes. One warlock is enough for this.
+key|ten|all|6|spell|Immolate|any|Burns a mob over time. For mobs with a lot of health.|demonology,demonology-group
+key|ten|all|6|spell|Hellfire|any|From 30, on 3 or more enemies the tank holds: it burns them, and you too. Stop at half health.|destruction,destruction-group
+# Group builds (2027-01-01), from Wowhead's rotation pages: Affliction's is the Shadow Bolt one, so 2 is
+# Bane of Agony, then Shadow Bolts. Shadowburn and Demonology's Soul Fire take over Health Funnel's key.
+key|ten|all|2|macro|bane-then-bolts|any||affliction-group
+key|ten|all|R|macro|funnel-then-shadowburn|any||affliction-group
+key|ten|all|R|macro|funnel-then-soul-fire|any||demonology-group
+# Destruction's group build has all of Improved Corruption (47), so G is Corruption, and 2 starts with the
+# Bane. Corruption can't go in a cast sequence: Forever has an item with that name.
+key|ten|all|2|macro|bane-then-incinerate|any||destruction-group
+key|ten|all|G|macro|mouseover-corruption|any||destruction-group

@@ -1,0 +1,15 @@
+name: Exorcism, then Holy Shock
+button: Shock
+class: paladin
+races: any
+level: 20
+tree: holy
+use: leveling, dungeons
+status: untested
+about: Exorcism on Undead and Demons until you take Holy Shock at 42; then an instant heal on your friend, the enemy's target, or you.
+---
+#showtooltip Exorcism
+/cast Exorcism
+--- level 42
+#showtooltip Holy Shock
+/cast [help,nodead][@targettarget,help,nodead][@player] Holy Shock

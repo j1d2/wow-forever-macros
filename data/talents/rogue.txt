@@ -1,0 +1,66 @@
+# The rogue's talent trees in Forever: every talent, where it sits, how many ranks it has, its
+# spell ID (Playbook shows the game's own tooltip from it) and its icon under Interface\Icons\.
+# Taken from Forever's talent data as Wowhead's Forever talent calculator lists it, read on
+# 2026-12-27. Forever changed these trees from Classic's (Mutilate, Venom, Shank's talents Flash of
+# Steel and Boot Knife, Death Mark and Puncturing Wounds are new or moved, and Precision and
+# Efficient Strikes are in Combat), so don't fill them in from memory of another version.
+#
+# A row opens once its tree has 5 points per row above it (row 0 at once, row 1 at 5, row 6 at
+# 30). needs is another talent of the same tree, in its row or above, that must have that many
+# ranks first.
+#
+# talent|tree|row|column|ranks|spell ID|icon|name|needs
+talent|assassination|0|0|3|13741|ability_gouge|Improved Gouge|
+talent|assassination|0|1|2|14144|ability_fiegndead|Remorseless Attacks|
+talent|assassination|0|2|5|14138|ability_racial_bloodrage|Malice|
+talent|assassination|1|0|3|14156|ability_druid_disembowel|Ruthlessness|
+talent|assassination|1|1|2|14168|ability_warrior_riposte|Improved Expose Armor|
+talent|assassination|1|3|3|14165|ability_rogue_slicedice|Improved Slice and Dice|
+talent|assassination|2|0|2|14983|spell_nature_earthbindtotem|Vigor|
+talent|assassination|2|1|1|1329256|ability_rogue_rupture|Blood Splatter|
+talent|assassination|2|2|2|14128|ability_criticalstrike|Lethality|Malice:5
+talent|assassination|3|0|5|16513|ability_rogue_feigndeath|Vile Poisons|
+talent|assassination|3|1|1|14177|spell_ice_lament|Cold Blood|
+talent|assassination|3|2|5|14113|ability_poisons|Improved Poisons|
+talent|assassination|4|0|5|14179|ability_warrior_decisivestrike|Relentless Strikes|
+talent|assassination|4|1|1|1329328|inv_sword_31|Venom|
+talent|assassination|4|2|2|14174|ability_rogue_kidneyshot|Improved Kidney Shot|
+talent|assassination|5|2|3|14186|spell_shadow_chilltouch|Seal Fate|
+talent|assassination|6|1|1|399956|ability_rogue_deadlybrew|Mutilate|Venom:1
+talent|combat|0|0|3|14162|ability_rogue_eviscerate|Coup de Grace|
+talent|combat|0|1|2|13732|spell_shadow_ritualofsacrifice|Efficient Strikes|
+talent|combat|0|2|5|13712|spell_nature_invisibilty|Lightning Reflexes|
+talent|combat|1|0|3|1224716|ability_backstab|Puncturing Wounds|
+talent|combat|1|1|3|13713|ability_parry|Deflection|
+talent|combat|1|2|3|13705|ability_marksmanship|Precision|
+talent|combat|1|3|2|13743|ability_rogue_sprint|Improved Sprint|
+talent|combat|2|0|2|13742|spell_shadow_shadowward|Endurance|
+talent|combat|2|1|1|14251|ability_warrior_challange|Riposte|Deflection:3
+talent|combat|2|3|2|1329265|ability_rogue_fleetfooted|Composure|
+talent|combat|3|0|2|13754|ability_kick|Improved Kick|
+talent|combat|3|1|1|1310711|inv_sword_35|Flawless Execution|
+talent|combat|3|2|2|30919|spell_holy_blessingofstrength|Weapon Expertise|Precision:3
+talent|combat|3|3|3|18427|ability_racial_avatar|Aggression|
+talent|combat|4|0|2|13715|ability_dualwield|Dual Wield Specialization|
+talent|combat|4|1|1|13877|ability_warrior_punishingblow|Blade Flurry|
+talent|combat|4|2|5|13960|inv_sword_27|Hack and Slash|
+talent|combat|5|2|5|1329284|ability_rogue_restlessblades|Flash of Steel|
+talent|combat|6|1|1|13750|spell_shadow_shadowworddominate|Adrenaline Rush|Blade Flurry:1
+talent|subtlety|0|0|3|13983|spell_nature_mirrorimage|Setup|
+talent|subtlety|0|1|3|13958|spell_shadow_charm|Master of Deception|
+talent|subtlety|0|2|5|14057|ability_warrior_warcry|Opportunity|
+talent|subtlety|1|0|2|14082|spell_shadow_summonsuccubus|Dirty Deeds|
+talent|subtlety|1|1|3|13975|ability_stealth|Camouflage|
+talent|subtlety|1|2|3|14079|ability_rogue_ambush|Improved Ambush|
+talent|subtlety|1|3|2|1224782|ability_sap|Dirty Tricks|
+talent|subtlety|2|0|3|13976|spell_shadow_fumble|Initiative|
+talent|subtlety|2|1|1|14183|spell_shadow_possession|Premeditation|
+talent|subtlety|2|2|3|14171|inv_sword_17|Serrated Blades|
+talent|subtlety|3|0|2|13981|spell_magic_lesserinvisibilty|Elusiveness|
+talent|subtlety|3|1|1|14278|spell_shadow_curse|Ghostly Strike|
+talent|subtlety|3|3|2|1310728|ability_rogue_blackjack|Quick Getaway|Dirty Tricks:2
+talent|subtlety|4|0|2|30894|ability_ambush|Heightened Senses|
+talent|subtlety|4|1|1|14185|spell_shadow_antishadow|Preparation|
+talent|subtlety|4|2|1|16511|spell_shadow_lifedrain|Hemorrhage|Serrated Blades:3
+talent|subtlety|5|2|5|1329286|inv_sword_32|Boot Knife|
+talent|subtlety|6|1|1|1316709|ability_creature_cursed_02|Death Mark|Preparation:1

@@ -1,0 +1,70 @@
+# Spells a shaman macro may use, as the game names them, with the level each is learned at.
+# Source: https://warcraft.wiki.gg/wiki/Shaman_abilities_(Forever) (revision oldid 6962431, last edited
+# 2026-11-03; read 2026-12-21). Pet abilities are listed too. Talents have no learn level ("?"),
+# and only talents that look castable by name are here (a guess; passive ones are left out).
+# The wiki copies some rows from its Classic pages, so a name counts as checked only once seen
+# in game: checked = "yes <build>", else "no".
+#
+# Marked "yes 1.60.1.71542" on 2026-12-21: the Playbook test scan found the name with
+# C_Spell.GetSpellInfo on a character of this class (it finds only spells the character knows).
+#
+# name|level learned|how learned|checked
+Lightning Bolt|1|default|yes 1.60.1.71542
+Earth Shock|4|trainer|yes 1.60.1.71542
+Earthbind Totem|6|trainer|yes 1.60.1.71542
+Stoneclaw Totem|8|trainer|no
+Flame Shock|10|trainer|no
+Searing Totem|10|quest|no
+Fire Nova|12|trainer|no
+Purge|12|trainer|no
+Call of the Elements|20|trainer|no
+Frost Shock|20|trainer|no
+Totemic Recall|20|trainer|no
+Magma Totem|26|trainer|no
+Call of the Ancestors|30|trainer|no
+Chain Lightning|32|trainer|no
+Call of the Spirits|40|trainer|no
+Rockbiter Weapon|1|trainer|yes 1.60.1.71542
+Stoneskin Totem|4|quest|yes 1.60.1.71542
+Lightning Shield|8|trainer|no
+Flametongue Weapon|10|trainer|no
+Strength of Earth Totem|10|trainer|no
+Frostbrand Weapon|20|trainer|no
+Ghost Wolf|20|trainer|no
+Water Breathing|22|trainer|no
+Frost Resistance Totem|24|trainer|no
+Far Sight|26|trainer|no
+Fire Resistance Totem|28|trainer|no
+Flametongue Totem|28|trainer|no
+Water Walking|28|trainer|no
+Astral Recall|30|trainer|no
+Grounding Totem|30|trainer|no
+Nature Resistance Totem|30|trainer|no
+Windfury Weapon|30|trainer|no
+Windfury Totem|32|trainer|no
+Sentry Totem|34|trainer|no
+Windwall Totem|36|trainer|no
+Grace of Air Totem|42|trainer|no
+Healing Wave|1|default|yes 1.60.1.71542
+Ancestral Spirit|12|trainer|no
+Cure Poison|16|trainer|no
+Tremor Totem|18|trainer|no
+Healing Stream Totem|20|quest|no
+Lesser Healing Wave|20|trainer|no
+Cure Disease|22|trainer|no
+Poison Cleansing Totem|22|trainer|no
+Mana Spring Totem|26|trainer|no
+Reincarnation|30|trainer|no
+Disease Cleansing Totem|38|trainer|no
+Chain Heal|40|trainer|no
+# Talent spells added 2026-12-22 from Wowhead's Forever talent data
+# (https://nether.wowhead.com/forever/data/talents-classic); only ones you cast.
+Stormstrike|?|talent|no
+Water Shield|?|talent|no
+Mana Tide Totem|?|talent|no
+Nature's Swiftness|?|talent|no
+Riptide|?|talent|no
+# Added 2026-12-27: Lightning Mastery is cast too (Forever tooltip, spell 16166: "Instant, 2 min
+# cooldown"), for the Elemental key plan.
+Lightning Mastery|?|talent|no
+Rage of the Farseer|?|talent|no

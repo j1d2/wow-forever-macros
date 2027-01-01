@@ -1,0 +1,130 @@
+<!DOCTYPE html><html><head><meta charset="utf-8"><title>Playbook mockups (draft 2: left menu)</title>
+<style>
+  body { background: #1b1d22; color: #ddd; font-family: "Liberation Sans", Arial, sans-serif; margin: 24px; }
+  h1 { color: #f5c542; font-size: 22px; margin: 0 0 4px; }
+  .note { color: #9aa; font-size: 13px; margin: 0 0 20px; max-width: 980px; }
+  .grid { display: grid; grid-template-columns: repeat(2, 630px); gap: 28px 40px; }
+  .cap { color: #33e6ff; font-weight: bold; font-size: 15px; margin: 0 0 6px; }
+  .sub { color: #bbb; font-size: 12px; margin: 0 0 10px; }
+  /* WoW-like frame */
+  .win { width: 600px; background: #121212; border: 3px solid #6b5426; border-radius: 6px;
+         box-shadow: 0 0 0 1px #000, 0 6px 18px #000a; position: relative; }
+  .title { background: linear-gradient(#3a2d14, #241b0c); color: #f5c542; text-align: center;
+           font-weight: bold; padding: 6px 0; border-bottom: 2px solid #6b5426; font-size: 15px; }
+  .close { position: absolute; right: 6px; top: 4px; width: 20px; height: 20px; background: #8b1a1a;
+           border: 1px solid #d4a017; color: #fff; font-size: 13px; text-align: center; line-height: 19px; border-radius: 3px; }
+  .who { padding: 8px 12px 4px; color: #fff; font-size: 14px; }
+  .who span { color: #c69b6d; }
+  .filters { display: flex; gap: 8px; padding: 4px 12px 8px; align-items: center; font-size: 12px; color: #f5c542; }
+  .dd { background: #2a2a2a; border: 1px solid #555; border-radius: 3px; color: #fff; padding: 3px 22px 3px 8px;
+        position: relative; font-size: 12px; }
+  .dd::after { content: "\25BC"; position: absolute; right: 6px; color: #f5c542; font-size: 9px; top: 5px; }
+  .list { background: #0b0b0b url(); margin: 0 10px; border: 1px solid #3a3a3a; border-radius: 3px; }
+  .group { color: #f5c542; font-size: 12px; font-weight: bold; padding: 6px 8px 3px; border-bottom: 1px solid #2a2a2a; }
+  .row { display: flex; align-items: center; padding: 5px 8px; border-bottom: 1px solid #1e1e1e; gap: 8px; }
+  .row.sel { background: #3a2f12; outline: 1px solid #f5c542; }
+  .row.grey { opacity: .45; }
+  .cb { width: 14px; height: 14px; border: 1px solid #888; border-radius: 2px; background: #222; flex: none;
+        font-size: 12px; line-height: 13px; text-align: center; color: #4f4; }
+  .icon { width: 26px; height: 26px; border: 1px solid #666; border-radius: 3px; flex: none;
+          background: #333; color: #fff; font-size: 12px; text-align: center; line-height: 26px; font-weight: bold; }
+  .txt { flex: 1; min-width: 0; }
+  .name { color: #fff; font-size: 13px; }
+  .about { color: #999; font-size: 11px; white-space: nowrap; overflow: hidden; text-overflow: ellipsis; }
+  .st { font-size: 12px; flex: none; text-align: right; width: 76px; }
+  .ready { color: #fff; } .on { color: #4f4; } .upd { color: #f5c542; } .edit { color: #ff9a3c; }
+  .gr { color: #aaa; } .bad { color: #ff5a5a; }
+  .details { margin: 8px 10px 0; padding: 8px; border: 1px solid #3a3a3a; border-radius: 3px; background: #0e0e0e; }
+  .code { font-family: "Liberation Mono", monospace; font-size: 12px; color: #e8e8e8; background: #000;
+          border: 1px solid #333; padding: 6px; white-space: pre; }
+  .meta { font-size: 11px; color: #aaa; margin: 6px 0; }
+  .btns { display: flex; gap: 8px; }
+  .btn { background: linear-gradient(#a3131a, #6a0d10); border: 1px solid #d4a017; color: #f5c542;
+         font-size: 12px; font-weight: bold; padding: 4px 12px; border-radius: 3px; }
+  .btn.dim { filter: grayscale(1) brightness(.6); }
+  .footer { display: flex; justify-content: space-between; align-items: center; padding: 8px 12px 10px; font-size: 12px; color: #ccc; }
+  .link { color: #ff5a5a; text-decoration: underline; }
+  .combat { margin: 6px 10px 0; background: #4a1010; border: 1px solid #a33; color: #fff; font-size: 12px; padding: 5px 8px; border-radius: 3px; }
+  .tip { position: absolute; background: #0a0a14; border: 1px solid #8888aa; border-radius: 4px; padding: 8px;
+         font-size: 12px; color: #fff; width: 250px; box-shadow: 0 4px 12px #000c; }
+  .tip b { color: #f5c542; }
+  .popup { position: absolute; left: 60px; top: 200px; width: 350px; background: #111; border: 2px solid #d4a017;
+           border-radius: 6px; padding: 12px; font-size: 13px; color: #fff; text-align: center; box-shadow: 0 6px 18px #000; }
+  .legend { margin-top: 26px; max-width: 1040px; font-size: 13px; color: #ccc; }
+  .legend td { padding: 3px 12px 3px 0; }
+
+ .body2 { display: flex; }
+ .menu { width: 150px; flex: none; border-right: 1px solid #3a3a3a; padding: 6px 0; background: #0f0f0f; min-height: 400px; }
+ .mi { display: flex; justify-content: space-between; padding: 6px 10px; font-size: 13px; color: #ddd; }
+ .mi.sel { background: #3a2f12; border-left: 3px solid #f5c542; color: #fff; padding-left: 7px; }
+ .mi .n { color: #aaa; font-size: 12px; }
+ .mi .u { color: #f5c542; font-size: 11px; margin-left: 4px; }
+ .mi.plan { color: #777; font-style: italic; }
+ .sep { border-top: 1px solid #333; margin: 6px 8px; }
+ .pane { flex: 1; min-width: 0; padding-bottom: 6px; }
+ .tag { font-size: 10px; color: #8ab4ff; border: 1px solid #345; border-radius: 3px; padding: 0 4px; margin-left: 6px; }
+ .sb { width: 6px; background: #333; border-radius: 3px; margin: 4px 2px; position: relative; }
+ .sb::after { content: ""; position: absolute; top: 0; left: 0; right: 0; height: 60%; background: #888; border-radius: 3px; }
+ .listwrap { display: flex; margin: 0 10px; border: 1px solid #3a3a3a; border-radius: 3px; background: #0b0b0b; }
+ .listwrap .list { border: 0; margin: 0; flex: 1; min-width: 0; overflow: hidden; }
+ .plannote { margin: 8px 10px; padding: 6px 8px; border: 1px dashed #777; color: #bbb; font-size: 12px; border-radius: 3px; }
+</style>
+</head><body>
+<h1>Playbook: mockups (draft 2: left menu)</h1>
+<p class="note">Mockups only: colours and sizes are close to Blizzard's style, not exact; icons here are letter or symbol squares (in game, the spells' own icons, or the icon: field). Character names never appear. Window about 600 wide (Unmaker's width).</p>
+<div class="grid">
+<div><p class="cap">1. Your class (the default, remembered per character)</p><p class="sub">Warrior 4, Party &amp; raid 11, Turned on 3. The Tree dropdown is hidden: no Warrior macro is tree-specific yet. It appears once one is.</p><div class="win"><div class="title">Playbook</div><div class="close">X</div>
+<div class="who">Tauren <span>Warrior</span>, level 12</div>
+<div class="body2"><div class="menu">
+<div class="mi sel"><span>Warrior</span><span class="n">4</span></div>
+<div class="mi"><span>Party &amp; raid</span><span class="n">11</span></div>
+<div class="sep"></div>
+<div class="mi"><span>Turned on</span><span class="n">3</span></div>
+</div><div class="pane"><div class="filters">Show <span class="dd">Everything</span></div><div class="listwrap"><div class="list"><div class="row"><div class="cb">&#10003;</div><div class="icon" style="background:#7a1d1d">C</div><div class="txt"><div class="name">Charge or Heroic Strike</div><div class="about">Starts auto attack; Charge out of combat, Heroic Strike in it.</div></div><div class="st on">&#10003; On</div></div><div class="row"><div class="cb">&#10003;</div><div class="icon" style="background:#5a4a2a">W</div><div class="txt"><div class="name">War Stomp and attack</div><div class="about">War Stomp the enemies around you and keep auto attack going.</div></div><div class="st on">&#10003; On</div></div><div class="row sel"><div class="cb">&#10003;</div><div class="icon" style="background:#3a2a5a">B</div><div class="txt"><div class="name">Bloodrage and Battle Shout</div><div class="about">Bloodrage for rage, then Battle Shout, on one press before a pull.</div></div><div class="st on">&#10003; On</div></div><div class="row"><div class="cb"></div><div class="icon" style="background:#6a2a2a">O</div><div class="txt"><div class="name">Overpower in Battle Stance</div><div class="about">Switches to Battle Stance if needed, then Overpower on the next press.</div></div><div class="st ready">Ready</div></div></div></div><div class="details"><div class="code">#showtooltip Battle Shout
+/cast Bloodrage
+/cast Battle Shout</div><div class="meta">Level 10+, for leveling, dungeons. In game as "Bloodrage Shout".</div>
+<div class="btns"><span class="btn">Turn off</span><span class="btn">Put on bar</span></div></div></div></div>
+<div class="footer"><span>Character macros 3 of 30</span><span>&#9745; Playbook button</span></div></div></div>
+<div><p class="cap">2. Party &amp; raid: 11 macros, scroll bar</p><p class="sub">Pings, marks, pull timer, Drinking, Low mana, ground markers. Every row has its own icon.</p><div class="win"><div class="title">Playbook</div><div class="close">X</div>
+<div class="who">Tauren <span>Warrior</span>, level 12</div>
+<div class="body2"><div class="menu">
+<div class="mi"><span>Warrior</span><span class="n">4</span></div>
+<div class="mi sel"><span>Party &amp; raid</span><span class="n">11</span></div>
+<div class="sep"></div>
+<div class="mi"><span>Turned on</span><span class="n">3</span></div>
+</div><div class="pane"><div class="filters">Show <span class="dd">Everything</span> <span style="color:#888;font-size:11px">8 of 11 shown, scroll for more</span></div><div class="listwrap"><div class="list"><div class="row"><div class="cb"></div><div class="icon" style="background:#7a1d1d">&#9677;</div><div class="txt"><div class="name">Ping Attack</div><div class="about">Pings the enemy under your mouse, else your target, as the one to attack.</div></div><div class="st ready">Ready</div></div><div class="row"><div class="cb"></div><div class="icon" style="background:#8a6a10">!</div><div class="txt"><div class="name">Ping Warning</div><div class="about">Pings a warning on the unit under your mouse, else your target.</div></div><div class="st ready">Ready</div></div><div class="row"><div class="cb"></div><div class="icon" style="background:#1d5a2a">+</div><div class="txt"><div class="name">Ping Assist</div><div class="about">Asks for help on the friend under your mouse, else your target.</div></div><div class="st ready">Ready</div></div><div class="row sel"><div class="cb"></div><div class="icon" style="background:#444">&#9760;</div><div class="txt"><div class="name">Skull</div><div class="about">Puts the skull on the unit under your mouse, else your target.</div></div><div class="st ready">Ready</div></div><div class="row"><div class="cb"></div><div class="icon" style="background:#8b1a1a">&#10005;</div><div class="txt"><div class="name">Cross</div><div class="about">Puts the red cross on the unit under your mouse, else your target.</div></div><div class="st ready">Ready</div></div><div class="row"><div class="cb"></div><div class="icon" style="background:#333">&#8856;</div><div class="txt"><div class="name">Clear Mark</div><div class="about">Takes the raid mark off the unit under your mouse, else your target.</div></div><div class="st ready">Ready</div></div><div class="row"><div class="cb"></div><div class="icon" style="background:#2a3a6a">10</div><div class="txt"><div class="name">Pull Timer</div><div class="about">Starts a 10-second pull countdown on your group's screens.</div></div><div class="st ready">Ready</div></div><div class="row"><div class="cb"></div><div class="icon" style="background:#1d4a6a">&#9749;</div><div class="txt"><div class="name">Drinking</div><div class="about">Tells your party you're drinking. Does nothing when you're not in a group.</div></div><div class="st ready">Ready</div></div></div><div class=sb></div></div><div class="details"><div class="code">/tm [@mouseover,exists][] !8</div><div class="meta">Level 1+, for dungeons, raids. In game as "Skull", with a skull icon (icon: field).</div>
+<div class="btns"><span class="btn">Turn on</span><span class="btn">Put on bar</span></div></div></div></div>
+<div class="footer"><span>Character macros 3 of 30</span><span>&#9745; Playbook button</span></div></div></div>
+<div><p class="cap">3. Turned on: everything on this character</p><p class="sub">From every category, each tagged. One Update waiting (gold &#9650;1 in the menu, and Update all), one Edited. No Show or Tree dropdowns here.</p><div class="win"><div class="title">Playbook</div><div class="close">X</div>
+<div class="who">Tauren <span>Warrior</span>, level 12</div>
+<div class="body2"><div class="menu">
+<div class="mi"><span>Warrior</span><span class="n">4</span></div>
+<div class="mi"><span>Party &amp; raid</span><span class="n">11</span></div>
+<div class="sep"></div>
+<div class="mi sel"><span>Turned on</span><span class="n">3<span class="u">&#9650;1</span></span></div>
+</div><div class="pane"><div class="filters"><span style="color:#aaa">Everything on this character, from every category.</span></div><div class="listwrap"><div class="list"><div class="row"><div class="cb">&#10003;</div><div class="icon" style="background:#7a1d1d">C</div><div class="txt"><div class="name">Charge or Heroic Strike<span class="tag">Warrior</span></div><div class="about">Starts auto attack; Charge out of combat, Heroic Strike in it.</div></div><div class="st upd">Update</div></div><div class="row sel"><div class="cb">&#10003;</div><div class="icon" style="background:#3a2a5a">B</div><div class="txt"><div class="name">Bloodrage and Battle Shout<span class="tag">Warrior</span></div><div class="about">Bloodrage for rage, then Battle Shout, on one press before a pull.</div></div><div class="st edit">Edited</div></div><div class="row"><div class="cb">&#10003;</div><div class="icon" style="background:#444">&#9760;</div><div class="txt"><div class="name">Skull<span class="tag">Party &amp; raid</span></div><div class="about">Puts the skull on the unit under your mouse, else your target.</div></div><div class="st on">&#10003; On</div></div></div></div><div class="details"><div class="code">#showtooltip Battle Shout
+# My edit
+/cast Bloodrage
+/cast Battle Shout</div><div class="meta">You changed it in the macro window. Update asks before it replaces your change.</div>
+<div class="btns"><span class="btn">Turn off</span><span class="btn">Put on bar</span><span class="btn">Update</span></div></div></div></div>
+<div class="footer"><span>Character macros 3 of 30</span><span>&#9745; Playbook button</span><span class="btn">Update all (1)</span></div></div></div>
+<div><p class="cap">4. Planned: Professions</p><p class="sub">Not built. Shown only to agree on the shape: a category appears once it has real macros.</p><div class="win"><div class="title">Playbook</div><div class="close">X</div>
+<div class="who">Tauren <span>Warrior</span>, level 12</div>
+<div class="body2"><div class="menu">
+<div class="mi"><span>Warrior</span><span class="n">4</span></div>
+<div class="mi"><span>Party &amp; raid</span><span class="n">11</span></div>
+<div class="mi plan sel"><span>Professions</span><span class="n">planned</span></div>
+<div class="sep"></div>
+<div class="mi"><span>Turned on</span><span class="n">3</span></div>
+</div><div class="pane"><div class="filters">Show <span class="dd">Everything</span></div><div class="listwrap"><div class="list"><div class="row grey"><div class="cb"></div><div class="icon" style="background:#2a5a2a">H</div><div class="txt"><div class="name">Find Herbs</div><div class="about">Turns herb tracking on for your minimap.</div></div><div class="st gr">Needs Herbalism</div></div><div class="row"><div class="cb"></div><div class="icon" style="background:#5a5a5a">M</div><div class="txt"><div class="name">Find Minerals</div><div class="about">Turns mineral tracking on for your minimap.</div></div><div class="st ready">Ready</div></div><div class="row grey"><div class="cb"></div><div class="icon" style="background:#1d4a6a">F</div><div class="txt"><div class="name">Fishing</div><div class="about">Casts your line.</div></div><div class="st gr">Needs Fishing</div></div></div></div><div class="plannote">Planned, not built: shows only once it has real macros, and "Needs Herbalism" waits until we know how the game reports professions (one /dump from you).</div></div></div>
+<div class="footer"><span>Character macros 3 of 30</span><span>&#9745; Playbook button</span></div></div></div>
+</div>
+<div class="legend"><p><b>Rules on this page</b></p><table>
+<tr><td>Left menu</td><td>One line per category with macros: your class, Party &amp; raid, later Professions and General; then Turned on. The number is the category's total; a gold &#9650;N means N updates are waiting.</td></tr>
+<tr><td>Switching</td><td>Picking a category resets the scroll and the selected row. The class category is the default, remembered per character.</td></tr>
+<tr><td>Show</td><td>Everything or Ready now. ("On" moves to the Turned on item.)</td></tr>
+<tr><td>Tree</td><td>Only in the class category, and only once the class has a tree-specific macro.</td></tr>
+<tr><td>Icons</td><td>Every macro has an icon: the spell's (via #showtooltip) when it casts one, else the icon: field from data/icons.txt. The checker fails a macro with neither.</td></tr>
+<tr><td>Footer</td><td>"Character macros N of 30" in every view (the 11 party macros alone would use over a third), the Playbook button checkbox, and Update all when updates wait.</td></tr>
+</table></div>
+</body></html>

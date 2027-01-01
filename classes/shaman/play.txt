@@ -1,0 +1,270 @@
+# How to play a shaman: short steps for each role and situation, for Playbook's How to Play screen
+# and the class page. Checked by tools/macros.lua. A step's key isn't written here: it's looked up in
+# the key plan (keys.txt, or the player's own changes in Playbook). The row format is at the top of
+# classes/warrior/play.txt.
+#
+# Sources, all for Forever, read 2026-12-31, in our own words: Wowhead's leveling, rotation, level 20
+# and level 30 guides for Enhancement, Elemental and Restoration; the spell tooltips; and, where named,
+# the shaman guides of Icy Veins, Method, Warcraft Tavern and Timesaver.
+# Order of the spells: Wowhead's leveling guides for solo, its rotation pages for dungeons. Few spells and
+# let the weapon do the work, Lightning Shield between pulls, Earthbind to get away: Wowhead's Enhancement
+# leveling guide. Slow weapon or quick weapon for each imbue: its level 20 and 30 pages.
+# Which totems for a group: Wowhead's rotation pages and Icy Veins. How long and how far: the tooltips.
+# Mana stops coming back for 5 seconds after you spend some; Frost Shock when threat is a problem; lower
+# ranks to save mana: Icy Veins and Wowhead. Mana Tide at about 80% mana, Nature's Swiftness with
+# Healing Wave, Chain Heal on the friend with Riptide: Wowhead's Restoration rotation.
+# Tanking as Enhancement, in dungeons only: Timesaver's tank page (Rockbiter, Spirit Weapons, Fire Nova,
+# no taunt, Earth Shock on a loose one, group waits for the first Fire Nova), Method and Wowhead
+# (one-hander and shield; it can tank while leveling).
+# Healing as Elemental: Wowhead's leveling guide, once you have Mindfulness. As Enhancement, early
+# dungeons: Timesaver. Both use Healing Wave only, as trainer.txt skips the other heals for them.
+#
+# Where sources differ:
+# - Lightning Mastery's wait is 2 minutes (tooltip, Timesaver), not 3 (Icy Veins).
+# - Riptide's wait is 8 seconds and it makes Chain Heal 50% stronger (tooltip), not 12 (Endgame) or 25% (Wowhead).
+# - Stormstrike whenever it's ready (Wowhead's leveling guide, Timesaver) or sparingly (its level 30 page, for
+#   the mana). We say sparingly until Improved Stormstrike is full, at about 31.
+# - Imbue from 10 to 29: Rockbiter (Method, Timesaver) or Flametongue (Wowhead's Elemental guide). We follow
+#   Wowhead's level 20 page: Rockbiter for a slow two-hander, Flametongue for a quick weapon. In a dungeon
+#   Flametongue for everyone who isn't the tank, as Rockbiter adds threat (tooltip; Icy Veins says the same).
+# - Elemental from 30: Windfury for a slow two-hander (Wowhead's level 30 page), else Flametongue. The key
+#   stays on Flametongue: this build casts from range from the 30s on, and it suits every weapon.
+# - Fire Nova first on 5 or more, else Chain Lightning first (Wowhead's Elemental rotation).
+# - Fire Nova on one enemy: whenever it's ready (Wowhead's level 20 and 30 pages, Method) or not at all (its leveling
+#   guides' single-target lists). It costs a lot, so we say only with mana to spare.
+# - The level 20 and 30 pages are from the beta. Nothing is taken from them that a newer page or tooltip contradicts.
+# Troll Berserking and dwarf Stoneform have no step: data/racials.txt marks both "unknown", so the gate refuses them.
+#
+# Our own advice, from no guide: selecting the tank, clicking who you heal, stopping a heal, who to save first,
+# healing yourself at about half health, waiting 3 seconds, not standing in front of a boss, waiting to stand up
+# with Reincarnation, hitting Skull, marking it, facing the boss away, walking to the tank, Ghost Wolf while
+# Earthbound holds them, War Stomp to get a heal off, asking for a drink break, and running back the way you came.
+role|enh-dps|Damage: dungeons|solo|enhancement
+role|enh-group-dps|Damage: dungeons|solo|enhancement-group
+role|enh-group-solo|Solo: leveling|solo|enhancement-group
+role|enh-solo|Solo: leveling|solo|enhancement
+role|enh-tank|Tank: dungeons|solo|enhancement
+role|ele-dps|Damage: dungeons|solo|elemental
+role|ele-solo|Solo: leveling|solo|elemental
+role|off-heal|Healer: dungeons|solo|enhancement,elemental
+role|resto-heal|Healer: dungeons|solo|restoration,restoration-group
+role|resto-solo|Solo: leveling|solo|restoration,restoration-group
+
+# Healing a dungeon
+
+when|off-heal,resto-heal|pull|Before the pull|Start with full mana, and give the tank a head start.
+tip|off-heal|pull|do|Good for leveling dungeons|any|Healing Wave does it all, and needs no talents. Your mana runs out sooner than a real healer's.
+tip|off-heal,resto-heal|pull|do|Select the tank|any|Click the tank's party frame once, and leave it selected. Your heal keys then go to the tank.
+tip|off-heal|pull|spell|Lightning Shield|any|From 8, on yourself. It hits back at enemies that hit you, and lasts 10 minutes.
+tip|resto-heal|pull|macro|lightning-then-water-shield|any|Always on. From 20 it's Water Shield: you get mana back when you're hit, or when a spell crits (hits extra hard).
+tip|off-heal|pull|do|Drop your totems|any|Strength of Earth (10) for fighters, Mana Spring (26), Windfury Totem (32). They stay where you drop them, and reach 30 yards.
+tip|resto-heal|pull|do|Drop your totems|any|Strength of Earth (10), Healing Stream (20) or Mana Spring (26), Windfury Totem (32). They stay there, and reach 30 yards.
+tip|resto-heal|pull|macro|shock-then-riptide|any|Not before 40: it's Flame Shock until then. From 40 it's Riptide, on the tank as the pull starts: heals for 15 seconds.
+
+when|off-heal,resto-heal|tank|The tank is taking hits|This is your main job. Start each heal early, as it takes time to land.
+tip|resto-heal|tank|macro|shock-then-riptide|any|From 40 it's Riptide: first, as it's instant. Put it back when it runs out. Until 40 it's Flame Shock, not a heal.
+tip|off-heal,resto-heal|tank|macro|smart-healing-wave|any|Your main heal. From 18 it takes up to 3 seconds, so start before the tank is low. Stand still for it.
+tip|resto-heal|tank|spell|Lesser Healing Wave|any|From 20: only 1.5 seconds, but it costs a lot for what it heals. For a tank who can't wait for Healing Wave.
+tip|resto-heal|tank|macro|imbue-then-swift-heal|any|The tank is nearly dead? From 30, a big Healing Wave lands at once. 3 minute wait. Until 30 it's only your weapon's imbue.
+tip|off-heal,resto-heal|tank|do|Stop a heal you don't need|any|Is the tank full before your cast ends? Take a step: the cast stops, and you keep the mana.
+tip|off-heal,resto-heal|tank|do|Small wound, small heal|any|Your spellbook keeps the older ranks of Healing Wave. They cost less, so use one when little health is missing.
+
+when|off-heal,resto-heal|group|Others are hurt too|Keep the tank alive first, then whoever is closest to dying.
+tip|off-heal,resto-heal|group|do|Click who you heal|any|Click the hurt player's frame, heal, then click the tank's frame again.
+tip|resto-heal|group|macro|chain-heal|any|From 40, two or more hurt and close together: it jumps to 2 more. Best on the friend who has Riptide: 50% stronger.
+tip|resto-heal|group|macro|smart-healing-wave|any|Until 40 it's your heal for everyone, one at a time. After that, for one hurt friend far from the rest.
+tip|off-heal|group|macro|smart-healing-wave|any|Your heal for everyone, one at a time. Whoever is lowest goes first.
+tip|off-heal,resto-heal|group|spell|Cure Poison|any|From 16: takes a poison off a friend. Cure Disease (22) does the same for a disease. Click the friend first.
+tip|off-heal,resto-heal|group|spell|Tremor Totem|any|From 18, when enemies fear or put people to sleep: it keeps freeing everyone within 30 yards.
+tip|off-heal,resto-heal|group|macro|interrupt-earth-shock|any|Stops an enemy's spell. Click the caster first, and be within 20 yards. Then click the tank again.
+
+when|off-heal,resto-heal|calm|Everyone is healthy|Save your mana now, so you have it when things get hard.
+tip|off-heal,resto-heal|calm|do|Stop casting for 5 seconds|any|That's when all your mana starts to come back. Totems and instant spells start the 5 seconds again.
+tip|resto-heal|calm|macro|wolf-or-mana-tide|any|From 25, in a fight: Mana Tide, mana for the party. Use it early, at about 80%. 5 minute wait. Before 25 it's only Ghost Wolf.
+tip|off-heal,resto-heal|calm|spell|Searing Totem|any|From 10: cheap damage, and it shoots by itself. Drop it within 20 yards of the enemies.
+tip|off-heal,resto-heal|calm|spell|Fire Nova|any|From 12, only with plenty of mana: hits every enemy within 10 yards of your fire totem.
+tip|off-heal,resto-heal|calm|do|Hit with your weapon|any|It costs no mana. Only when nobody needs you, and never in front of the boss.
+tip|off-heal,resto-heal|calm|do|Drink between pulls|any|Whenever you're not near full. Say so in chat, and the tank will wait. Fill your bags with water before you go in.
+tip|off-heal,resto-heal|calm|spell|Ancestral Spirit|any|From 12, after the fight: brings a dead friend back to life. It takes 10 seconds.
+
+when|off-heal,resto-heal|trouble|When it goes wrong|Bring enemies to the tank, and keep healing.
+tip|off-heal,resto-heal|trouble|do|Walk to the tank|any|An enemy on you? Bring it to the tank. If you run away, the tank can't reach it.
+tip|resto-heal|trouble|macro|imbue-then-swift-heal|any|From 30: an instant heal for whoever is about to die. Click their frame first, or your own. Until 30 it's no heal.
+tip|off-heal,resto-heal|trouble|do|Who to save first|any|The tank, then yourself, then the others. With no tank or no healer, everyone dies.
+tip|off-heal,resto-heal|trouble|spell|Earthbind Totem|any|From 6: slows enemies within 10 yards of it. Drop it when a few come for you, then go to the tank.
+tip|off-heal,resto-heal|trouble|spell|War Stomp|tauren|Stuns up to 5 enemies within 8 yards for 2 seconds: time to start a heal.
+tip|off-heal|trouble|spell|Reincarnation|any|From 30: you died? Stand up again, and bring the others back after the fight. Needs an Ankh in your bags. 1 hour wait.
+tip|resto-heal|trouble|spell|Reincarnation|any|From 30: you died? Stand up again, and bring the others back after the fight. Needs an Ankh. 40 minute wait.
+
+# Tanking a dungeon as Enhancement
+
+when|enh-tank|pull|Before the pull|Threat is how much an enemy wants to hit you. A tank needs the most of it.
+tip|enh-tank|pull|do|Leveling dungeons only|any|You can hold a pack, but no spell makes an enemy turn to you at once. Wear a shield and a one-handed weapon.
+tip|enh-tank|pull|spell|Rockbiter Weapon|any|Magic on your weapon, for more threat. From 10 your Weapon button is another one, so cast this from your spellbook.
+tip|enh-tank|pull|do|Never without Rockbiter|any|From about 34, Spirit Weapons gives you 30% more threat with it on, and 30% less with it off.
+tip|enh-tank|pull|spell|Lightning Shield|any|From 8, before every pull: it hits back at what hits you, and that's threat too.
+tip|enh-tank|pull|do|Mark a target|any|Put Skull on the enemy that should die first, a healer or caster if there is one. The group hits that one.
+tip|enh-tank|pull|macro|solo-main|any|Lightning Bolt from far away, so they come to you. In the fight the same key is Earth Shock.
+
+when|enh-tank|pack|Holding a pack|Hit every enemy early. Ask the group to wait for your first Fire Nova.
+tip|enh-tank|pack|spell|Searing Totem|any|From 10, in the middle of them. Its own damage makes no threat for you, but Fire Nova needs a fire totem.
+tip|enh-tank|pack|spell|Fire Nova|any|From 12, right after the totem: hits all within 10 yards of it. Your best threat on a pack, again every 10 seconds.
+tip|enh-tank|pack|macro|solo-main|any|Earth Shock on the enemy you're about to lose: a lot of threat. Tab to it, press, then go back to Skull.
+tip|enh-tank|pack|spell|Stormstrike|any|A talent, from 25: a hard hit on Skull. From about 31 a dodge or parry makes it ready again.
+tip|enh-tank|pack|spell|Lightning Shield|any|It has only 3 charges, so a pack uses it up fast. Put it back when it's gone.
+tip|enh-tank|pack|do|Watch the group|any|Look at who the enemies face, not only at your target. A loose one often runs to the healer.
+
+when|enh-tank|boss|Boss|Build threat on one enemy, and keep Earth Shock for its worst spell.
+tip|enh-tank|boss|spell|Stormstrike|any|A talent, from 25, first: your next Earth Shock on that enemy hits 20% harder.
+tip|enh-tank|boss|macro|solo-main|any|Earth Shock, right after Stormstrike: your biggest threat on one enemy.
+tip|enh-tank|boss|macro|interrupt-earth-shock|any|Stops a spell. It's the same Earth Shock, with a 6 second wait, so hold it if the boss casts something nasty.
+tip|enh-tank|boss|spell|Tremor Totem|any|From 18, for a boss that fears or puts people to sleep: it keeps freeing everyone within 30 yards.
+tip|enh-tank|boss|do|Turn it around|any|Face the boss away from the group. Some hit everyone in front of them.
+
+when|enh-tank|trouble|When it goes wrong|Get loose enemies off the healer first.
+tip|enh-tank|trouble|macro|interrupt-earth-shock|any|One loose enemy: Tab to it and press. It works up to 20 yards away. Then keep hitting it, so it stays.
+tip|enh-tank|trouble|spell|War Stomp|tauren|Stuns up to 5 enemies within 8 yards for 2 seconds: time to pick up a loose one.
+tip|enh-tank|trouble|spell|Earthbind Totem|any|From 6: slows all enemies within 10 yards of it, so they reach the healer later.
+tip|enh-tank|trouble|macro|smart-healing-wave|any|The healer is down or out of mana? With an enemy on you selected, this heals you. Hits slow it, so start early.
+tip|enh-tank|trouble|spell|Reincarnation|any|From 30: you died? Stand up again when it's safe. Needs an Ankh in your bags. 1 hour wait.
+
+# Damage in a dungeon
+
+when|enh-dps,ele-dps,enh-group-dps|pull|Before the pull|The pull is the start of a fight. The tank does it, not you.
+tip|enh-dps,ele-dps,enh-group-dps|pull|spell|Lightning Shield|any|From 8: put it on now, so its mana is back before the fight. It lasts 10 minutes.
+tip|enh-dps,enh-group-dps|pull|macro|imbue-or-fire-nova|any|Magic on your weapon (an imbue), for an hour. Flametongue from 10, Windfury from 30. Quick weapon? Keep Flametongue.
+tip|ele-dps|pull|macro|flametongue-or-fire-nova|any|Before the fight: magic on your weapon (an imbue), for an hour. It's Flametongue from 10. In a fight, this key is Fire Nova.
+tip|enh-dps,ele-dps,enh-group-dps|pull|do|Drop your totems|any|Strength of Earth (10), Mana Spring (26), Windfury Totem (32): near the fighters. They stay there, and reach 30 yards.
+tip|enh-dps,ele-dps,enh-group-dps|pull|do|Give the tank 3 seconds|any|Let the tank hit everything first. Hit early, and the enemies turn to you.
+tip|enh-dps,ele-dps,enh-group-dps|pull|do|Hit Skull|any|Attack the marked enemy, or the tank's target. That's the one the tank holds best.
+
+when|enh-dps,enh-group-dps|one|One enemy or a boss|Your weapon does most of the damage. Stay close, and never stop swinging.
+tip|enh-dps|one|spell|Searing Totem|any|From 10: it shoots by itself. Drop it within 20 yards of the enemy, and again when it's gone.
+tip|enh-group-dps|one|macro|searing-then-magma|any|From 10, and always one down. From 26 it's Magma Totem: it burns only what's within 8 yards, so drop it next to them.
+tip|enh-dps,enh-group-dps|one|spell|Flame Shock|any|From 10, on a boss: damage over time. Put it back when it runs out. Shocks share one wait, 6 seconds.
+tip|enh-dps|one|spell|Stormstrike|any|A talent, from 25. It costs a lot, so not often until about 31. Then use it whenever it's ready: it helps your mana.
+tip|enh-group-dps|one|spell|Stormstrike|any|A talent, from 25: whenever it's ready. From about 31 your mana also comes back at half speed while you cast, for 15 seconds.
+tip|enh-group-dps|one|macro|interrupt-then-bolt|any|From 39 it's Lightning Bolt: at 5 stacks of Maelstrom Weapon, as each makes it 20% quicker. Until then it stops a spell.
+tip|enh-dps|one|macro|solo-main|any|In a fight it's Earth Shock. Best right after Stormstrike: 20% harder. It makes a lot of threat.
+tip|enh-group-dps|one|macro|solo-main|any|In a fight it's Earth Shock. Under 5 stacks, press it after Stormstrike: it hits 20% harder.
+tip|enh-group-dps|one|spell|Rage of the Farseer|any|A talent, from 40: you attack 30% faster for 25 seconds. On a boss, early, so you can use it again. 3 minute wait.
+tip|enh-dps,enh-group-dps|one|spell|Blood Fury|orc|10% more attack and spell power for 15 seconds. Good on a boss. 2 minute wait.
+tip|enh-dps|one|do|Low on mana? Just swing|any|Leave the shocks out for a while. Your weapon and your imbue cost nothing.
+
+when|enh-dps,enh-group-dps|pack|A pack|A pack is a group. Fire Nova hits all of them, but wait for the tank.
+tip|enh-dps|pack|spell|Searing Totem|any|First, next to the pack: Fire Nova comes out of your fire totem.
+tip|enh-group-dps|pack|macro|searing-then-magma|any|First, next to the pack: Fire Nova comes out of it. From 26 it's Magma Totem, which burns them all.
+tip|enh-dps,enh-group-dps|pack|spell|Fire Nova|any|From 12, once the tank has them all: hits every enemy within 10 yards of the totem. It costs a lot. 10 second wait.
+tip|enh-dps|pack|spell|Flame Shock|any|On an enemy that will live a while. Then Tab, and put it on the next one.
+tip|enh-group-dps|pack|spell|Flame Shock|any|On as many as you can: press it, Tab, press it on the next. Best on ones that will live a while.
+tip|enh-dps,enh-group-dps|pack|spell|Stormstrike|any|A talent, from 25: on Skull, between the others.
+
+when|ele-dps|one|One enemy or a boss|Until 38, shocks and your weapon. From 38, Lightning Bolt from far away.
+tip|ele-dps|one|spell|Searing Totem|any|From 10: it shoots by itself. Drop it within 20 yards of the enemy, and again when it's gone.
+tip|ele-dps|one|spell|Flame Shock|any|From 10, on an enemy that lives long enough to burn. Put it back when it runs out. Shocks share one wait, 6 seconds.
+tip|ele-dps|one|macro|bolt-main|any|Until 38: Lightning Bolt to start, then Earth Shock in the fight. From 38 it's always Lightning Bolt.
+tip|ele-dps|one|do|Lightning Mastery|any|A talent, from about 48. Bolt Main uses it by itself: 15 seconds of faster bolts, every 2 minutes.
+tip|ele-dps|one|spell|Blood Fury|orc|10% more spell power for 15 seconds. Best together with Lightning Mastery. 2 minute wait.
+tip|ele-dps|one|do|Low on mana? Melee|any|Walk up and use your weapon until some mana is back. Before 38 that's a normal part of each fight.
+
+when|ele-dps|pack|A pack|A pack is a group. This is what you're best at, but it empties your mana fast.
+tip|ele-dps|pack|spell|Magma Totem|any|From 26, in the middle of them: burns all within 8 yards. Only if they'll live a while. Until then, Searing Totem.
+tip|ele-dps|pack|spell|Fire Nova|any|From 12: hits every enemy within 10 yards of your fire totem. On 5 or more, use it before Chain Lightning.
+tip|ele-dps|pack|macro|bolt-main|any|From about 48, press it once. If Lightning Mastery is ready, it starts: Chain Lightning has no wait for 15 seconds.
+tip|ele-dps|pack|spell|Chain Lightning|any|From 32: hits 3 enemies. Use it whenever it's ready.
+tip|ele-dps|pack|spell|Flame Shock|any|With mana to spare: on up to 3 enemies that will live a while. Press it, Tab, and again when it's ready.
+tip|ele-dps|pack|do|Clearcasting? Go big|any|A talent, from about 29. When you see this buff, your next damage spell is free: Fire Nova or Chain Lightning.
+
+when|enh-dps,ele-dps,enh-group-dps|group|Helping the group|You can stop spells, cure people and even heal.
+tip|enh-dps,ele-dps|group|macro|interrupt-earth-shock|any|From 4: stops an enemy's spell, from up to 20 yards. Shocks share one wait, so hold yours if a caster is there.
+tip|enh-group-dps|group|macro|solo-main|any|In a fight it's Earth Shock, and that stops a spell, from up to 20 yards. A caster there? Hold your shocks for it.
+tip|enh-dps,ele-dps,enh-group-dps|group|spell|Cure Poison|any|From 16: takes a poison off a friend. Cure Disease (22) does the same for a disease. Click the friend first.
+tip|enh-dps,ele-dps,enh-group-dps|group|spell|Tremor Totem|any|From 18, when enemies fear or put people to sleep: it keeps freeing everyone within 30 yards.
+tip|enh-dps,ele-dps,enh-group-dps|group|macro|smart-healing-wave|any|Is the healer in trouble? With an enemy selected, this heals whoever it's hitting. Or click a friend first.
+
+when|enh-dps,ele-dps,enh-group-dps|trouble|When it goes wrong|Make less threat, and bring the enemy to the tank.
+tip|enh-dps,ele-dps,enh-group-dps|trouble|do|Walk to the tank|any|An enemy on you? Bring it to the tank. If you run away, the tank can't reach it.
+tip|enh-dps,ele-dps|trouble|spell|Frost Shock|any|From 20: use it in place of Earth Shock when enemies keep turning to you. It makes less threat, and slows.
+tip|enh-dps,enh-group-dps|trouble|spell|Earthbind Totem|any|From 6: slows enemies within 10 yards of it. Good for ones that run, or come for the healer.
+tip|ele-dps|trouble|spell|Earthbind Totem|any|Slows enemies within 10 yards of it. From about 33 it first holds them for 5 seconds: step back, and they can't follow.
+tip|enh-dps,ele-dps,enh-group-dps|trouble|spell|War Stomp|tauren|Stuns up to 5 enemies within 8 yards for 2 seconds. Use it when they get to the healer.
+tip|enh-dps,ele-dps,enh-group-dps|trouble|spell|Reincarnation|any|From 30: everyone died? Stand up when the enemies have left, and bring the others back. Needs an Ankh. 1 hour wait.
+
+when|enh-dps,ele-dps,enh-group-dps|mana|Between pulls|Shamans use a lot of mana. Never start a pull without some.
+tip|enh-dps,ele-dps,enh-group-dps|mana|do|Stop casting for 5 seconds|any|That's when all your mana starts to come back. Totems and instant spells start the 5 seconds again.
+tip|enh-dps,ele-dps,enh-group-dps|mana|do|Drink between pulls|any|Whenever you're not near full. Say so in chat, and the tank will wait.
+tip|enh-dps,ele-dps,enh-group-dps|mana|spell|Ancestral Spirit|any|From 12, after the fight: brings a dead friend back to life. It takes 10 seconds.
+
+# Solo
+
+when|enh-solo,ele-solo,resto-solo,enh-group-solo|pull|Before each fight|One enemy at a time, from as far away as you can.
+tip|enh-solo,ele-solo,enh-group-solo|pull|spell|Lightning Shield|any|From 8, between fights: the most damage for your mana. Hits use up its 3 charges, so look if it's still there.
+tip|resto-solo|pull|macro|lightning-then-water-shield|any|Between fights, when it's gone. From 20 it's Water Shield: you get mana back each time an enemy hits you.
+tip|enh-solo,enh-group-solo|pull|macro|imbue-or-fire-nova|any|Magic on your weapon (an imbue), for an hour. Flametongue from 10, Windfury from 30. Quick weapon? Keep Flametongue.
+tip|ele-solo|pull|macro|flametongue-or-fire-nova|any|Before the fight: magic on your weapon (an imbue), for an hour. It's Flametongue from 10. In a fight, this key is Fire Nova.
+tip|resto-solo|pull|macro|imbue-then-swift-heal|any|Outside a fight: magic on your weapon (an imbue), for an hour. Flametongue from 10. You fight with your weapon a lot.
+tip|ele-solo|pull|do|A slow two-hander?|any|Then cast Rockbiter from your spellbook, and Windfury from 30. Flametongue is best on a quick weapon.
+tip|enh-solo,enh-group-solo|pull|do|A slow two-hander?|any|From 10 to 29, cast Rockbiter from your spellbook. The Weapon button gives Flametongue, best on a quick weapon.
+tip|resto-solo|pull|do|A slow two-hander?|any|Then cast Rockbiter from your spellbook, and Windfury from 30. Flametongue is best on a quick weapon.
+tip|enh-solo,ele-solo,resto-solo,enh-group-solo|pull|do|Start from far away|any|Lightning Bolt reaches 30 yards. The enemy loses health while it walks to you.
+
+when|enh-solo,enh-group-solo|one|One enemy|A spell or two, then let your weapon do the work.
+tip|enh-solo,enh-group-solo|one|macro|solo-main|any|First press: Lightning Bolt, from far away. In the fight it's Earth Shock. Low on mana? One is enough.
+tip|enh-solo,enh-group-solo|one|spell|Stormstrike|any|A talent, from 25. It costs a lot, so not often until about 31. Then use it whenever it's ready: it helps your mana.
+tip|enh-solo,enh-group-solo|one|spell|Flame Shock|any|From 10: you can start with it too, from 20 yards. Best on an enemy with a lot of health. Shocks share one wait.
+tip|enh-solo|one|spell|Searing Totem|any|From 10, only on a tough one: it shoots by itself, but it stays where you drop it.
+tip|enh-group-solo|one|macro|interrupt-then-bolt|any|From 39 it's Lightning Bolt: at 5 stacks of Maelstrom Weapon. Until then it's Earth Shock, and it stops a spell.
+tip|enh-solo|one|macro|interrupt-earth-shock|any|A caster: wait for its spell to start, then press. It stops the spell.
+tip|enh-group-solo|one|macro|solo-main|any|A caster: wait for its spell to start, then press. In a fight this is Earth Shock, and it stops the spell.
+tip|enh-solo,enh-group-solo|one|macro|smart-healing-wave|any|At about half health, not later: it's slow, and hits make it slower. It heals you, with the enemy still selected.
+tip|enh-solo,enh-group-solo|one|do|Nearly dead? No spells|any|Finish it with your weapon. One more spell saves a moment, but then you drink longer.
+
+when|ele-solo|one|One enemy|Until 38, shocks and your weapon. From 38, stay back and cast.
+tip|ele-solo|one|macro|bolt-main|any|Start with it from far away. Until 38 it's Earth Shock in the fight. After that, Lightning Bolt every time.
+tip|ele-solo|one|spell|Flame Shock|any|From 10, on an enemy that lives long enough to burn. It shares its 6 second wait with Earth Shock.
+tip|ele-solo|one|spell|Searing Totem|any|From 10, only on a tough one: it shoots by itself, but it stays where you drop it.
+tip|ele-solo|one|spell|Earthbind Totem|any|From about 33: it's next to you? Drop this: it can't move for 5 seconds. Step back, and cast again.
+tip|ele-solo|one|macro|interrupt-earth-shock|any|A caster: stops its spell. From 38, also good on an enemy that's hitting you: it's instant.
+tip|ele-solo|one|macro|smart-healing-wave|any|At about half health, not later: it's slow, and hits make it slower. It heals you, with the enemy still selected.
+tip|ele-solo|one|do|Finish with your weapon|any|Nearly dead? Hit it, and save the mana for the next one.
+
+when|resto-solo|one|One enemy|This is slow work: shocks and your weapon. Use this build with friends if you can.
+tip|resto-solo|one|macro|solo-main|any|First press: Lightning Bolt, from far away. In the fight it's Earth Shock. Low on mana? One is enough.
+tip|resto-solo|one|macro|shock-then-riptide|any|From 10 it's Flame Shock, for an enemy with a lot of health. From 40 it's Riptide: heals you for 15 seconds.
+tip|resto-solo|one|spell|Searing Totem|any|From 10: it shoots by itself, and costs little for what it does. Drop it close to the enemy.
+tip|resto-solo|one|macro|interrupt-earth-shock|any|A caster: wait for its spell to start, then press. It stops the spell.
+tip|resto-solo|one|macro|smart-healing-wave|any|At about half health. It heals you, with the enemy still selected. From about 23, hits seldom slow it.
+tip|resto-solo|one|do|Finish with your weapon|any|Nearly dead? Hit it, and save the mana for the next one.
+
+when|enh-solo,ele-solo,resto-solo,enh-group-solo|many|Two or more|Two is hard, and three is too many. Kill one at a time.
+tip|enh-solo,enh-group-solo|many|spell|Flame Shock|any|On the second one, while your weapon works on the first.
+tip|ele-solo|many|spell|Chain Lightning|any|From 32: hits up to 3 of them. Start with it, from far away.
+tip|enh-solo,ele-solo,resto-solo|many|spell|Searing Totem|any|Next to you, where they'll stand. Fire Nova needs a fire totem.
+tip|enh-group-solo|many|macro|searing-then-magma|any|Next to you, where they'll stand. Fire Nova needs a fire totem. From 26 it's Magma Totem: it burns them all.
+tip|enh-solo,ele-solo,resto-solo,enh-group-solo|many|spell|Fire Nova|any|From 12: hits every enemy within 10 yards of your totem. It costs a lot, so on one enemy only with mana to spare.
+tip|ele-solo|many|spell|Earthbind Totem|any|From about 33 it holds them all for 5 seconds. Step back 10 yards and cast. Ready again after 15 seconds.
+tip|enh-solo,ele-solo,resto-solo,enh-group-solo|many|macro|smart-healing-wave|any|Heal early: two enemies hurt you twice as fast, and each hit slows the heal.
+tip|resto-solo|many|macro|wolf-or-mana-tide|any|From 25, in a long fight: Mana Tide, mana for 12 seconds. 5 minute wait. Before 25 it's only Ghost Wolf.
+tip|enh-solo,ele-solo,resto-solo,enh-group-solo|many|spell|War Stomp|tauren|Stuns up to 5 enemies near you for 2 seconds. Start a heal right after it.
+tip|enh-solo,ele-solo,enh-group-solo|many|spell|Blood Fury|orc|10% more attack and spell power for 15 seconds, to kill the first one sooner. 2 minute wait.
+
+when|enh-solo,ele-solo,resto-solo,enh-group-solo|rest|Between fights|Heal, drink, and don't start the next one too soon.
+tip|enh-solo,ele-solo,resto-solo,enh-group-solo|rest|macro|smart-healing-wave|any|Heal yourself first, then drink. That way you get the mana back too.
+tip|enh-solo,ele-solo,resto-solo,enh-group-solo|rest|do|Drink before you're low|any|With no mana you can't heal or stop a spell. Always carry water.
+tip|enh-solo,enh-group-solo|rest|macro|ghost-wolf|any|From 20: 40% faster. It takes 3 seconds, and only outdoors. From about 27 it's instant, and works indoors too.
+tip|ele-solo|rest|macro|ghost-wolf|any|From 20: 40% faster, for a longer walk. It takes 3 seconds, and only works outdoors.
+tip|resto-solo|rest|macro|wolf-or-mana-tide|any|Ghost Wolf, from 20: 40% faster. It takes 3 seconds, and works only outdoors.
+tip|enh-solo,ele-solo,resto-solo,enh-group-solo|rest|do|Buy a better weapon|any|You hit with it all the time. No new one from quests for a while? See what others sell at the auction house.
+tip|enh-solo,ele-solo,resto-solo,enh-group-solo|rest|do|Eat cooked food|any|The food buff gives 5% more experience from kills.
+
+when|enh-solo,ele-solo,resto-solo,enh-group-solo|trouble|Getting away|Leave early, while you still have mana for a totem and a heal.
+tip|enh-solo,resto-solo,enh-group-solo|trouble|spell|Earthbind Totem|any|From 6, first: it slows all enemies within 10 yards of it. Then run. It stays there, so don't wait next to it.
+tip|ele-solo|trouble|spell|Earthbind Totem|any|First: it slows enemies within 10 yards of it. From about 33 it holds them for 5 seconds too. Then go.
+tip|enh-solo,enh-group-solo|trouble|macro|ghost-wolf|any|From about 27 it's instant: right after the totem, and you're faster than they are. Before that it takes 3 seconds.
+tip|resto-solo|trouble|macro|imbue-then-swift-heal|any|Nearly dead? From 30, a big Healing Wave on you, at once. 3 minute wait. Until 30 it's no heal, so don't press it.
+tip|ele-solo|trouble|macro|ghost-wolf|any|From about 33, while they're held: 3 seconds to change, then you run 40% faster. Outdoors only.
+tip|enh-solo,ele-solo,resto-solo|trouble|spell|Frost Shock|any|From 20, one enemy that follows you: half speed for 8 seconds.
+tip|enh-group-solo|trouble|macro|frost-shock-then-farseer|any|From 20, one enemy that follows you: half speed for 8 seconds. From 40 this key is Rage of the Farseer.
+tip|enh-solo,ele-solo,resto-solo,enh-group-solo|trouble|do|Run early|any|Drink a health potion, and run back the way you came, where the enemies are dead already. Not deeper in.
+tip|enh-solo,ele-solo,enh-group-solo|trouble|spell|Reincarnation|any|From 30: you died? Stand up again right there, with an Ankh in your bags. Wait until they've walked off. 1 hour wait.
+tip|resto-solo|trouble|spell|Reincarnation|any|From 30: you died? Stand up again right there, with an Ankh in your bags. Wait until they've left. 40 minute wait.

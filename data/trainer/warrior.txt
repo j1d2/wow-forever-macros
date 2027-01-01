@@ -1,0 +1,123 @@
+# What the warrior's class trainer teaches in Forever, one row per rank: its name, rank number,
+# the level it's taught at, its spell ID (Playbook shows the game's own tooltip from it) and its
+# icon under Interface\Icons\. tools/macros.lua checks it against data/spells/warrior.txt, and
+# classes/warrior/trainer.txt says which to train and why.
+#
+# Source: Wowhead's Forever talent calculator data (nether.wowhead.com/forever/data/talents-classic,
+# its spell list by level) with names and icons from Wowhead's Forever spell tooltips, read on
+# 2026-12-24. Rank numbers count up by level; a talent's spell (Mortal Strike, Bloodthirst, Shield
+# Slam) starts at rank 2, since the talent itself is rank 1.
+#
+# Left out until seen at the trainer in game: Toughness (12299), Improved Cleave (12329) and
+# Improved Overpower (12963). The data lists them at level 1, but Improved Overpower is also still
+# an Arms talent, so it may not be something the trainer sells.
+#
+# rank|name|rank number|level|spell ID|icon
+rank|Heroic Strike|1|1|78|ability_rogue_ambush
+rank|Battle Stance|1|1|2457|ability_warrior_offensivestance
+rank|Battle Shout|1|1|6673|ability_warrior_battleshout
+rank|Charge|1|4|100|ability_warrior_charge
+rank|Rend|1|4|772|ability_gouge
+rank|Thunder Clap|1|6|6343|spell_nature_thunderclap
+rank|Heroic Strike|2|8|284|ability_rogue_ambush
+rank|Hamstring|1|8|1715|ability_shockwave
+rank|Defensive Stance|1|10|71|ability_warrior_defensivestance
+rank|Taunt|1|10|355|spell_nature_reincarnation
+rank|Bloodrage|1|10|2687|ability_racial_bloodrage
+rank|Rend|2|10|6546|ability_gouge
+rank|Sunder Armor|1|10|7386|ability_warrior_sunder
+rank|Shield Bash|1|12|72|ability_warrior_shieldbash
+rank|Battle Shout|2|12|5242|ability_warrior_battleshout
+rank|Overpower|1|12|7384|ability_meleedamage
+rank|Demoralizing Shout|1|14|1160|ability_warrior_warcry
+rank|Revenge|1|14|6572|ability_warrior_revenge
+rank|Tactical Mastery|1|14|1310185|spell_nature_enchantarmor
+rank|Heroic Strike|3|16|285|ability_rogue_ambush
+rank|Mocking Blow|1|16|694|ability_warrior_punishingblow
+rank|Shield Block|1|16|2565|ability_defend
+rank|Disarm|1|18|676|ability_warrior_disarm
+rank|Thunder Clap|2|18|8198|spell_nature_thunderclap
+rank|Cleave|1|20|845|ability_warrior_cleave
+rank|Rend|3|20|6547|ability_gouge
+rank|Retaliation|1|20|20230|ability_warrior_challange
+rank|Victory Rush|1|20|402927|ability_warrior_devastate
+rank|Slam|1|20|1240193|ability_warrior_decisivestrike
+rank|Intimidating Shout|1|22|5246|ability_golemthunderclap
+rank|Battle Shout|3|22|6192|ability_warrior_battleshout
+rank|Sunder Armor|2|22|7405|ability_warrior_sunder
+rank|Heroic Strike|4|24|1608|ability_rogue_ambush
+rank|Execute|1|24|5308|inv_sword_48
+rank|Demoralizing Shout|2|24|6190|ability_warrior_warcry
+rank|Revenge|2|24|6574|ability_warrior_revenge
+rank|Challenging Shout|1|26|1161|ability_bullrush
+rank|Charge|2|26|6178|ability_warrior_charge
+rank|Mocking Blow|2|26|7400|ability_warrior_punishingblow
+rank|Shield Wall|1|28|871|ability_warrior_shieldwall
+rank|Overpower|2|28|7887|ability_meleedamage
+rank|Thunder Clap|3|28|8204|spell_nature_thunderclap
+rank|Slam|2|30|1464|ability_warrior_decisivestrike
+rank|Berserker Stance|1|30|2458|ability_racial_avatar
+rank|Rend|4|30|6548|ability_gouge
+rank|Cleave|2|30|7369|ability_warrior_cleave
+rank|Berserker Rage|1|30|18499|spell_nature_ancestralguardian
+rank|Intercept|1|30|20252|ability_rogue_sprint
+rank|Shield Bash|2|32|1671|ability_warrior_shieldbash
+rank|Hamstring|2|32|7372|ability_shockwave
+rank|Battle Shout|4|32|11549|ability_warrior_battleshout
+rank|Heroic Strike|5|32|11564|ability_rogue_ambush
+rank|Execute|2|32|20658|inv_sword_48
+rank|Revenge|3|34|7379|ability_warrior_revenge
+rank|Sunder Armor|3|34|8380|ability_warrior_sunder
+rank|Demoralizing Shout|3|34|11554|ability_warrior_warcry
+rank|Whirlwind|1|36|1680|ability_whirlwind
+rank|Mocking Blow|3|36|7402|ability_warrior_punishingblow
+rank|Pummel|1|38|6552|inv_gauntlets_04
+rank|Thunder Clap|4|38|8205|spell_nature_thunderclap
+rank|Slam|3|38|8820|ability_warrior_decisivestrike
+rank|Heroic Strike|6|40|11565|ability_rogue_ambush
+rank|Rend|5|40|11572|ability_gouge
+rank|Cleave|3|40|11608|ability_warrior_cleave
+rank|Execute|3|40|20660|inv_sword_48
+rank|Battle Shout|5|42|11550|ability_warrior_battleshout
+rank|Intercept|2|42|20616|ability_rogue_sprint
+rank|Demoralizing Shout|4|44|11555|ability_warrior_warcry
+rank|Overpower|3|44|11584|ability_meleedamage
+rank|Revenge|4|44|11600|ability_warrior_revenge
+rank|Charge|3|46|11578|ability_warrior_charge
+rank|Sunder Armor|4|46|11596|ability_warrior_sunder
+rank|Slam|4|46|11604|ability_warrior_decisivestrike
+rank|Mocking Blow|4|46|20559|ability_warrior_punishingblow
+rank|Heroic Strike|7|48|11566|ability_rogue_ambush
+rank|Thunder Clap|5|48|11580|spell_nature_thunderclap
+rank|Execute|4|48|20661|inv_sword_48
+rank|Mortal Strike|2|48|21551|ability_warrior_savageblow
+rank|Bloodthirst|2|48|23892|spell_nature_bloodlust
+rank|Shield Slam|2|48|23923|inv_shield_05
+rank|Recklessness|1|50|1719|ability_criticalstrike
+rank|Rend|6|50|11573|ability_gouge
+rank|Cleave|4|50|11609|ability_warrior_cleave
+rank|Shield Bash|3|52|1672|ability_warrior_shieldbash
+rank|Battle Shout|6|52|11551|ability_warrior_battleshout
+rank|Intercept|3|52|20617|ability_rogue_sprint
+rank|Hamstring|3|54|7373|ability_shockwave
+rank|Demoralizing Shout|5|54|11556|ability_warrior_warcry
+rank|Revenge|5|54|11601|ability_warrior_revenge
+rank|Slam|5|54|11605|ability_warrior_decisivestrike
+rank|Mortal Strike|3|54|21552|ability_warrior_savageblow
+rank|Bloodthirst|3|54|23893|spell_nature_bloodlust
+rank|Shield Slam|3|54|23924|inv_shield_05
+rank|Heroic Strike|8|56|11567|ability_rogue_ambush
+rank|Mocking Blow|5|56|20560|ability_warrior_punishingblow
+rank|Execute|5|56|20662|inv_sword_48
+rank|Pummel|2|58|6554|inv_gauntlets_04
+rank|Thunder Clap|6|58|11581|spell_nature_thunderclap
+rank|Sunder Armor|5|58|11597|ability_warrior_sunder
+rank|Rend|7|60|11574|ability_gouge
+rank|Overpower|4|60|11585|ability_meleedamage
+rank|Cleave|5|60|20569|ability_warrior_cleave
+rank|Mortal Strike|4|60|21553|ability_warrior_savageblow
+rank|Bloodthirst|4|60|23894|spell_nature_bloodlust
+rank|Shield Slam|4|60|23925|inv_shield_05
+rank|Heroic Strike|9|60|25286|ability_rogue_ambush
+rank|Revenge|6|60|25288|ability_warrior_revenge
+rank|Battle Shout|7|60|25289|ability_warrior_battleshout

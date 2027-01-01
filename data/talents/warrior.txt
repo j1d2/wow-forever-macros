@@ -1,0 +1,64 @@
+# The warrior's talent trees in Forever: every talent, where it sits, how many ranks it has, its
+# spell ID (Playbook shows the game's own tooltip from it) and its icon under Interface\Icons\.
+# Taken from Forever's talent data as Wowhead's Forever talent calculator lists it, read on
+# 2026-12-23. Forever changed these trees from Classic's (new talents such as Master of Defense
+# and Vanguard, and moved ones), so don't fill them in from memory of another version.
+#
+# A row opens once its tree has 5 points per row above it (row 0 at once, row 1 at 5, row 6 at
+# 30). needs is another talent of the same tree, in its row or above, that must have that many
+# ranks first (Forever has a few in the same row, such as Improved Mind Flay needing Mind Flay).
+#
+# talent|tree|row|column|ranks|spell ID|icon|name|needs
+talent|arms|0|0|3|12282|ability_rogue_ambush|Improved Heroic Strike|
+talent|arms|0|1|5|16462|ability_parry|Deflection|
+talent|arms|0|2|3|12286|ability_gouge|Improved Rend|
+talent|arms|1|0|2|12285|ability_warrior_charge|Improved Charge|
+talent|arms|1|1|3|12295|spell_nature_enchantarmor|Improved Tactical Mastery|
+talent|arms|1|3|2|12290|inv_sword_05|Improved Overpower|
+talent|arms|2|1|1|12296|spell_holy_blessingofstamina|Anger Management|Improved Tactical Mastery:3
+talent|arms|2|2|3|12834|ability_backstab|Deep Wounds|Improved Rend:3
+talent|arms|3|0|1|1310222|inv_spear_01|Spearing Strike|
+talent|arms|3|1|3|12163|inv_axe_09|Two-Handed Weapon Specialization|
+talent|arms|3|2|2|16493|ability_searingarrow|Impale|Deep Wounds:3
+talent|arms|4|0|2|1289682|inv_sword_01|Bloodthrill|
+talent|arms|4|1|1|12292|ability_rogue_slicedice|Sweeping Strikes|
+talent|arms|4|2|5|1290261|garrison_weaponupgrade|Weaponmaster|
+talent|arms|5|0|2|12862|ability_warrior_decisivestrike|Improved Slam|
+talent|arms|5|2|3|12289|ability_shockwave|Improved Hamstring|
+talent|arms|6|1|1|12294|ability_warrior_savageblow|Mortal Strike|Sweeping Strikes:1
+talent|fury|0|1|5|12321|spell_nature_purge|Booming Voice|
+talent|fury|0|2|5|12320|ability_rogue_eviscerate|Cruelty|
+talent|fury|1|1|5|1323964|ability_warrior_secondwind|Lingering Rage|
+talent|fury|1|2|5|12322|spell_nature_stoneclawtotem|Unbridled Wrath|
+talent|fury|2|0|3|1323963|ability_warrior_incite|Furious Precision|
+talent|fury|2|1|1|12323|spell_shadow_deathscream|Piercing Howl|
+talent|fury|2|2|3|16487|spell_shadow_summonimp|Blood Craze|
+talent|fury|2|3|5|12317|spell_shadow_unholyfrenzy|Enrage|
+talent|fury|3|0|5|23584|ability_dualwield|Dual Wield Specialization|
+talent|fury|3|1|1|1329555|ability_warrior_bloodfrenzy|Reckless Swings|
+talent|fury|3|3|2|20502|inv_sword_48|Improved Execute|
+talent|fury|4|0|2|20500|spell_nature_ancestralguardian|Improved Berserker Rage|
+talent|fury|4|1|1|12328|spell_shadow_deathpact|Death Wish|
+talent|fury|4|2|2|1323967|racial_troll_berserk|Gore Drinker|Blood Craze:3
+talent|fury|4|3|2|20504|ability_rogue_sprint|Improved Intercept|
+talent|fury|5|0|2|1310315|ability_whirlwind|Improved Whirlwind|
+talent|fury|5|2|3|12319|ability_ghoulfrenzy|Flurry|
+talent|fury|6|1|1|23881|spell_nature_bloodlust|Bloodthirst|Death Wish:1
+talent|protection|0|0|2|12301|ability_racial_bloodrage|Improved Bloodrage|
+talent|protection|0|1|5|12298|inv_shield_06|Shield Specialization|
+talent|protection|0|2|3|12962|spell_magic_magearmor|Iron Will|
+talent|protection|1|0|5|12297|spell_nature_mirrorimage|Anticipation|
+talent|protection|1|2|3|12797|ability_warrior_revenge|Improved Revenge|
+talent|protection|1|3|3|12287|ability_thunderclap|Improved Thunder Clap|
+talent|protection|2|0|1|12975|spell_holy_ashestoashes|Last Stand|
+talent|protection|2|1|2|1310316|ability_warrior_shieldguard|Master of Defense|Shield Specialization:5
+talent|protection|2|2|3|12313|ability_warrior_disarm|Improved Disarm|
+talent|protection|2|3|3|12792|ability_warrior_innerrage|Defiance|
+talent|protection|3|0|3|12308|ability_warrior_sunder|Improved Sunder Armor|
+talent|protection|3|1|1|1310317|ability_warrior_shieldcharge|Vanguard|
+talent|protection|3|2|2|12311|ability_warrior_shieldbash|Improved Shield Bash|
+talent|protection|4|0|2|12312|ability_warrior_shieldwall|Improved Shield Wall|
+talent|protection|4|1|1|12809|ability_thunderbolt|Concussion Blow|
+talent|protection|4|2|3|29787|ability_warrior_focusedrage|Focused Rage|
+talent|protection|5|2|5|16538|inv_shield_04|Bastion|
+talent|protection|6|1|1|23922|inv_shield_05|Shield Slam|Concussion Blow:1

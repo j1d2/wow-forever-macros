@@ -1,0 +1,21 @@
+# The playable races of World of Warcraft: Forever and the classes each can be.
+# Source: Blizzard, "Create the Hero You Want to Be in World of Warcraft: Forever"
+# (https://worldofwarcraft.blizzard.com/en-us/news/24304075/), its race and class tables.
+#
+# token: the game's race token, upper case, as UnitRace's second return gives it ("Scourge" for
+# Undead). From the race tags in Blizzard's Forever glue code (Blizzard_GlueParent/Camelot/
+# GlueScreenTags.lua on the "forever" branch of github.com/Gethe/wow-ui-source). Seen in game
+# (Playbook test scan, 2026-12-21): Orc, Tauren, Scourge. Both Skyborne variants share SKYBORNE;
+# Playbook tells them apart by faction.
+#
+# slug|name|faction|classes (comma separated class slugs)|token
+dwarf|Dwarf|Alliance|hunter,paladin,priest,rogue,shaman,warrior|DWARF
+gnome|Gnome|Alliance|mage,priest,rogue,warlock,warrior|GNOME
+human|Human|Alliance|hunter,mage,paladin,priest,rogue,warlock,warrior|HUMAN
+night-elf|Night Elf|Alliance|druid,hunter,priest,rogue,warrior|NIGHTELF
+skyborne-high-order|Skyborne (High Order)|Alliance|druid,hunter,mage,rogue,warrior|SKYBORNE
+orc|Orc|Horde|hunter,mage,rogue,shaman,warlock,warrior|ORC
+tauren|Tauren|Horde|druid,hunter,shaman,warrior|TAUREN
+troll|Troll|Horde|hunter,mage,priest,rogue,shaman,warlock,warrior|TROLL
+undead|Undead|Horde|mage,paladin,priest,rogue,warlock,warrior|SCOURGE
+skyborne-windshaper|Skyborne (Windshaper)|Horde|druid,hunter,rogue,shaman,warrior|SKYBORNE

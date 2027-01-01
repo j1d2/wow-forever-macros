@@ -1,0 +1,18 @@
+name: Survival melee button
+button: Melee
+class: hunter
+races: any
+level: 1
+tree: survival
+use: leveling
+status: untested
+about: Spam it in melee: Raptor Strike. From 30, Strider Kick (a Survival talent) whenever it's ready, else Raptor Strike.
+---
+#showtooltip Raptor Strike
+/startattack
+/cast Raptor Strike
+--- level 30
+#showtooltip
+/startattack
+/cast Strider Kick
+/cast Raptor Strike

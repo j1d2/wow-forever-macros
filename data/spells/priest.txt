@@ -1,0 +1,68 @@
+# Spells a priest macro may use, as the game names them, with the level each is learned at.
+# Source: https://warcraft.wiki.gg/wiki/Priest_abilities_(Forever) (revision oldid 6960743, last edited
+# 2026-11-03; read 2026-12-21). Pet abilities are listed too. Talents have no learn level ("?"),
+# and only talents that look castable by name are here (a guess; passive ones are left out).
+# The wiki copies some rows from its Classic pages, so a name counts as checked only once seen
+# in game: checked = "yes <build>", else "no".
+#
+# Marked "yes 1.60.1.71542" on 2026-12-21: the Playbook test scan found the name with
+# C_Spell.GetSpellInfo on a character of this class (it finds only spells the character knows).
+#
+# Shoot (the wand) added 2026-12-22 from Wowhead Forever spell 5019 ("Attack with an equipped wand",
+# level 1); every priest has it.
+#
+# name|level learned|how learned|checked
+Shoot|1|default|no
+Power Word: Fortitude|1|trainer|yes 1.60.1.71542
+Power Word: Shield|6|trainer|yes 1.60.1.71542
+Confounding Flash|10|quest|no
+Starshards|10|other|no
+Inner Fire|12|trainer|yes 1.60.1.71542
+Dispel Magic|18|trainer|no
+Contingency Plan|20|quest|no
+Elune's Grace|20|quest|no
+Feedback|20|quest|no
+Shackle Undead|20|trainer|no
+Mana Burn|24|trainer|no
+Divine Spirit|30|trainer|no
+Levitate|34|trainer|no
+Prayer of Fortitude|48|book|no
+Prayer of Spirit|60|trainer|no
+Lesser Heal|1|default|yes 1.60.1.71542
+Smite|1|default|yes 1.60.1.71542
+Renew|8|trainer|yes 1.60.1.71542
+Desperate Prayer|10|quest|no
+Divine Grace|10|quest|no
+Resurrection|10|trainer|yes 1.60.1.71542
+Cure Disease|14|trainer|yes 1.60.1.71542
+Heal|16|trainer|no
+Fear Ward|20|trainer|no
+Flash Heal|20|trainer|no
+Holy Fire|20|trainer|no
+Prayer of Healing|30|trainer|no
+Abolish Disease|32|trainer|no
+Shadow Word: Death|32|trainer|no
+Greater Heal|40|trainer|no
+Shadow Word: Pain|4|trainer|yes 1.60.1.71542
+Fade|8|trainer|yes 1.60.1.71542
+Hex of Weakness|10|quest|no
+Mind Blast|10|trainer|yes 1.60.1.71542
+Touch of Weakness|10|quest|yes 1.60.1.71542
+Psychic Scream|14|trainer|yes 1.60.1.71542
+Dark Sacrifice|20|quest|no
+Devouring Plague|20|trainer|no
+Mind Soothe|20|trainer|no
+Shadowguard|20|quest|no
+Mind Vision|22|trainer|no
+Mind Control|30|trainer|no
+Shadow Protection|30|trainer|no
+Prayer of Shadow Protection|56|book|no
+Inner Focus|?|talent|no
+Penance|?|talent|no
+Power Infusion|?|talent|no
+Holy Nova|?|talent|no
+Prayer of Mending|?|talent|no
+Mind Flay|?|talent|no
+Vampiric Embrace|?|talent|no
+Silence|?|talent|no
+Shadowform|?|talent|no

@@ -1,0 +1,83 @@
+# Key plans for the druid: which ability goes on which key. Checked by tools/macros.lua, and
+# made into the class page's Key plan section and Playbook's Key Plans screen. The format is in
+# CONTRIBUTING.md ("Add or change a key plan").
+#
+# A starting plan for 10 keys and no Shift or Ctrl, the same layout as the other classes
+# (2026-12-22), from Wowhead's Forever Feral leveling guide. No player has tried it yet.
+# Shred shares Prowl's key (2026-12-31, from Endgame Tools' Forever macro page and Prowl's tooltip): Prowl can't be used in a fight, and Shred is the main builder
+# from behind, so the pair sits on 1, an easier key than 5, where Ferocious Bite went.
+plan|ten|13 keys, no modifiers
+ease|ten|2,3,4,1,E,F,Q,R,G,5,T,6,`
+move|ten|W,A,S,D
+bar|ten|1,2,3,4,5,6
+role|caster|Caster|none
+role|bear|Bear Form|stance:1
+role|cat|Cat Form|stance:3
+key|ten|caster|2|spell|Wrath|any|Your main caster spell before 10: pull from range.
+key|ten|caster|3|spell|Moonfire|any|Instant damage over time.
+key|ten|caster|4|spell|Entangling Roots|any|Root a mob and keep casting from range.
+key|ten|caster|1|macro|healing-touch|any|
+key|ten|caster|5|spell|Faerie Fire|any|Pull from range, or lower the mob's armor.
+key|ten|bear|2|spell|Maul|any|Your main rage spender.
+key|ten|bear|3|spell|Demoralizing Roar|any|Keep it on the mobs you're fighting.
+key|ten|bear|4|spell|Swipe|any|Several mobs: hits them all.
+key|ten|bear|1|spell|Enrage|any|Before a pull: rage to start with.
+key|ten|bear|5|spell|Bash|any|Stun, or interrupt a caster.
+key|ten|cat|2|spell|Claw|any|Your builder when you're in front of the mob. Behind it, Shred (1) hits harder.
+key|ten|cat|3|spell|Rip|any|At 5 combo points: the big bleed.
+key|ten|cat|4|spell|Rake|any|From 24: keep it up on mobs that live 6 seconds or more.
+key|ten|cat|1|macro|prowl-or-shred|any|
+key|ten|cat|5|spell|Ferocious Bite|any|From 24: finish a mob that's about to die.
+key|ten|all|E|spell|Bear Form|any|Shift to Bear: keys 1-5 become your bear keys.
+key|ten|all|F|spell|Cat Form|any|Shift to Cat from 20: keys 1-5 become your cat keys.
+key|ten|all|Q|macro|rejuvenation|any|
+key|ten|all|R|macro|regrowth|any|
+key|ten|all|G|macro|buffs|any|
+
+# Keys for the other talent builds (talents.txt): a row ending in |<builds> replaces the usual row on
+# its key for those builds, in every form for an "all" row. Playbook's Key Plans screen follows the
+# build picked on the Talents screen. From Wowhead's Forever Feral tank, Balance and Restoration
+# leveling guides' rotations (read 2026-12-27), with facts from Forever's spell tooltips:
+# - Feral tank: the guide's Bear rotation is Demoralizing Roar, Primal Bite whenever it's ready, Swipe
+#   on packs and Maul. Bear key 1 is Enrage until Primal Bite (40); the guide keeps Lacerate for
+#   soloing elites; it's on T for bosses. Growl, the taunt, takes Bash's key 5 (Feral Charge also interrupts).
+#   Caster and Cat keys stay. In a fight as a bear, keys that would only drop the form get tank spells
+#   (2026-12-31, Wowhead's Forever tank guide for what a bear uses, and the spells' tooltips): E Bash (Feral Charge can't reach 8 yards or less), G Feral Charge, Q Barkskin (44),
+#   R Frenzied Regeneration (36). Leave Bear Form with F. No key: Enrage from 40.
+# - Balance: Insect Swarm and Moonfire on every mob, Wrath, and from the early 30s (Eclipse) Starfire.
+#   Insect Swarm takes Cat Form's F and Starfire takes Faerie Fire's caster key 5. E is Bear Form for
+#   packs until 40, then Moonkin Form (the guide stops using Bear then). Hurricane (40),
+#   for packs of 4 or more, is G in combat; out of combat G is still the buffs. A letter key works
+#   whether or not Moonkin Form changes the bar.
+# - Restoration (healing dungeons): Rejuvenation and Regrowth on the tank, Swiftmend (30) in an
+#   emergency, Wild Growth (45) when the party takes damage. E and F keep Bear
+#   and Cat Form until Swiftmend and Wild Growth take them, and Tranquility (30) takes Faerie Fire's
+#   caster key 5 until Nature's Swiftness with Healing Touch (35), the guide's emergency heal; its
+#   rotation page says to ignore Tranquility for now.
+key|ten|bear|1|macro|enrage-then-primal-bite|any||bear,bear-group
+key|ten|all|E|macro|bear-or-bash|any||bear,bear-group
+key|ten|all|Q|macro|rejuvenation-or-barkskin|any||bear,bear-group
+key|ten|all|R|macro|regrowth-or-frenzied|any||bear,bear-group
+key|ten|all|G|macro|buffs-or-charge|any||bear,bear-group
+key|ten|cat|1|spell|Prowl|any|Sneak up before you open.|balance,restoration,restoration-group
+key|ten|bear|5|spell|Growl|any|Your taunt: a mob hitting someone else turns back to you.|bear,bear-group
+key|ten|all|F|spell|Insect Swarm|any|Talent from 25: Nature damage over 12 seconds, and the mob misses more; put it on every mob you pull.|balance
+key|ten|caster|5|spell|Starfire|any|A slow, big Arcane hit; from the early 30s Eclipse speeds it up after a Wrath, so weave the two.|balance
+key|ten|all|E|macro|bear-then-moonkin|any||balance
+key|ten|all|E|macro|bear-then-swiftmend|any||restoration,restoration-group
+key|ten|all|F|macro|cat-then-wild-growth|any||restoration,restoration-group
+key|ten|caster|5|macro|tranquility-then-swift-heal|any||restoration,restoration-group
+key|ten|all|G|macro|buffs-or-hurricane|any||balance
+
+# Three more keys (2026-12-31): 6, T and `, as ten ran out while leveling. Nothing on the ten moved. They hold
+# long cooldowns, emergencies and spells no macro can fold in; 6 is on the main bar, so it can differ
+# per stance or page. Z, X, C, V and B stay with the game, and F1 to F4 are free. What each spell does is from its
+# Forever tooltip; the levels of talents are from talents.txt.
+key|ten|cat|6|spell|Innervate|any|From 40: a lot of mana back in 20 seconds. Leave Cat Form first. 6 minute wait.|balance,restoration,restoration-group
+key|ten|cat|6|spell|Shifting Power|any|A talent, from about 40: mana into 40 energy, when you're under 50.
+key|ten|caster|6|spell|Innervate|any|From 40: a lot of mana back in 20 seconds, for you or the healer. 6 minute wait.
+key|ten|all|T|spell|Barkskin|any|From 44: 20% less damage from hits for 15 seconds, in any form. 1 minute wait.
+key|ten|all|`|spell|Travel Form|any|From 30, outside only: 40% faster, and it frees you from a root or a slow.
+key|ten|all|T|spell|Lacerate|any|A talent, from 25, in Bear Form: a bleed with big threat. Up to 5 on a boss, and don't let them run out.|bear,bear-group
+key|ten|bear|6|spell|Challenging Roar|any|From 28: every enemy near you attacks you for 6 seconds. 10 minute wait.|bear,bear-group
+key|ten|all|`|spell|Rebirth|any|From 20: brings a dead friend back in the middle of a fight. 30 minute wait.|restoration,restoration-group

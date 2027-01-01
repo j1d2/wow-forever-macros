@@ -1,0 +1,15 @@
+name: Hamstring, then Execute
+button: Ham Execute
+class: warrior
+races: any
+level: 8
+tree: fury
+use: leveling, dungeons
+status: untested
+about: Hamstring slows a runner. From 24, Execute: finish an enemy under 20% health, best when your rage is low.
+---
+#showtooltip
+/cast Hamstring
+--- level 24
+#showtooltip
+/cast Execute

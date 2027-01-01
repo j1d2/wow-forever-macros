@@ -1,0 +1,86 @@
+# Spells a warlock macro may use, as the game names them, with the level each is learned at.
+# Source: https://warcraft.wiki.gg/wiki/Warlock_abilities_(Forever) (revision oldid 6925009, last edited
+# 2026-10-19; read 2026-12-21). Pet abilities are listed too. Talents have no learn level ("?"),
+# and only talents that look castable by name are here (a guess; passive ones are left out).
+# The wiki copies some rows from its Classic pages, so a name counts as checked only once seen
+# in game: checked = "yes <build>", else "no".
+#
+# Marked "yes 1.60.1.71542" on 2026-12-21: the Playbook test scan found the name with
+# C_Spell.GetSpellInfo on a character of this class (it finds only spells the character knows).
+#
+# Shoot (the wand) added 2026-12-22 from Wowhead Forever spell 5019 ("Attack with an equipped wand",
+# level 1).
+#
+# name|level learned|how learned|checked
+Shoot|1|default|no
+Corruption|4|trainer|yes 1.60.1.71542
+Curse of Weakness|4|trainer|yes 1.60.1.71542
+Life Tap|6|trainer|yes 1.60.1.71542
+Bane of Agony|8|trainer|yes 1.60.1.71542
+Fear|8|trainer|yes 1.60.1.71542
+Drain Soul|10|trainer|yes 1.60.1.71542
+Curse of Recklessness|14|trainer|yes 1.60.1.71542
+Drain Life|14|trainer|yes 1.60.1.71542
+Curse of the Elements|20|trainer|yes 1.60.1.71542
+Drain Mana|24|trainer|no
+Curse of Tongues|26|trainer|yes 1.60.1.71542
+Howl of Terror|40|trainer|no
+Death Coil|42|trainer|no
+Bane of Doom|60|trainer|no
+Demon Skin|1|default|yes 1.60.1.71542
+Summon Imp|1|quest|yes 1.60.1.71542
+Create Healthstone|10|trainer|yes 1.60.1.71542
+Summon Voidwalker|10|quest|yes 1.60.1.71542
+Health Funnel|12|trainer|yes 1.60.1.71542
+Unending Breath|16|trainer|yes 1.60.1.71542
+Create Soulstone|18|trainer|yes 1.60.1.71542
+Demon Armor|20|trainer|yes 1.60.1.71542
+Ritual of Summoning|20|trainer|yes 1.60.1.71542
+Summon Incubus|20|quest|no
+Summon Succubus|20|quest|yes 1.60.1.71542
+Eye of Kilrogg|22|trainer|no
+Sense Demons|24|trainer|yes 1.60.1.71542
+Detect Invisibility|26|trainer|yes 1.60.1.71542
+Banish|28|trainer|no
+Create Firestone|28|trainer|no
+Subjugate Demon|30|trainer|no
+Summon Felhunter|30|quest|no
+Shadow Ward|32|trainer|no
+Create Spellstone|36|trainer|no
+Summon Felsteed|40|quest|no
+Inferno|50|quest|no
+Ritual of Doom|60|quest|no
+Summon Dreadsteed|60|quest|no
+Immolate|1|trainer|yes 1.60.1.71542
+Shadow Bolt|1|default|yes 1.60.1.71542
+Searing Pain|18|trainer|yes 1.60.1.71542
+Rain of Fire|20|trainer|yes 1.60.1.71542
+Hellfire|30|trainer|no
+Soul Fire|48|trainer|no
+Firebolt|1|pet: Imp|no
+Blood Pact|4|pet: Imp|no
+Phase Shift|12|pet: Imp|no
+Fire Shield|14|pet: Imp|no
+Torment|10|pet: Voidwalker|yes 1.60.1.71542
+Sacrifice|16|pet: Voidwalker|yes 1.60.1.71542
+Consume Shadows|18|pet: Voidwalker|yes 1.60.1.71542
+Suffering|24|pet: Voidwalker|no
+Lash of Pain|20|pet: Sayaad|no
+Soothing Kiss|22|pet: Sayaad|no
+Seduction|26|pet: Sayaad|no
+Lesser Invisibility|32|pet: Sayaad|no
+Devour Magic|30|pet: Felhunter|no
+Tainted Blood|32|pet: Felhunter|no
+Spell Lock|36|pet: Felhunter|no
+Paranoia|42|pet: Felhunter|no
+Amplify Curse|?|talent|no
+Curse of Exhaustion|?|talent|no
+Siphon Life|?|talent|no
+Fel Domination|?|talent|no
+Soul Link|?|talent|no
+Demonic Sacrifice|?|talent|no
+Shadowburn|?|talent|no
+Conflagrate|?|talent|no
+Bane of Havoc|?|talent|no
+Incinerate|?|talent|no
+Wrack|?|talent|no

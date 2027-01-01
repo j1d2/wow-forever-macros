@@ -1,0 +1,76 @@
+# What to buy from the druid's class trainer, and why. One row per spell; it covers every rank
+# in data/trainer/druid.txt. Playbook's Trainer screen and the class page show it by level.
+# tools/macros.lua checks that every spell the trainer teaches has a row, and that a spell on a
+# key (keys.txt) or in a druid macro is "train". The how-learned of rank 1 (class quest) comes
+# from data/spells/druid.txt. A talent's spell shows only in builds that take it.
+#
+# The usual verdicts fit the Feral plan and the 13-key plan in keys.txt, which puts caster, Bear
+# and Cat spells on keys, so those stay train in every build. Wowhead's Forever leveling guides
+# list the spells each spec must buy and the ones it can skip (Abolish Poison, Track Humanoids,
+# Cower, Soothe Animal, Starfire for Feral). Numbers are from the trainer data's tooltips; the why
+# lines are ours.
+#
+# A row ending in |<build slugs> is that spell's verdict for those talent builds only (talents.txt):
+# Balance and Restoration cast Starfire and skip Shred; Balance buys Hurricane; Restoration buys
+# Abolish Poison and Tranquility; the tank buys Challenging Roar.
+#
+# spell|name|train or skip|why (one short sentence, 140 letters at most)[|builds]
+spell|Mark of the Wild|train|More armor for you or a friend for an hour; later ranks add stats and resistances too.
+spell|Wrath|train|Your damage spell before 10, and your pull from range after. Each rank hits harder.
+spell|Healing Touch|train|Your big heal: shift out and top up between pulls. Each rank heals more.
+spell|Rejuvenation|train|Healing over time, instant: cast it before you shift back. Each rank heals more.
+spell|Moonfire|train|Instant damage plus damage over time: a pull from range or a finisher on the run.
+spell|Thorns|train|Damages anything that hits you in melee. Keep it on yourself.
+spell|Entangling Roots|train|Roots a mob in place. It's on a key; the first rank does most of the work.
+spell|Demoralizing Roar|train|Mobs near you hit less hard. Keep it on what you fight in Bear Form.
+spell|Bear Form|train|From a class quest at 10: armor, health and Rage. Your tank form.
+spell|Growl|train|From a class quest at 10: makes a mob attack you. Your taunt in dungeons.
+spell|Maul|train|Your Bear Form Rage spender. Each rank hits harder.
+spell|Nature's Grasp|skip|Roots the next mob that hits you. Nice, but rarely worth a button while leveling.
+spell|Teleport: Moonglade|train|Takes you to Moonglade and its druid trainer: handy when you're far from a city.
+spell|Enrage|train|Rage at once in Bear Form: use it before a pull.
+spell|Regrowth|train|A fast heal plus healing over time. Each rank heals more.
+spell|Revive|train|Brings a dead player back to life, out of combat. Each rank brings them back with more.
+spell|Bash|train|Stuns a mob, or interrupts a caster, in Bear Form.
+spell|Cure Poison|train|From a class quest at 14: removes a poison. All the poison cure you need while leveling.
+spell|Swipe|train|Hits every mob in front of you in Bear Form: your AoE and AoE threat.
+spell|Aquatic Form|train|From a class quest at 16: swim fast and breathe underwater.
+spell|Faerie Fire|train|Lowers a mob's armor so you hit harder; also a silent pull from range.
+spell|Hibernate|skip|Sleeps a beast or dragonkin. Useful in a few dungeons; buy it when you need it.
+spell|Cat Form|train|From a class quest at 20: your questing form. Energy, combo points and speed.
+spell|Claw|train|From a class quest at 20: your Cat Form combo builder. Each rank hits harder.
+spell|Prowl|train|From a class quest at 20: sneak up on a mob, or past one.
+spell|Rip|train|From a class quest at 20: your big bleed at 5 combo points. Each rank bleeds more.
+spell|Starfire|skip|A slow, big nuke Feral never casts; Wrath does the job when you're in caster form.
+spell|Starfire|train|Your big nuke, fast with Eclipse after a Wrath. Each rank hits harder.|balance,restoration,restoration-group
+spell|Shred|train|Your strongest builder from behind a mob, best when Clearcasting is up.
+spell|Shred|skip|A Cat Form attack your plan doesn't use.|balance,restoration,restoration-group
+spell|Omen of Clarity|train|New at the trainer at 20: now and then your next spell or attack is free.
+spell|Rebirth|train|Brings a dead player back to life, even in combat. It uses a Maple Seed.
+spell|Soothe Animal|skip|Only shortens how far a beast notices you. Prowl does more.
+spell|Rake|train|A bleed that pays off on mobs that live 6 seconds or more.
+spell|Remove Curse|train|Removes a curse from you or a friend. Dungeons have plenty.
+spell|Ferocious Bite|train|Your finisher for a mob that's about to die.
+spell|Dash|skip|A burst of speed in Cat Form. Feral Swiftness and Travel Form do most of that.
+spell|Abolish Poison|skip|Like Cure Poison, but keeps curing for a while. Cure Poison is enough while leveling.
+spell|Abolish Poison|train|Keeps curing poison for a while: less work when you heal a dungeon.|restoration,restoration-group
+spell|Challenging Roar|skip|Makes every mob near you attack you for 6 seconds. A tank's emergency button.
+spell|Challenging Roar|train|Your emergency button: every mob near you attacks you for 6 seconds.|bear,bear-group
+spell|Cower|skip|Lowers your threat by a set amount: no use alone, and rarely in groups.
+spell|Tranquility|skip|A big channelled party heal. A healer's spell; Feral doesn't need it.
+spell|Tranquility|train|Heals your whole party when a pull goes wrong. On your key until Nature's Swiftness at about 35.|restoration,restoration-group
+spell|Travel Form|train|40% faster outdoors from 30, until you have a mount, and still handy after.
+spell|Insect Swarm|train|A Balance talent: each rank does more damage.
+spell|Track Humanoids|skip|Shows humanoids on the minimap. Handy for a quest now and then, not needed.
+spell|Ravage|skip|A big opener from Prowl and behind; your plan opens with Rake and Claw.
+spell|Lacerate|train|A Feral talent: each rank bleeds more and holds more threat.
+spell|Pounce|skip|A stun opener from Prowl. Little use while leveling.
+spell|Frenzied Regeneration|train|In Bear Form, turns Rage into health: an emergency self-heal.
+spell|Dire Bear Form|train|Replaces Bear Form at 40 with much more armor and health.
+spell|Hurricane|skip|A channelled AoE for a caster; Feral uses Swipe.
+spell|Hurricane|train|Your AoE: channel it on a pack, best when Clearcasting makes it free.|balance
+spell|Innervate|train|Five times the mana regeneration for you or a healer for 20 seconds, even while casting.
+spell|Barkskin|train|20% less physical damage for 15 seconds, and hits don't slow your casts.
+spell|Gift of the Wild|skip|Mark of the Wild on your whole group at once, for a reagent. Casting Mark on each friend does the same.
+spell|Primal Bite|train|A Feral talent: each rank bites harder.
+spell|Wild Growth|train|A Restoration talent: each rank heals more.

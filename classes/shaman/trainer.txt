@@ -1,0 +1,75 @@
+# What to buy from the shaman's class trainer, and why. One row per spell; it covers every rank
+# in data/trainer/shaman.txt. Playbook's Trainer screen and the class page show it by level.
+# tools/macros.lua checks that every spell the trainer teaches has a row, and that a spell on a
+# key (keys.txt) or in a shaman macro is "train". The how-learned of rank 1 (start, class quest,
+# book) comes from data/spells/shaman.txt. A talent's spell shows only in builds that take it.
+#
+# The usual verdicts fit the Enhancement plan in talents.txt and the 13-key plan in keys.txt:
+# melee with Shocks, totems and an imbue, questing alone. They follow the "mandatory" and
+# "optional" lists in Wowhead's Forever Enhancement, Elemental and Restoration leveling guides;
+# Mana Spring Totem, Grounding Totem and Purge are our own calls. Numbers are from the trainer
+# data's tooltips; the why lines are ours.
+#
+# A row ending in |<build slugs> is that spell's verdict for those talent builds only (talents.txt):
+# Enhancement fights one or two mobs, so it skips Chain Lightning and Magma Totem, which Elemental
+# and Restoration use on packs. Restoration buys the healing spells it heals groups with.
+#
+# spell|name|train or skip|why (one short sentence, 140 letters at most)[|builds]
+spell|Healing Wave|train|Your main heal, and the Healing Wave key (1). Each rank heals more.
+spell|Lightning Bolt|train|Your pull and Solo Main's first press. Elemental casts it most. Each rank hits harder.
+spell|Rockbiter Weapon|train|Your first imbue: the Weapon key (F) casts it until Flametongue at 10. Later ranks matter only if you tank.
+spell|Earth Shock|train|Instant damage that stops a cast: Solo Main's second press and the Interrupt key (3).
+spell|Stoneskin Totem|skip|From the Earth totem quest. Strength of Earth is the better Earth totem for killing; buy these ranks last.
+spell|Earthbind Totem|train|Slows enemies near it: kite, or get away (key R).
+spell|Lightning Shield|train|Keep it up and recast it between pulls (key 4). Each rank hits back harder.
+spell|Stoneclaw Totem|skip|Makes nearby mobs hit the totem for a few seconds. Rarely needed while leveling.
+spell|Searing Totem|train|From the Fire totem quest: cheap extra damage on a tough mob (key G). Fire Nova needs a Fire totem down.
+spell|Flametongue Weapon|train|The best all-round imbue from 10: the Weapon key (F) casts it. Each rank adds fire damage.
+spell|Flame Shock|train|Instant fire damage plus a burn: pull with it or put it on a second mob (key E).
+spell|Flame Shock|train|Instant fire damage plus a burn on key E, until Riptide takes that key at 40.|restoration,restoration-group
+spell|Strength of Earth Totem|train|More Strength for you and your party: the Earth totem to drop on most fights.
+spell|Purge|skip|Removes a buff from an enemy. Handy against some casters, not needed to level.
+spell|Ancestral Spirit|train|Brings a dead player back to life, out of combat.
+spell|Fire Nova|train|Your area damage: hits every enemy near your Fire totem. Each rank hits harder.
+spell|Cure Poison|train|Removes a poison from you or a friend.
+spell|Tremor Totem|train|Breaks fear, charm and sleep on your party every few seconds: great against fear casters.
+spell|Ghost Wolf|train|40% faster outdoors (key 5); Improved Ghost Wolf makes it instant and lets you use it indoors.
+spell|Healing Stream Totem|skip|From the Water totem quest: a small heal on your party every few seconds. Restoration buys its ranks.
+spell|Healing Stream Totem|train|Your party heals a little every few seconds; Restorative Totems makes it stronger.|restoration,restoration-group
+spell|Lesser Healing Wave|skip|A faster heal that costs more mana. Healing Wave does the job while questing.
+spell|Lesser Healing Wave|train|Your fast heal for when Healing Wave would land too late.|restoration,restoration-group
+spell|Frostbrand Weapon|skip|An imbue that slows; Flametongue and Windfury do more damage.
+spell|Frost Shock|train|Shock damage that slows the target by half: stops runners and helps you kite.
+spell|Totemic Recall|skip|Takes your totems back and returns a quarter of their mana. Nice, not needed.
+spell|Call of the Elements|skip|Drops up to 4 chosen totems in one cast. Handy in groups, not needed to quest.
+spell|Water Breathing|skip|Breathing under water. Nice, not needed.
+spell|Cure Disease|train|Removes a disease from you or a friend. Dungeons are full of them.
+spell|Poison Cleansing Totem|train|Clears a poison from your party every few seconds: good in poison-heavy dungeons.
+spell|Frost Resistance Totem|skip|Frost resistance for your party: for raids, rarely while leveling.
+spell|Mana Spring Totem|train|Gives your party mana every 2 seconds: the Water totem for most fights once you have it.
+spell|Far Sight|skip|Lets you look at a far spot for a minute. Fun, not needed.
+spell|Magma Totem|skip|Burns every enemy near it, but Enhancement fights one or two mobs at a time: Searing Totem fits better.
+spell|Magma Totem|train|A Fire totem that burns every enemy near it: drop it in a pack, then Fire Nova.|elemental,restoration,enhancement-group,restoration-group
+spell|Water Walking|skip|Walk on water. Nice, not needed.
+spell|Fire Resistance Totem|skip|Fire resistance for your party: for raids, rarely while leveling.
+spell|Flametongue Totem|skip|A weapon buff for your party; Searing Totem fills your Fire slot better while questing.
+spell|Astral Recall|train|A second hearthstone on its own 15 minute cooldown.
+spell|Grounding Totem|train|Pulls one harmful spell away from you or your party: good against casters.
+spell|Windfury Weapon|train|From 30 the Weapon key (F) casts it: extra swings, best with a slow two-hander.
+spell|Windfury Weapon|train|Extra swings with a slow two-hander; from 30 key F is Nature's Swiftness, so cast it from the spellbook.|restoration,restoration-group
+spell|Windfury Weapon|train|Extra swings with a slow two-hander; key F stays Flametongue, so cast it from the spellbook.|elemental
+spell|Nature Resistance Totem|skip|Nature resistance for your party: for raids, rarely while leveling.
+spell|Reincarnation|train|Brings you back to life where you died (needs an Ankh). Improved Reincarnation shortens its cooldown.
+spell|Call of the Ancestors|skip|A second set for Call of the Elements. Not needed to quest.
+spell|Chain Lightning|skip|Enhancement kills with its weapon, Shocks and Fire Nova; spend the gold there.
+spell|Chain Lightning|train|Lightning that jumps to nearby enemies: your pack damage. Each rank hits harder.|elemental,restoration,restoration-group
+spell|Windfury Totem|train|Gives your party's melee a chance at extra swings: drop it in groups with melee.
+spell|Sentry Totem|skip|Lets you watch a spot. Not needed to level.
+spell|Windwall Totem|skip|Cuts ranged damage on your party a little. Almost never worth it.
+spell|Disease Cleansing Totem|train|Clears a disease from your party every few seconds: good in disease-heavy dungeons.
+spell|Mana Tide Totem|train|A talent in the Elemental and Restoration plans: each trainer rank gives your party more mana.
+spell|Chain Heal|skip|A group heal from 40. Buy it if you heal dungeons; questing alone, Healing Wave is enough.
+spell|Chain Heal|train|Your group heal: it jumps to the next hurt friend, and Riptide makes it stronger.|restoration,restoration-group
+spell|Call of the Spirits|skip|A third set for Call of the Elements. Not needed to quest.
+spell|Grace of Air Totem|train|More Agility for your party: the Air totem for most group fights from 42.
+spell|Riptide|train|Restoration's last talent: each trainer rank heals more.

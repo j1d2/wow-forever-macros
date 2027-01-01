@@ -1,0 +1,12 @@
+name: Mouseover Shadow Word: Pain
+button: Mouseover SWP
+class: priest
+races: any
+level: 4
+tree: any
+use: leveling, dungeons
+status: untested
+about: Shadow Word: Pain on the enemy under your mouse, or on your target.
+---
+#showtooltip Shadow Word: Pain
+/cast [@mouseover,harm,nodead][] Shadow Word: Pain

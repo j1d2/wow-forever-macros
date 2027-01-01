@@ -1,0 +1,69 @@
+# What to buy from the priest's class trainer, and why. One row per spell; it covers every rank
+# in data/trainer/priest.txt. Playbook's Trainer screen and the class page show it by level.
+# tools/macros.lua checks that every spell the trainer teaches has a row, and that a spell on a
+# key (keys.txt) or in a priest macro is "train". The how-learned of rank 1 (start, class quest,
+# book) comes from data/spells/priest.txt. A talent's spell shows only in builds that take it.
+#
+# The usual verdicts fit all three talent plans in talents.txt and the 13-key plan in keys.txt: wand
+# and Smite while leveling, healing in dungeons (Wowhead's Holy guide buys the same core spells). Wowhead's Forever Discipline leveling guide says
+# to buy the ranks that add a lot of damage or healing first and utility ranks last. Numbers are
+# from the trainer data's tooltips; the why lines are ours.
+#
+# A row ending in |<build slugs> is that spell's verdict for those talent builds only (talents.txt):
+# Wowhead's Shadow leveling rotation casts Devouring Plague after Pain (skipping it when mana is
+# short), so Shadow buys it. The guide says Smite and Holy Fire can be skipped: Shadow's own keys
+# have no Holy Fire, so Shadow skips it, but they cast Smite until Mind Flay, so Smite stays train.
+#
+# spell|name|train or skip|why (one short sentence, 140 letters at most)[|builds]
+spell|Smite|train|Your main damage spell next to the wand. Each rank hits harder.
+spell|Power Word: Fortitude|train|More Stamina for you and your group for an hour. Each rank adds more.
+spell|Lesser Heal|train|Your first heal, and Quick Heal's until Flash Heal at 20. Its last rank is at 10.
+spell|Shadow Word: Pain|train|Damage over time. In Discipline, Power in Light makes Smite hit harder on its targets.
+spell|Power Word: Shield|train|Your first move on every pull: it absorbs damage and stops hits slowing your casts.
+spell|Renew|train|Healing over 15 seconds. Keep it rolling on the tank. Each rank heals more.
+spell|Fade|train|Drops your threat for 10 seconds when a mob turns on you.
+spell|Resurrection|train|Brings a dead player back to life, out of combat.
+spell|Touch of Weakness|skip|From a class quest. Later ranks add little; spend the gold on heals first.
+spell|Mind Blast|train|Strong damage on a short cooldown. In Discipline, Penance takes its key at 30: stop buying ranks then.
+spell|Mind Blast|train|Strong damage on a short cooldown while you level. Each rank hits harder.|holy,shadow,holy-group,shadow-group
+spell|Hex of Weakness|skip|From a class quest. Later ranks add little; spend the gold on heals first.
+spell|Starshards|skip|Not from the trainer at first; a finisher at most, and no use while healing.
+spell|Desperate Prayer|train|From a class quest: an instant self-heal for emergencies, 10 minute cooldown.
+spell|Divine Grace|train|From a class quest: an instant heal on an ally under 50% that clears Weakened Soul, so you can Shield again.
+spell|Confounding Flash|train|From a class quest: confuses up to 5 enemies near you for 3 seconds.
+spell|Inner Fire|train|Armor for you; Improved Inner Fire makes it much stronger. Each rank adds more.
+spell|Cure Disease|train|Removes a disease. Dungeons are full of them.
+spell|Psychic Scream|train|Emergency: enemies right next to you flee for 8 seconds.
+spell|Heal|train|A big step up from Lesser Heal at 16. Each rank heals more.
+spell|Dispel Magic|train|Takes bad magic off a friend, or good magic off an enemy.
+spell|Mind Soothe|skip|Only shortens how far humanoids notice you. Rarely worth a button.
+spell|Flash Heal|train|A fast heal for when someone is about to die. Each rank heals more.
+spell|Elune's Grace|train|From a class quest: half of melee and ranged attacks miss you for 15 seconds.
+spell|Devouring Plague|skip|Damage over time on a 24 second cooldown. Discipline and Holy kill with wand, Smite and Pain.
+spell|Devouring Plague|train|Cast after Pain when mana allows; Devouring Contagion halves its cost and spreads it when the target dies.|shadow,shadow-group
+spell|Fear Ward|train|Stops the next fear on an ally, such as the tank, for 3 minutes.
+spell|Shackle Undead|train|Holds an undead enemy for up to 30 seconds: crowd control in undead dungeons.
+spell|Feedback|skip|From a class quest. A player-versus-player tool; little use while leveling.
+spell|Holy Fire|train|Hits hard and burns over time. In Discipline, Power in Light boosts Smite on its targets.
+spell|Holy Fire|skip|None of your Shadow keys cast it: Mind Blast opens instead. Save the gold.|shadow,shadow-group
+spell|Shadowguard|skip|From a class quest. Small damage back to attackers; spend the gold on heals first.
+spell|Dark Sacrifice|train|From a class quest: turns your health into mana when you run dry. 10 minute cooldown.
+spell|Contingency Plan|train|From a class quest: a ward that shields and heals an ally who drops below 35% health.
+spell|Mind Vision|skip|Lets you look through someone's eyes. Not needed to level or heal.
+spell|Mana Burn|skip|Burns an enemy's mana. A player-versus-player tool.
+spell|Holy Nova|train|A talent in your plan: each rank heals your party and hits nearby enemies more.
+spell|Mind Flay|train|A Shadow talent: buy its ranks only if your build takes it.
+spell|Prayer of Healing|train|Heals your whole party at once, for when everyone takes damage.
+spell|Mind Control|skip|Controls a humanoid. Fun, but not needed to level or heal.
+spell|Shadow Protection|train|Shadow resistance for an ally: useful against shadow casters in dungeons.
+spell|Divine Spirit|train|More Spirit for an ally for an hour, so more mana regeneration.
+spell|Abolish Disease|train|Like Cure Disease, but keeps curing for 20 seconds.
+spell|Shadow Word: Death|skip|Big damage, but it hurts you for 30% of your health if the target lives.
+spell|Levitate|skip|Slow falls and water walking. Nice, not needed.
+spell|Greater Heal|train|Your biggest single heal from 40. Each rank heals more.
+spell|Penance|train|Your plan's key Discipline talent. Each trainer rank heals and hits harder.
+spell|Penance|train|Wait until you take the talent at 58, then buy the newest ranks.|holy-group
+spell|Prayer of Fortitude|train|From a book: Fortitude on your whole group at once.
+spell|Prayer of Mending|train|A Holy talent: buy its ranks only if your build takes it.
+spell|Prayer of Shadow Protection|train|From a book: Shadow Protection on your whole group at once.
+spell|Prayer of Spirit|train|Divine Spirit on your whole group at once.

@@ -1,0 +1,56 @@
+# Spells a rogue macro may use, as the game names them, with the level each is learned at.
+# Source: Wowhead's Forever trainer data (https://nether.wowhead.com/forever/data/talents-classic,
+# fetched 2026-12-22), first rank of each spell, checked against Forever spell tooltips
+# (https://nether.wowhead.com/forever/tooltip/spell/<ID>); quest-taught spells from Wowhead's Forever
+# rogue guides and warcraft.wiki.gg. Talents have no learn level ("?"); only talents you cast are
+# here. Nobody has checked these names in game yet: checked = "no" until a Playbook scan sees them.
+#
+# name|level learned|how learned|checked
+Eviscerate|1|trainer|no
+Sinister Strike|1|trainer|no
+Stealth|1|trainer|no
+Backstab|4|trainer|no
+Pick Pocket|4|trainer|no
+Gouge|6|trainer|no
+Evasion|8|trainer|no
+Sap|10|trainer|no
+Slice and Dice|10|trainer|no
+Sprint|10|trainer|no
+Kick|12|trainer|no
+Expose Armor|14|trainer|no
+Garrote|14|trainer|no
+Feint|16|trainer|no
+Ambush|18|trainer|no
+Poised|18|trainer|no
+Crippling Poison|20|trainer|no
+Instant Poison|20|quest|no
+Rupture|20|trainer|no
+Distract|22|trainer|no
+Vanish|22|trainer|no
+Detect Traps|24|trainer|no
+Mind-numbing Poison|24|trainer|no
+Shank|24|trainer|no
+Cheap Shot|26|trainer|no
+Instant Poison II|28|trainer|no
+Deadly Poison|30|trainer|no
+Disarm Trap|30|trainer|no
+Kidney Shot|30|trainer|no
+Wound Poison|32|trainer|no
+Blind|34|trainer|no
+Blinding Powder|34|trainer|no
+Instant Poison III|36|trainer|no
+Safe Fall|40|trainer|no
+Wound Poison II|40|trainer|no
+Deadly Poison II|38|trainer|no
+Mind-numbing Poison II|38|trainer|no
+Premeditation|?|talent|no
+Riposte|?|talent|no
+Cold Blood|?|talent|no
+Ghostly Strike|?|talent|no
+Blade Flurry|?|talent|no
+Hemorrhage|?|talent|no
+Preparation|?|talent|no
+Venom|?|talent|no
+Adrenaline Rush|?|talent|no
+Death Mark|?|talent|no
+Mutilate|?|talent|no

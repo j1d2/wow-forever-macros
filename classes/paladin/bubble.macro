@@ -1,0 +1,15 @@
+name: Bubble: Divine Protection or Shield
+button: Bubble
+class: paladin
+races: any
+level: 6
+tree: any
+use: leveling, dungeons
+status: untested
+about: Emergency: Divine Protection, then Divine Shield from 34. Heal yourself while it lasts.
+---
+#showtooltip Divine Protection
+/cast Divine Protection
+--- level 34
+#showtooltip Divine Shield
+/cast Divine Shield

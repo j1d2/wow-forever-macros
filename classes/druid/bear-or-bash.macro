@@ -1,0 +1,15 @@
+name: Bear Form, or Bash in Bear Form
+button: Bear Bash
+class: druid
+races: any
+level: 10
+tree: feral
+use: dungeons
+status: untested
+about: Bear Form. From 14, when you're already a bear, Bash: it stuns one enemy and stops its spell.
+---
+#showtooltip
+/cast Bear Form
+--- level 14
+#showtooltip
+/cast [stance:1] Bash; Bear Form

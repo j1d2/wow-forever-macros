@@ -1,0 +1,17 @@
+name: Bane of Agony, then Incinerates
+button: Bane Burn
+class: warlock
+races: any
+level: 8
+tree: destruction
+use: dungeons
+status: untested
+about: Spam it: demon in, Bane of Agony, then 8 Shadow Bolts, or Incinerates once you take that talent (40). A new target starts it over.
+---
+#showtooltip
+/petattack
+/castsequence reset=target/combat Bane of Agony, Shadow Bolt, Shadow Bolt, Shadow Bolt, Shadow Bolt, Shadow Bolt, Shadow Bolt, Shadow Bolt, Shadow Bolt
+--- level 40
+#showtooltip
+/petattack
+/castsequence reset=target/combat Bane of Agony, Incinerate, Incinerate, Incinerate, Incinerate, Incinerate, Incinerate, Incinerate, Incinerate

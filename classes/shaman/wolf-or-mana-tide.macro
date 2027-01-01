@@ -1,0 +1,15 @@
+name: Ghost Wolf, or Mana Tide in combat
+button: Wolf Tide
+class: shaman
+races: any
+level: 20
+tree: restoration
+use: leveling, dungeons
+status: untested
+about: Ghost Wolf out of combat. In combat from 25: Mana Tide Totem (a talent), mana for your party every 5 minutes.
+---
+#showtooltip
+/cast [noform] Ghost Wolf
+--- level 25
+#showtooltip
+/cast [combat] Mana Tide Totem; [noform] Ghost Wolf

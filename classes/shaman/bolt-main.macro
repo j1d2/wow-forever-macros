@@ -1,0 +1,20 @@
+name: Bolt main (Elemental)
+button: Bolt Main
+class: shaman
+races: any
+level: 4
+tree: elemental
+use: leveling, dungeons
+status: untested
+about: Solo Main's Lightning Bolt and Earth Shock until 38; then Lightning Bolt alone, with Lightning Mastery first when it's ready (about 48).
+---
+#showtooltip
+/startattack
+/cast [nocombat] Lightning Bolt; Earth Shock
+--- level 38
+#showtooltip Lightning Bolt
+/cast Lightning Bolt
+--- level 48
+#showtooltip Lightning Bolt
+/cast Lightning Mastery
+/cast Lightning Bolt

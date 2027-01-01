@@ -1,0 +1,16 @@
+name: Blade Flurry, with Adrenaline Rush
+button: Flurry Rush
+class: rogue
+races: any
+level: 32
+tree: combat
+use: leveling, dungeons
+status: untested
+about: Blade Flurry (a talent): hit a second enemy for 15 seconds. From 42 Adrenaline Rush joins it. Not next to a sapped one.
+---
+#showtooltip
+/cast Blade Flurry
+--- level 42
+#showtooltip Blade Flurry
+/cast Adrenaline Rush
+/cast Blade Flurry

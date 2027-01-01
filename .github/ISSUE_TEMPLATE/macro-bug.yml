@@ -1,0 +1,46 @@
+name: Macro doesn't work
+description: A macro here does nothing, the wrong thing, or shows an error
+title: "fix: "
+labels: ["bug"]
+body:
+  - type: markdown
+    attributes:
+      value: |
+        Leave out email addresses, Battle.net or WoW account names, character, guild and realm names, and IP addresses.
+  - type: input
+    id: macro
+    attributes:
+      label: Which macro
+      description: Its class and name, or the link to it.
+      placeholder: Warrior, Charge or Heroic Strike
+    validations:
+      required: true
+  - type: input
+    id: who
+    attributes:
+      label: Your class, race and level
+      placeholder: Orc Warrior, level 12
+    validations:
+      required: true
+  - type: textarea
+    id: saw
+    attributes:
+      label: What happened
+      description: What you pressed, what happened, any red error text, and what you expected.
+    validations:
+      required: true
+  - type: input
+    id: version
+    attributes:
+      label: Game version
+      description: Output of /dump GetBuildInfo()
+      placeholder: 1.60.1 71542
+    validations:
+      required: true
+  - type: checkboxes
+    id: redacted
+    attributes:
+      label: Before you submit
+      options:
+        - label: I removed account, character, guild and realm names, emails and IP addresses.
+          required: true

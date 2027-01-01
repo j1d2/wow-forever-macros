@@ -1,0 +1,174 @@
+# What the warlock's class trainer teaches in Forever, one row per rank: its name, rank number,
+# the level it's taught at, its spell ID (Playbook shows the game's own tooltip from it) and its
+# icon under Interface\Icons\. tools/macros.lua checks it against data/spells/warlock.txt, and
+# classes/warlock/trainer.txt says which to train and why.
+#
+# Source: Wowhead's Forever talent calculator data (nether.wowhead.com/forever/data/talents-classic,
+# its spell list by level) with names and icons from Wowhead's Forever spell tooltips, read on
+# 2026-12-27. Rank numbers count up by level; a talent's spell (Shadowburn, Conflagrate, Siphon
+# Life, Incinerate) starts at rank 2, since the talent itself is rank 1. Rank 1 of a quest spell
+# (the demons, Inferno, Ritual of Doom) isn't sold by the trainer. Shadow Bolt's ranks 9 and 10
+# and Immolate's ranks 7 and 8 are both listed at 60. Demon spells come from the Demon Trainer as
+# Grimoires and aren't listed here.
+#
+# rank|name|rank number|level|spell ID|icon
+rank|Immolate|1|1|348|spell_fire_immolation
+rank|Shadow Bolt|1|1|686|spell_shadow_shadowbolt
+rank|Demon Skin|1|1|687|spell_shadow_ragingscream
+rank|Summon Imp|1|1|688|spell_shadow_summonimp
+rank|Corruption|1|4|172|spell_shadow_abominationexplosion
+rank|Curse of Weakness|1|4|702|spell_shadow_curseofmannoroth
+rank|Shadow Bolt|2|6|695|spell_shadow_shadowbolt
+rank|Life Tap|1|6|1454|spell_shadow_burningspirit
+rank|Bane of Agony|1|8|980|spell_shadow_curseofsargeras
+rank|Fear|1|8|5782|spell_shadow_possession
+rank|Demon Skin|2|10|696|spell_shadow_ragingscream
+rank|Summon Voidwalker|1|10|697|spell_shadow_summonvoidwalker
+rank|Immolate|2|10|707|spell_fire_immolation
+rank|Drain Soul|1|10|1120|spell_shadow_haunting
+rank|Create Healthstone|1|10|6201|inv_stone_04
+rank|Shadow Bolt|3|12|705|spell_shadow_shadowbolt
+rank|Health Funnel|1|12|755|spell_shadow_lifedrain
+rank|Curse of Weakness|2|12|1108|spell_shadow_curseofmannoroth
+rank|Drain Life|1|14|689|spell_shadow_lifedrain02
+rank|Curse of Recklessness|1|14|704|spell_shadow_unholystrength
+rank|Corruption|2|14|6222|spell_shadow_abominationexplosion
+rank|Life Tap|2|16|1455|spell_shadow_burningspirit
+rank|Unending Breath|1|16|5697|spell_shadow_demonbreath
+rank|Create Soulstone|1|18|693|inv_misc_orb_04
+rank|Bane of Agony|2|18|1014|spell_shadow_curseofsargeras
+rank|Searing Pain|1|18|5676|spell_fire_soulburn
+rank|Ritual of Summoning|1|20|698|spell_shadow_twilight
+rank|Demon Armor|1|20|706|spell_shadow_ragingscream
+rank|Summon Succubus|1|20|712|spell_shadow_summonsuccubus
+rank|Summon Incubus|1|20|713|ability_warlock_incubus
+rank|Shadow Bolt|4|20|1088|spell_shadow_shadowbolt
+rank|Immolate|3|20|1094|spell_fire_immolation
+rank|Health Funnel|2|20|3698|spell_shadow_lifedrain
+rank|Rain of Fire|1|20|5740|spell_shadow_rainoffire
+rank|Curse of the Elements|1|20|440892|warlock_curse_shadow
+rank|Eye of Kilrogg|1|22|126|spell_shadow_evileye
+rank|Drain Life|2|22|699|spell_shadow_lifedrain02
+rank|Create Healthstone|2|22|6202|inv_stone_04
+rank|Curse of Weakness|3|22|6205|spell_shadow_curseofmannoroth
+rank|Drain Mana|1|24|5138|spell_shadow_siphonmana
+rank|Sense Demons|1|24|5500|spell_shadow_metamorphosis
+rank|Corruption|3|24|6223|spell_shadow_abominationexplosion
+rank|Drain Soul|2|24|8288|spell_shadow_haunting
+rank|Shadowburn|2|24|18867|spell_shadow_scourgebuild
+rank|Detect Invisibility|1|26|132|spell_shadow_detectinvisibility
+rank|Life Tap|3|26|1456|spell_shadow_burningspirit
+rank|Curse of Tongues|1|26|1714|spell_shadow_curseoftounges
+rank|Searing Pain|2|26|17919|spell_fire_soulburn
+rank|Banish|1|28|710|spell_shadow_cripple
+rank|Shadow Bolt|5|28|1106|spell_shadow_shadowbolt
+rank|Health Funnel|3|28|3699|spell_shadow_lifedrain
+rank|Bane of Agony|3|28|6217|spell_shadow_curseofsargeras
+rank|Create Firestone|1|28|6366|inv_misc_gem_bloodstone_02
+rank|Curse of Recklessness|2|28|7658|spell_shadow_unholystrength
+rank|Summon Felhunter|1|30|691|spell_shadow_summonfelhunter
+rank|Drain Life|3|30|709|spell_shadow_lifedrain02
+rank|Demon Armor|2|30|1086|spell_shadow_ragingscream
+rank|Subjugate Demon|1|30|1098|spell_shadow_enslavedemon
+rank|Hellfire|1|30|1949|spell_fire_incinerate
+rank|Immolate|4|30|2941|spell_fire_immolation
+rank|Create Soulstone|2|30|20752|inv_misc_orb_04
+rank|Curse of the Elements|2|30|1311676|warlock_curse_shadow
+rank|Fear|2|32|6213|spell_shadow_possession
+rank|Shadow Ward|1|32|6229|spell_shadow_antishadow
+rank|Curse of Weakness|4|32|7646|spell_shadow_curseofmannoroth
+rank|Shadowburn|3|32|18868|spell_shadow_scourgebuild
+rank|Conflagrate|2|32|1293818|spell_fire_fireball
+rank|Create Healthstone|3|34|5699|inv_stone_04
+rank|Rain of Fire|2|34|6219|spell_shadow_rainoffire
+rank|Drain Mana|2|34|6226|spell_shadow_siphonmana
+rank|Corruption|4|34|7648|spell_shadow_abominationexplosion
+rank|Searing Pain|3|34|17920|spell_fire_soulburn
+rank|Create Spellstone|1|36|2362|inv_misc_gem_sapphire_01
+rank|Health Funnel|4|36|3700|spell_shadow_lifedrain
+rank|Shadow Bolt|6|36|7641|spell_shadow_shadowbolt
+rank|Life Tap|4|36|11687|spell_shadow_burningspirit
+rank|Create Firestone|2|36|17951|inv_misc_gem_bloodstone_02
+rank|Detect Invisibility|2|38|2970|spell_shadow_detectinvisibility
+rank|Drain Life|4|38|7651|spell_shadow_lifedrain02
+rank|Drain Soul|3|38|8289|spell_shadow_haunting
+rank|Bane of Agony|4|38|11711|spell_shadow_curseofsargeras
+rank|Siphon Life|2|38|18879|spell_shadow_requiem
+rank|Howl of Terror|1|40|5484|spell_shadow_deathscream
+rank|Immolate|5|40|11665|spell_fire_immolation
+rank|Demon Armor|3|40|11733|spell_shadow_ragingscream
+rank|Conflagrate|3|40|17962|spell_fire_fireball
+rank|Shadowburn|4|40|18869|spell_shadow_scourgebuild
+rank|Create Soulstone|3|40|20755|inv_misc_orb_04
+rank|Curse of the Elements|3|40|1311677|warlock_curse_shadow
+rank|Death Coil|1|42|6789|spell_shadow_deathcoil
+rank|Curse of Recklessness|3|42|7659|spell_shadow_unholystrength
+rank|Hellfire|2|42|11683|spell_fire_incinerate
+rank|Curse of Weakness|5|42|11707|spell_shadow_curseofmannoroth
+rank|Shadow Ward|2|42|11739|spell_shadow_antishadow
+rank|Searing Pain|4|42|17921|spell_fire_soulburn
+rank|Shadow Bolt|7|44|11659|spell_shadow_shadowbolt
+rank|Corruption|5|44|11671|spell_shadow_abominationexplosion
+rank|Health Funnel|5|44|11693|spell_shadow_lifedrain
+rank|Drain Mana|3|44|11703|spell_shadow_siphonmana
+rank|Subjugate Demon|2|44|11725|spell_shadow_enslavedemon
+rank|Rain of Fire|3|46|11677|spell_shadow_rainoffire
+rank|Life Tap|5|46|11688|spell_shadow_burningspirit
+rank|Drain Life|5|46|11699|spell_shadow_lifedrain02
+rank|Create Healthstone|4|46|11729|inv_stone_04
+rank|Create Firestone|3|46|17952|inv_misc_gem_bloodstone_02
+rank|Soul Fire|1|48|6353|spell_fire_fireball02
+rank|Bane of Agony|5|48|11712|spell_shadow_curseofsargeras
+rank|Create Spellstone|2|48|17727|inv_misc_gem_sapphire_01
+rank|Banish|2|48|18647|spell_shadow_cripple
+rank|Shadowburn|5|48|18870|spell_shadow_scourgebuild
+rank|Siphon Life|3|48|18880|spell_shadow_requiem
+rank|Conflagrate|4|48|18930|spell_fire_fireball
+rank|Inferno|1|50|1122|spell_shadow_summoninfernal
+rank|Immolate|6|50|11667|spell_fire_immolation
+rank|Curse of Tongues|2|50|11719|spell_shadow_curseoftounges
+rank|Demon Armor|4|50|11734|spell_shadow_ragingscream
+rank|Detect Invisibility|3|50|11743|spell_shadow_detectinvisibility
+rank|Searing Pain|5|50|17922|spell_fire_soulburn
+rank|Death Coil|2|50|17925|spell_shadow_deathcoil
+rank|Create Soulstone|4|50|20756|inv_misc_orb_04
+rank|Incinerate|2|50|1293812|spell_fire_burnout
+rank|Curse of the Elements|4|50|1311680|warlock_curse_shadow
+rank|Shadow Bolt|8|52|11660|spell_shadow_shadowbolt
+rank|Drain Soul|4|52|11675|spell_shadow_haunting
+rank|Health Funnel|6|52|11694|spell_shadow_lifedrain
+rank|Curse of Weakness|6|52|11708|spell_shadow_curseofmannoroth
+rank|Shadow Ward|3|52|11740|spell_shadow_antishadow
+rank|Corruption|6|54|11672|spell_shadow_abominationexplosion
+rank|Hellfire|3|54|11684|spell_fire_incinerate
+rank|Drain Life|6|54|11700|spell_shadow_lifedrain02
+rank|Drain Mana|4|54|11704|spell_shadow_siphonmana
+rank|Howl of Terror|2|54|17928|spell_shadow_deathscream
+rank|Conflagrate|5|54|18931|spell_fire_fireball
+rank|Fear|3|56|6215|spell_shadow_possession
+rank|Life Tap|6|56|11689|spell_shadow_burningspirit
+rank|Curse of Recklessness|4|56|11717|spell_shadow_unholystrength
+rank|Soul Fire|2|56|17924|spell_fire_fireball02
+rank|Create Firestone|4|56|17953|inv_misc_gem_bloodstone_02
+rank|Shadowburn|6|56|18871|spell_shadow_scourgebuild
+rank|Rain of Fire|4|58|11678|spell_shadow_rainoffire
+rank|Bane of Agony|6|58|11713|spell_shadow_curseofsargeras
+rank|Subjugate Demon|3|58|11726|spell_shadow_enslavedemon
+rank|Create Healthstone|5|58|11730|inv_stone_04
+rank|Searing Pain|6|58|17923|spell_fire_soulburn
+rank|Death Coil|3|58|17926|spell_shadow_deathcoil
+rank|Siphon Life|4|58|18881|spell_shadow_requiem
+rank|Bane of Doom|1|60|603|spell_shadow_auraofdarkness
+rank|Shadow Bolt|9|60|11661|spell_shadow_shadowbolt
+rank|Immolate|7|60|11668|spell_fire_immolation
+rank|Health Funnel|7|60|11695|spell_shadow_lifedrain
+rank|Demon Armor|5|60|11735|spell_shadow_ragingscream
+rank|Create Spellstone|3|60|17728|inv_misc_gem_sapphire_01
+rank|Ritual of Doom|1|60|18540|spell_shadow_antimagicshell
+rank|Conflagrate|6|60|18932|spell_fire_fireball
+rank|Create Soulstone|5|60|20757|inv_misc_orb_04
+rank|Shadow Bolt|10|60|25307|spell_shadow_shadowbolt
+rank|Immolate|8|60|25309|spell_fire_immolation
+rank|Corruption|7|60|25311|spell_shadow_abominationexplosion
+rank|Shadow Ward|4|60|28610|spell_shadow_antishadow
+rank|Incinerate|3|60|1293813|spell_fire_burnout

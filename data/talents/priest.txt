@@ -1,0 +1,63 @@
+# The priest's talent trees in Forever: every talent, where it sits, how many ranks it has, its
+# spell ID (Playbook shows the game's own tooltip from it) and its icon under Interface\Icons\.
+# Taken from Forever's talent data as Wowhead's Forever talent calculator lists it, read on
+# 2026-12-24. Forever changed these trees from Classic's (Penance, Prayer of Mending, Divine Aegis
+# and Twin Disciplines are new or moved), so don't fill them in from memory of another version.
+#
+# A row opens once its tree has 5 points per row above it (row 0 at once, row 1 at 5, row 6 at
+# 30). needs is another talent of the same tree, in its row or above, that must have that many
+# ranks first (Forever has a few in the same row, such as Improved Mind Flay needing Mind Flay).
+#
+# talent|tree|row|column|ranks|spell ID|icon|name|needs
+talent|discipline|0|0|5|1309969|spell_holy_searinglight|Power in Light|
+talent|discipline|0|1|2|14524|inv_wand_01|Wand Specialization|
+talent|discipline|0|2|5|1225132|spell_holy_sealofvengeance|Twin Disciplines|
+talent|discipline|1|0|3|14523|spell_nature_manaregentotem|Silent Resolve|
+talent|discipline|1|1|3|1309957|spell_holy_divineillumination|Holy Precision|
+talent|discipline|1|2|5|18551|spell_nature_enchantarmor|Mental Strength|
+talent|discipline|1|3|2|14531|spell_nature_tranquility|Martyrdom|
+talent|discipline|2|0|3|14520|ability_hibernation|Mental Agility|
+talent|discipline|2|1|1|14751|spell_frost_windwalkon|Inner Focus|
+talent|discipline|2|2|3|14748|spell_holy_powerwordshield|Improved Power Word: Shield|
+talent|discipline|2|3|3|14521|spell_nature_sleep|Meditation|
+talent|discipline|3|0|3|14747|spell_holy_innerfire|Improved Inner Fire|
+talent|discipline|3|1|2|14750|spell_shadow_manaburn|Improved Mana Burn|
+talent|discipline|3|2|1|402000|spell_holy_pureofheart|Soul Warding|Improved Power Word: Shield:3
+talent|discipline|4|1|1|402174|spell_holy_penance|Penance|
+talent|discipline|4|2|5|425280|spell_holy_holyprotection|Renewed Hope|Soul Warding:1
+talent|discipline|5|2|3|431622|spell_holy_devineaegis|Divine Aegis|
+talent|discipline|6|1|1|10060|spell_holy_powerinfusion|Power Infusion|Penance:1
+talent|holy|0|0|3|14913|spell_holy_healingfocus|Twilight Focus|
+talent|holy|0|1|3|14908|spell_holy_renew|Improved Renew|
+talent|holy|0|2|5|14889|spell_holy_sealofsalvation|Holy Specialization|
+talent|holy|1|1|5|27900|spell_holy_spellwarding|Spell Warding|
+talent|holy|1|2|5|18530|spell_holy_sealofwrath|Divine Fury|
+talent|holy|2|0|1|15237|spell_holy_holynova|Holy Nova|
+talent|holy|2|1|3|27811|spell_holy_blessedrecovery|Blessed Recovery|
+talent|holy|2|3|3|14892|spell_holy_layonhands|Inspiration|
+talent|holy|3|0|2|27789|spell_holy_purify|Holy Reach|
+talent|holy|3|1|3|14912|spell_holy_heal02|Improved Healing|
+talent|holy|3|2|2|14909|spell_holy_searinglightpriest|Searing Light|Divine Fury:5
+talent|holy|3|3|1|1328569|spell_holy_blindingheal|Holy Binding|
+talent|holy|4|0|2|1317006|inv_scroll_07|Litany of Light|
+talent|holy|4|1|1|20711|inv_enchant_essenceeternallarge|Spirit of Redemption|
+talent|holy|4|2|5|14901|spell_holy_spiritualguidence|Spiritual Guidance|
+talent|holy|5|2|3|14898|spell_nature_moonglow|Spiritual Healing|
+talent|holy|6|1|1|401859|spell_holy_prayerofmendingtga|Prayer of Mending|Spirit of Redemption:1
+talent|shadow|0|0|5|15260|spell_shadow_burningspirit|Shadow Focus|
+talent|shadow|0|1|5|15326|spell_shadow_gathershadows|Blackout|
+talent|shadow|0|2|5|15270|spell_shadow_requiem|Spirit Tap|
+talent|shadow|1|0|5|15273|spell_shadow_unholyfrenzy|Improved Mind Blast|
+talent|shadow|1|2|2|15275|spell_shadow_shadowwordpain|Improved Shadow Word: Pain|
+talent|shadow|1|3|2|17322|spell_shadow_chilltouch|Shadow Reach|
+talent|shadow|2|1|2|15392|spell_shadow_psychicscream|Improved Psychic Scream|Blackout:5
+talent|shadow|2|2|1|15407|spell_shadow_siphonmana|Mind Flay|
+talent|shadow|2|3|2|1225139|spell_shadow_soulleech_2|Improved Mind Flay|Mind Flay:1
+talent|shadow|3|0|5|1326159|spell_warlock_demonsoul|Dark Inspiration|
+talent|shadow|3|1|1|15286|spell_shadow_unsummonbuilding|Vampiric Embrace|
+talent|shadow|3|2|3|15257|spell_shadow_blackplague|Shadow Weaving|
+talent|shadow|4|0|1|15487|spell_shadow_impphaseshift|Silence|
+talent|shadow|4|2|2|1309950|spell_shadow_devouringplague|Devouring Contagion|
+talent|shadow|5|0|2|1310076|spell_shadow_demonicfortitude|Early Demise|
+talent|shadow|5|2|5|15259|spell_shadow_twilight|Darkness|
+talent|shadow|6|1|1|15473|spell_shadow_shadowform|Shadowform|Vampiric Embrace:1

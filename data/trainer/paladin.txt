@@ -1,0 +1,175 @@
+# What the paladin's class trainer teaches in Forever, one row per rank: its name, rank number,
+# the level it's taught at, its spell ID (Playbook shows the game's own tooltip from it) and its
+# icon under Interface\Icons\. tools/macros.lua checks it against data/spells/paladin.txt, and
+# classes/paladin/trainer.txt says which to train and why.
+#
+# Source: Wowhead's Forever talent calculator data (nether.wowhead.com/forever/data/talents-classic,
+# its spell list by level) with names and icons from Wowhead's Forever spell tooltips, read on
+# 2026-12-27. Rank numbers count up by level; a talent's spell (Seal of Command, Holy Shock, Holy
+# Shield, Light's Vigil) starts at rank 2, since the talent itself is rank 1. Rank 1 of a quest
+# spell (Redemption) isn't sold by the trainer; its later ranks are.
+#
+# Left out:
+# - Seal of Righteousness 21084 (level 1, its tooltip says rank 2): listed next to 20154 at level 1
+#   with the same effect. 20154 is kept as rank 1: its tooltip says rank 1, and Wowhead's Forever
+#   Retribution guide links it as the seal to train.
+# - Flash of Light 1313342 to 1313346 and Holy Light 1313348 to 1313352 (26 to 58): instant,
+#   unlimited range, "heals for 1". Helper spells beside each real rank, not ranks to buy.
+# - Judgement of Fury (20183, 20411 to 20414, levels 25 to 58): Seal of Fury's Judgement effect,
+#   which Judgement casts; not a spell of its own (an inference).
+# - One-Handed Weapon Specialization (20196, level 1): a Classic talent the data lists as a paladin
+#   spell; how it's learned isn't known.
+#
+# rank|name|rank number|level|spell ID|icon
+rank|Devotion Aura|1|1|465|spell_holy_devotionaura
+rank|Holy Light|1|1|635|spell_holy_holybolt
+rank|Seal of Righteousness|1|1|20154|ability_thunderbolt
+rank|Blessing of Might|1|4|19740|spell_holy_fistofjustice
+rank|Judgement|1|4|20271|spell_holy_righteousfury
+rank|Divine Protection|1|6|498|spell_holy_restoration
+rank|Holy Light|2|6|639|spell_holy_holybolt
+rank|Holy Strike|1|6|679|classicon_paladin
+rank|Seal of the Crusader|1|6|21082|spell_holy_holysmite
+rank|Hammer of Justice|1|8|853|spell_holy_sealofmight
+rank|Purify|1|8|1152|spell_holy_purify
+rank|Lay on Hands|1|10|633|spell_holy_layonhands
+rank|Blessing of Protection|1|10|1022|spell_holy_sealofprotection
+rank|Devotion Aura|2|10|10290|spell_holy_devotionaura
+rank|Seal of Righteousness|2|10|20287|ability_thunderbolt
+rank|Righteous Fury|1|10|25780|spell_holy_sealoffury
+rank|Seal of Fury|1|10|1311649|spell_holy_retributionaura
+rank|Holy Strike|2|12|678|classicon_paladin
+rank|Redemption|1|12|7328|spell_holy_resurrection
+rank|Blessing of Might|2|12|19834|spell_holy_fistofjustice
+rank|Seal of the Crusader|2|12|20162|spell_holy_holysmite
+rank|Holy Light|3|14|647|spell_holy_holybolt
+rank|Blessing of Wisdom|1|14|19742|spell_holy_sealofwisdom
+rank|Retribution Aura|1|16|7294|spell_holy_auraoflight
+rank|Blessing of Freedom|1|18|1044|spell_holy_sealofvalor
+rank|Divine Protection|2|18|5573|spell_holy_restoration
+rank|Seal of Righteousness|3|18|20288|ability_thunderbolt
+rank|Seal of Fury|2|18|1311656|spell_holy_retributionaura
+rank|Devotion Aura|3|20|643|spell_holy_devotionaura
+rank|Exorcism|1|20|879|spell_holy_excorcism_02
+rank|Holy Strike|3|20|1866|classicon_paladin
+rank|Flash of Light|1|20|19750|spell_holy_flashheal
+rank|Blessing of Kings|1|20|20217|spell_magic_magearmor
+rank|Consecration|1|20|26573|spell_holy_innerfire
+rank|Voice of Truth|1|20|1310897|inv_misc_horn_03
+rank|Holy Light|4|22|1026|spell_holy_holybolt
+rank|Concentration Aura|1|22|19746|spell_holy_mindsooth
+rank|Blessing of Might|3|22|19835|spell_holy_fistofjustice
+rank|Seal of Justice|1|22|20164|spell_holy_sealofwrath
+rank|Seal of the Crusader|3|22|20305|spell_holy_holysmite
+rank|Turn Undead|1|24|2878|spell_holy_turnundead
+rank|Hammer of Justice|2|24|5588|spell_holy_sealofmight
+rank|Blessing of Protection|2|24|5599|spell_holy_sealofprotection
+rank|Redemption|2|24|10322|spell_holy_resurrection
+rank|Blessing of Wisdom|2|24|19850|spell_holy_sealofwisdom
+rank|Retribution Aura|2|26|10298|spell_holy_auraoflight
+rank|Flash of Light|2|26|19939|spell_holy_flashheal
+rank|Seal of Fury|3|26|20163|spell_holy_retributionaura
+rank|Seal of Righteousness|4|26|20289|ability_thunderbolt
+rank|Holy Strike|4|28|680|classicon_paladin
+rank|Exorcism|2|28|5614|spell_holy_excorcism_02
+rank|Shadow Resistance Aura|1|28|19876|spell_shadow_sealofkings
+rank|Holy Light|5|30|1042|spell_holy_holybolt
+rank|Lay on Hands|2|30|2800|spell_holy_layonhands
+rank|Devotion Aura|4|30|10291|spell_holy_devotionaura
+rank|Divine Intervention|1|30|19752|spell_nature_timestop
+rank|Consecration|2|30|20116|spell_holy_innerfire
+rank|Seal of Light|1|30|20165|spell_holy_healingaura
+rank|Seal of Command|2|30|20915|ability_warrior_innerrage
+rank|Blessing of Might|4|32|19836|spell_holy_fistofjustice
+rank|Frost Resistance Aura|1|32|19888|spell_frost_wizardmark
+rank|Seal of the Crusader|4|32|20306|spell_holy_holysmite
+rank|Divine Shield|1|34|642|spell_holy_divineintervention
+rank|Blessing of Wisdom|3|34|19852|spell_holy_sealofwisdom
+rank|Flash of Light|3|34|19940|spell_holy_flashheal
+rank|Seal of Righteousness|5|34|20290|ability_thunderbolt
+rank|Seal of Fury|4|34|20419|spell_holy_retributionaura
+rank|Holy Strike|5|36|2495|classicon_paladin
+rank|Exorcism|3|36|5615|spell_holy_excorcism_02
+rank|Retribution Aura|3|36|10299|spell_holy_auraoflight
+rank|Redemption|3|36|10324|spell_holy_resurrection
+rank|Fire Resistance Aura|1|36|19891|spell_fire_sealoffire
+rank|Holy Light|6|38|3472|spell_holy_holybolt
+rank|Turn Undead|2|38|5627|spell_holy_turnundead
+rank|Blessing of Protection|3|38|10278|spell_holy_sealofprotection
+rank|Seal of Wisdom|1|38|20166|spell_holy_righteousnessaura
+rank|Devotion Aura|5|40|1032|spell_holy_devotionaura
+rank|Hammer of Justice|3|40|5589|spell_holy_sealofmight
+rank|Shadow Resistance Aura|2|40|19895|spell_shadow_sealofkings
+rank|Seal of Light|2|40|20347|spell_holy_healingaura
+rank|Holy Shock|2|40|20473|spell_holy_searinglight
+rank|Seal of Command|3|40|20918|ability_warrior_innerrage
+rank|Consecration|3|40|20922|spell_holy_innerfire
+rank|Holy Shield|2|40|20927|spell_holy_blessingofprotection
+rank|Cleanse|1|42|4987|spell_holy_renew
+rank|Blessing of Might|5|42|19837|spell_holy_fistofjustice
+rank|Flash of Light|4|42|19941|spell_holy_flashheal
+rank|Seal of Righteousness|6|42|20291|ability_thunderbolt
+rank|Seal of the Crusader|5|42|20307|spell_holy_holysmite
+rank|Seal of Fury|5|42|20421|spell_holy_retributionaura
+rank|Holy Strike|6|44|5569|classicon_paladin
+rank|Exorcism|4|44|10312|spell_holy_excorcism_02
+rank|Blessing of Wisdom|4|44|19853|spell_holy_sealofwisdom
+rank|Frost Resistance Aura|2|44|19897|spell_frost_wizardmark
+rank|Hammer of Wrath|1|44|24275|ability_thunderclap
+rank|Blessing of Sacrifice|1|46|6940|spell_holy_sealofsacrifice
+rank|Retribution Aura|4|46|10300|spell_holy_auraoflight
+rank|Holy Light|7|46|10328|spell_holy_holybolt
+rank|Fire Resistance Aura|2|48|19899|spell_fire_sealoffire
+rank|Seal of Wisdom|2|48|20356|spell_holy_righteousnessaura
+rank|Redemption|4|48|20772|spell_holy_resurrection
+rank|Holy Shock|3|48|20929|spell_holy_searinglight
+rank|Divine Shield|2|50|1020|spell_holy_divineintervention
+rank|Holy Wrath|1|50|2812|spell_holy_excorcism
+rank|Devotion Aura|6|50|10292|spell_holy_devotionaura
+rank|Lay on Hands|3|50|10310|spell_holy_layonhands
+rank|Flash of Light|5|50|19942|spell_holy_flashheal
+rank|Seal of Righteousness|7|50|20292|ability_thunderbolt
+rank|Seal of Light|3|50|20348|spell_holy_healingaura
+rank|Seal of Fury|6|50|20422|spell_holy_retributionaura
+rank|Seal of Command|4|50|20919|ability_warrior_innerrage
+rank|Consecration|4|50|20923|spell_holy_innerfire
+rank|Holy Shield|3|50|20928|spell_holy_blessingofprotection
+rank|Light's Vigil|2|50|1311590|ability_paladin_judgementofthepure
+rank|Exorcism|5|52|10313|spell_holy_excorcism_02
+rank|Turn Undead|3|52|10326|spell_holy_turnundead
+rank|Holy Strike|7|52|10332|classicon_paladin
+rank|Blessing of Might|6|52|19838|spell_holy_fistofjustice
+rank|Shadow Resistance Aura|3|52|19896|spell_shadow_sealofkings
+rank|Seal of the Crusader|6|52|20308|spell_holy_holysmite
+rank|Hammer of Wrath|2|52|24274|ability_thunderclap
+rank|Greater Blessing of Might|1|52|25782|spell_holy_greaterblessingofkings
+rank|Hammer of Justice|4|54|10308|spell_holy_sealofmight
+rank|Holy Light|8|54|10329|spell_holy_holybolt
+rank|Blessing of Wisdom|5|54|19854|spell_holy_sealofwisdom
+rank|Blessing of Sacrifice|2|54|20729|spell_holy_sealofsacrifice
+rank|Greater Blessing of Wisdom|1|54|25894|spell_holy_greaterblessingofwisdom
+rank|Retribution Aura|5|56|10301|spell_holy_auraoflight
+rank|Frost Resistance Aura|3|56|19898|spell_frost_wizardmark
+rank|Holy Shock|4|56|20930|spell_holy_searinglight
+rank|Flash of Light|6|58|19943|spell_holy_flashheal
+rank|Seal of Righteousness|8|58|20293|ability_thunderbolt
+rank|Seal of Wisdom|3|58|20357|spell_holy_righteousnessaura
+rank|Seal of Fury|7|58|20423|spell_holy_retributionaura
+rank|Devotion Aura|7|60|10293|spell_holy_devotionaura
+rank|Exorcism|6|60|10314|spell_holy_excorcism_02
+rank|Holy Wrath|2|60|10318|spell_holy_excorcism
+rank|Holy Strike|8|60|10333|classicon_paladin
+rank|Fire Resistance Aura|3|60|19900|spell_fire_sealoffire
+rank|Seal of Light|4|60|20349|spell_holy_healingaura
+rank|Redemption|5|60|20773|spell_holy_resurrection
+rank|Seal of Command|5|60|20920|ability_warrior_innerrage
+rank|Consecration|5|60|20924|spell_holy_innerfire
+rank|Hammer of Wrath|3|60|24239|ability_thunderclap
+rank|Blessing of Wisdom|6|60|25290|spell_holy_sealofwisdom
+rank|Blessing of Might|7|60|25291|spell_holy_fistofjustice
+rank|Holy Light|9|60|25292|spell_holy_holybolt
+rank|Greater Blessing of Kings|1|60|25898|spell_magic_greaterblessingofkings
+rank|Greater Blessing of Might|2|60|25916|spell_holy_greaterblessingofkings
+rank|Greater Blessing of Wisdom|2|60|25918|spell_holy_greaterblessingofwisdom
+rank|Holy Shield|4|60|1239570|spell_holy_blessingofprotection
+rank|Light's Vigil|3|60|1311595|ability_paladin_judgementofthepure

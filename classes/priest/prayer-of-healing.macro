@@ -1,0 +1,12 @@
+name: Prayer of Healing (target or you)
+button: Prayer Heal
+class: priest
+races: any
+level: 30
+tree: any
+use: dungeons
+status: untested
+about: Heals the party of the friend you selected, else of whoever your enemy is attacking, else yours.
+---
+#showtooltip Prayer of Healing
+/cast [help,nodead][@targettarget,help,nodead][@player] Prayer of Healing

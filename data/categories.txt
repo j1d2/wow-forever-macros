@@ -1,0 +1,8 @@
+# Categories for macros every class can use (classes/any/, class: any). Playbook shows each as a
+# line in its left menu, after the player's class, once the category has macros; the group page
+# (classes/any/README.md) has one section per category, in this order.
+#
+# slug|label
+party|Party & raid
+professions|Professions
+general|General

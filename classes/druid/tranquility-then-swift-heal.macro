@@ -1,0 +1,16 @@
+name: Tranquility, then Nature's Swiftness
+button: Swift Touch
+class: druid
+races: any
+level: 30
+tree: restoration
+use: dungeons
+status: untested
+about: Tranquility; from 35, Healing Touch on friend, enemy's target or you: instant only when Nature's Swiftness is ready.
+---
+#showtooltip
+/cast Tranquility
+--- level 35
+#showtooltip Healing Touch
+/cast Nature's Swiftness
+/cast [help,nodead][@targettarget,help,nodead][@player] Healing Touch

@@ -1,0 +1,12 @@
+name: Chain Heal (target or you)
+button: Chain Heal
+class: shaman
+races: any
+level: 40
+tree: restoration
+use: dungeons
+status: untested
+about: From 40, your group heal: on your friend, else your enemy's target, else you; it jumps to 2 more.
+---
+#showtooltip Chain Heal
+/cast [help,nodead][@targettarget,help,nodead][@player] Chain Heal

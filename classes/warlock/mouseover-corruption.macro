@@ -1,0 +1,12 @@
+name: Mouseover Corruption
+button: Mouseover Corr
+class: warlock
+races: any
+level: 4
+tree: any
+use: leveling, dungeons
+status: untested
+about: Corruption on the enemy under your mouse, or on your target.
+---
+#showtooltip Corruption
+/cast [@mouseover,harm,nodead][] Corruption

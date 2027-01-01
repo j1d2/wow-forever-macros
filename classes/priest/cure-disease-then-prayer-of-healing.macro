@@ -1,0 +1,15 @@
+name: Cure Disease, then Prayer of Healing
+button: Group Heal
+class: priest
+races: any
+level: 14
+tree: discipline, holy
+use: dungeons
+status: untested
+about: Cure Disease; from 30, Prayer of Healing on the party of your friend, your enemy's target or you, when most are low.
+---
+#showtooltip Cure Disease
+/cast [help,nodead][@targettarget,help,nodead][@player] Cure Disease
+--- level 30
+#showtooltip Prayer of Healing
+/cast [help,nodead][@targettarget,help,nodead][@player] Prayer of Healing

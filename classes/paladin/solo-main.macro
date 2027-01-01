@@ -1,0 +1,14 @@
+name: Solo main button
+button: Solo Main
+class: paladin
+races: any
+level: 6
+tree: any
+use: leveling
+status: untested
+about: Spam it in melee: Holy Strike and Judgement whenever they're ready. Judgement needs a seal up, and no longer uses it up.
+---
+#showtooltip
+/startattack
+/cast Holy Strike
+/cast Judgement

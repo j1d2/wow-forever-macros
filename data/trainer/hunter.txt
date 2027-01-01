@@ -1,0 +1,151 @@
+# What the hunter's class trainer teaches in Forever, one row per rank: its name, rank number,
+# the level it's taught at, its spell ID (Playbook shows the game's own tooltip from it) and its
+# icon under Interface\Icons\. tools/macros.lua checks it against data/spells/hunter.txt, and
+# classes/hunter/trainer.txt says which to train and why.
+#
+# Source: Wowhead's Forever talent calculator data (nether.wowhead.com/forever/data/talents-classic,
+# its spell list by level) with names and icons from Wowhead's Forever spell tooltips, read on
+# 2026-12-27. Rank numbers count up by level; a talent's spell (Counterattack, Trueshot Aura,
+# Summon Hawk, Sniper Shot) starts at rank 2, since the talent itself is rank 1. The pet spells
+# (Call Pet, Tame Beast and the rest) come from the class quest at 10, so their rank 1 isn't sold.
+#
+# Left out:
+# - Your pet's abilities (Growl, Great Stamina, Natural Armor, Arcane Resistance, Fire Resistance,
+#   Frost Resistance, Nature Resistance, Shadow Resistance, Trickster's Dance, Thunderstomp): the
+#   data lists them under Beast Training. You teach them to your pet; the class trainer doesn't
+#   sell them to you.
+# - Lacerate (24118, level 30, then 40, 50 and 60), new in Forever: the data lists it, but how it's
+#   learned isn't known and data/spells/hunter.txt doesn't have it. Left out until seen in game.
+#
+# rank|name|rank number|level|spell ID|icon
+rank|Auto Shot|1|1|75|ability_whirlwind
+rank|Track Beasts|1|1|1494|ability_tracking
+rank|Raptor Strike|1|1|2973|ability_meleedamage
+rank|Serpent Sting|1|4|1978|ability_hunter_quickshot
+rank|Aspect of the Monkey|1|4|13163|ability_hunter_aspectofthemonkey
+rank|Hunter's Mark|1|6|1130|ability_hunter_snipershot
+rank|Arcane Shot|1|6|3044|ability_impalingbolt
+rank|Concussive Shot|1|8|5116|spell_frost_stun
+rank|Raptor Strike|2|8|14260|ability_meleedamage
+rank|Call Pet|1|10|883|ability_hunter_beastcall
+rank|Revive Pet|1|10|982|ability_hunter_beastsoothe
+rank|Tame Beast|1|10|1515|ability_hunter_beasttaming
+rank|Dismiss Pet|1|10|2641|spell_nature_spiritwolf
+rank|Feed Pet|1|10|6991|ability_hunter_beasttraining
+rank|Aspect of the Hawk|1|10|13165|spell_nature_ravenform
+rank|Serpent Sting|2|10|13549|ability_hunter_quickshot
+rank|Track Humanoids|1|10|19883|spell_holy_prayerofhealing
+rank|Mend Pet|1|12|136|ability_hunter_mendpet
+rank|Wing Clip|1|12|2974|ability_rogue_trip
+rank|Arcane Shot|2|12|14281|ability_impalingbolt
+rank|Distracting Shot|1|12|20736|spell_arcane_blink
+rank|Eyes of the Beast|1|14|1002|ability_eyeoftheowl
+rank|Scare Beast|1|14|1513|ability_druid_cower
+rank|Eagle Eye|1|14|6197|ability_hunter_eagleeye
+rank|Mongoose Bite|1|16|1495|ability_hunter_swiftstrike
+rank|Immolation Trap|1|16|13795|spell_fire_flameshock
+rank|Raptor Strike|3|16|14261|ability_meleedamage
+rank|Multi-Shot|1|18|2643|ability_upgrademoonglaive
+rank|Serpent Sting|3|18|13550|ability_hunter_quickshot
+rank|Aspect of the Hawk|2|18|14318|spell_nature_ravenform
+rank|Track Undead|1|18|19884|spell_shadow_darksummoning
+rank|Disengage|1|20|781|ability_rogue_feint
+rank|Freezing Trap|1|20|1499|spell_frost_chainsofice
+rank|Mend Pet|2|20|3111|ability_hunter_mendpet
+rank|Aspect of the Cheetah|1|20|5118|ability_mount_jungletiger
+rank|Distracting Shot|2|20|14274|spell_arcane_blink
+rank|Arcane Shot|3|20|14282|ability_impalingbolt
+rank|Aimed Shot|1|20|19434|inv_spear_07
+rank|Scorpid Sting|1|22|3043|ability_hunter_criticalshot
+rank|Hunter's Mark|2|22|14323|ability_hunter_snipershot
+rank|Beast Lore|1|24|1462|ability_physical_taunt
+rank|Raptor Strike|4|24|14262|ability_meleedamage
+rank|Track Hidden|1|24|19885|ability_stealth
+rank|Rapid Fire|1|26|3045|ability_hunter_runningshot
+rank|Serpent Sting|4|26|13551|ability_hunter_quickshot
+rank|Immolation Trap|2|26|14302|spell_fire_flameshock
+rank|Track Elementals|1|26|19880|spell_frost_summonwaterelemental
+rank|Mend Pet|3|28|3661|ability_hunter_mendpet
+rank|Frost Trap|1|28|13809|spell_frost_freezingbreath
+rank|Arcane Shot|4|28|14283|ability_impalingbolt
+rank|Aspect of the Hawk|3|28|14319|spell_nature_ravenform
+rank|Aimed Shot|2|28|20900|inv_spear_07
+rank|Feign Death|1|30|5384|ability_rogue_feigndeath
+rank|Aspect of the Beast|1|30|13161|ability_mount_pinktiger
+rank|Mongoose Bite|2|30|14269|ability_hunter_swiftstrike
+rank|Scare Beast|2|30|14326|ability_druid_cower
+rank|Distracting Shot|3|30|15629|spell_arcane_blink
+rank|Counterattack|2|30|1242634|ability_warrior_challange
+rank|Flare|1|32|1543|spell_fire_flare
+rank|Raptor Strike|5|32|14263|ability_meleedamage
+rank|Track Demons|1|32|19878|spell_shadow_summonfelhunter
+rank|Trueshot Aura|2|32|1299348|ability_trueshot
+rank|Serpent Sting|5|34|13552|ability_hunter_quickshot
+rank|Explosive Trap|1|34|13813|spell_fire_selfdestruct
+rank|Disengage|2|34|14272|ability_rogue_feint
+rank|Viper Sting|1|36|3034|ability_hunter_aimedshot
+rank|Mend Pet|4|36|3662|ability_hunter_mendpet
+rank|Arcane Shot|5|36|14284|ability_impalingbolt
+rank|Immolation Trap|3|36|14303|spell_fire_flameshock
+rank|Aimed Shot|3|36|20901|inv_spear_07
+rank|Summon Hawk|2|36|1293525|ability_hunter_animalhandler
+rank|Wing Clip|2|38|14267|ability_rogue_trip
+rank|Aspect of the Hawk|4|38|14320|spell_nature_ravenform
+rank|Volley|1|40|1510|ability_marksmanship
+rank|Aspect of the Pack|1|40|13159|ability_mount_whitetiger
+rank|Raptor Strike|6|40|14264|ability_meleedamage
+rank|Freezing Trap|2|40|14310|spell_frost_chainsofice
+rank|Hunter's Mark|3|40|14324|ability_hunter_snipershot
+rank|Distracting Shot|4|40|15630|spell_arcane_blink
+rank|Trueshot Aura|3|40|19506|ability_trueshot
+rank|Track Giants|1|40|19882|ability_racial_avatar
+rank|Aspect of the Beast|2|40|1299445|ability_mount_pinktiger
+rank|Serpent Sting|6|42|13553|ability_hunter_quickshot
+rank|Counterattack|3|42|20909|ability_warrior_challange
+rank|Mend Pet|5|44|13542|ability_hunter_mendpet
+rank|Mongoose Bite|3|44|14270|ability_hunter_swiftstrike
+rank|Arcane Shot|6|44|14285|ability_impalingbolt
+rank|Explosive Trap|2|44|14316|spell_fire_selfdestruct
+rank|Aimed Shot|4|44|20902|inv_spear_07
+rank|Viper Sting|2|46|14279|ability_hunter_aimedshot
+rank|Immolation Trap|4|46|14304|spell_fire_flameshock
+rank|Scare Beast|3|46|14327|ability_druid_cower
+rank|Aspect of the Wild|1|46|20043|spell_nature_protectionformnature
+rank|Raptor Strike|7|48|14265|ability_meleedamage
+rank|Disengage|3|48|14273|ability_rogue_feint
+rank|Aspect of the Hawk|5|48|14321|spell_nature_ravenform
+rank|Summon Hawk|3|48|1293526|ability_hunter_animalhandler
+rank|Sniper Shot|2|48|1310785|hunter_pvp_snipershot
+rank|Serpent Sting|7|50|13554|ability_hunter_quickshot
+rank|Volley|2|50|14294|ability_marksmanship
+rank|Distracting Shot|5|50|15631|spell_arcane_blink
+rank|Track Dragonkin|1|50|19879|inv_misc_head_dragon_01
+rank|Trueshot Aura|4|50|20905|ability_trueshot
+rank|Aspect of the Beast|3|50|1299446|ability_mount_pinktiger
+rank|Mend Pet|6|52|13543|ability_hunter_mendpet
+rank|Arcane Shot|7|52|14286|ability_impalingbolt
+rank|Aimed Shot|5|52|20903|inv_spear_07
+rank|Explosive Trap|3|54|14317|spell_fire_selfdestruct
+rank|Counterattack|4|54|20910|ability_warrior_challange
+rank|Raptor Strike|8|56|14266|ability_meleedamage
+rank|Viper Sting|3|56|14280|ability_hunter_aimedshot
+rank|Immolation Trap|5|56|14305|spell_fire_flameshock
+rank|Aspect of the Wild|2|56|20190|spell_nature_protectionformnature
+rank|Serpent Sting|8|58|13555|ability_hunter_quickshot
+rank|Mongoose Bite|4|58|14271|ability_hunter_swiftstrike
+rank|Volley|3|58|14295|ability_marksmanship
+rank|Aspect of the Hawk|6|58|14322|spell_nature_ravenform
+rank|Hunter's Mark|4|58|14325|ability_hunter_snipershot
+rank|Sniper Shot|3|58|1310786|hunter_pvp_snipershot
+rank|Mend Pet|7|60|13544|ability_hunter_mendpet
+rank|Wing Clip|3|60|14268|ability_rogue_trip
+rank|Arcane Shot|8|60|14287|ability_impalingbolt
+rank|Freezing Trap|3|60|14311|spell_frost_chainsofice
+rank|Distracting Shot|6|60|15632|spell_arcane_blink
+rank|Tranquilizing Shot|1|60|19801|spell_nature_drowsy
+rank|Aimed Shot|6|60|20904|inv_spear_07
+rank|Trueshot Aura|5|60|20906|ability_trueshot
+rank|Serpent Sting|9|60|25295|ability_hunter_quickshot
+rank|Aspect of the Hawk|7|60|25296|spell_nature_ravenform
+rank|Summon Hawk|4|60|1293527|ability_hunter_animalhandler
+rank|Aspect of the Beast|4|60|1299447|ability_mount_pinktiger

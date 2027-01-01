@@ -1,0 +1,19 @@
+name: Weapon imbue, or Nature's Swiftness
+button: Swift Heal
+class: shaman
+races: any
+level: 1
+tree: restoration
+use: leveling, dungeons
+status: untested
+about: Weapon imbue. From 30, in combat: Nature's Swiftness when it's ready, then Healing Wave on your friend, enemy's target or you.
+---
+#showtooltip Rockbiter Weapon
+/cast Rockbiter Weapon
+--- level 10
+#showtooltip Flametongue Weapon
+/cast Flametongue Weapon
+--- level 30
+#showtooltip
+/cast [combat] Nature's Swiftness
+/cast [nocombat] Flametongue Weapon; [help,nodead][@targettarget,help,nodead][@player] Healing Wave

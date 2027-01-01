@@ -1,0 +1,58 @@
+# Key plans for the hunter: which ability goes on which key. Checked by tools/macros.lua, and
+# made into the class page's Key plan section and Playbook's Key Plans screen. The format is in
+# CONTRIBUTING.md ("Add or change a key plan").
+#
+# A starting plan for 10 keys and no Shift or Ctrl, the same layout as the other classes
+# (2026-12-22), from Wowhead's Forever Beast Mastery leveling guide. No player has tried it yet.
+plan|ten|13 keys, no modifiers
+ease|ten|2,3,4,1,E,F,Q,R,G,5,T,6,`
+move|ten|W,A,S,D
+bar|ten|1,2,3,4,5,6
+role|solo|Solo and damage|none
+key|ten|all|2|macro|solo-main|any|
+key|ten|all|3|spell|Multi-Shot|any|Several mobs: hits three. Shares its cooldown with Aimed Shot.
+key|ten|all|4|spell|Concussive Shot|any|Slows a mob that runs at you or away.
+key|ten|all|1|spell|Raptor Strike|any|A mob is in melee (your shots can't hit within 8 yards).
+key|ten|all|E|spell|Wing Clip|any|Slow a mob in melee, then step back out to shoot.
+key|ten|all|F|macro|pet|any|
+key|ten|all|Q|macro|hawk-or-summon-hawk|any|
+key|ten|all|R|spell|Feign Death|any|Drop out of combat when a fight goes wrong.
+key|ten|all|G|spell|Freezing Trap|any|Freeze a second mob while you kill the first.
+key|ten|all|5|macro|cheetah-or-bestial-wrath|any|
+
+# Keys for the other talent builds (talents.txt): a row ending in |<builds> replaces the usual row on
+# its key for those builds. Playbook's Key Plans screen follows the build picked on the Talents
+# screen. From Wowhead's Forever Marksmanship and Survival leveling guides' rotations (read
+# 2026-12-27) and Forever's spell tooltips. Marksmanship's rotation is Solo Main's (it takes no Summon
+# Hawk), so it only adds Rapid Fire, which its Rapid Killing brings back every 3 minutes: on 5 in
+# combat, where Aspect of the Cheetah is no use (Survival has it there too). Beast Mastery (2026-12-31)
+# (its Wowhead rotation page) adds Bestial Wrath (40) to that key, and Summon Hawk (25) to Q in combat, where the Hawk aspect is
+# already on. Survival fights in melee: a Melee macro on 1
+# (Strider Kick, else Raptor Strike), Mongoose Bite on 4 in place of Concussive Shot (it's dark until a dodge or
+# Expose Prey, and a dark spell stops the lines under it, so it can't be in the macro), Immolation Trap (part of its melee
+# rotation) on E in place of Wing Clip, and its own main button on 2 without Aimed Shot, which shares
+# a cooldown with Strider Kick and would hold it up. Multi-Shot shares it too (Strider Kick's
+# tooltip), but the guide fires it at range before running in, so it stays on 3 with a tip. No key
+# for Trueshot Aura (a 30-minute aura): add one in Key Plans if you like.
+key|ten|all|5|macro|cheetah-or-rapid-fire|any||marksmanship,survival,marksmanship-group,survival-group
+key|ten|all|Q|spell|Aspect of the Hawk|any|Your damage aspect: keep it on.|marksmanship,survival,marksmanship-group
+key|ten|all|1|macro|survival-melee|any||survival,survival-group
+key|ten|all|2|macro|survival-main|any||survival,survival-group
+key|ten|all|3|spell|Multi-Shot|any|At range on a pack: hits three. From 30, Strider Kick shares its cooldown, so the kick waits after it.|survival,survival-group
+key|ten|all|4|spell|Mongoose Bite|any|Lights up after you dodge (or, with the talent Expose Prey, by luck on a marked enemy): press it first then, ahead of Melee.|survival,survival-group
+key|ten|all|E|spell|Immolation Trap|any|In melee, drop it at your feet: it burns the first mob to reach it for 15 seconds. Ready again after 30.|survival,survival-group
+
+# Three more keys (2026-12-31): 6, T and `, as ten ran out while leveling. Nothing on the ten moved. They hold
+# long cooldowns, emergencies and spells no macro can fold in; 6 is on the main bar, so it can differ
+# per stance or page. Z, X, C, V and B stay with the game, and F1 to F4 are free. What each spell does is from its
+# Forever tooltip; the levels of talents are from talents.txt.
+key|ten|all|T|spell|Intimidation|any|A talent, from 30: your pet's next hit stuns the enemy for 3 seconds. 1 minute wait.
+key|ten|all|6|spell|Serpent Sting|any|Damage over 15 seconds. Put it back on a boss when it runs out.
+key|ten|all|`|spell|Volley|any|From 40, on a pack the tank holds: arrows rain down on all of them.
+key|ten|all|T|spell|Scatter Shot|any|A talent, from about 51: the enemy can't act for 4 seconds, until something hurts it.|marksmanship
+key|ten|all|T|spell|Counterattack|any|A talent: lights up after you parry. A hit that also holds the enemy in place.|survival
+key|ten|all|`|spell|Deterrence|any|A talent: you dodge and parry 25% more for 10 seconds. For when it gets dangerous in melee.|survival
+# Group builds (2027-01-01), from Wowhead's rotation pages: Marksmanship takes Sniper Shot, not Scatter
+# Shot. Survival takes Summon Hawk (Q, in a fight), not Counterattack or Deterrence: T is its other trap.
+key|ten|all|T|spell|Sniper Shot|any|A talent, from 40: a very big shot from up to 45 yards. Stand still for its 4 seconds. 15 second wait.|marksmanship-group
+key|ten|all|T|spell|Explosive Trap|any|From 34, in the middle of a pack: burns all within 10 yards. Your traps share one 30 second wait.|survival-group

@@ -1,0 +1,38 @@
+# Macro conditions a macro in this repo may use, as in [combat] or [@mouseover,harm,nodead].
+# Each can also be written with "no" in front ([nocombat]). The game handles conditions itself,
+# so they aren't in Blizzard's interface code.
+#
+# Source: https://warcraft.wiki.gg/wiki/Macro_conditionals (general WoW, not Forever; page last
+# edited 2025-10-27, read 2026-12-21). This is a subset of that page: it leaves out conditions
+# for flying, vehicles, pet battles, housing, specs and talents, and ones Retail added later,
+# until someone checks them in Forever. checked = "yes <build>" only once a macro using it
+# worked in game.
+#
+# name|takes a value (yes, no, optional)|checked|meaning
+actionbar|yes|no|that action bar page is showing (also "bar")
+bar|yes|no|same as actionbar
+bonusbar|optional|no|a bonus action bar is showing, such as a form's bar
+btn|yes|no|same as button
+button|yes|no|the macro was clicked with that mouse button (1 to 5)
+channeling|optional|no|you are channeling (that spell, if named)
+combat|no|no|you are in combat
+dead|no|no|the target unit is dead
+equipped|yes|no|you have that item type equipped (also "worn")
+exists|no|no|the target unit exists
+form|optional|no|you are in that stance or form (also "stance")
+group|optional|no|you are in a group (party or raid)
+harm|no|no|the target unit can be attacked
+help|no|no|the target unit can be helped
+indoors|no|no|you are indoors
+mod|optional|no|a modifier key is held: shift, ctrl or alt (also "modifier")
+modifier|optional|no|same as mod
+mounted|no|no|you are mounted
+outdoors|no|no|you are outdoors
+party|no|no|the target unit is in your party
+raid|no|no|the target unit is in your raid
+resting|no|no|you are resting (in an inn or a city)
+pet|optional|no|you have a pet (of that name or family)
+stance|optional|no|same as form
+stealth|no|no|you are stealthed
+swimming|no|no|you are swimming
+worn|yes|no|same as equipped

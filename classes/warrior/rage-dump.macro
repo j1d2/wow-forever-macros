@@ -1,0 +1,15 @@
+name: Rage dump
+button: Rage Dump
+class: warrior
+races: any
+level: 1
+tree: any
+use: leveling, dungeons
+status: untested
+about: Rage dump in Defensive Stance, only at about 30 rage or more: Heroic Strike, then Cleave from 20, as most dungeon pulls are packs.
+---
+#showtooltip Heroic Strike
+/cast Heroic Strike
+--- level 20
+#showtooltip Cleave
+/cast Cleave

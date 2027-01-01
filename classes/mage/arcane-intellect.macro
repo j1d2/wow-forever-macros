@@ -1,0 +1,12 @@
+name: Arcane Intellect on friends
+button: Arcane Intellect
+class: mage
+races: any
+level: 1
+tree: any
+use: leveling, dungeons
+status: untested
+about: Arcane Intellect on the friend you selected, else on you.
+---
+#showtooltip Arcane Intellect
+/cast [help,nodead][@player] Arcane Intellect

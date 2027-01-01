@@ -1,0 +1,15 @@
+name: Health Funnel, then Shadowburn
+button: Funnel Burn
+class: warlock
+races: any
+level: 12
+tree: affliction
+use: dungeons
+status: untested
+about: Health Funnel heals your demon. At 50 an Update makes it Shadowburn (a talent): an instant last hit that costs a Soul Shard.
+---
+#showtooltip
+/cast Health Funnel
+--- level 50
+#showtooltip
+/cast Shadowburn

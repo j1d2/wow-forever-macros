@@ -1,0 +1,13 @@
+name: Blink
+button: Blink
+class: mage
+races: any
+level: 20
+tree: any
+use: leveling, dungeons, pvp
+status: untested
+about: Stops your cast and Blinks at once: 20 yards forward, out of stuns and roots.
+---
+#showtooltip Blink
+/stopcasting
+/cast Blink

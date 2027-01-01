@@ -1,0 +1,353 @@
+# How to play a druid: short steps for each role and situation, for Playbook's How to Play screen
+# and the class page. Checked by tools/macros.lua. A step's key isn't written here: it's looked up in
+# the key plan (keys.txt, or the player's own changes in Playbook). The row format is at the top of
+# classes/warrior/play.txt.
+#
+# Sources, all for Forever, read 2026-12-31, in our own words: Wowhead's leveling, rotation, level 20
+# and level 30 guides for Feral, Feral tank, Balance and Restoration; the spell tooltips; and, where
+# named, the leveling guides of Icy Veins, Method and Warcraft Tavern (saved copies).
+# Cat order (Rake, 5 point Rip, Shred or Claw, Bite on a dying enemy, Shifting Power under 50 energy),
+# and Rake on many: Wowhead's Feral guides. Its level 30 page: enemies in dungeons often die before Rip
+# pays, and a cat should be ready to go to Bear Form. Prowl, then Shred from behind: Method and Icy Veins.
+# Combo points are lost when you build on another enemy: Warcraft Tavern's rogue guide (the same points).
+# So Rake the others right after a Rip or Bite, when there are none to lose: our own advice.
+# Bear for several enemies, Cat for one: Icy Veins and Wowhead. Two Wraths, Moonfire, then Bear Form from 10 to 20: Method.
+# Tank: Faerie Fire to pull, Enrage before the fight, Demoralizing Roar, Primal Bite, Swipe, Maul only
+# with rage to spare (35 on one enemy, 50 on a pack), Lacerate at 5 on a boss, healing between pulls:
+# Wowhead's tank guides.
+# Balance: root, then cast; Insect Swarm before Moonfire; heal, then Bear Form for a pack until 40; Wrath
+# and then two Starfires; Wrath when mana is low; being the backup healer: Wowhead's Balance guides.
+# Restoration: Rejuvenation and Regrowth on the tank, Swiftmend, then Nature's Swiftness, waiting so mana
+# comes back, Thorns on the tank: Wowhead. Letting Bloom go off, and a rooted enemy's friend first: Icy Veins.
+# Bear Form as good as Wrath around level 10: Icy Veins. A second talent build at 40 for 50 gold: Method.
+# Mana comes back in Bear and Cat Form; a weapon helps in every form: Wowhead's Feral guides.
+# Forms free you from roots and slows; what works in which form: the tooltips.
+#
+# Where sources differ:
+# - Rip at 5 points (Wowhead's leveling guide), 4 or 5 (its level 20 and 30 pages, Icy Veins, Warcraft
+#   Tavern) or 3 (its tank leveling guide). We say 5 in dungeons, and 4 or 5 alone, as enemies die sooner.
+# - Rake on an enemy that lives 6 seconds (Wowhead) or 9 (Icy Veins). We say 6, like the key plan.
+# - Bite instead of Rip once you have Predatory Discipline: Icy Veins only. We keep Wowhead's order.
+# - Hurricane from 3 enemies (Icy Veins), 4 (Wowhead) or 5 (its page for level 60 bosses). We say 4.
+# - Balance pulls one enemy (Wowhead's beta level 20 page) or as many as you can (its leveling guide). We
+#   say start with two.
+# - Swiftmend often (Icy Veins) or for emergencies (Wowhead). We say when someone drops fast.
+# - Tranquility: strong (Wowhead's beta level 30 page) or weak (its rotation page). We keep it for when all
+#   are low, as the key plan does.
+# - Lacerate isn't in Wowhead's leveling order but is in its rotation: we use it on bosses and elites only.
+# - From 10 to 20: hitting in caster form (Wowhead's beta level 20 tank page) or Bear Form with Maul (Method,
+#   Icy Veins). We say Bear Form.
+# - Primal Bite at 25 (the beta level 30 page) or 40 (tooltip, talents.txt): 40.
+#
+# Our own advice, from no guide: marking a target, corners, watching the group, Tab with Swipe, waiting 3
+# seconds, hitting Skull, walking to the tank, selecting the tank, who to save first, stopping a heal,
+# not healing yourself while you tank, offering to tank, where to stand on a
+# boss, watching the healer's mana, starting from far away, health potions, drinking, and running back the way you came.
+role|feral-dps|Damage: dungeons|cat,bear,caster|feral,feral-group
+role|feral-solo|Solo: leveling|cat,bear,caster|feral,feral-group
+role|tank|Tank: dungeons|bear,caster,cat|bear,bear-group
+role|bear-solo|Solo: leveling|cat,bear,caster|bear,bear-group
+role|balance-dps|Damage: dungeons|caster,bear|balance
+role|balance-solo|Solo: leveling|caster,bear|balance
+role|resto-heal|Healer: dungeons|caster,bear,cat|restoration,restoration-group
+role|resto-solo|Solo: leveling|caster,bear,cat|restoration,restoration-group
+
+# Tank
+
+when|tank|pull|Before the pull|A pull is the start of a fight. Bring the enemies to you, and have rage ready.
+tip|tank|pull|do|Mark a target|any|Put Skull on the enemy that should die first: a healer or caster if there is one. The group hits that one.
+tip|tank|pull|macro|buffs-or-charge|any|With no friend selected it's Thorns on you: whatever hits you gets hurt. Lasts 10 minutes, so look before each pull.
+tip|tank|pull|spell|Faerie Fire|any|From 18, before you shift: it hits one enemy from 30 yards, and the pack comes to you. Until then, use Wrath.
+tip|tank|pull|spell|Bear Form|any|Then be a bear before they reach you. With the Furor talent you can get 10 rage. From 40, train Dire Bear Form: more armor.
+tip|tank|pull|macro|enrage-then-primal-bite|any|Until 40 it's Enrage (from 12): 30 rage over 10 seconds, but less armor. Press it as they run to you. From 40 it's Primal Bite.
+tip|tank|pull|do|Use a corner|any|Casters stay back and shoot. Step behind a corner, and they have to walk up to you.
+
+when|tank|pack|Holding a pack|A pack is a group. Hit every enemy early, so none of them looks at the healer.
+tip|tank|pack|spell|Demoralizing Roar|any|First, once they're all close: every enemy near you hits softer for 30 seconds. Then put it back when it runs out.
+tip|tank|pack|spell|Swipe|any|From 16, your main button: it hits 3 enemies near you. More than 3? Tab to one that got no hits yet.
+tip|tank|pack|spell|Primal Bite|any|A talent, from 40: big threat, every 6 seconds. Use it on the enemy you're about to lose.
+tip|tank|pack|spell|Maul|any|Until 16: Tab, and give each enemy one. After that, only above about 50 rage, so there's enough for Swipe.
+tip|tank|pack|spell|Growl|any|For an enemy that's hitting someone else. It does nothing to one that's already on you. Ready again after 8 seconds.
+tip|tank|pack|spell|Feral Charge|any|A talent, from 20: a caster that stays back. From 8 to 25 yards you charge it, hold it and stop its spell.
+tip|tank|pack|do|Watch the group|any|Look at who the enemies face, not only at your target. A loose one often runs to the healer.
+
+when|tank|boss|Boss|Build threat on one enemy, and take less damage.
+tip|tank|boss|spell|Primal Bite|any|A talent, from 40: whenever it's ready, before anything else. Always keep enough rage for it.
+tip|tank|boss|spell|Lacerate|any|A talent, from 25: a bleed (damage over time) with big threat. Up to 5 on the boss, and don't let them run out.
+tip|tank|boss|spell|Maul|any|Your main hit until 25. After that, only above about 35 rage. It goes out with your next swing.
+tip|tank|boss|spell|Demoralizing Roar|any|Keep it on the boss: it hits softer. It lasts 30 seconds.
+tip|tank|boss|spell|Barkskin|any|From 44, and it works in Bear Form: 20% less damage from hits for 15 seconds. Just before the big ones. 1 minute wait.
+tip|tank|boss|do|Turn it around|any|Face the boss away from the group. Some hit everyone in front of them.
+
+when|tank|trouble|When it goes wrong|Get loose enemies off the healer first, and stay in Bear Form.
+tip|tank|trouble|spell|Growl|any|One loose enemy: Growl at it, then hit it so it stays. Ready again after 8 seconds.
+tip|tank|trouble|spell|Challenging Roar|any|From 28, many loose enemies: all near you attack you for 6 seconds. Swipe them while it lasts. 10 minute wait.
+tip|tank|trouble|spell|Frenzied Regeneration|any|From 36: your rage turns into health for 10 seconds, so have some first. Don't wait until you're nearly dead. 3 minute wait.
+tip|tank|trouble|spell|Bash|any|From 14, a caster next to you: stuns it for 2 seconds or more, and stops its spell. It needs 10 rage. 1 minute wait.
+tip|tank|trouble|spell|Swipe|any|More enemies than you meant to pull? Stand in the middle and keep pressing it, so they all stay on you.
+tip|tank|trouble|avoid|Regrowth|any|Not while they hit you: until 36 it drops Bear Form, and your armor goes with it. Healing you is the healer's job now.
+
+when|tank|rest|Between pulls|You have mana that you don't use as a bear. Spend it now, on heals.
+tip|tank|rest|macro|regrowth-or-frenzied|any|From 12: heal yourself when nothing is on you. It drops Bear Form by itself. The healer keeps more mana that way.
+tip|tank|rest|macro|rejuvenation-or-barkskin|any|A little hurt? This is cheaper: it heals over 12 seconds, while you walk to the next pull.
+tip|tank|rest|macro|buffs-or-charge|any|Select a friend, then press it: Mark of the Wild, for an hour. Do everyone once, and anyone who came back to life.
+tip|tank|rest|spell|Innervate|any|From 40, on the healer: a lot of mana back in 20 seconds. Not while you tank, as you must leave Bear Form. 6 minute wait.
+tip|tank|rest|do|Look at the healer's mana|any|Wait until the healer has enough. A pull with no heals is how groups die.
+
+# Feral damage in a dungeon
+
+when|feral-dps|pull|Before the pull|A pull is the start of a fight. The tank does it, not you.
+tip|feral-dps|pull|macro|buffs|any|Mark of the Wild on each friend: select one, press it. It lasts an hour. With no friend selected it's Thorns on you.
+tip|feral-dps|pull|spell|Cat Form|any|From 20: your damage form. Shifting costs a lot of mana, so stay in it for the whole fight.
+tip|feral-dps|pull|spell|Bear Form|any|Until 20 you fight in this one: Maul, and from 16 Swipe on a pack. Groups need tanks, so you can offer to be one.
+tip|feral-dps|pull|spell|Prowl|any|From 20, before the fight: enemies hardly see you. Walk behind Skull while the tank pulls. No time? Leave it out.
+tip|feral-dps|pull|do|Give the tank 3 seconds|any|Let the tank hit everything first. Hit early, and the enemies turn to you.
+tip|feral-dps|pull|do|Hit Skull|any|Attack the marked enemy, or the tank's target. That's the one the tank holds best.
+
+when|feral-dps|one|One enemy or a boss|Keep Rake and Rip on it. They're bleeds: damage over time.
+tip|feral-dps|one|do|Stand behind it|any|Shred only works from there. And some bosses hit everyone in front of them.
+tip|feral-dps|one|spell|Rake|any|From 24, first, if it will live 6 seconds or more. Put it back when it runs out, not before.
+tip|feral-dps|one|spell|Shred|any|From behind: your strongest way to get combo points. Best when Clearcasting shows (from 20): then it's free.
+tip|feral-dps|one|spell|Claw|any|When you can't get behind it. Each hit gives a combo point, up to 5. You spend them all at once, on Rip or a Bite.
+tip|feral-dps|one|spell|Rip|any|At 5 combo points, if it will live 6 seconds or more. A big bleed for 12 seconds. Not while the last one still runs.
+tip|feral-dps|one|spell|Ferocious Bite|any|From 24, at 4 or 5 combo points, when it's nearly dead: all the damage comes at once.
+tip|feral-dps|one|spell|Shifting Power|any|A talent, from about 40: gives you 40 energy for some of your mana. Wait until you're under 50 energy. Watch your mana.
+
+when|feral-dps|pack|A pack|A pack is a group. A cat hits one at a time, so spread Rake, then kill Skull.
+tip|feral-dps|pack|spell|Rake|any|From 24, on Skull first. Right after a Rip or a Bite, Tab: Rake each of the others once, if it will live 6 seconds.
+tip|feral-dps|pack|spell|Claw|any|Back on Skull, build your points with this in front of it. Behind it, use Shred: it hits harder.
+tip|feral-dps|pack|do|Points don't move|any|Combo points belong to one enemy. Rake or Claw another one, and they're lost. So spend them before you Tab.
+tip|feral-dps|pack|spell|Ferocious Bite|any|From 24, on Skull at 4 or 5 combo points. In a pack it often dies before Rip has done its work.
+tip|feral-dps|pack|spell|Rip|any|At 5 combo points, only on a strong one that will live a while. From 20 to 24 it's the only way to spend them.
+
+when|feral-dps|group|Helping the group|You can heal and bring back the dead. Do it when it saves someone: it's worth more than damage.
+tip|feral-dps|group|macro|regrowth|any|From 12: someone is low, and the healer is busy? Click them, press it. It drops your form. Then shift back.
+tip|feral-dps|group|macro|rejuvenation|any|For someone who lost a little health. It's instant, and heals for 12 seconds.
+tip|feral-dps|group|spell|Remove Curse|any|From 24, out of form: takes a curse off a friend. Cure Poison (from 14) does the same for a poison.
+tip|feral-dps|group|spell|Innervate|any|From 40, on a healer who is low on mana: a lot comes back in 20 seconds. You leave your form for it. 6 minute wait.
+
+when|feral-dps|trouble|When it goes wrong|Be ready to turn into a bear: it can save you, and the group.
+tip|feral-dps|trouble|do|Walk to the tank|any|An enemy on you? Stop hitting and bring it to the tank. If you run away, the tank can't reach it.
+tip|feral-dps|trouble|spell|Bear Form|any|Still being hit, or the tank is down? Much more health and armor. Growl takes an enemy off someone else.
+tip|feral-dps|trouble|spell|Demoralizing Roar|any|In Bear Form, with two or more on you: they all hit softer for 30 seconds.
+tip|feral-dps|trouble|spell|Bash|any|From 14, in Bear Form: stuns one enemy for 2 seconds or more, and stops its spell. It needs 10 rage. 1 minute wait.
+tip|feral-dps|trouble|spell|Entangling Roots|any|From 8, out of form: holds one loose enemy in place. Works inside too. Damage can set it free.
+tip|feral-dps|trouble|spell|Rebirth|any|From 20, out of form: brings a dead friend back in the fight. The healer or the tank. It uses a seed. 30 minute wait.
+
+# Feral, alone. The tank build quests the same way, with its own keys.
+
+when|feral-solo,bear-solo|early|Until level 20|Two spells from far away, then fight as a bear. Cat Form comes at 20.
+tip|feral-solo,bear-solo|early|spell|Wrath|any|Start with two, from 30 yards. Until 10, keep casting it until your mana is low, then hit with your weapon.
+tip|feral-solo,bear-solo|early|spell|Moonfire|any|From 4, as it comes close: a hit, then damage over time. It's instant, so also good to be first on an enemy.
+tip|feral-solo,bear-solo|early|spell|Bear Form|any|From 10, when it reaches you: more health and armor. It comes from a class quest, so do that right at 10.
+tip|feral-solo|early|spell|Enrage|any|From 12, in Bear Form: 30 rage over 10 seconds. You have less armor while it lasts. 1 minute wait.
+tip|bear-solo|early|macro|enrage-then-primal-bite|any|From 12, in Bear Form, it's Enrage: 30 rage over 10 seconds. You have less armor while it lasts.
+tip|feral-solo,bear-solo|early|spell|Demoralizing Roar|any|In Bear Form, on a strong enemy or on two: they hit softer for 30 seconds.
+tip|feral-solo,bear-solo|early|spell|Maul|any|Your damage in Bear Form: 15 rage or less, and it goes out with your next swing. Press it until the enemy is dead.
+tip|feral-solo|early|macro|rejuvenation|any|From 4: on you, after the fight or when you're hurt. It drops your form, so heal first and shift later.
+tip|bear-solo|early|macro|rejuvenation-or-barkskin|any|From 4: on you, after the fight or when you're hurt. It drops your form, so heal first and shift later.
+
+when|feral-solo,bear-solo|pull|Before a fight, from 20|One enemy, in Cat Form. Start from behind if you can.
+tip|feral-solo|pull|macro|buffs|any|With no friend selected it's Thorns on you: 10 minutes. Select yourself and it's Mark of the Wild: an hour.
+tip|bear-solo|pull|macro|buffs-or-charge|any|With no friend selected it's Thorns on you: 10 minutes. Select yourself and it's Mark of the Wild: an hour.
+tip|feral-solo,bear-solo|pull|spell|Cat Form|any|From 20, by a class quest: the best form for one enemy, and you run faster in it. Shift before the fight.
+tip|feral-solo,bear-solo|pull|spell|Prowl|any|From 20: enemies hardly see you. Walk up behind one, or past those you don't need. For an easy one, leave it out.
+tip|feral-solo,bear-solo|pull|spell|Shred|any|Your first hit out of Prowl, on the same key. It only works from behind, so alone you mostly get one. Then go on with Rake or Claw.
+tip|feral-solo,bear-solo|pull|spell|Faerie Fire|any|Or bring it to you: from 18, before you shift, from 30 yards. It also takes away armor for 40 seconds.
+
+when|feral-solo,bear-solo|one|One enemy, from 20|Get combo points with Claw and Rake, then spend them all at once.
+tip|feral-solo,bear-solo|one|spell|Rake|any|From 24, first, if it will live 6 seconds or more. It's a bleed: damage over time. Again only when it has run out.
+tip|feral-solo,bear-solo|one|spell|Claw|any|Your main button. Each hit gives a combo point, up to 5. When Clearcasting shows (from 20), the next one is free.
+tip|feral-solo,bear-solo|one|spell|Rip|any|At 4 or 5 combo points, if it will live 6 seconds or more: a big bleed for 12 seconds.
+tip|feral-solo,bear-solo|one|spell|Ferocious Bite|any|From 24, at 4 or 5 combo points, when it's nearly dead: all the damage comes at once.
+tip|feral-solo,bear-solo|one|spell|Shifting Power|any|A talent, from about 40: mana into 40 energy, when you're under 50. Not every time: keep mana for your heals.
+tip|feral-solo|one|macro|regrowth|any|From 12, when you've lost a lot of health: you leave your form, and get a heal. Then shift back.
+tip|bear-solo|one|macro|regrowth-or-frenzied|any|From 12, when you've lost a lot of health: you leave Cat Form, and get a heal. A bear in a fight gets Frenzied Regeneration from 36.
+
+when|feral-solo,bear-solo|many|Two or more|Go to Bear Form: you take less damage, and Swipe hits three at once.
+tip|feral-solo|many|macro|rejuvenation|any|On yourself first, before you shift: it heals you for 12 seconds while you fight as a bear.
+tip|bear-solo|many|macro|rejuvenation-or-barkskin|any|On yourself first, before you shift: it heals you for 12 seconds while you fight as a bear.
+tip|feral-solo,bear-solo|many|spell|Bear Form|any|Then shift, and stay in it for the whole fight. Each shift costs a lot of mana.
+tip|feral-solo|many|spell|Enrage|any|From 12, at the start: 30 rage over 10 seconds. You have less armor while it lasts.
+tip|bear-solo|many|macro|enrage-then-primal-bite|any|Until 40 it's Enrage, for rage at the start. From 40 it's Primal Bite: a hard hit, whenever it's ready.
+tip|feral-solo,bear-solo|many|spell|Demoralizing Roar|any|Early: every enemy near you hits softer for 30 seconds.
+tip|feral-solo,bear-solo|many|spell|Swipe|any|From 16, again and again: it hits 3 enemies near you. Until 16, and for the last one, use Maul.
+
+when|feral-solo,bear-solo|rest|Between fights|Your heals and your forms mean you hardly ever sit down.
+tip|feral-solo,bear-solo|rest|macro|healing-touch|any|Leave your form first, as this key does something else in it. A big heal, when nothing is hitting you.
+tip|feral-solo,bear-solo|rest|do|Mana comes back|any|It does that while you fight as a cat or a bear. So heal, shift, and go on. Drink only when you can't heal any more.
+tip|feral-solo,bear-solo|rest|spell|Read Leyline|skyborne-high-order|Your health and mana come back faster for 15 seconds, twice as fast near a ley line. 2 minute wait.
+tip|feral-solo,bear-solo|rest|do|Keep your weapon new|any|A bear and a cat hit harder with a better weapon, even if you don't see it. It's your best upgrade.
+tip|feral-solo,bear-solo|rest|do|Eat cooked food|any|The food buff gives 5% more experience from kills.
+
+when|feral-solo,bear-solo|trouble|Getting away|Leave while you still have mana for a shift and a heal.
+tip|feral-solo|trouble|spell|Bash|any|From 14, in Bear Form: stuns one enemy for 2 seconds or more. Time for a heal, or a head start. It needs 10 rage.
+tip|feral-solo,bear-solo|trouble|spell|Entangling Roots|any|From 8, out of form: holds one enemy in place. Walk away, or heal. Don't hit it, as damage can set it free.
+tip|feral-solo,bear-solo|trouble|spell|Cat Form|any|From 20: a shift frees you from a root or a slow, and with Feral Swiftness you run 30% faster.
+tip|feral-solo,bear-solo|trouble|spell|Travel Form|any|From 30, outside only: 40% faster. A shift into this one is cheap, and frees you from a root or a slow too.
+tip|bear-solo|trouble|spell|Barkskin|any|From 44, as a bear in a fight: 20% less damage from hits for 15 seconds. In another form this key heals. 1 minute wait.
+tip|feral-solo|trouble|spell|Barkskin|any|From 44, in any form: 20% less damage from hits for 15 seconds, and they don't slow your heals. 1 minute wait.
+tip|feral-solo,bear-solo|trouble|do|Run early|any|Run back the way you came, where the enemies are dead already. Not deeper in.
+
+# Balance damage in a dungeon
+
+when|balance-dps|pull|Before the pull|A pull is the start of a fight. The tank does it, not you.
+tip|balance-dps|pull|macro|buffs-or-hurricane|any|Out of a fight: select a friend, press it: Mark of the Wild, for an hour. With no friend selected it's Thorns on you.
+tip|balance-dps|pull|spell|Moonkin Form|any|A talent, from 40: turn it on and stay in it. 10% more damage, and more crits for your party, but you can't heal in it.
+tip|balance-dps|pull|do|Give the tank 3 seconds|any|Let the tank hit everything first. Hit early, and the enemies turn to you.
+tip|balance-dps|pull|do|Hit Skull|any|Attack the marked enemy, or the tank's target. That's the one the tank holds best.
+
+when|balance-dps|one|One enemy or a boss|Keep your damage over time on it. Fill the gaps with Wrath, and later Starfire.
+tip|balance-dps|one|spell|Insect Swarm|any|A talent, from 25: first. Damage over time, and the enemy misses more. Put it back when it runs out, not before.
+tip|balance-dps|one|spell|Moonfire|any|Second: a hit, then damage over time. It costs a lot of mana, so leave it out on an enemy that's nearly dead.
+tip|balance-dps|one|spell|Wrath|any|Your main spell, again and again. From about 33 (Eclipse), one Wrath makes your next two Starfires faster.
+tip|balance-dps|one|spell|Starfire|any|From about 33: two after each Wrath, then Wrath again. Before Eclipse it's too slow, so leave it alone.
+tip|balance-dps|one|do|Clearcasting|any|From 20, when it shows, your next spell is free. Wrath doesn't use it up, so spend it on Starfire or Moonfire.
+
+when|balance-dps|pack|A pack|A pack is a group. How many are there, and will they live long enough?
+tip|balance-dps|pack|spell|Insect Swarm|any|A talent, from 25: on each enemy that will live a while. One enemy at a time: this, then Moonfire, then Tab.
+tip|balance-dps|pack|spell|Moonfire|any|After Insect Swarm on the same enemy. Low on mana? Then only on Skull.
+tip|balance-dps|pack|spell|Wrath|any|Then stay on Skull with this, or with one Wrath and two Starfires from about 33.
+tip|balance-dps|pack|spell|Hurricane|any|From 40, only in a fight: for 4 or more, once the tank has them. Stand still for its 10 seconds.
+tip|balance-dps|pack|do|Free Hurricane|any|It costs a lot of mana. Best when Clearcasting shows: then it's free.
+
+when|balance-dps|group|Helping the group|You're the backup healer: always keep some mana for that.
+tip|balance-dps|group|macro|rejuvenation|any|Someone is hurt, and the healer is busy? Click them, press it. Instant, and it heals for 12 seconds or more.
+tip|balance-dps|group|macro|regrowth|any|From 12, for someone who is low: 2 seconds. Both heals drop Moonkin Form, so turn it back on after.
+tip|balance-dps|group|spell|Entangling Roots|any|From 8: holds a caster or a runner away from the fight. Works inside too. Tell the group: damage can set it free.
+tip|balance-dps|group|spell|Remove Curse|any|From 24: takes a curse off a friend. Cure Poison (from 14) does the same for a poison. Click the friend first.
+tip|balance-dps|group|spell|Rebirth|any|From 20: brings a dead friend back in the fight. The healer or the tank. It uses a seed. 30 minute wait.
+
+when|balance-dps|mana|Saving mana|Mana is what you run out of first. Plan for it.
+tip|balance-dps|mana|spell|Wrath|any|Low? Cast only this. The Starlight Wrath talent makes it cost half, so it keeps you going.
+tip|balance-dps|mana|spell|Innervate|any|From 40: on yourself when you're nearly out, or on the healer if they need it more. 20 seconds. 6 minute wait.
+tip|balance-dps|mana|spell|Read Leyline|skyborne-high-order|Your health and mana come back faster for 15 seconds, twice as fast near a ley line. 2 minute wait.
+tip|balance-dps|mana|do|Drink between pulls|any|Whenever you're not near full. Say so in chat, and the tank will wait. Fill your bags with water before you go in.
+
+when|balance-dps|trouble|When it goes wrong|You can't take many hits. Bring the enemy to the tank, or hold it.
+tip|balance-dps|trouble|do|Walk to the tank|any|An enemy on you? Stop casting and bring it to the tank. If you run away, the tank can't reach it.
+tip|balance-dps|trouble|spell|Entangling Roots|any|The tank is busy? Hold it with this, then step away from it. Don't hit it.
+tip|balance-dps|trouble|spell|War Stomp|tauren|Enemies on you? It stuns up to 5 near you for 2 seconds. Time for the tank to get them. 1.5 minute wait.
+tip|balance-dps|trouble|macro|bear-then-moonkin|any|Until 40 it's Bear Form: more health and armor while you wait for help. From 40, stay in Moonkin: more armor too.
+tip|balance-dps|trouble|spell|Barkskin|any|From 44, in any form: 20% less damage from hits for 15 seconds, and they don't slow your spells. 1 minute wait.
+tip|balance-dps|trouble|macro|regrowth|any|Is the healer down? Heal the tank with this. If the tank lives, the group lives.
+
+# Balance, alone
+
+when|balance-solo|pull|Before each fight|Full health, plenty of mana, and as far away as you can.
+tip|balance-solo|pull|macro|buffs-or-hurricane|any|With no friend selected it's Thorns on you: 10 minutes. Select yourself and it's Mark of the Wild: an hour.
+tip|balance-solo|pull|macro|rejuvenation|any|A strong enemy? Put this on yourself first. In Moonkin Form it drops the form, so heal before you shift.
+tip|balance-solo|pull|spell|Moonkin Form|any|A talent, from 40: more damage and armor, but you can't heal in it. Until then, stay out of forms for one enemy.
+tip|balance-solo|pull|do|Start from far away|any|Your spells reach 30 yards, and more with Nature's Reach (from about 24). Each step it walks is time for you to cast.
+
+when|balance-solo|one|One enemy|Hold it far away from you, and cast until it's dead.
+tip|balance-solo|one|spell|Wrath|any|First, from as far as you can. Is someone else after the same enemy? Start with Moonfire instead: it's instant.
+tip|balance-solo|one|spell|Entangling Roots|any|From 8, as it comes: it's stuck, and you can cast in peace. If it gets free, stop your spell and root it again.
+tip|balance-solo|one|spell|Insect Swarm|any|A talent, from 25: damage over time, and the enemy misses more. Not on one that's nearly dead.
+tip|balance-solo|one|spell|Moonfire|any|From 4: a hit, then damage over time. Put it back when it runs out, if the enemy will live long enough.
+tip|balance-solo|one|spell|Starfire|any|From about 33 (Eclipse): one Wrath, then two of these, and again. Before that it's too slow: use Wrath all the time.
+tip|balance-solo|one|macro|regrowth|any|From 12, when you're low. Root the enemy first, so nothing slows the heal.
+
+when|balance-solo|many|Two or more, until 40|Damage over time on all, then fight as a bear. Start with two, then try more.
+tip|balance-solo|many|macro|regrowth|any|From 12, on yourself, just before you start. It goes on healing for 21 seconds or more.
+tip|balance-solo|many|spell|Moonfire|any|On each one: Insect Swarm first (from 25), then this, then Tab. It's fine that they hit you: Thorns hurts them.
+tip|balance-solo|many|macro|rejuvenation|any|On yourself, as they reach you.
+tip|balance-solo|many|macro|bear-then-moonkin|any|Now it's Bear Form: go in and stay until they're dead. Your mana comes back while you fight.
+tip|balance-solo|many|spell|Demoralizing Roar|any|In Bear Form: they all hit softer for 30 seconds.
+tip|balance-solo|many|spell|Swipe|any|From 16, in Bear Form: hits 3 enemies near you. Press it until they're dead. Until 16, use Maul.
+
+when|balance-solo|storm|Two or more, from 40|Heal first, then turn into a moonkin and stay in it: no more Bear Form.
+tip|balance-solo|storm|macro|regrowth|any|On yourself, before the fight, and Rejuvenation too. Both would drop Moonkin Form later on.
+tip|balance-solo|storm|spell|Moonkin Form|any|Then this, before you hit anything: more damage, and a lot more armor.
+tip|balance-solo|storm|spell|Insect Swarm|any|On each one that will live a while: this, then Moonfire, then Tab to the next.
+tip|balance-solo|storm|spell|Hurricane|any|Four or more: once they're close together. Stand still for its 10 seconds. It costs a lot of mana.
+tip|balance-solo|storm|spell|Wrath|any|Fewer than four: kill them one by one, with one Wrath and two Starfires.
+
+when|balance-solo|rest|Between fights|Mana is what you run out of first. Never start without it.
+tip|balance-solo|rest|macro|healing-touch|any|A big heal, when nothing is hitting you. Then drink, so you start with both bars full.
+tip|balance-solo|rest|do|Drink at half mana|any|With no mana you can't root or heal. Always carry water.
+tip|balance-solo|rest|spell|Read Leyline|skyborne-high-order|Your health and mana come back faster for 15 seconds, twice as fast near a ley line. 2 minute wait.
+tip|balance-solo|rest|do|Get a caster's weapon|any|From level 10 some weapons have spell damage on them. That's your best upgrade: a staff, a dagger or a mace.
+tip|balance-solo|rest|do|Eat cooked food|any|The food buff gives 5% more experience from kills.
+
+# Healing a dungeon
+
+when|resto-heal|pull|Before the pull|Start with full mana. You heal in your own body, not in a form.
+tip|resto-heal|pull|do|Select the tank|any|Click the tank's party frame once, and leave it selected. All your heal keys then go to the tank.
+tip|resto-heal|pull|macro|buffs|any|Mark of the Wild on everyone: select a friend, press it. It lasts an hour. With no friend selected it's Thorns on you.
+tip|resto-heal|pull|do|Thorns on the tank|any|From 6: enemies that hit the tank get hurt, for 10 minutes. Your Buffs key can't do this: cast it from your spellbook.
+tip|resto-heal|pull|macro|rejuvenation|any|On the tank as the pull starts. It heals for 12 seconds or more while you do something else.
+
+when|resto-heal|tank|The tank is taking hits|This is your main job. Two heals that keep working, and fast ones only in danger.
+tip|resto-heal|tank|macro|rejuvenation|any|Keep it on the tank all fight. It has no cast time, so it works on the move too.
+tip|resto-heal|tank|macro|regrowth|any|From 12, when the tank has lost a good part. A heal in 2 seconds, and then more for 21 seconds.
+tip|resto-heal|tank|macro|healing-touch|any|Your main heal until 12. After that: the tank is low, and Regrowth is still working. It's slow, so start early.
+tip|resto-heal|tank|spell|Swiftmend|any|A talent, from 30: the tank drops fast? A big heal at once. The tank must have your Rejuvenation or Regrowth on.
+tip|resto-heal|tank|do|Let them run out|any|From 26 (Bloom) both give one more heal when they end. So put them back after that, not before.
+tip|resto-heal|tank|do|Stop a heal you don't need|any|Is the tank full before your cast ends? Take a step: the cast stops, and you keep the mana.
+
+when|resto-heal|group|Others are hurt too|Keep the tank alive first, then whoever is closest to dying.
+tip|resto-heal|group|do|Click who you heal|any|Click the hurt player's frame, heal, then click the tank's frame again.
+tip|resto-heal|group|macro|rejuvenation|any|For someone who lost a little health. It's often all they need. Put it on each one who is hurt.
+tip|resto-heal|group|macro|regrowth|any|From 12, for someone who is low. Then go back to the tank.
+tip|resto-heal|group|spell|Swiftmend|any|A talent, from 30, for someone about to die: Rejuvenation, then this right after it. Ready again after 15 seconds.
+tip|resto-heal|group|spell|Wild Growth|any|A talent, from 45: three or more hurt? It heals the whole party for 7 seconds. Stand still while you cast it.
+tip|resto-heal|group|spell|Remove Curse|any|From 24: takes a curse off a friend. For poison: Cure Poison from 14, or Abolish Poison from 26, which keeps curing.
+
+when|resto-heal|calm|Everyone is healthy|Save your mana now, so you have it when things get hard.
+tip|resto-heal|calm|do|Stop casting for 5 seconds|any|That's when your mana starts to come back. From about 22, with Reflection, half of it comes back while you cast, too.
+tip|resto-heal|calm|spell|Wrath|any|Plenty of mana? Help to kill Skull. Your first talent makes it cost half. Look at the party frames between casts.
+tip|resto-heal|calm|do|Clearcasting|any|From 20, when it shows, your next heal is free. Spend it on Regrowth or Healing Touch. Wrath doesn't use it up.
+tip|resto-heal|calm|spell|Innervate|any|From 40: on yourself, or another healer, when mana gets low. A lot comes back in 20 seconds. 6 minute wait.
+tip|resto-heal|calm|spell|Read Leyline|skyborne-high-order|Your health and mana come back faster for 15 seconds, twice as fast near a ley line. 2 minute wait.
+tip|resto-heal|calm|do|Drink between pulls|any|Whenever you're not near full. Say so in chat, and the tank will wait. Fill your bags with water before you go in.
+
+when|resto-heal|trouble|When it goes wrong|Save the one who is dying, and don't run away from the tank.
+tip|resto-heal|trouble|macro|tranquility-then-swift-heal|any|From 35: Healing Touch at once, every 3 minutes. From 30 to 35: Tranquility, when all are low. Stand still for it.
+tip|resto-heal|trouble|do|Who to save first|any|The tank, then yourself, then the others. With no tank or no healer, everyone dies.
+tip|resto-heal|trouble|do|Walk to the tank|any|An enemy on you? Bring it to the tank. If you run away, the tank can't reach it.
+tip|resto-heal|trouble|spell|Entangling Roots|any|From 8: holds one enemy away from the fight. Works inside too. Tell the group: damage can set it free.
+tip|resto-heal|trouble|spell|War Stomp|tauren|Enemies on you? It stuns up to 5 near you for 2 seconds. Time for the tank to get them. 1.5 minute wait.
+tip|resto-heal|trouble|spell|Barkskin|any|From 44, when you're being hit: 20% less damage for 15 seconds, and hits don't slow your heals. 1 minute wait.
+tip|resto-heal|trouble|spell|Rebirth|any|From 20: brings a dead friend back in the fight. The tank or a healer first. It uses a seed. 30 minute wait.
+
+# Restoration, alone
+
+when|resto-solo|pull|Before each fight|One enemy at a time. You kill slowly, but you're hard to kill.
+tip|resto-solo|pull|macro|buffs|any|With no friend selected it's Thorns on you: 10 minutes. Select yourself and it's Mark of the Wild: an hour.
+tip|resto-solo|pull|macro|rejuvenation|any|On yourself, just before you start. It heals you for 12 seconds or more, while you do damage.
+tip|resto-solo|pull|do|Start from far away|any|Your spells reach 30 yards. The enemy loses health while it walks to you.
+
+when|resto-solo|one|One enemy|Moonfire, then Wrath until it's dead. Heal when you need to.
+tip|resto-solo|one|spell|Wrath|any|First, from as far as you can, and then all the time. Your first talent makes it faster, for half the mana.
+tip|resto-solo|one|spell|Moonfire|any|From 4, as it comes close: a hit, then damage over time. Is someone else after the same enemy? Start with this.
+tip|resto-solo|one|spell|Entangling Roots|any|From 8: it's stuck, so you can cast in peace. If it gets free, root it again.
+tip|resto-solo|one|macro|regrowth|any|From 12, when you've lost a lot of health. It goes on healing for 21 seconds.
+tip|resto-solo|one|macro|bear-then-swiftmend|any|Until 30 it's Bear Form: low on mana? Finish the enemy as a bear, with Maul. From 30 it's Swiftmend: a big heal at once.
+
+when|resto-solo|many|Two or more|Hold one, fight the other, and keep your heals on yourself.
+tip|resto-solo|many|spell|Entangling Roots|any|From 8: on one of them, then step away from it. Leave it alone until the other is dead.
+tip|resto-solo|many|spell|Moonfire|any|On each one that isn't held. Thorns does damage too, each time they hit you.
+tip|resto-solo|many|macro|rejuvenation|any|On yourself, the whole fight.
+tip|resto-solo|many|macro|bear-then-swiftmend|any|Until 30: Bear Form, when they're all on you. From 30: Swiftmend, a big heal at once after your Rejuvenation.
+tip|resto-solo|many|spell|Demoralizing Roar|any|In Bear Form, until 30: they all hit softer for 30 seconds.
+tip|resto-solo|many|spell|Swipe|any|From 16 until 30, in Bear Form: hits 3 enemies near you.
+tip|resto-solo|many|macro|tranquility-then-swift-heal|any|From 35, nearly dead: Healing Touch at once, every 3 minutes. From 30 to 35 it's Tranquility: a slower heal, so stand still.
+
+when|resto-solo|rest|Between fights|Health is cheap for you. Look after your mana.
+tip|resto-solo|rest|macro|healing-touch|any|A big heal, when nothing is hitting you. When Clearcasting shows (from 20), it's free.
+tip|resto-solo|rest|do|Drink at half mana|any|With no mana you can't root or heal. Always carry water.
+tip|resto-solo|rest|spell|Read Leyline|skyborne-high-order|Your health and mana come back faster for 15 seconds, twice as fast near a ley line. 2 minute wait.
+tip|resto-solo|rest|do|Quest in another build|any|Feral and Balance kill much faster. From 40 a druid trainer sells a second set of talents, for 50 gold.
+tip|resto-solo|rest|do|Eat cooked food|any|The food buff gives 5% more experience from kills.
+
+# Alone, for both casters
+
+when|balance-solo,resto-solo|trouble|Getting away|Leave while you still have mana for two spells.
+tip|balance-solo,resto-solo|trouble|spell|Entangling Roots|any|First: it can't follow you. Don't hit it, as damage can set it free.
+tip|balance-solo,resto-solo|trouble|spell|War Stomp|tauren|Two or more on you? It stuns up to 5 near you for 2 seconds. Time to walk off. 1.5 minute wait.
+tip|balance-solo,resto-solo|trouble|macro|rejuvenation|any|On yourself while you run: it's instant.
+tip|balance-solo,resto-solo|trouble|spell|Barkskin|any|From 44, in any form: 20% less damage from hits for 15 seconds, and they don't slow your heals. 1 minute wait.
+tip|balance-solo,resto-solo|trouble|spell|Travel Form|any|From 30, outside only: 40% faster. The shift also frees you from a root or a slow.
+tip|balance-solo,resto-solo|trouble|do|Drink a health potion|any|Always carry some. It works even when you have no mana left.
+tip|balance-solo,resto-solo|trouble|do|Run early|any|Run back the way you came, where the enemies are dead already. Not deeper in.

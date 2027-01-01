@@ -1,0 +1,12 @@
+name: Dispel Magic (target or you)
+button: Dispel
+class: priest
+races: any
+level: 18
+tree: any
+use: dungeons
+status: untested
+about: Removes a magic debuff from the friend you selected; with an enemy selected, from whoever it's attacking; else from you.
+---
+#showtooltip Dispel Magic
+/cast [help,nodead][@targettarget,help,nodead][@player] Dispel Magic

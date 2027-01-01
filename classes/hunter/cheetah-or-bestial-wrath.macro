@@ -1,0 +1,19 @@
+name: Cheetah, or your big cooldowns in combat
+button: Cheetah Wrath
+class: hunter
+races: any
+level: 20
+tree: beast-mastery
+use: leveling, dungeons
+status: untested
+about: Out of combat, Aspect of the Cheetah. In a fight: Rapid Fire from 26, and from 40 Bestial Wrath (a talent) too. Press it twice for both.
+---
+#showtooltip
+/cast !Aspect of the Cheetah
+--- level 26
+#showtooltip
+/cast [combat] Rapid Fire; !Aspect of the Cheetah
+--- level 40
+#showtooltip
+/cast [combat] Rapid Fire; !Aspect of the Cheetah
+/cast [combat,pet] Bestial Wrath

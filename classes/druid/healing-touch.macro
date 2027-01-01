@@ -1,0 +1,13 @@
+name: Healing Touch (target or you)
+button: Healing Touch
+class: druid
+races: any
+level: 1
+tree: any
+use: leveling, dungeons
+status: untested
+about: Healing Touch on your friend, else your enemy's target, else you. It drops your form first, so not while you tank.
+---
+#showtooltip Healing Touch
+/cancelform [form]
+/cast [help,nodead][@targettarget,help,nodead][@player] Healing Touch

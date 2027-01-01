@@ -1,0 +1,76 @@
+# Spells a mage macro may use, as the game names them, with the level each is learned at.
+# Source: https://warcraft.wiki.gg/wiki/Mage_abilities_(Forever) (revision oldid 7006584, last edited
+# 2026-12-12; read 2026-12-21). Pet abilities are listed too. Talents have no learn level ("?"),
+# and only talents that look castable by name are here (a guess; passive ones are left out).
+# The wiki copies some rows from its Classic pages, so a name counts as checked only once seen
+# in game: checked = "yes <build>", else "no".
+#
+# Marked "yes 1.60.1.71542" on 2026-12-21: the Playbook test scan found the name with
+# C_Spell.GetSpellInfo on a character of this class (it finds only spells the character knows).
+#
+# Shoot (the wand) added 2026-12-22 from Wowhead Forever spell 5019 ("Attack with an equipped wand",
+# level 1).
+#
+# name|level learned|how learned|checked
+Shoot|1|default|no
+Arcane Intellect|1|trainer|yes 1.60.1.71542
+Conjure Water|4|trainer|yes 1.60.1.71542
+Comprehend Scroll|6|trainer|yes 1.60.1.71542
+Conjure Food|6|trainer|yes 1.60.1.71542
+Arcane Missiles|8|trainer|yes 1.60.1.71542
+Polymorph|8|trainer|yes 1.60.1.71542
+Dampen Magic|12|trainer|yes 1.60.1.71542
+Slow Fall|12|trainer|yes 1.60.1.71542
+Arcane Explosion|14|trainer|yes 1.60.1.71542
+Amplify Magic|18|trainer|yes 1.60.1.71542
+Remove Lesser Curse|18|trainer|yes 1.60.1.71542
+Blink|20|trainer|yes 1.60.1.71542
+Evocation|20|trainer|yes 1.60.1.71542
+Mana Shield|20|trainer|yes 1.60.1.71542
+Study|20|other|yes 1.60.1.71542
+Counterspell|24|trainer|yes 1.60.1.71542
+Conjure Mana Agate|28|trainer|yes 1.60.1.71542
+Mage Armor|34|trainer|no
+Conjure Mana Jade|38|trainer|no
+Conjure Mana Citrine|48|trainer|no
+Arcane Brilliance|56|book|no
+Conjure Mana Ruby|58|trainer|no
+Polymorph: Pig|60|other|no
+Polymorph: Turtle|60|book|no
+Fireball|1|default|yes 1.60.1.71542
+Fire Blast|6|trainer|yes 1.60.1.71542
+Flamestrike|16|trainer|yes 1.60.1.71542
+Fire Ward|20|trainer|yes 1.60.1.71542
+Scorch|22|trainer|yes 1.60.1.71542
+Frostfire Bolt|40|trainer|no
+Frost Armor|1|default|yes 1.60.1.71542
+Frostbolt|4|trainer|yes 1.60.1.71542
+Frost Nova|10|trainer|yes 1.60.1.71542
+Blizzard|20|trainer|yes 1.60.1.71542
+Frost Ward|22|trainer|yes 1.60.1.71542
+Cone of Cold|26|trainer|yes 1.60.1.71542
+Ice Armor|30|trainer|yes 1.60.1.71542
+Teleport: Orgrimmar|20|trainer|yes 1.60.1.71542
+Teleport: Undercity|20|trainer|yes 1.60.1.71542
+Teleport: Thunder Bluff|30|trainer|yes 1.60.1.71542
+Portal: Orgrimmar|40|trainer|no
+Portal: Undercity|40|trainer|no
+Portal: Thunder Bluff|50|trainer|no
+Teleport: Ironforge|20|trainer|no
+Teleport: Stormwind|20|trainer|no
+Teleport: Darnassus|30|trainer|no
+Portal: Ironforge|40|trainer|no
+Portal: Stormwind|40|trainer|no
+Portal: Darnassus|50|trainer|no
+Teleport: Dalaran|50|other|no
+Arcane Blast|?|talent|no
+Arcane Wrath|?|talent|no
+Presence of Mind|?|talent|no
+Arcane Power|?|talent|no
+Pyroblast|?|talent|no
+Blast Wave|?|talent|no
+Combustion|?|talent|no
+Ice Lance|?|talent|no
+Ice Block|?|talent|yes 1.60.1.71542
+Cold Snap|?|talent|no
+Ice Barrier|?|talent|no

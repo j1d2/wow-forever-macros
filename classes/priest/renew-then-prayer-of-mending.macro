@@ -1,0 +1,15 @@
+name: Renew, then Prayer of Mending
+button: Tank Heal
+class: priest
+races: any
+level: 8
+tree: holy
+use: dungeons
+status: untested
+about: Renew until you take Prayer of Mending (a Holy talent, about 43), then an Update to it. On your friend, else your enemy's target, else you.
+---
+#showtooltip Renew
+/cast [help,nodead][@targettarget,help,nodead][@player] Renew
+--- level 43
+#showtooltip Prayer of Mending
+/cast [help,nodead][@targettarget,help,nodead][@player] Prayer of Mending

@@ -1,0 +1,20 @@
+name: Tank main button
+button: Tank Main
+class: paladin
+races: any
+level: 6
+tree: protection
+use: leveling, dungeons
+status: untested
+about: Spam it in melee: Holy Strike, and Judgement with a seal up. Once you have Holy Shield (a talent), that comes first.
+---
+#showtooltip
+/startattack
+/cast Holy Strike
+/cast Judgement
+--- level 30
+#showtooltip
+/startattack
+/cast Holy Shield
+/cast Holy Strike
+/cast Judgement

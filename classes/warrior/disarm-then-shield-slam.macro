@@ -1,0 +1,15 @@
+name: Disarm, then Shield Slam
+button: Disarm Slam
+class: warrior
+races: any
+level: 18
+tree: protection
+use: leveling, dungeons
+status: untested
+about: In Defensive Stance, Disarm: an enemy with a weapon hits softer for 10 seconds. At 40 an Update makes it Shield Slam, your big threat hit.
+---
+#showtooltip
+/cast Disarm
+--- level 40
+#showtooltip
+/cast Shield Slam

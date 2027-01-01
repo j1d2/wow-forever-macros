@@ -1,0 +1,13 @@
+name: Interrupt with Earth Shock
+button: Interrupt
+class: shaman
+races: any
+level: 4
+tree: any
+use: leveling, dungeons
+status: untested
+about: Stops your own cast and Earth Shocks your target to interrupt it.
+---
+#showtooltip Earth Shock
+/stopcasting
+/cast Earth Shock

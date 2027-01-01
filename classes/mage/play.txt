@@ -1,0 +1,249 @@
+# How to play a mage: short steps for each role and situation, for Playbook's How to Play screen
+# and the class page. Checked by tools/macros.lua. A step's key isn't written here: it's looked up in
+# the key plan (keys.txt, or the player's own changes in Playbook). The row format is at the top of
+# classes/warrior/play.txt.
+#
+# Sources, all for Forever, read 2026-12-31, in our own words: Wowhead's leveling, rotation, level 20
+# and level 30 guides for Frost, Arcane and Fire; the spell tooltips; and, where named, the leveling
+# guides of Icy Veins, Method and Warcraft Tavern (saved copies).
+# Order of the spells: Wowhead's leveling guides for the solo builds, its rotation pages for the dungeon builds.
+# Frost Nova, then Polymorph one and kill the other; make water when you log in; wand to finish: Wowhead's
+# leveling guides. Wand on small pulls to save mana for the big ones: its level 20 pages.
+# Which enemies Polymorph works on, how long, and that any damage ends it: its tooltips.
+# Mana starts to come back 5 seconds after your last spell, and a wand doesn't stop it; wands at 5 and
+# 13; Ice Armor, the wand to gather and Frost Nova before Blizzard for AoE farming: Icy Veins. Blizzard
+# where they have to walk: Wowhead's AoE farm build. Counterspell on healers: Icy Veins.
+# The dungeon and farming Frost builds share their steps, apart from the talents they take at different levels.
+#
+# Where sources differ:
+# - Cone of Cold at 3 stacks of Winter's Chill (Wowhead's leveling guide) or 5 (its rotation page, Icy
+#   Veins). Solo says 3 or more, as enemies die sooner; dungeons say 5.
+# - Area spells from 3 enemies (Wowhead) or only above 3 (Icy Veins' Arcane page). We say 3.
+# - Evocation whenever you're low (Wowhead's leveling guides) or last of all in a fight (its rotation
+#   pages, for level 60). We say when you're low, and between fights if you can.
+# - Arcane Wrath before Arcane Blast (Wowhead's leveling guide) or after it (its rotation page): each
+#   build follows its own guide.
+# - The level 20 and 30 pages are from the beta. Nothing is taken from them that a newer page or tooltip contradicts.
+#
+# Our own advice, from no guide: handing out water, waiting 3 seconds, hitting Skull, walking to the tank, asking for a drink
+# break, which enemy to sheep, looking before you Blink, which enemies to farm and starting with three,
+# Ice Block to wait for Frost Nova, and running back the way you came.
+role|frost-dps|Damage: dungeons|dps|frost
+role|frost-group-dps|Damage: dungeons|dps|frost-group
+role|frost-aoe-dps|Damage: dungeons|dps|frost-aoe
+role|frost-solo|Solo: leveling|dps|frost
+role|frost-group-solo|Solo: leveling|dps|frost-group
+role|frost-aoe-solo|Solo: leveling|dps|frost-aoe
+role|frost-farm|AoE farming|dps|frost-aoe
+role|arcane-dps|Damage: dungeons|dps|arcane
+role|arcane-group-dps|Damage: dungeons|dps|arcane-group
+role|arcane-solo|Solo: leveling|dps|arcane
+role|arcane-group-solo|Solo: leveling|dps|arcane-group
+role|fire-dps|Damage: dungeons|dps|fire
+role|fire-group-dps|Damage: dungeons|dps|fire-group
+role|fire-solo|Solo: leveling|dps|fire
+role|fire-group-solo|Solo: leveling|dps|fire-group
+
+# Dungeons: before the pull
+
+when|frost-dps,frost-group-dps,frost-aoe-dps,arcane-dps,arcane-group-dps,fire-dps,fire-group-dps|pull|Before the pull|The pull is the start of a fight. The tank does it, not you.
+tip|frost-dps,frost-group-dps,frost-aoe-dps,arcane-dps,arcane-group-dps,fire-dps,fire-group-dps|pull|do|Make food and water|any|Conjure Water (from 4) and Conjure Food (from 6) make 20 at a time. Trade some to everyone, the healer first.
+tip|frost-dps,frost-group-dps,frost-aoe-dps,arcane-dps,arcane-group-dps,fire-dps,fire-group-dps|pull|macro|buffs|any|Click each friend, then press it: Arcane Intellect, for an hour. With no friend selected it's your own armor.
+tip|frost-dps|pull|spell|Ice Barrier|any|A talent, from about 42: just before the pull. It takes some hits for you, and your Frost damage goes up for a minute.
+tip|frost-group-dps|pull|spell|Ice Barrier|any|A talent, from about 42: just before the pull. It takes some hits for you, and your Frost damage goes up for a minute.
+tip|frost-aoe-dps|pull|spell|Ice Barrier|any|A talent, from about 52: just before the pull. It takes some hits for you, and your Frost damage goes up for a minute.
+tip|frost-dps,frost-group-dps,frost-aoe-dps,arcane-dps,arcane-group-dps,fire-dps,fire-group-dps|pull|do|Give the tank 3 seconds|any|Let the tank hit everything first. Hit early, and the enemies turn to you.
+tip|fire-dps,fire-group-dps|pull|spell|Pyroblast|any|A talent, from about 21 to 23: your first spell. It takes 6 seconds, so start it as the tank gets hold of them.
+tip|frost-dps,frost-group-dps,frost-aoe-dps,arcane-dps,arcane-group-dps,fire-dps,fire-group-dps|pull|do|Hit Skull|any|Attack the marked enemy, or the tank's target. That's the one the tank holds best.
+
+# Dungeons: one enemy or a boss
+
+when|frost-dps,frost-group-dps,frost-aoe-dps|one|One enemy or a boss|Frostbolt all the time, and your big hits when Fingers of Frost lights up.
+tip|frost-dps,frost-group-dps,frost-aoe-dps|one|spell|Frostbolt|any|Your main spell: cast it whenever the others here aren't ready. Each one can set off Fingers of Frost.
+tip|frost-dps|one|spell|Ice Lance|any|A talent, from 22. Fingers of Frost lit up (from about 32)? Now it hits four times as hard, on a boss too.
+tip|frost-group-dps|one|spell|Ice Lance|any|A talent, from 22. Fingers of Frost lit up (from about 33)? It hits four times as hard, on a boss too.
+tip|frost-aoe-dps|one|spell|Ice Lance|any|A talent, from about 34. Fingers of Frost lit up (from about 35)? It hits four times as hard, on a boss too.
+tip|frost-dps|one|spell|Cone of Cold|any|From 26, up close. Best at 5 stacks of Winter's Chill (from about 37), which Frostbolt builds, or with Fingers of Frost.
+tip|frost-group-dps|one|spell|Cone of Cold|any|From 26, up close, with Fingers of Frost lit up. Or at 5 stacks of Winter's Chill, from about 39.
+tip|frost-aoe-dps|one|spell|Cone of Cold|any|From 26, up close, best with Fingers of Frost lit up.
+tip|frost-dps,frost-group-dps,frost-aoe-dps|one|do|Two spells each time|any|Fingers of Frost counts for your next 2 spells. Use Cone of Cold and Ice Lance if they're ready, else Frostbolt.
+tip|frost-dps,frost-group-dps,frost-aoe-dps|one|spell|Fire Blast|any|Until you have Ice Lance: to finish an enemy. After that, leave it: using one makes you wait 8 seconds for both.
+tip|frost-dps|one|spell|Cold Snap|any|A talent, from about 34: Cone of Cold is ready again at once, and so are your other Frost spells. 10 minute wait.
+tip|frost-group-dps,frost-aoe-dps|one|spell|Cold Snap|any|A talent, from about 32: Cone of Cold is ready again at once, and so are your other Frost spells. 10 minute wait.
+tip|frost-dps,frost-group-dps,frost-aoe-dps|one|spell|Blood Fury|orc|10% more spell power for 15 seconds. Press it when Fingers of Frost lights up. 2 minute wait.
+
+when|arcane-dps|one|One enemy or a boss|Go down this list, and press the first one that fits right now.
+tip|arcane-dps|one|spell|Arcane Missiles|any|From 8. Cast it at once when Missile Barrage lights up (a talent, from about 16): free, and twice as fast. Or after 2 Blasts.
+tip|arcane-dps|one|spell|Arcane Wrath|any|A talent, from about 26: whenever it's ready, every 6 seconds. Stand still for it.
+tip|arcane-dps|one|macro|fire-then-arcane-blast|any|Fire Blast until 21, to finish an enemy. Then it's Arcane Blast: once or twice, up to 4 times on a boss.
+tip|arcane-dps|one|do|Each Blast costs more|any|Every Arcane Blast makes your spells stronger, and the next Blast costs more. It wears off after 18 seconds.
+tip|arcane-dps|one|spell|Frostbolt|any|Your start until 21: it can light up Missile Barrage too.
+tip|arcane-dps|one|spell|Presence of Mind|any|A talent, from about 38: your next spell takes no time. Use it on Arcane Wrath. 3 minute wait.
+tip|arcane-dps|one|spell|Arcane Power|any|A talent, from about 55: 30% more damage for 15 seconds, spells cost 30% more. For bosses. 3 minute wait.
+
+when|arcane-group-dps|one|One enemy or a boss|Go down this list, and press the first one that fits right now.
+tip|arcane-group-dps|one|macro|wand-then-pyroblast|any|Only when mana is low: your wand, until 60. Then it's Pyroblast: only at 3 stacks of Heating Up, when it's fast.
+tip|arcane-group-dps|one|spell|Fire Blast|any|Until 60, only to finish an enemy. From 60, whenever it's ready: each hit is a stack of Heating Up.
+tip|arcane-group-dps|one|spell|Arcane Missiles|any|When Missile Barrage lights up (a talent, from about 15): it's free and twice as fast.
+tip|arcane-group-dps|one|macro|frostbolt-then-arcane-blast|any|Frostbolt until 20. Then it's Arcane Blast: your spells get stronger, but each costs more. Up to 4, or 2 when low on mana.
+tip|arcane-group-dps|one|spell|Arcane Wrath|any|A talent, from 25: when it's ready and nothing above is. Stand still for it.
+tip|arcane-group-dps|one|spell|Presence of Mind|any|A talent, from about 40: your next spell takes no time. Use it on Arcane Wrath. 3 minute wait.
+tip|arcane-group-dps|one|spell|Arcane Power|any|A talent, from about 44: after a few Blasts. 30% more damage for 15 seconds, at 30% more mana. 3 minute wait.
+
+when|fire-dps|one|One enemy or a boss|Fireball, with Fire Blast between, until Pyroblast is fast.
+tip|fire-dps|one|spell|Pyroblast|any|From about 26, when Heating Up shows 3 stacks: now it takes 1.5 seconds, not 6. Use it within 20 seconds.
+tip|fire-dps|one|spell|Fire Blast|any|Until 26, to finish an enemy or while you walk. Then whenever it's ready: each hit is a stack of Heating Up.
+tip|fire-dps|one|spell|Arcane Missiles|any|Only when Missile Barrage lights up (a talent, from about 35): it's free and twice as fast.
+tip|fire-dps|one|spell|Fireball|any|Your main spell: cast it when nothing above fits.
+tip|fire-dps|one|spell|Combustion|any|A talent, from about 50: your big hits come more often, until you've had 3. For bosses. 3 minute wait.
+
+when|fire-group-dps|one|One enemy or a boss|Go down this list, and press the first one that fits right now.
+tip|fire-group-dps|one|spell|Scorch|any|A boss, from about 31: 5 times first, then 1 more before 30 seconds are up. Your Fire hits harder. Not on weak enemies.
+tip|fire-group-dps|one|spell|Pyroblast|any|From about 28, when Heating Up shows 3 stacks: now it takes 1.5 seconds, not 6. Use it within 20 seconds.
+tip|fire-group-dps|one|spell|Fire Blast|any|Until 28, to finish an enemy or while you walk. Then whenever it's ready: each hit is a stack of Heating Up.
+tip|fire-group-dps|one|macro|wand-then-arcane-missiles|any|Only when mana is low: your wand, until 50. Then it's Arcane Missiles: only when Missile Barrage lights up.
+tip|fire-group-dps|one|spell|Fireball|any|Your main spell: cast it when nothing above fits.
+tip|fire-group-dps|one|spell|Combustion|any|A talent, from about 43: after 5 Scorches. Your big hits come more often, until you've had 3. 3 minute wait.
+tip|fire-dps,fire-group-dps|one|spell|Blood Fury|orc|10% more spell power for 15 seconds. Best just before a fast Pyroblast. 2 minute wait.
+
+# Dungeons: a pack
+
+when|frost-dps,frost-group-dps,frost-aoe-dps,arcane-dps,arcane-group-dps,fire-dps,fire-group-dps|pack|A pack|A pack is a group. Area spells cost a lot, so use them on 3 or more. On 1 or 2, stay on Skull.
+tip|frost-group-dps,frost-aoe-dps,arcane-group-dps,fire-group-dps|pack|spell|Flamestrike|any|From 16, as the tank gathers them: it takes 3 seconds. It costs a lot, so only with plenty of mana.
+tip|frost-dps|pack|spell|Blizzard|any|From 20: on the ground under the pack. Stand still for its 8 seconds. From 32 it can light up Fingers of Frost.
+tip|frost-group-dps,frost-aoe-dps|pack|spell|Blizzard|any|From 20: on the ground under the pack. Stand still for its 8 seconds. From 35 it can light up Fingers of Frost.
+tip|frost-dps,frost-group-dps,frost-aoe-dps|pack|spell|Cone of Cold|any|From 26: hits everything in front of you. Best with Fingers of Frost. Step in, press it, step back.
+tip|frost-dps,frost-group-dps,frost-aoe-dps|pack|spell|Ice Lance|any|A talent. With Fingers of Frost still lit up, on Skull. Then go back to Blizzard.
+tip|frost-dps,frost-group-dps,frost-aoe-dps|pack|spell|Arcane Explosion|any|From 14: hits all within 10 yards of you. For a pack that's nearly dead, or that won't stand still in Blizzard.
+tip|arcane-dps,arcane-group-dps,fire-dps,fire-group-dps|pack|spell|Arcane Explosion|any|From 14, once the tank has them all: stand next to the pack, and press it again and again. It reaches 10 yards.
+tip|arcane-dps,arcane-group-dps|pack|spell|Blood Fury|orc|10% more spell power for 15 seconds. Good on a big pack, or a boss. 2 minute wait.
+
+# Dungeons: sheep, casters and curses
+
+when|frost-dps,frost-group-dps,frost-aoe-dps,arcane-dps,arcane-group-dps,fire-dps,fire-group-dps|group|Helping the group|Take one enemy out of the fight, and stop the spells that hurt.
+tip|frost-dps,frost-group-dps,frost-aoe-dps,arcane-dps,arcane-group-dps,fire-dps,fire-group-dps|group|macro|mouseover-polymorph|any|From 8, not on Skull: a sheep for 20 seconds, up to 50 at level 60. One at a time, and only animals and people (humanoids).
+tip|frost-dps,frost-group-dps,frost-aoe-dps,arcane-dps,arcane-group-dps,fire-dps,fire-group-dps|group|do|Don't wake the sheep|any|Any damage ends it, so keep area spells away from it. A sheep also heals fast, so pick one nobody has hit yet.
+tip|frost-dps,frost-group-dps,frost-aoe-dps,arcane-dps,arcane-group-dps,fire-dps,fire-group-dps|group|macro|counterspell|any|From 24: stops an enemy's spell, and that kind of magic for 10 seconds. It makes a lot of threat, so tank first.
+tip|frost-dps,frost-group-dps,frost-aoe-dps,arcane-dps,arcane-group-dps,fire-dps,fire-group-dps|group|spell|Remove Lesser Curse|any|From 18: takes a curse off a friend. Click the friend first.
+
+when|frost-dps,frost-group-dps,frost-aoe-dps,arcane-dps,arcane-group-dps,fire-dps,fire-group-dps|trouble|When it goes wrong|You can't take many hits. Bring the enemy to the tank, or freeze it.
+tip|frost-dps,frost-group-dps,frost-aoe-dps,arcane-dps,arcane-group-dps,fire-dps,fire-group-dps|trouble|do|Walk to the tank|any|An enemy on you? Stop casting and bring it to the tank. If you run away, the tank can't reach it.
+tip|frost-dps,frost-group-dps,frost-aoe-dps,arcane-dps,arcane-group-dps,fire-dps,fire-group-dps|trouble|spell|Frost Nova|any|From 10: freezes all enemies near you for up to 8 seconds. Then step away. Not when the tank has them.
+tip|frost-dps,frost-group-dps,frost-aoe-dps,arcane-dps,arcane-group-dps,fire-dps,fire-group-dps|trouble|macro|blink|any|From 20: 20 yards the way you face, and out of a stun or a root. Look first: not into new enemies.
+tip|frost-dps|trouble|macro|ice-block|any|A talent, from about 43: nothing can hurt you for 10 seconds, but you can't act. 5 minute wait.
+tip|frost-group-dps|trouble|macro|ice-block|any|A talent, from about 31: nothing can hurt you for 10 seconds, but you can't act. 5 minute wait.
+tip|frost-aoe-dps|trouble|macro|ice-block|any|A talent, from about 40: nothing can hurt you for 10 seconds, but you can't act. 5 minute wait.
+tip|frost-dps,frost-group-dps,frost-aoe-dps,arcane-dps,arcane-group-dps,fire-dps,fire-group-dps|trouble|macro|mouseover-polymorph|any|One loose enemy, and the tank is busy? Make it a sheep, and tell the group not to hit it.
+
+when|frost-dps,frost-group-dps,frost-aoe-dps,arcane-dps,arcane-group-dps,fire-dps,fire-group-dps|mana|Saving mana|Spend your mana on bosses and big packs, not on small pulls.
+tip|frost-dps,frost-group-dps,frost-aoe-dps,arcane-dps,arcane-group-dps,fire-dps,fire-group-dps|mana|spell|Shoot|any|Your wand is free. Use it on one or two weak enemies: your mana comes back 5 seconds after your last spell.
+tip|frost-dps,frost-group-dps,frost-aoe-dps,arcane-dps,arcane-group-dps,fire-dps,fire-group-dps|mana|do|Use a mana gem|any|From 28: Conjure Mana Agate makes one. Click it in a fight once you've lost as much mana as it gives, then make a new one.
+tip|frost-dps,frost-group-dps,frost-aoe-dps,arcane-dps,arcane-group-dps,fire-dps,fire-group-dps|mana|spell|Evocation|any|From 20: 8 seconds, and a lot of mana comes back. Use it when you're low, between pulls if you can. 8 minute wait.
+tip|frost-dps,frost-group-dps,frost-aoe-dps,arcane-dps,arcane-group-dps,fire-dps,fire-group-dps|mana|do|Drink between pulls|any|Whenever you're not near full. Say so in chat, and the tank will wait.
+tip|frost-dps,frost-group-dps,frost-aoe-dps,arcane-dps,arcane-group-dps,fire-dps,fire-group-dps|mana|spell|Cannibalize|undead|Next to a dead humanoid or undead: 10 seconds, and it brings back health and mana. 2 minute wait.
+tip|frost-dps,frost-group-dps,frost-aoe-dps,arcane-dps,arcane-group-dps,fire-dps,fire-group-dps|mana|spell|Read Leyline|skyborne-high-order|Between pulls: your health and mana come back faster for 15 seconds. Twice as good near a ley line. 2 minute wait.
+
+# Solo
+
+when|frost-solo,frost-group-solo,frost-aoe-solo,arcane-solo,arcane-group-solo,fire-solo,fire-group-solo|pull|Before each fight|One enemy at a time, from as far away as you can.
+tip|frost-solo,frost-group-solo,frost-aoe-solo,arcane-solo,arcane-group-solo,fire-solo,fire-group-solo|pull|do|Make food and water|any|When you log in, make plenty: Conjure Water from 4, Conjure Food from 6. Log out for over 15 minutes, and they're gone.
+tip|frost-solo,frost-group-solo,frost-aoe-solo,arcane-solo,arcane-group-solo,fire-solo,fire-group-solo|pull|macro|buffs|any|With no friend selected it's your armor: Ice Armor from 30, Mage Armor from 34. Select yourself for Arcane Intellect.
+tip|frost-solo|pull|spell|Ice Barrier|any|A talent, from about 42: before a harder fight. While it holds, hits don't slow your spells, and Frost hits harder.
+tip|frost-group-solo|pull|spell|Ice Barrier|any|A talent, from about 42: before a harder fight. While it holds, hits don't slow your spells.
+tip|frost-aoe-solo|pull|spell|Ice Barrier|any|A talent, from about 52: before a harder fight. While it holds, hits don't slow your spells.
+tip|frost-solo,frost-group-solo,frost-aoe-solo,arcane-solo,arcane-group-solo,fire-solo,fire-group-solo|pull|do|Start from far away|any|Most of your spells reach 30 yards. The enemy loses health while it walks to you.
+
+when|frost-solo,frost-group-solo,frost-aoe-solo|one|One enemy|Slow it, freeze it, and hit it hard before it reaches you.
+tip|frost-solo|one|spell|Frostbolt|any|From 4: start with it, and keep casting. It slows the enemy, and from about 17 it can freeze it too.
+tip|frost-group-solo,frost-aoe-solo|one|spell|Frostbolt|any|From 4: start with it, and keep casting. It slows the enemy, so you get a few more before it reaches you.
+tip|frost-solo|one|spell|Ice Lance|any|A talent, from 22: on a frozen enemy, or when Fingers of Frost lights up (from about 32). Four times the damage.
+tip|frost-group-solo|one|spell|Ice Lance|any|A talent, from 22: on a frozen enemy, or when Fingers of Frost lights up. Four times the damage.
+tip|frost-aoe-solo|one|spell|Ice Lance|any|A talent, from about 34: on a frozen enemy, or when Fingers of Frost lights up. Four times the damage.
+tip|frost-solo,frost-group-solo,frost-aoe-solo|one|spell|Frost Nova|any|From 10. It's next to you, and not nearly dead? Freeze it, walk away at once, and go on with Frostbolt.
+tip|frost-solo|one|spell|Cone of Cold|any|From 26: when it's frozen, with Fingers of Frost, or at 3 stacks or more of Winter's Chill (from about 37). It slows too.
+tip|frost-group-solo|one|spell|Cone of Cold|any|From 26: when it's frozen, or with Fingers of Frost. Or at 3 stacks of Winter's Chill, from about 39.
+tip|frost-aoe-solo|one|spell|Cone of Cold|any|From 26: when it's frozen, or with Fingers of Frost lit up.
+tip|frost-solo,frost-group-solo,frost-aoe-solo|one|spell|Fire Blast|any|From 6, until you have Ice Lance: when it's almost on you, or nearly dead. After that the two share one wait.
+tip|frost-solo,frost-group-solo,frost-aoe-solo|one|spell|Shoot|any|Nearly dead, or are you low on mana? Use your wand: it's free, and hits on you don't slow it down.
+
+when|arcane-solo|one|One enemy|Slow it first, then Arcane Missiles whenever they're free.
+tip|arcane-solo|one|spell|Frostbolt|any|From 4: start with it. It slows the enemy, and it can light up Missile Barrage.
+tip|arcane-solo|one|spell|Arcane Missiles|any|From 8, after Frostbolt. Missile Barrage lit up (a talent, from about 16)? Cast it now: it's free and twice as fast.
+tip|arcane-solo|one|spell|Arcane Wrath|any|A talent, from about 26: whenever it's ready, every 6 seconds.
+tip|arcane-solo|one|macro|fire-then-arcane-blast|any|Fire Blast until 21, to finish an enemy. Then it's Arcane Blast: once or twice, to light up Missile Barrage.
+tip|arcane-solo|one|do|Stop at 2 Blasts|any|Each Arcane Blast costs more than the last. Nothing lit up after 2? Cast Arcane Missiles anyway.
+tip|arcane-solo|one|spell|Frost Nova|any|From 10. It's next to you, and not nearly dead? Freeze it, walk away at once, and go on casting.
+tip|arcane-solo|one|spell|Shoot|any|Nearly dead, or are you low on mana? Use your wand: it's free, and hits on you don't slow it down.
+
+when|arcane-group-solo|one|One enemy|Arcane Blast once or twice, then Arcane Missiles when they're free.
+tip|arcane-group-solo|one|macro|frostbolt-then-arcane-blast|any|Start with it. Frostbolt until 20: it slows. Then it's Arcane Blast: once or twice, as each costs more than the last.
+tip|arcane-group-solo|one|spell|Arcane Missiles|any|From 8. Best when Missile Barrage lights up (a talent, from about 15): it's free and twice as fast.
+tip|arcane-group-solo|one|spell|Arcane Wrath|any|A talent, from 25: whenever it's ready, every 6 seconds.
+tip|arcane-group-solo|one|spell|Fire Blast|any|From 6: when it's almost on you, or nearly dead. From 60, whenever it's ready: each hit is a stack of Heating Up.
+tip|arcane-group-solo|one|spell|Frost Nova|any|From 10. It's next to you, and not nearly dead? Freeze it, walk away at once, and go on casting.
+tip|arcane-group-solo|one|macro|wand-then-pyroblast|any|Your wand until 60: to finish an enemy, for free. Then it's Pyroblast: only at 3 stacks of Heating Up.
+
+when|fire-solo,fire-group-solo|one|One enemy|Fire reaches far: have it nearly dead before it gets to you.
+tip|fire-solo|one|spell|Pyroblast|any|A talent, from about 21: start with it, 6 seconds from far away. From about 26, also at 3 stacks of Heating Up, when it's fast.
+tip|fire-group-solo|one|spell|Pyroblast|any|A talent, from about 23: start with it, 6 seconds from far away. From about 28, also at 3 stacks of Heating Up, when it's fast.
+tip|fire-solo,fire-group-solo|one|spell|Fireball|any|Your main spell: start with it, and keep casting while the enemy walks to you.
+tip|fire-solo|one|spell|Fire Blast|any|From 6: when it's almost on you, or nearly dead. From about 26, whenever it's ready: each hit is a stack of Heating Up.
+tip|fire-group-solo|one|spell|Fire Blast|any|From 6: when it's almost on you, or nearly dead. From about 28, whenever it's ready: each hit is a stack of Heating Up.
+tip|fire-solo,fire-group-solo|one|spell|Frost Nova|any|From 10. It's next to you, and not nearly dead? Freeze it, walk away at once, and go on with Fireball.
+tip|fire-solo|one|spell|Arcane Missiles|any|Only when Missile Barrage lights up (a talent, from about 35): then it's free and twice as fast.
+tip|fire-group-solo|one|macro|wand-then-arcane-missiles|any|Nearly dead, or low on mana? Your wand, until 50. Then it's Arcane Missiles: only when Missile Barrage lights up.
+tip|fire-solo|one|spell|Shoot|any|Nearly dead, or are you low on mana? Use your wand: it's free, and hits on you don't slow it down.
+
+when|frost-solo,frost-group-solo,frost-aoe-solo,arcane-solo,arcane-group-solo,fire-solo,fire-group-solo|many|Two or more, or a caster|Freeze them, make one a sheep, and kill the other.
+tip|frost-solo,frost-group-solo,frost-aoe-solo,arcane-solo,arcane-group-solo,fire-solo,fire-group-solo|many|spell|Frost Nova|any|From 10, first: it freezes all of them near you for up to 8 seconds. Then step away.
+tip|frost-solo,frost-group-solo,frost-aoe-solo,arcane-solo,arcane-group-solo,fire-solo,fire-group-solo|many|macro|mouseover-polymorph|any|From 8. Point at the second one: it's a sheep for 20 seconds, up to 50 at level 60. Only animals and people (humanoids).
+tip|frost-solo,frost-group-solo,frost-aoe-solo,arcane-solo,arcane-group-solo,fire-solo,fire-group-solo|many|do|Don't hit the sheep|any|Any damage ends it. Kill the other one, drink if there's time, then start on the sheep. It heals fast while it's a sheep.
+tip|frost-solo,frost-group-solo,frost-aoe-solo,fire-solo,fire-group-solo|many|spell|Cone of Cold|any|From 26: slows everything in front of you, so you can keep walking away.
+tip|frost-solo,frost-group-solo,frost-aoe-solo,arcane-solo,arcane-group-solo,fire-solo,fire-group-solo|many|macro|counterspell|any|From 24, a caster: stops its spell, and that kind of magic for 10 seconds. Best on a healer.
+tip|frost-solo,arcane-solo,arcane-group-solo,fire-solo,fire-group-solo|many|do|Three or more? Leave|any|You can only sheep one. Freeze them, and go before your mana is gone.
+tip|frost-group-solo|many|do|Three or more? Leave|any|You can only sheep one, so freeze them and go.
+tip|frost-aoe-solo|many|do|Three or more? Leave|any|You can only sheep one, so freeze them and go. From about 24 you can fight packs: see AoE farming.
+
+# AoE farming (the farming build only)
+
+when|frost-farm|pull|Before the pull|Many enemies at once, but never within their reach.
+tip|frost-farm|pull|do|From about 24|any|You need Blizzard (20) and its slow (Improved Blizzard, done at about 24). Until then, use the Solo page.
+tip|frost-farm|pull|do|Pick the right ones|any|Enemies that have to walk to you, lower level than you, and close together. No casters or archers.
+tip|frost-farm|pull|spell|Ice Armor|any|From 30, and Frost Armor before: it slows what hits you. Cast it by hand, as your Buffs button is Mage Armor from 34.
+tip|frost-farm|pull|spell|Ice Barrier|any|A talent, from about 52: just before you start. While it holds, hits don't cut your Blizzard short.
+tip|frost-farm|pull|do|Fill your mana|any|Blizzard costs a lot. Start each pack near full.
+
+when|frost-farm|pack|The pack is coming|Slow them, freeze them, walk away, and start again.
+tip|frost-farm|pack|spell|Shoot|any|Gather them: walk close so they follow, and hit the far ones with your wand. Three at first, more when it goes well.
+tip|frost-farm|pack|spell|Blizzard|any|On the ground they have to cross to get to you. It slows them the whole way. Stand still while it falls.
+tip|frost-farm|pack|spell|Frost Nova|any|When they reach you: all of them freeze, for up to 8 seconds.
+tip|frost-farm|pack|do|Walk away, then again|any|Go as far as you can, turn around, and cast Blizzard on them again. It can end the freeze early, but it slows them.
+tip|frost-farm|pack|spell|Cone of Cold|any|From 26, when they're close and Frost Nova isn't ready: it hits and slows all in front of you. Then walk.
+
+when|frost-farm|finish|Nearly dead|Quick hits now: they won't live through another Blizzard.
+tip|frost-farm|finish|spell|Arcane Explosion|any|It hits all within 10 yards of you, and you can walk while you press it. Only when they're slowed or frozen.
+tip|frost-farm|finish|spell|Ice Lance|any|A talent, from about 34: for the last one or two, frozen or with Fingers of Frost lit up.
+tip|frost-farm|finish|spell|Shoot|any|One left with a little health? Your wand is free.
+
+# Solo and farming: after the fight, and getting away
+
+when|frost-solo,frost-group-solo,frost-aoe-solo,frost-farm,arcane-solo,arcane-group-solo,fire-solo,fire-group-solo|rest|Between fights|A full mana bar is your best protection.
+tip|frost-solo,frost-group-solo,frost-aoe-solo,frost-farm,arcane-solo,arcane-group-solo,fire-solo,fire-group-solo|rest|spell|Evocation|any|From 20: when you're low, and it's ready. 8 seconds, and a lot of mana comes back. Don't save it. 8 minute wait.
+tip|frost-solo,frost-group-solo,frost-aoe-solo,frost-farm,arcane-solo,arcane-group-solo,fire-solo,fire-group-solo|rest|do|Drink at half mana|any|Your water is free, so never start a fight without mana for Frost Nova and Blink.
+tip|frost-solo,frost-group-solo,frost-aoe-solo,frost-farm,arcane-solo,arcane-group-solo,fire-solo,fire-group-solo|rest|spell|Cannibalize|undead|Next to a dead humanoid or undead: 10 seconds, and it brings back health and mana. 2 minute wait.
+tip|frost-solo,frost-group-solo,frost-aoe-solo,frost-farm,arcane-solo,arcane-group-solo,fire-solo,fire-group-solo|rest|spell|Read Leyline|skyborne-high-order|Your health and mana come back faster for 15 seconds, twice as fast near a ley line. 2 minute wait.
+tip|frost-solo,frost-group-solo,frost-aoe-solo,arcane-solo,arcane-group-solo,fire-solo,fire-group-solo|rest|do|Buy a better wand|any|Until about 20 it does as much as your spells, for free. Look at the auction house at 5 and 13.
+tip|frost-solo,frost-group-solo,frost-aoe-solo,frost-farm,arcane-solo,arcane-group-solo,fire-solo,fire-group-solo|rest|do|Eat cooked food|any|The food buff gives 5% more experience from kills.
+
+when|frost-solo,frost-group-solo,frost-aoe-solo,frost-farm,arcane-solo,arcane-group-solo,fire-solo,fire-group-solo|trouble|Getting away|Leave while you still have mana for Frost Nova and Blink.
+tip|frost-solo,frost-group-solo,frost-aoe-solo,frost-farm,arcane-solo,arcane-group-solo,fire-solo,fire-group-solo|trouble|spell|Frost Nova|any|From 10, first: they're stuck for up to 8 seconds. Don't hit them, as damage can free them.
+tip|frost-solo,frost-group-solo,frost-aoe-solo,frost-farm,arcane-solo,arcane-group-solo,fire-solo,fire-group-solo|trouble|macro|blink|any|From 20: turn away from them, then press it. 20 yards at once, and it frees you from a stun or a root.
+tip|frost-solo|trouble|macro|ice-block|any|A talent, from about 43: nothing can hurt you for 10 seconds, but you can't act. Time for Frost Nova to come back.
+tip|frost-group-solo|trouble|macro|ice-block|any|A talent, from about 31: nothing can hurt you for 10 seconds, but you can't act. Then run.
+tip|frost-aoe-solo|trouble|macro|ice-block|any|A talent, from about 40: nothing can hurt you for 10 seconds, but you can't act. Then run.
+tip|frost-farm|trouble|macro|ice-block|any|A talent, from about 40: nothing can hurt you for 10 seconds, but you can't act. Time for Frost Nova to come back.
+tip|frost-solo|trouble|spell|Cold Snap|any|A talent, from about 34: Frost Nova and your other Frost spells are ready again at once. 10 minute wait.
+tip|frost-group-solo,frost-aoe-solo,frost-farm|trouble|spell|Cold Snap|any|A talent, from about 32: Frost Nova and your other Frost spells are ready again at once. 10 minute wait.
+tip|frost-solo,frost-group-solo,frost-aoe-solo,frost-farm,arcane-solo,arcane-group-solo,fire-solo,fire-group-solo|trouble|macro|mouseover-polymorph|any|Only one after you? Make it a sheep and walk off. It can't follow you as a sheep.
+tip|frost-solo,frost-group-solo,frost-aoe-solo,frost-farm,arcane-solo,arcane-group-solo,fire-solo,fire-group-solo|trouble|do|Drink a health potion|any|Always carry some. It works even when you have no mana left.
+tip|frost-solo,frost-group-solo,frost-aoe-solo,frost-farm,arcane-solo,arcane-group-solo,fire-solo,fire-group-solo|trouble|do|Run early|any|Run back the way you came, where the enemies are dead already. Not deeper in.

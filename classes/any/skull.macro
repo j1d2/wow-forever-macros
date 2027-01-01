@@ -1,0 +1,13 @@
+name: Skull on mouseover or target
+button: Skull
+class: any
+category: party
+races: any
+level: 1
+tree: any
+icon: INV_Misc_Bone_HumanSkull_01
+use: dungeons, raids
+status: untested
+about: Puts the skull on the unit under your mouse, else your target. Pressing again never takes it off.
+---
+/tm [@mouseover,exists][] !8

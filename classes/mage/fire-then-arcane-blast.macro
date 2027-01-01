@@ -1,0 +1,15 @@
+name: Fire Blast, then Arcane Blast
+button: Blast
+class: mage
+races: any
+level: 6
+tree: arcane
+use: leveling
+status: untested
+about: Fire Blast until you take Arcane Blast (an Arcane talent, about level 21); then Playbook offers an Update to Arcane Blast on the same key.
+---
+#showtooltip
+/cast Fire Blast
+--- level 21
+#showtooltip
+/cast Arcane Blast

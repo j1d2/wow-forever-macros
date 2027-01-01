@@ -1,0 +1,12 @@
+name: Renew (target or you)
+button: Renew
+class: priest
+races: any
+level: 8
+tree: any
+use: leveling, dungeons
+status: untested
+about: Renew on the friend you selected; with an enemy selected, on whoever it's attacking; else you.
+---
+#showtooltip Renew
+/cast [help,nodead][@targettarget,help,nodead][@player] Renew

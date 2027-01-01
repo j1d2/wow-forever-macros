@@ -1,0 +1,15 @@
+name: Mend, call or revive your pet
+button: Pet
+class: hunter
+races: any
+level: 10
+tree: any
+use: leveling, dungeons
+status: untested
+about: Heals your pet (from 12), calls it when it's away, revives it when it's dead. A second press doesn't stop the heal.
+---
+#showtooltip
+/cast [@pet,dead] Revive Pet; [nopet] Call Pet
+--- level 12
+#showtooltip
+/cast [@pet,dead] Revive Pet; [nopet] Call Pet; [nochanneling] Mend Pet

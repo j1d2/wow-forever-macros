@@ -1,0 +1,17 @@
+# The nine classes of World of Warcraft: Forever (same source as races.txt).
+#
+# Talent trees: the three trees per class that Wowhead's Forever class guides use
+# (https://www.wowhead.com/forever/guide/classes/<class>/<tree>/..., read 2026-12-21, patch 1.60.1).
+# A macro's "tree:" field takes a tree's slug: its name in lower case, spaces as hyphens
+# (beast-mastery).
+#
+# slug|name|trees (comma separated)
+druid|Druid|Balance,Feral,Restoration
+hunter|Hunter|Beast Mastery,Marksmanship,Survival
+mage|Mage|Arcane,Fire,Frost
+paladin|Paladin|Holy,Protection,Retribution
+priest|Priest|Discipline,Holy,Shadow
+rogue|Rogue|Assassination,Combat,Subtlety
+shaman|Shaman|Elemental,Enhancement,Restoration
+warlock|Warlock|Affliction,Demonology,Destruction
+warrior|Warrior|Arms,Fury,Protection

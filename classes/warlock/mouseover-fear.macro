@@ -1,0 +1,13 @@
+name: Mouseover Fear
+button: Mouseover Fear
+class: warlock
+races: any
+level: 8
+tree: any
+use: leveling, dungeons
+status: untested
+about: Stops your cast and Fears the enemy under your mouse, or your target.
+---
+#showtooltip Fear
+/stopcasting
+/cast [@mouseover,harm,nodead][] Fear

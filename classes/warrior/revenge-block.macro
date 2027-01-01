@@ -1,0 +1,24 @@
+name: Revenge and Shield Block
+button: Revenge Block
+class: warrior
+races: any
+level: 14
+tree: any
+use: leveling, dungeons
+status: untested
+about: Keep pressing it in Defensive Stance: Shield Block, then Revenge when it lights up. From 25, alone, it Charges first (Vanguard talent).
+---
+#showtooltip Revenge
+/startattack
+/cast Revenge
+--- level 16
+#showtooltip Revenge
+/startattack
+/cast [equipped:Shields] Shield Block
+/cast Revenge
+--- level 25
+#showtooltip Revenge
+/startattack
+/cast [nocombat,nogroup] Charge
+/cast [equipped:Shields] Shield Block
+/cast Revenge

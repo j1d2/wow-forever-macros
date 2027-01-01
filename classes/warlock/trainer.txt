@@ -1,0 +1,67 @@
+# What to buy from the warlock's class trainer, and why. One row per spell; it covers every rank
+# in data/trainer/warlock.txt. Playbook's Trainer screen and the class page show it by level.
+# tools/macros.lua checks that every spell the trainer teaches has a row, and that a spell on a
+# key (keys.txt) or in a warlock macro is "train". The how-learned of rank 1 (start, class quest)
+# comes from data/spells/warlock.txt. A talent's spell shows only in builds that take it.
+#
+# The usual verdicts follow the Affliction plan in talents.txt and the 13-key plan in keys.txt,
+# from the train and skip lists in Wowhead's Forever leveling guides (modified 2026-12-22). Numbers
+# are from the trainer data's tooltips; the why lines are ours. Demon spells come from the Demon
+# Trainer as Grimoires, so they aren't here.
+#
+# A row ending in |<build slugs> is that spell's verdict for those talent builds (talents.txt):
+# Demonology buys Searing Pain (Demonic Brand) and a Firestone until 36; Destruction's Dungeon
+# build fills with Shadow Bolt until Incinerate and goes back to a Firestone at 40.
+#
+# spell|name|train or skip|why (one short sentence, 140 letters at most)[|builds]
+spell|Immolate|train|Burns a mob over time; on your Q key for mobs with a lot of health. Each rank hits harder.
+spell|Shadow Bolt|train|Two of your macros cast it, and Nightfall makes it instant. Each rank hits harder.
+spell|Shadow Bolt|train|Your filler until Incinerate at 40. Each rank hits harder.|destruction,destruction-group
+spell|Demon Skin|train|Armor and health regeneration for 30 minutes. Demon Armor replaces it at 20.
+spell|Summon Imp|train|Your first demon. In dungeons its Blood Pact adds Stamina for the group.
+spell|Corruption|train|Your main DoT: on every mob. Each rank hits harder.
+spell|Curse of Weakness|skip|Makes one enemy hit softer. Your demon can take the hits, and Curse of the Elements is the better curse.
+spell|Life Tap|train|Trade health for mana, at any time. Each rank gives more.
+spell|Bane of Agony|train|A DoT that ramps up: on every mob that lives a while. Each rank hits harder.
+spell|Fear|train|Holds a second mob out of the fight for up to 20 seconds. Later ranks last longer.
+spell|Summon Voidwalker|train|From the level 10 class quest: your tank until the Sayaad.
+spell|Drain Soul|train|Finish a mob with it for a Soul Shard. Rank 1 is enough for shards; later ranks only add damage.
+spell|Create Healthstone|train|A free instant heal; make a new one whenever you've used it. Each rank heals more.
+spell|Health Funnel|train|Heals your demon; it's on your R key. Each rank heals more.
+spell|Drain Life|train|Your filler from rank 3 at 30: it hurts the mob and heals you. Each rank drains more.
+spell|Curse of Recklessness|skip|A cursed mob won't flee, but it also ignores your Fear. Rank 1 at most.
+spell|Unending Breath|skip|Only for underwater quests. Buy it when one needs it.
+spell|Create Soulstone|train|Lets you come back to life where you died. Each rank brings you back with more.
+spell|Searing Pain|skip|A fast Fire nuke, but it makes a lot of threat. Your wand or Drain Life does the job.
+spell|Searing Pain|train|With Demonic Brand, it brands your demon's target. Keep it current.|demonology,demonology-group
+spell|Ritual of Summoning|train|Summons a group member to the dungeon: in Forever, Meeting Stones don't summon.
+spell|Demon Armor|train|Replaces Demon Skin at 20: more armor, health regeneration and Shadow resistance.
+spell|Summon Succubus|train|From the level 20 class quest: your main demon from 20. Same spells as the Incubus.
+spell|Summon Incubus|train|From the level 20 class quest: your main demon from 20. Same spells as the Succubus.
+spell|Rain of Fire|skip|Hellfire is your area spell.
+spell|Curse of the Elements|train|Magic damage taken goes up 4% (6% at 30, 8% at 40, 10% at 50). Worth casting first from 40, once mobs live longer.
+spell|Eye of Kilrogg|skip|Scouts ahead. Not needed to level.
+spell|Drain Mana|skip|Only works on enemies with mana, and you already have Life Tap.
+spell|Sense Demons|skip|Marks demons on your minimap. Handy for a quest to kill some, and little else.
+spell|Shadowburn|train|A Destruction talent: its ranks hit harder.
+spell|Detect Invisibility|skip|Few enemies you meet are invisible.
+spell|Curse of Tongues|skip|Slows enemy casting. For caster mobs and player-versus-player.
+spell|Banish|skip|Locks one demon or elemental away for a while. Buy it if your group needs it.
+spell|Create Firestone|skip|A Fire weapon enchant. Your damage is mostly Shadow; Spellstone from 36 is better.
+spell|Create Firestone|train|A Fire weapon enchant for Immolate and Searing Pain until Spellstone at 36.|demonology,demonology-group
+spell|Create Firestone|train|A Fire weapon enchant: use it until 36, and again from 40 when Incinerate makes most of your damage Fire.|destruction,destruction-group
+spell|Summon Felhunter|train|From the level 30 class quest: against casters, and it removes magic from you.
+spell|Subjugate Demon|skip|Controls an enemy demon. You have one of your own already.
+spell|Hellfire|train|Burns everything around you, and you too. Your area spell in dungeons.
+spell|Shadow Ward|skip|Absorbs Shadow damage. Rarely needed while leveling.
+spell|Conflagrate|train|A Destruction talent: its ranks hit harder.
+spell|Create Spellstone|train|A Shadow weapon enchant from 36: your Shadow spells hit harder and cast slightly faster.
+spell|Siphon Life|train|An Affliction talent: its ranks drain more.
+spell|Howl of Terror|train|Makes up to 5 enemies near you flee: your way out when too many reach you.
+spell|Death Coil|train|An instant escape: the mob runs for 3 seconds and you heal for the damage.
+spell|Soul Fire|skip|A long cast that costs a Soul Shard each time.
+spell|Inferno|train|From the level 50 class quest: stuns nearby enemies and summons an Infernal, once an hour.
+spell|Incinerate|train|A Destruction talent: your filler from 40, and its ranks hit harder.
+spell|Bane of Doom|skip|Comes at 60, and it takes a minute to hit: too slow for leveling.
+spell|Ritual of Doom|skip|From a class quest at 60. Not needed to level.
+spell|Soul Fire|train|With Decimation it's cheap and quick on an enemy under 35% health. Each rank hits harder.|demonology-group

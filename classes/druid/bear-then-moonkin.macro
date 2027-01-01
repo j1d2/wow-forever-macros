@@ -1,0 +1,15 @@
+name: Bear Form, then Moonkin Form
+button: Moonkin
+class: druid
+races: any
+level: 10
+tree: balance
+use: leveling
+status: untested
+about: Bear Form for packs until you take Moonkin Form (Balance talent, 40); then an Update to Moonkin Form. It blocks heals: leave it to heal.
+---
+#showtooltip
+/cast Bear Form
+--- level 40
+#showtooltip
+/cast Moonkin Form

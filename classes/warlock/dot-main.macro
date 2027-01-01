@@ -1,0 +1,17 @@
+name: DoT main button
+button: DoT Main
+class: warlock
+races: any
+level: 8
+tree: affliction, demonology
+use: leveling
+status: untested
+about: First, then again after Corruption (G): demon in, Bane of Agony, wand (stop once it starts). From 30, Drain Life, not the wand.
+---
+#showtooltip
+/petattack
+/castsequence reset=target/combat Bane of Agony, !Shoot, !Shoot, !Shoot, !Shoot
+--- level 30
+#showtooltip
+/petattack
+/castsequence [nochanneling] reset=target/combat Bane of Agony, Drain Life, Drain Life, Drain Life, Drain Life

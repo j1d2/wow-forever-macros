@@ -1,0 +1,67 @@
+# Key plans for the rogue: which ability goes on which key. Checked by tools/macros.lua, and
+# made into the class page's Key plan section and Playbook's Key Plans screen. The format is in
+# CONTRIBUTING.md ("Add or change a key plan").
+#
+# A starting plan for 10 keys and no Shift or Ctrl, the same layout as the other classes
+# (2026-12-22), from Wowhead's Forever Combat leveling guide. No player has tried it yet.
+plan|ten|13 keys, no modifiers
+ease|ten|2,3,4,1,E,F,Q,R,G,5,T,6,`
+move|ten|W,A,S,D
+bar|ten|1,2,3,4,5,6
+role|fight|Fighting|none
+role|stealth|Stealth|stance:1
+key|ten|fight|2|spell|Sinister Strike|any|Your builder: spam it.
+key|ten|fight|3|spell|Eviscerate|any|Spend combo points when the mob is close to death.
+key|ten|fight|4|spell|Slice and Dice|any|With as few combo points as possible, when another mob is nearby.
+key|ten|fight|1|spell|Shank|any|From 24: on cooldown, for its Energy back.
+key|ten|fight|5|spell|Vanish|any|From 22: your way out of a fight gone wrong.
+key|ten|stealth|2|macro|opener|any|
+key|ten|stealth|3|macro|pick-pocket-cheap-shot|any|
+key|ten|stealth|4|spell|Sap|any|Take a second humanoid out of the fight.
+key|ten|stealth|1|spell|Garrote|any|A bleed opener from behind.
+key|ten|stealth|5|spell|Ambush|any|A big opener from behind.
+key|ten|all|E|spell|Kick|any|Interrupt a caster.
+key|ten|all|F|spell|Gouge|any|Low on Energy? Gouge, step away, and come back with a full bar.
+key|ten|all|Q|macro|stealth-or-riposte|any|
+key|ten|all|R|spell|Evasion|any|Emergency: dodge most attacks for a while.
+key|ten|all|G|spell|Sprint|any|Run fast: get away, or catch up.
+
+# Keys for the other talent builds (talents.txt): a row ending in |<builds> replaces the usual row on
+# its key for those builds. Playbook's Key Plans screen follows the build picked on the Talents
+# screen. Both builds keep Cheap Shot, Garrote and Ambush on the Stealth bar.
+# Combat (2026-12-31): Riposte (22) is Q in a fight, where Stealth can't be used. Blade Flurry (32) and
+# Adrenaline Rush (42) are one macro on the ` key: Wowhead's Combat rotation uses the two together. Riposte isn't in the builder's macro: it's dark until a parry, and
+# a dark spell stops the lines under it.
+# Assassination, from Icy Veins' Forever Assassination leveling guide (updated 2026-11-30) and
+# Wowhead's (modified 2026-12-02), read 2026-12-27: Sinister Strike builds from the front until
+# Mutilate at 40. Cold Blood (about 25) goes with Eviscerate on 3, as Forever macro guides have it.
+# Backstab is only on the ` key: it needs the mob's back, and Mutilate is the builder from 40.
+# Subtlety, from Wowhead's Forever Subtlety leveling guide (modified 2026-12-24) and Icy Veins'
+# (updated 2026-11-04), read 2026-12-27: Sinister Strike until Hemorrhage (about 34). Q in
+# combat is Rupture from 26, when Serrated Blades is full. Death Mark (about 44) takes Slice and
+# Dice's 4: the guide's Deep Subtlety rotation drops Slice and Dice for Rupture and Death Mark.
+# Premeditation (about 27) takes Pick Pocket's 3 on the Stealth bar; it doesn't need Stealth, but the
+# guide casts it before the pull. Ghostly Strike has no key: too situational.
+key|ten|all|Q|macro|stealth|any||assassination,assassination-group
+key|ten|fight|2|macro|sinister-strike-then-mutilate|any||assassination,assassination-group
+key|ten|fight|2|macro|sinister-strike-then-hemorrhage|any||subtlety,subtlety-group
+key|ten|fight|3|macro|cold-blood-eviscerate|any||assassination,assassination-group
+key|ten|all|Q|macro|stealth-or-rupture|any||subtlety,subtlety-group
+key|ten|fight|4|macro|slice-then-death-mark|any||subtlety,subtlety-group
+key|ten|stealth|3|macro|pick-pocket-then-premeditation|any||subtlety,subtlety-group
+
+# Three more keys (2026-12-31): 6, T and `, as ten ran out while leveling. Nothing on the ten moved. They hold
+# long cooldowns, emergencies and spells no macro can fold in; 6 is on the main bar, so it can differ
+# per stance or page. Z, X, C, V and B stay with the game, and F1 to F4 are free. What each spell does is from its
+# Forever tooltip; the levels of talents are from talents.txt.
+key|ten|all|T|spell|Kidney Shot|any|From 30: spends your combo points to stun an enemy, 1 second for each point.
+key|ten|fight|6|spell|Blind|any|From 34: an enemy wanders off for 10 seconds, until something hurts it. For a second one, or to get away.
+key|ten|all|`|macro|blade-flurry|any|
+key|ten|all|`|spell|Backstab|any|A strong builder with a dagger, from behind the enemy. Mutilate takes over at 40.|assassination,assassination-group
+key|ten|all|`|spell|Preparation|any|A talent, from about 35: Vanish, Evasion and Sprint are ready again at once. 10 minute wait.|subtlety,subtlety-group
+# Group builds (2027-01-01): Combat takes no Riposte, and takes Cold Blood. Subtlety's rotation puts
+# Garrote back in the middle of a fight with Ghostly Strike, so that gets F, and Gouge moves to 6 (Blind).
+key|ten|all|Q|macro|stealth|any||combat-group
+key|ten|fight|3|macro|cold-blood-eviscerate|any||combat-group
+key|ten|all|F|macro|gouge-then-ghostly|any||subtlety-group
+key|ten|fight|6|spell|Gouge|any|From 6: the enemy stands still for 4 seconds, until something hurts it. It must face you.|subtlety-group

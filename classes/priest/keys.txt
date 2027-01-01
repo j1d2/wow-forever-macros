@@ -1,0 +1,88 @@
+# Key plans for the priest: which ability goes on which key. Checked by tools/macros.lua, and
+# made into the class page's Key plan section and Playbook's Key Plans screen. The format is in
+# CONTRIBUTING.md ("Add or change a key plan").
+#
+# The first plan comes from a player who uses 10 keys and no Shift or Ctrl, with the main bar's
+# page 1 for solo play and page 2 for dungeon healing (2026-12-22). They moved Shield to Q, Fade
+# to E, Scream to R and Renew to key 2 of the heal page (Renew stays on F too, for solo), and
+# wanted Pain before the wand while healing and Cure Disease on G. Fortitude and Inner Fire
+# sit on - and =, keys Playbook doesn't draw (2026-12-24).
+# Heals, Shield and dispels go by the selected friend, else whoever the selected enemy is
+# attacking, else you; never by the mouse, which drifts over other players in a busy fight
+# (2026-12-26). mouseover-renew and mouseover-shield keep their old keys so macros already made
+# stay linked. Pain + Wand left the heal page: a plain wand on 1 saves mana and finishes runners,
+# with Shadow Word: Pain on 5 for dotting a pack. Dispel takes G on both pages; Cure Disease
+# (rare) left the plan for a spare key (2026-12-26), then came back on 6 on both pages, out of
+# the way of the keys pressed most (2026-12-26). Pain is pressed all the time, so it went to R, and the
+# rarely used Scream to G; Dispel took 5 on both pages, and Cannibalize left the plan (2026-12-26).
+plan|ten|13 keys, no modifiers
+ease|ten|2,3,4,1,E,F,Q,R,G,5,T,6,`
+move|ten|W,A,S,D
+bar|ten|1,2,3,4,5,6
+role|solo|Page 1: solo and damage|page:1
+role|heal|Page 2: healing|page:2
+key|ten|solo|2|macro|disc-solo-main|any|
+key|ten|heal|2|macro|renew-then-penance|any|
+key|ten|solo|3|spell|Smite|any|Holy damage while the enemy still has a lot of health.
+key|ten|heal|3|macro|quick-heal|any|
+key|ten|solo|4|macro|mind-blast-then-penance|any|
+key|ten|heal|4|macro|heal|any|
+key|ten|solo|1|spell|Shoot|any|Your wand: free damage, and mana keeps coming back while you shoot.
+key|ten|heal|1|spell|Shoot|any|Your wand: to save mana, finish a runner, or wand the lowest enemy after dotting.
+key|ten|solo|5|macro|dispel-magic|any|
+key|ten|heal|5|macro|dispel-magic|any|
+key|ten|solo|6|macro|cure-disease|any|
+key|ten|heal|6|macro|cure-disease-then-prayer-of-healing|any|
+key|ten|all|Q|macro|mouseover-shield|any|
+key|ten|all|F|macro|mouseover-renew|any|
+key|ten|all|R|spell|Shadow Word: Pain|any|Dot up a pack: R, Tab, R, Tab, then wand the lowest with 1. Skip it when mana is short.
+key|ten|all|E|spell|Fade|any|In a dungeon and an enemy is on you? Fade drops your threat for 10 seconds.
+key|ten|all|G|spell|Psychic Scream|any|Emergency: enemies next to you run in fear. In a dungeon it can pull more.
+
+# At 30 Discipline makes room for two spells (2026-12-27), from Wowhead's Discipline leveling and
+# rotation guides: Penance, a main heal, takes Renew's 2 on the heal page (Renew stays on F) and Mind
+# Blast's 4 on the solo page (from 30 the leveling guide opens
+# with Penance, then wands; its list has no Mind Blast); Prayer of
+# Healing, its group heal, takes Cure Disease's 6 on the heal page (still on 6 of the solo page).
+# Its Solo Main is Disc Main, from the same leveling guide: at 30 Penance opens, then Pain and the
+# wand (no Smite); from 41 Holy Fire opens, then Penance and Smite. Penance has its own line so
+# its cooldown shouldn't hold up the sequence, and [nochanneling] is there to keep a second press from
+# cutting it short; neither is proven in game yet.
+# Keys for the other talent builds (talents.txt): a row ending in |<builds> replaces the usual row on
+# its key for those builds. Playbook's Key Plans screen follows the build picked on the Talents
+# screen. From Wowhead's Forever Holy and Shadow leveling guides' rotations (read 2026-12-27):
+# Holy solos with the same opener as Solo Main, so its solo page stays; on the heal page, key 2
+# becomes Prayer of Mending once taken (about 43; Renew stays on F). Prayer of Healing
+# (30) is on 6 of the heal page, as for Discipline.
+# Greater Heal has no key (Heal covers leveling), nor Holy Nova (the guide's raid build skips it).
+# Shadow opens with Mind Blast,
+# then Pain, Devouring Plague and Mind Flay, and skips Holy damage spells: its own Solo Main on 2
+# (no Holy Fire, no Smite from 22), Smite then Mind Flay on 3, and Devouring Plague on 6 of the
+# solo page in place of Cure Disease (still on 6 of the heal page), and Renew on F becomes
+# Vampiric Embrace at 30: it heals you while you do damage, with no time spent healing (Renew stays
+# on 2 of the heal page; from 42, Shadowform blocks it anyway). Shadowform is cast once, from the
+# spellbook; Silence comes at 57, on T (a dwarf keeps Desperate Prayer there).
+key|ten|heal|2|macro|renew-then-prayer-of-mending|any||holy
+key|ten|solo|2|macro|shadow-solo-main|any||shadow,shadow-group
+key|ten|solo|3|macro|smite-then-mind-flay|any||shadow,shadow-group
+key|ten|solo|6|spell|Devouring Plague|any|From 20: a Shadow DoT on a 24-second cooldown that heals you for the damage it does. Cast it after Pain.|shadow,shadow-group
+key|ten|all|F|macro|renew-then-vampiric-embrace|any||shadow,shadow-group
+key|ten|solo|4|spell|Mind Blast|any|Cast it again whenever it's ready.|holy,shadow,shadow-group,holy-group
+key|ten|heal|2|macro|mouseover-renew|any||shadow,shadow-group
+key|ten|heal|6|macro|cure-disease|any||shadow,shadow-group
+key|ten|solo|2|macro|solo-main|any||holy,holy-group
+
+# The dungeon builds (2026-12-29) keep their tree's keys. Discipline's needs no rows. Holy's has no
+# Prayer of Mending, so 2 of the heal page is Renew, then Greater Heal at 40: Heal's last rank is 34, so Greater Heal is
+# the bigger heal from 40, and the guide's main one at 60. Heal stays on 4 as the cheaper one (its main heal before 60). Its Penance (58) goes on a spare key. Shadow Word: Death is in
+# Shadow's rotation but has no key: it costs 30% of your health when the target lives, and the only
+# key to give up is G, the emergency one.
+key|ten|heal|2|macro|renew-then-greater-heal|any||holy-group
+
+# Three more keys (2026-12-31): 6, T and `, as ten ran out while leveling. Nothing on the ten moved. They hold
+# long cooldowns, emergencies and spells no macro can fold in; 6 is on the main bar, so it can differ
+# per stance or page. Z, X, C, V and B stay with the game, and F1 to F4 are free. What each spell does is from its
+# Forever tooltip; the levels of talents are from talents.txt.
+key|ten|all|T|spell|Desperate Prayer|dwarf|From 10: heals you at once, for no mana, when you're nearly dead. 10 minute wait.
+key|ten|all|T|spell|Silence|human,night-elf,gnome,troll,undead|A talent, close to 60: stops a caster's spell, and it can't cast for 5 seconds.|shadow,shadow-group
+key|ten|all|`|spell|Shackle Undead|any|From 20: holds one undead in place while the group kills the others. Damage frees it.

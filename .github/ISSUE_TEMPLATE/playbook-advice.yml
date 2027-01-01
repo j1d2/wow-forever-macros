@@ -1,0 +1,46 @@
+name: Playbook problem or better advice
+description: A talent, key, trainer choice or How to Play step that's wrong or could be better, or a problem with the Playbook window.
+labels: ["bug"]
+body:
+  - type: markdown
+    attributes:
+      value: |
+        You don't need to know how the addon works. If you play the class and something looks off, say so.
+  - type: dropdown
+    id: screen
+    attributes:
+      label: Which screen
+      options:
+        - How to Play
+        - Key Plans
+        - Talents
+        - Trainer
+        - Something else in the window
+    validations:
+      required: true
+  - type: input
+    id: who
+    attributes:
+      label: Your class, level and build
+      placeholder: "Shaman, level 32, Enhancement for groups"
+    validations:
+      required: true
+  - type: textarea
+    id: wrong
+    attributes:
+      label: What's wrong, and what should it be
+      description: Name the talent, key or step. If you know why your way is better, add that too.
+    validations:
+      required: true
+  - type: input
+    id: version
+    attributes:
+      label: Playbook version
+      description: It's in the game's AddOns list, next to Playbook.
+  - type: checkboxes
+    id: checks
+    attributes:
+      label: Before you submit
+      options:
+        - label: I removed account, character, guild and realm names, emails and IP addresses.
+          required: true

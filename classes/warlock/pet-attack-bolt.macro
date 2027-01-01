@@ -1,0 +1,13 @@
+name: Pet attack and Shadow Bolt
+button: Pet Attack Bolt
+class: warlock
+races: any
+level: 1
+tree: any
+use: leveling
+status: untested
+about: Sends your demon at your target and starts a Shadow Bolt.
+---
+#showtooltip Shadow Bolt
+/petattack
+/cast Shadow Bolt

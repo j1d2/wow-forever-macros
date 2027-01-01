@@ -1,0 +1,181 @@
+# The priest's talent plan: the order to spend talent points in, one step per talent raised.
+# Playbook's Talents screen and the class page show it; tools/macros.lua checks every point
+# against data/talents/priest.txt (row gates, what a talent needs, ranks, 51 points at most).
+#
+# Six builds, so a player can pick the one that fits. Three are Wowhead Forever leveling guides:
+# Discipline (questing, and heals dungeons well too), Holy (leveling with friends) and Shadow (mostly
+# questing alone). Three more are for dungeons, one per tree. Wowhead has no AoE farming build for the priest. Each guide's build has a point order; ours follows it unless a
+# note says otherwise. The why lines are ours.
+#
+# Discipline follows Wowhead's Forever Discipline leveling guide (layout v2, build string
+# 520015031333011-30505110102-005, read 2026-12-24): 28 Discipline, 18 Holy and 5 Shadow. The
+# guide names Wand Specialization, Meditation, Improved Inner Fire and Penance as the must-haves,
+# then Twilight Focus and Divine Fury in Holy. The order up to Spirit Tap follows the guide's
+# point order (as guides/priest.md lists it); the order after that and the why lines are ours.
+# One change from the guide: a player healing dungeons and questing found Inner Focus (a free
+# spell every few minutes) little use before raids, so its point goes to Improved Power Word:
+# Shield, and Inner Focus is the last point, at 60, for raiding (2026-12-26).
+#
+# build|slug|label
+# step|build|talent|rank it goes up to|why (one short sentence, 140 letters at most)
+
+build|discipline|Discipline, for leveling with some healing
+
+step|discipline|Wand Specialization|2|Your wand hits 25% harder. Early on, most of your damage is your wand.
+step|discipline|Power in Light|3|Smite hits 6% harder on targets with your Shadow Word: Pain, and these points open the next row.
+step|discipline|Holy Precision|1|6% more hit with Holy spells, so fewer Smites miss.
+step|discipline|Mental Strength|4|8% more Intellect: a bigger mana pool for healing.
+step|discipline|Meditation|3|Half your mana regeneration keeps going while you cast, so less drinking.
+step|discipline|Improved Power Word: Shield|2|Power Word: Shield absorbs more, and these points open the next row.
+step|discipline|Improved Inner Fire|3|Inner Fire gives 45% more armor and 12 more charges: you live through bigger pulls.
+step|discipline|Improved Power Word: Shield|3|Power Word: Shield absorbs 20% more in all.
+step|discipline|Soul Warding|1|Power Word: Shield's cooldown is 4 seconds shorter and it costs 60% less mana.
+step|discipline|Penance|1|Your key Discipline spell: instant bursts of healing on an ally, or damage on an enemy.
+step|discipline|Twilight Focus|3|A 70% chance that a hit doesn't slow down the spell you're casting.
+step|discipline|Holy Specialization|2|Your Holy spells (heals and Smite) crit 2% more often, and these points open the next row.
+step|discipline|Divine Fury|5|Smite, Holy Fire, Heal and Greater Heal cast 0.5 seconds faster.
+step|discipline|Holy Nova|1|Hits enemies around you and heals your party nearby, with no threat.
+step|discipline|Spirit Tap|5|Double Spirit for 15 seconds after a kill: less drinking between pulls.
+step|discipline|Mental Strength|5|10% more Intellect in all.
+step|discipline|Mental Agility|3|Smite, Holy Fire and instant spells like Shield and Renew cost 10% less mana.
+step|discipline|Power in Light|5|Smite and Penance hit 10% harder on targets with your Holy Fire or Shadow Word: Pain.
+step|discipline|Holy Specialization|5|Your Holy spells crit 5% more often in all.
+step|discipline|Blessed Recovery|1|After a crit or a big hit on you, you heal 8% of that damage back.
+step|discipline|Holy Reach|1|Smite and Holy Fire reach 10% farther; Prayer of Healing and Holy Nova cover 10% more.
+step|discipline|Searing Light|2|5% more Holy damage, and Holy Fire can make your next Holy Nova free.
+step|discipline|Inner Focus|1|For raids: your next spell is free and likelier to crit. Save it for a big heal.
+
+# Holy follows Wowhead's Forever Holy leveling guide (modified 2026-12-09, layout vkndmh, build
+# 02500500133-10505103230021531): 2 Discipline for the wand, the Holy tree down to Prayer of
+# Mending at 34 points, then Discipline for Meditation. The guide says to skip the wand points if
+# you heal dungeons most sessions.
+build|holy|Holy, for leveling with friends
+
+step|holy|Wand Specialization|2|Your wand hits 25% harder: most of your solo damage. Healing dungeons most sessions? The guide skips it.
+step|holy|Holy Specialization|5|Your Holy spells (heals and Smite) crit 5% more often.
+step|holy|Divine Fury|5|Smite, Holy Fire, Heal and Greater Heal cast 0.5 seconds faster.
+step|holy|Inspiration|3|When a heal crits (not Renew), the target gets 25% more armor for 15 seconds: the tank takes less.
+step|holy|Holy Nova|1|Hits enemies around you and heals your party nearby, with no threat.
+step|holy|Twilight Focus|1|A 23% chance that a hit doesn't slow down your cast, and this point opens the next row.
+step|holy|Improved Healing|3|Lesser Heal, Heal, Greater Heal, Penance and Prayer of Mending cost 15% less mana.
+step|holy|Holy Reach|2|Smite and Holy Fire reach 20% farther; Prayer of Healing and Holy Nova cover 20% more.
+step|holy|Spirit of Redemption|1|When you die, you keep casting free heals for 15 seconds. It opens the way to Prayer of Mending.
+step|holy|Spiritual Guidance|5|Your heals grow with your Spirit: up to 25% of it is added to them.
+step|holy|Spiritual Healing|3|Your heals heal 10% more.
+step|holy|Litany of Light|2|Switching between different heals pays back 10% of each heal's base mana cost.
+step|holy|Prayer of Mending|1|Heals a friend the next time they're hit, then jumps to another, up to 5 times.
+step|holy|Twin Disciplines|3|Instant spells like Renew and Shadow Word: Pain do 3% more.
+step|holy|Mental Strength|5|10% more Intellect: a bigger mana pool.
+step|holy|Inner Focus|1|Makes your next spell free and likelier to crit. Save it for a big heal.
+step|holy|Meditation|3|Half your mana regeneration keeps going while you cast, so less drinking.
+step|holy|Twin Disciplines|5|Instant spells do 5% more in all.
+step|holy|Improved Power Word: Shield|3|Power Word: Shield absorbs 20% more.
+
+# Shadow follows Wowhead's Forever Shadow leveling guide (modified 2026-12-07, layout vkndmh,
+# build 02330500003-3-30542201201312051): 2 Discipline for the wand, the Shadow tree down to
+# Shadowform at 33 points, then Discipline and Holy for mana and fewer interrupted casts.
+build|shadow|Shadow, for questing alone
+
+step|shadow|Wand Specialization|2|Your wand hits 25% harder. Early on, most of your damage is your wand.
+step|shadow|Spirit Tap|5|Double Spirit for 15 seconds after a kill: less drinking between pulls.
+step|shadow|Improved Shadow Word: Pain|2|Shadow Word: Pain lasts 6 seconds longer.
+step|shadow|Shadow Reach|2|Your Shadow damage spells reach 20% farther.
+step|shadow|Shadow Focus|1|1% more hit with Shadow spells, and this point opens the next row.
+step|shadow|Mind Flay|1|Channeled Shadow damage over 3 seconds that slows the target by half.
+step|shadow|Improved Mind Flay|2|Each Mind Flay tick hits 35% harder than the one before.
+step|shadow|Shadow Focus|3|3% more hit with Shadow spells, and these points open the next row.
+step|shadow|Shadow Weaving|3|Your Shadow spells make the target take 3% more Shadow damage from you, stacking up to 5 times.
+step|shadow|Vampiric Embrace|1|For 30 seconds your party heals for 10% of the Shadow damage you deal; you heal twice that.
+step|shadow|Improved Mind Blast|1|Mind Blast's cooldown is 0.5 seconds shorter, and this point opens the next row.
+step|shadow|Devouring Contagion|2|Devouring Plague costs half the mana, and a target dying with it spreads it to 2 enemies nearby.
+step|shadow|Improved Mind Blast|4|Mind Blast's cooldown is 2 seconds shorter in all, and these points open the next row.
+step|shadow|Darkness|5|Your Shadow damage is 10% higher.
+step|shadow|Shadowform|1|10% more Shadow damage, Shadow spells cost half, 15% less physical damage taken. No heals while in it.
+step|shadow|Twin Disciplines|3|Instant spells like Shadow Word: Pain and Devouring Plague do 3% more.
+step|shadow|Silent Resolve|3|30% less threat from your spells, and stuns, fears and silences on you are 15% shorter.
+step|shadow|Mental Strength|2|4% more Intellect: a bigger mana pool.
+step|shadow|Meditation|3|Half your mana regeneration keeps going while you cast, so less drinking.
+step|shadow|Twilight Focus|3|A 70% chance that a hit doesn't slow down the spell you're casting.
+step|shadow|Silence|1|Silences an enemy for 5 seconds and stops the spell it's casting.
+step|shadow|Mental Strength|5|10% more Intellect in all.
+
+# Discipline for dungeons follows Wowhead's Forever Discipline dungeon build (layout v2, build
+# 025015021330011531-0150510303, read 2026-12-28): 33 Discipline, 18 Holy. Its point order too, with one
+# change: Inner Focus is the last point, as in the leveling build (a player healing dungeons found it
+# little use before raids). Its raid build drops the wand and Holy Precision.
+build|discipline-group|Discipline, for healing dungeons
+
+step|discipline-group|Wand Specialization|2|Your wand hits 25% harder: free damage while the group is healthy.
+step|discipline-group|Twin Disciplines|3|Instant spells like Renew and Power Word: Shield do 3% more.
+step|discipline-group|Mental Strength|5|10% more Intellect: a bigger mana pool for healing.
+step|discipline-group|Holy Precision|1|6% more hit with Holy spells, so fewer Smites miss. It also counts toward Penance's row.
+step|discipline-group|Meditation|3|Half your mana regeneration keeps going while you cast, so less drinking.
+step|discipline-group|Twin Disciplines|4|Instant spells do 4% more, and this point opens the way to Soul Warding.
+step|discipline-group|Improved Power Word: Shield|3|Power Word: Shield absorbs 20% more.
+step|discipline-group|Soul Warding|1|Power Word: Shield's cooldown is 4 seconds shorter and it costs 60% less mana.
+step|discipline-group|Twin Disciplines|5|Instant spells do 5% more in all, and this point opens Penance's row.
+step|discipline-group|Penance|1|Your key Discipline heal: instant bursts of healing on a friend, or damage on an enemy.
+step|discipline-group|Renewed Hope|5|Heals crit 10% more on a friend you just shielded, and let you shield them again sooner.
+step|discipline-group|Holy Specialization|5|Your Holy spells (heals and Smite) crit 5% more often.
+step|discipline-group|Divine Fury|5|Heal, Greater Heal, Smite and Holy Fire cast 0.5 seconds faster.
+step|discipline-group|Holy Nova|1|Hits enemies around you and heals your party nearby, with no threat. No key.
+step|discipline-group|Inspiration|3|When a heal crits (not Renew), the target gets 25% more armor for 15 seconds: the tank takes less.
+step|discipline-group|Improved Renew|1|Renew heals 5% more, and this point opens the next row.
+step|discipline-group|Improved Healing|3|Lesser Heal, Heal, Greater Heal and Penance cost 15% less mana.
+step|discipline-group|Divine Aegis|3|When a heal crits (not Renew), it also leaves a shield worth 15% of the heal.
+step|discipline-group|Mental Agility|1|Instant spells, Smite and Holy Fire cost 3% less mana, and this point opens Power Infusion.
+step|discipline-group|Power Infusion|1|You and a friend do 20% more spell damage and healing for 15 seconds. No key: click it in a hard fight.
+step|discipline-group|Mental Agility|2|Instant spells, Smite and Holy Fire cost 7% less mana.
+step|discipline-group|Inner Focus|1|Your next spell is free and likelier to crit. Save it for Prayer of Healing or Greater Heal.
+
+# Holy for dungeons follows Wowhead's Forever Holy dungeon build (layout vgakgd, build
+# 005005031330001-0350500303012143, read 2026-12-28): 21 Discipline, 30 Holy. Its point order too, but
+# Inner Focus waits until Penance's row needs its point. The page's two raid builds take Prayer of Mending.
+build|holy-group|Holy, for healing dungeons
+
+step|holy-group|Twin Disciplines|5|Instant spells like Renew and Power Word: Shield do 5% more.
+step|holy-group|Mental Strength|5|10% more Intellect: a bigger mana pool for healing.
+step|holy-group|Meditation|3|Half your mana regeneration keeps going while you cast, so less drinking.
+step|holy-group|Improved Power Word: Shield|3|Power Word: Shield absorbs 20% more.
+step|holy-group|Mental Agility|2|Instant spells like Renew and Shield cost 7% less mana.
+step|holy-group|Improved Renew|3|Renew heals 15% more: keep it rolling on the tank.
+step|holy-group|Holy Specialization|5|Your Holy spells (heals and Smite) crit 5% more often.
+step|holy-group|Divine Fury|5|Heal and Greater Heal cast 0.5 seconds faster.
+step|holy-group|Inspiration|3|When a heal crits (not Renew), the target gets 25% more armor for 15 seconds: the tank takes less.
+step|holy-group|Holy Binding|1|Flash Heal on a friend also heals you for half as much, with no threat.
+step|holy-group|Improved Healing|3|Lesser Heal, Heal, Greater Heal and Penance cost 15% less mana.
+step|holy-group|Litany of Light|2|Switching between different heals pays back 10% of each heal's base mana cost.
+step|holy-group|Spiritual Guidance|3|Your heals grow with your Spirit: up to 15% of it is added to them.
+step|holy-group|Spiritual Healing|3|Your heals heal 10% more.
+step|holy-group|Mental Agility|3|Instant spells cost 10% less mana in all.
+step|holy-group|Inner Focus|1|Your next spell is free and likelier to crit. This point also opens Penance.
+step|holy-group|Penance|1|Instant bursts of healing on a friend, or damage on an enemy. No key: put it on a spare one.
+step|holy-group|Spiritual Guidance|4|Up to 20% of your Spirit is added to your heals.
+step|holy-group|Spirit of Redemption|1|When you die, you keep casting free heals for 15 seconds.
+
+# Shadow for dungeons takes the talents of Wowhead's Forever Shadow dungeon build (layout vgakgd, build
+# 00530200003--40542201251312051, read 2026-12-28): 13 Discipline, 38 Shadow. The order is ours: the
+# guide's spends 13 points in Discipline early, so Mind Flay would wait until 36 and Shadowform until
+# 55. Here Shadow goes first, as in its leveling guide. Its raid build has no Spirit Tap.
+build|shadow-group|Shadow, for dungeons
+
+step|shadow-group|Shadow Focus|3|3% more hit with Shadow spells: dungeon mobs are often above your level.
+step|shadow-group|Spirit Tap|5|Double Spirit for 15 seconds after a kill: in a dungeon, mobs die all the time.
+step|shadow-group|Improved Shadow Word: Pain|2|Shadow Word: Pain lasts 6 seconds longer.
+step|shadow-group|Shadow Reach|2|Your Shadow damage spells reach 20% farther.
+step|shadow-group|Mind Flay|1|Channeled Shadow damage over 3 seconds that slows the target by half.
+step|shadow-group|Improved Mind Flay|2|Each Mind Flay tick hits 35% harder than the one before.
+step|shadow-group|Shadow Focus|4|4% more hit with Shadow spells.
+step|shadow-group|Shadow Weaving|3|Your Shadow spells make the target take 3% more Shadow damage from you, stacking up to 5 times.
+step|shadow-group|Improved Mind Blast|1|Mind Blast's cooldown is 0.5 seconds shorter.
+step|shadow-group|Vampiric Embrace|1|For 30 seconds your party heals for 10% of the Shadow damage you deal; you heal twice that.
+step|shadow-group|Improved Mind Blast|4|Mind Blast's cooldown is 2 seconds shorter in all.
+step|shadow-group|Devouring Contagion|2|Devouring Plague costs half the mana, and a target dying with it spreads it to 2 enemies nearby.
+step|shadow-group|Darkness|5|Your Shadow damage is 10% higher.
+step|shadow-group|Shadowform|1|10% more Shadow damage, Shadow spells cost half, 15% less physical damage taken. No heals while in it.
+step|shadow-group|Dark Inspiration|5|Mind Blast and a full Mind Flay give your party 15% more Spirit for 10 seconds: mana for the healer.
+step|shadow-group|Twin Disciplines|5|Instant spells like Shadow Word: Pain and Devouring Plague do 5% more.
+step|shadow-group|Silent Resolve|3|30% less threat from your spells, so the tank keeps the mobs.
+step|shadow-group|Mental Strength|2|4% more Intellect: a bigger mana pool.
+step|shadow-group|Meditation|3|Half your mana regeneration keeps going while you cast, so less drinking.
+step|shadow-group|Silence|1|Silences an enemy for 5 seconds and stops the spell it's casting.

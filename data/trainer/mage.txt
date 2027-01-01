@@ -1,0 +1,203 @@
+# What the mage's class trainer teaches in Forever, one row per rank: its name, rank number,
+# the level it's taught at, its spell ID (Playbook shows the game's own tooltip from it) and its
+# icon under Interface\Icons\. tools/macros.lua checks it against data/spells/mage.txt, and
+# classes/mage/trainer.txt says which to train and why.
+#
+# Source: Wowhead's Forever talent calculator data (nether.wowhead.com/forever/data/talents-classic,
+# its spell list by level) with names and icons from Wowhead's Forever spell tooltips, read on
+# 2026-12-27. Rank numbers count up by level; a talent's spell (Pyroblast, Ice Lance, Arcane
+# Blast, Blast Wave, Arcane Wrath, Ice Barrier) starts at rank 2, since the talent itself is rank 1.
+# Rank 1 of a book spell isn't sold by the trainer. The teleports and portals are each faction's
+# own; a character only sees its own side's.
+#
+# Left out until seen in game:
+# - Frost Blast (1326053, level 24): Wowhead's Arcane and Fire guides list it, but the trainer data
+#   doesn't, and how it's learned isn't known.
+# - Teleport: Dalaran (1297659, level 50), new in Forever: data/spells/mage.txt says "other".
+# - Piercing Ice, Arcane Focus, Improved Blink and Magic Attunement (11151, 11222, 12604, 12606):
+#   Classic talents the data lists as level 1 mage spells; how they're learned isn't known.
+# - Polymorph: Cow (28270), and the pig and turtle Polymorphs (28272, 28271), all at 60: book or
+#   quest spells, not ranks. The pig's and turtle's tooltips are named just "Polymorph".
+#
+# rank|name|rank number|level|spell ID|icon
+rank|Fireball|1|1|133|spell_fire_flamebolt
+rank|Frost Armor|1|1|168|spell_frost_frostarmor02
+rank|Arcane Intellect|1|1|1459|spell_holy_magicalsentry
+rank|Frostbolt|1|4|116|spell_frost_frostbolt02
+rank|Conjure Water|1|4|5504|inv_drink_06
+rank|Fireball|2|6|143|spell_fire_flamebolt
+rank|Conjure Food|1|6|587|inv_misc_food_10
+rank|Fire Blast|1|6|2136|spell_fire_fireball
+rank|Polymorph|1|8|118|spell_nature_polymorph
+rank|Frostbolt|2|8|205|spell_frost_frostbolt02
+rank|Arcane Missiles|1|8|5143|spell_nature_starfall
+rank|Frost Nova|1|10|122|spell_frost_frostnova
+rank|Conjure Water|2|10|5505|inv_drink_07
+rank|Frost Armor|2|10|7300|spell_frost_frostarmor02
+rank|Slow Fall|1|12|130|spell_magic_featherfall
+rank|Fireball|3|12|145|spell_fire_flamebolt
+rank|Conjure Food|2|12|597|inv_misc_food_09
+rank|Dampen Magic|1|12|604|spell_nature_abolishmagic
+rank|Frostbolt|3|14|837|spell_frost_frostbolt02
+rank|Arcane Explosion|1|14|1449|spell_nature_wispsplode
+rank|Arcane Intellect|2|14|1460|spell_holy_magicalsentry
+rank|Fire Blast|2|14|2137|spell_fire_fireball
+rank|Flamestrike|1|16|2120|spell_fire_selfdestruct
+rank|Arcane Missiles|2|16|5144|spell_nature_starfall
+rank|Remove Lesser Curse|1|18|475|spell_nature_removecurse
+rank|Amplify Magic|1|18|1008|spell_holy_flashheal
+rank|Fireball|4|18|3140|spell_fire_flamebolt
+rank|Blizzard|1|20|10|spell_frost_icestorm
+rank|Fire Ward|1|20|543|spell_fire_firearmor
+rank|Mana Shield|1|20|1463|spell_shadow_detectlesserinvisibility
+rank|Blink|1|20|1953|spell_arcane_blink
+rank|Teleport: Stormwind|1|20|3561|spell_arcane_teleportstormwind
+rank|Teleport: Ironforge|1|20|3562|spell_arcane_teleportironforge
+rank|Teleport: Undercity|1|20|3563|spell_arcane_teleportundercity
+rank|Teleport: Orgrimmar|1|20|3567|spell_arcane_teleportorgrimmar
+rank|Conjure Water|3|20|5506|inv_drink_milk_02
+rank|Frost Armor|3|20|7301|spell_frost_frostarmor02
+rank|Frostbolt|4|20|7322|spell_frost_frostbolt02
+rank|Evocation|1|20|12051|spell_nature_purge
+rank|Polymorph|2|20|12824|spell_nature_polymorph
+rank|Conjure Food|3|22|990|inv_misc_food_12
+rank|Fire Blast|3|22|2138|spell_fire_fireball
+rank|Scorch|1|22|2948|spell_fire_soulburn
+rank|Frost Ward|1|22|6143|spell_frost_frostward
+rank|Arcane Explosion|2|22|8437|spell_nature_wispsplode
+rank|Flamestrike|2|24|2121|spell_fire_selfdestruct
+rank|Counterspell|1|24|2139|spell_frost_iceshock
+rank|Arcane Missiles|3|24|5145|spell_nature_starfall
+rank|Fireball|5|24|8400|spell_fire_flamebolt
+rank|Dampen Magic|2|24|8450|spell_nature_abolishmagic
+rank|Pyroblast|2|24|12505|spell_fire_fireball02
+rank|Cone of Cold|1|26|120|spell_frost_glacier
+rank|Frost Nova|2|26|865|spell_frost_frostnova
+rank|Frostbolt|5|26|8406|spell_frost_frostbolt02
+rank|Conjure Mana Agate|1|28|759|inv_misc_gem_emerald_01
+rank|Arcane Intellect|3|28|1461|spell_holy_magicalsentry
+rank|Blizzard|2|28|6141|spell_frost_icestorm
+rank|Scorch|2|28|8444|spell_fire_soulburn
+rank|Mana Shield|2|28|8494|spell_shadow_detectlesserinvisibility
+rank|Ice Lance|2|28|400640|spell_frost_frostblast
+rank|Teleport: Darnassus|1|30|3565|spell_arcane_teleportdarnassus
+rank|Teleport: Thunder Bluff|1|30|3566|spell_arcane_teleportthunderbluff
+rank|Conjure Water|4|30|6127|inv_drink_10
+rank|Ice Armor|1|30|7302|spell_frost_frostarmor02
+rank|Fireball|6|30|8401|spell_fire_flamebolt
+rank|Fire Blast|4|30|8412|spell_fire_fireball
+rank|Arcane Explosion|3|30|8438|spell_nature_wispsplode
+rank|Amplify Magic|2|30|8455|spell_holy_flashheal
+rank|Fire Ward|2|30|8457|spell_fire_firearmor
+rank|Pyroblast|3|30|12522|spell_fire_fireball02
+rank|Arcane Blast|2|30|1239696|spell_arcane_blast
+rank|Conjure Food|4|32|6129|inv_misc_food_08
+rank|Frostbolt|6|32|8407|spell_frost_frostbolt02
+rank|Arcane Missiles|4|32|8416|spell_nature_starfall
+rank|Flamestrike|3|32|8422|spell_fire_selfdestruct
+rank|Frost Ward|2|32|8461|spell_frost_frostward
+rank|Mage Armor|1|34|6117|spell_magearmor
+rank|Scorch|3|34|8445|spell_fire_soulburn
+rank|Cone of Cold|2|34|8492|spell_frost_glacier
+rank|Ice Lance|3|34|1240044|spell_frost_frostblast
+rank|Fireball|7|36|8402|spell_fire_flamebolt
+rank|Blizzard|3|36|8427|spell_frost_icestorm
+rank|Dampen Magic|3|36|8451|spell_nature_abolishmagic
+rank|Mana Shield|3|36|8495|spell_shadow_detectlesserinvisibility
+rank|Pyroblast|4|36|12523|spell_fire_fireball02
+rank|Blast Wave|2|36|13018|spell_holy_excorcism_02
+rank|Arcane Wrath|2|36|1326080|ability_mage_netherwindpresence
+rank|Conjure Mana Jade|1|38|3552|inv_misc_gem_emerald_02
+rank|Frostbolt|7|38|8408|spell_frost_frostbolt02
+rank|Fire Blast|5|38|8413|spell_fire_fireball
+rank|Arcane Explosion|4|38|8439|spell_nature_wispsplode
+rank|Frost Nova|3|40|6131|spell_frost_frostnova
+rank|Ice Armor|2|40|7320|spell_frost_frostarmor02
+rank|Arcane Missiles|5|40|8417|spell_nature_starfall
+rank|Flamestrike|4|40|8423|spell_fire_selfdestruct
+rank|Scorch|4|40|8446|spell_fire_soulburn
+rank|Fire Ward|3|40|8458|spell_fire_firearmor
+rank|Portal: Stormwind|1|40|10059|spell_arcane_portalstormwind
+rank|Conjure Water|5|40|10138|inv_drink_09
+rank|Portal: Ironforge|1|40|11416|spell_arcane_portalironforge
+rank|Portal: Orgrimmar|1|40|11417|spell_arcane_portalorgrimmar
+rank|Portal: Undercity|1|40|11418|spell_arcane_portalundercity
+rank|Polymorph|3|40|12825|spell_nature_polymorph
+rank|Frostfire Bolt|1|40|401502|ability_mage_frostfirebolt
+rank|Arcane Blast|3|40|1239697|spell_arcane_blast
+rank|Frost Ward|3|42|8462|spell_frost_frostward
+rank|Conjure Food|5|42|10144|inv_misc_food_11
+rank|Fireball|8|42|10148|spell_fire_flamebolt
+rank|Arcane Intellect|4|42|10156|spell_holy_magicalsentry
+rank|Cone of Cold|3|42|10159|spell_frost_glacier
+rank|Amplify Magic|3|42|10169|spell_holy_flashheal
+rank|Pyroblast|5|42|12524|spell_fire_fireball02
+rank|Ice Lance|4|42|1240045|spell_frost_frostblast
+rank|Frostbolt|8|44|10179|spell_frost_frostbolt02
+rank|Blizzard|4|44|10185|spell_frost_icestorm
+rank|Mana Shield|4|44|10191|spell_shadow_detectlesserinvisibility
+rank|Blast Wave|3|44|13019|spell_holy_excorcism_02
+rank|Fire Blast|6|46|10197|spell_fire_fireball
+rank|Arcane Explosion|5|46|10201|spell_nature_wispsplode
+rank|Scorch|5|46|10205|spell_fire_soulburn
+rank|Ice Barrier|2|46|13031|spell_ice_lament
+rank|Mage Armor|2|46|22782|spell_magearmor
+rank|Conjure Mana Citrine|1|48|10053|inv_misc_gem_opal_01
+rank|Fireball|9|48|10149|spell_fire_flamebolt
+rank|Dampen Magic|4|48|10173|spell_nature_abolishmagic
+rank|Arcane Missiles|6|48|10211|spell_nature_starfall
+rank|Flamestrike|5|48|10215|spell_fire_selfdestruct
+rank|Pyroblast|6|48|12525|spell_fire_fireball02
+rank|Ice Lance|5|48|1240046|spell_frost_frostblast
+rank|Arcane Wrath|3|48|1326081|ability_mage_netherwindpresence
+rank|Conjure Water|6|50|10139|inv_drink_11
+rank|Cone of Cold|4|50|10160|spell_frost_glacier
+rank|Frostbolt|9|50|10180|spell_frost_frostbolt02
+rank|Ice Armor|3|50|10219|spell_frost_frostarmor02
+rank|Fire Ward|4|50|10223|spell_fire_firearmor
+rank|Portal: Darnassus|1|50|11419|spell_arcane_portaldarnassus
+rank|Portal: Thunder Bluff|1|50|11420|spell_arcane_portalthunderbluff
+rank|Frostfire Bolt|2|50|1237312|ability_mage_frostfirebolt
+rank|Arcane Blast|4|50|1239699|spell_arcane_blast
+rank|Conjure Food|6|52|10145|inv_misc_food_33
+rank|Frost Ward|4|52|10177|spell_frost_frostward
+rank|Blizzard|5|52|10186|spell_frost_icestorm
+rank|Mana Shield|5|52|10192|spell_shadow_detectlesserinvisibility
+rank|Scorch|6|52|10206|spell_fire_soulburn
+rank|Blast Wave|4|52|13020|spell_holy_excorcism_02
+rank|Ice Barrier|3|52|13032|spell_ice_lament
+rank|Fireball|10|54|10150|spell_fire_flamebolt
+rank|Amplify Magic|4|54|10170|spell_holy_flashheal
+rank|Fire Blast|7|54|10199|spell_fire_fireball
+rank|Arcane Explosion|6|54|10202|spell_nature_wispsplode
+rank|Frost Nova|4|54|10230|spell_frost_frostnova
+rank|Pyroblast|7|54|12526|spell_fire_fireball02
+rank|Arcane Intellect|5|56|10157|spell_holy_magicalsentry
+rank|Frostbolt|10|56|10181|spell_frost_frostbolt02
+rank|Arcane Missiles|7|56|10212|spell_nature_starfall
+rank|Flamestrike|6|56|10216|spell_fire_selfdestruct
+rank|Arcane Brilliance|1|56|23028|spell_holy_arcaneintellect
+rank|Arcane Missiles|8|56|25345|spell_nature_starfall
+rank|Ice Lance|6|56|1240047|spell_frost_frostblast
+rank|Conjure Mana Ruby|1|58|10054|inv_misc_gem_ruby_01
+rank|Cone of Cold|5|58|10161|spell_frost_glacier
+rank|Scorch|7|58|10207|spell_fire_soulburn
+rank|Ice Barrier|4|58|13033|spell_ice_lament
+rank|Mage Armor|3|58|22783|spell_magearmor
+rank|Conjure Water|7|60|10140|inv_drink_18
+rank|Fireball|11|60|10151|spell_fire_flamebolt
+rank|Dampen Magic|5|60|10174|spell_nature_abolishmagic
+rank|Blizzard|6|60|10187|spell_frost_icestorm
+rank|Mana Shield|6|60|10193|spell_shadow_detectlesserinvisibility
+rank|Ice Armor|4|60|10220|spell_frost_frostarmor02
+rank|Fire Ward|5|60|10225|spell_fire_firearmor
+rank|Polymorph|4|60|12826|spell_nature_polymorph
+rank|Blast Wave|5|60|13021|spell_holy_excorcism_02
+rank|Pyroblast|8|60|18809|spell_fire_fireball02
+rank|Frostbolt|11|60|25304|spell_frost_frostbolt02
+rank|Fireball|12|60|25306|spell_fire_flamebolt
+rank|Frost Ward|5|60|28609|spell_frost_frostward
+rank|Conjure Food|7|60|28612|inv_misc_food_73cinnamonroll
+rank|Frostfire Bolt|3|60|1237313|ability_mage_frostfirebolt
+rank|Arcane Blast|5|60|1239700|spell_arcane_blast
+rank|Arcane Wrath|4|60|1326082|ability_mage_netherwindpresence
