@@ -193,6 +193,9 @@ Check("macro: a spell that's dark until something happens, on the last cast line
     and not Has(Problems(Header(), "/cast Charge\n/castsequence reset=target Rend, Victory Rush"), dark))
 Check("macro: bad castsequence reset", Has(Problems(Header(), "/castsequence reset=never Rend, Charge"),
     "unknown castsequence reset \"never\""))
+Check("macro: castsequence reset the game can't read", Has(Problems(Header(), "/castsequence reset = target Rend, Charge"),
+    "reset= takes no spaces")
+    and Has(Problems(Header(), "/castsequence Reset=target Rend, Charge"), "reset= takes no spaces"))
 Check("macro: wrong place", Has(Problems(Header(), "/cast Charge", "warrior/test.macro"), "classes/<class>/<name>.macro"))
 Check("macro: bad file name", Has(Problems(Header(), "/cast Charge", "classes/warrior/Big_Name.macro"),
     "lowercase letters"))

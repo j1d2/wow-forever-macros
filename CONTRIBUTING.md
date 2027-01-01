@@ -153,7 +153,9 @@ It prints PROBLEM lines, then NOTE lines, and exits 1 on any problem. Tooltips a
 
 ## How we work
 
-- **Tests first** for the tools. `tools/macros_test.lua` runs offline under `lua5.1`, and must run at least 90% of `tools/macros.lua`'s lines. Bash scripts each have a `*_test.sh`.
+- **Tests first** for the tools. They run offline under `lua5.1`, and must run at least 90% of each tool's lines.
+- **Press a macro without the game:** `tools/macro_sim.lua` follows the client's macro rules (which clause is picked, how a `/castsequence` steps and resets, what a dark spell stops). `tools/macro_press_test.lua` presses every macro in `classes/` with it. If yours has a sequence or several cast lines, add a line there that says what each press should cast. What nobody has seen in game yet comes back as unknown, and the top of the file says where each rule comes from.
+- Bash scripts each have a `*_test.sh`.
 - **Comments** explain why, not what. Lua functions get an [LDoc](https://lunarmodules.github.io/ldoc/manual/manual.md) comment (`---` summary, `-- @param`, `-- @return`); bash functions get the header from [Google's Shell Style Guide](https://google.github.io/styleguide/shellguide.html#function-comments).
 - **Style:** Lua 5.1, `local` everywhere (the gate fails a global). Bash per Google's style guide: `set -euo pipefail`, quoted variables, `[[ ]]`, clean `shellcheck`.
 - **No third-party code or packages.** Write it yourself.
