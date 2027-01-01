@@ -1,6 +1,5 @@
 # CI: the same gate as scripts/check.sh, on every PR and every push to main.
-# GitHub-hosted runner on purpose: this repo will go public, and a self-hosted runner must never
-# serve a public repo. Actions are pinned to full commit SHAs; Dependabot keeps them current.
+# GitHub-hosted runner on purpose: a self-hosted runner must never serve a public repo. Actions are pinned to full commit SHAs; Dependabot keeps them current.
 name: ci
 
 on:
@@ -24,12 +23,12 @@ jobs:
         with:
           persist-credentials: false
 
-      # Ubuntu's own packages only: Lua 5.1 (the game's Lua, for the macro checker) and
-      # shellcheck.
-      - name: Install lua5.1 and shellcheck
+      # Ubuntu's own packages only: Lua 5.1 (the game's Lua, for the macro checker),
+      # shellcheck, and zip and unzip (for the release scripts' tests).
+      - name: Install lua5.1, shellcheck, zip and unzip
         run: |
           sudo apt-get update
-          sudo apt-get install -y --no-install-recommends lua5.1 shellcheck
+          sudo apt-get install -y --no-install-recommends lua5.1 shellcheck zip unzip
 
       - name: All gates (scripts/check.sh)
         run: scripts/check.sh

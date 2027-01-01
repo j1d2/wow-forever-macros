@@ -19,10 +19,10 @@ The scans print only the file, line and rule, never the matched text, so CI logs
 
 **Your own names:** copy `privacy-denylist.example` to `privacy-denylist.local` (git ignores it) and list your account, character and realm names. The local checks then block them too.
 
-**Git history:** `scripts/privacy_scan.sh --history` reports matches in old commits. It never fails, because this repo never rewrites history. Run it before the repo is made public.
+**Git history:** `scripts/privacy_scan.sh --history` reports matches in old commits. It never fails, because this repo never rewrites history.
 
 ## Supply chain
 
 - No third-party packages. The checks are plain bash plus our own Lua 5.1 tool.
-- CI installs only Ubuntu's own `lua5.1` and `shellcheck` packages, on a GitHub-hosted runner.
-- Only GitHub's own actions are used (`actions/checkout`), pinned to a full commit SHA. Dependabot proposes updates after a 14-day cooldown.
+- CI installs only Ubuntu's own `lua5.1`, `shellcheck`, `zip` and `unzip` packages, on a GitHub-hosted runner.
+- Only GitHub's own actions are used (`actions/checkout`, and `actions/attest-build-provenance` for releases), pinned to a full commit SHA. Dependabot proposes updates after a 14-day cooldown.
