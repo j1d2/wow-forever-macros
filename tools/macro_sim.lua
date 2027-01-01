@@ -8,8 +8,10 @@
 --                   forever, 2b3f093), written again here in our own words.
 --   Dark, cooldown  seen in game 2026-12-29: a line whose spell is dark stops the cast lines under
 --                   it, and a line whose spell is only on cooldown doesn't.
---   Global cooldown two spells that both use it never go off in one press. Which spells use it is
---                   also the test's to say (world.gcd).
+--   Global cooldown two spells that both use it never go off in one press: the general rule in
+--                   RULES.md, not tried in Forever. Which spells use it is the test's to say (world.gcd).
+--   Still casting   nothing else casts until Finish. Blizzard's code says so for a sequence; for other
+--                   lines it's our simplification.
 --   Conditions      warcraft.wiki.gg (data/conditionals.txt). The client reads them outside its
 --                   Lua, so this part rests on the wiki.
 --

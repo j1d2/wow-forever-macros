@@ -155,6 +155,18 @@ for _, version in ipairs(versions) do
         end
     end
 end
+-- And no cast line at all looks for a friend under the mouse.
+local hovering = {}
+for _, version in ipairs(versions) do
+    for text in version.body:gmatch("/cast%a*%s+([^\n]+)") do
+        for group in text:gmatch("%[(.-)%]") do
+            if group:find("mouseover", 1, true) and group:find("help", 1, true) then
+                hovering[#hovering + 1] = version.name
+            end
+        end
+    end
+end
+Check("no cast on a friend under the mouse", table.concat(hovering, "; "), "")
 Check("found the friendly macros", friendly > 20, true)
 
 -- Two macros with the same sequence text share their place in it. On one key (the same job in two
