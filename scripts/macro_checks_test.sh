@@ -110,6 +110,7 @@ check "docs refuses to write pages for a bad macro" $?
 check "macros fails on /run" $?
 
 fresh
+cp -r "$REPO/classes" "$ROOT/" # macro_press_test.lua presses the real macros
 run syntax
 check "syntax passes on the real tool" $?
 run globals

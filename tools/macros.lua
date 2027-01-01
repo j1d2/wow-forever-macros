@@ -381,8 +381,13 @@ end
 -- @return a list of spell names
 local function ClauseSpells(command, action, problems)
     if command == "/castsequence" then
-        local reset, rest = action:match("^%s*reset%s*=%s*(%S+)%s+(.*)$")
-        if reset then
+        -- The game reads only "reset=" in small letters with no spaces; else it's part of the first spell.
+        local reset, rest = action:match("^%s*reset=(%S+)%s+(.*)$")
+        if not reset and action:lower():match("^%s*reset%s*=") then
+            problems[#problems + 1] = "/castsequence reset= takes no spaces and small letters, as in "
+                .. "reset=target/combat Rend, Charge"
+            return {}
+        elseif reset then
             for _, part in ipairs(Split(reset, "/")) do
                 local word = part:lower()
                 if not (part:match("^%d+%.?%d*$") or word == "target" or word == "combat"
