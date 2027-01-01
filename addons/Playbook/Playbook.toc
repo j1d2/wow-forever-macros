@@ -3,7 +3,8 @@
 ## Notes: Ready-made class macros for WoW: Forever, on your bars in one click and greyed until you can use them.
 ## Author: j1d2
 ## IconTexture: Interface\AddOns\Playbook\Media\Icon
-## Version: 0.5.0
+## Version: 0.6.0
+## X-Curse-Project-ID: 1927803
 ## X-License: Apache-2.0
 ## SavedVariables: PlaybookDB
 ## SavedVariablesPerCharacter: PlaybookCharDB

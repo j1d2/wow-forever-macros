@@ -3,6 +3,7 @@
 *.swp
 .DS_Store
 .check-tmp/
+dist/
 luac.out
 
 # Your own names for the privacy scan; never committed.

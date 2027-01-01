@@ -40,7 +40,7 @@ Each race page lists its four racials (two you can use, two always on) and the m
 | [Night Elf](races/night-elf.md) | [Undead](races/undead.md) |
 | [Skyborne (High Order)](races/skyborne-high-order.md) | [Skyborne (Windshaper)](races/skyborne-windshaper.md) |
 
-## Playbook (addon, in progress)
+## Playbook (addon)
 
 Playbook puts these macros on your character in one click. Open it with `/playbook` (or `/pb`), or the Playbook button on your screen (drag it anywhere; a checkbox in the window hides it):
 
@@ -74,7 +74,21 @@ Playbook puts these macros on your character in one click. Open it with `/playbo
   <img src="docs/screenshots/playbook-macros.png" alt="The warrior's macros: tick one to put it on your character" width="600">
 </p>
 
-You can't download it from CurseForge yet; its page there is being set up. The design is in [docs/playbook-design.md](docs/playbook-design.md).
+### Install Playbook
+
+1. Download the latest `Playbook` zip from [Releases](https://github.com/j1d2/wow-forever-macros/releases) and unzip it. You get a `Playbook` folder.
+2. Quit the game.
+3. Move the `Playbook` folder into the game's AddOns folder: `World of Warcraft/_forever_/Interface/AddOns`. If `Interface` or `AddOns` isn't there yet, create it.
+   - **Windows:** usually `C:\Program Files (x86)\World of Warcraft\_forever_\Interface\AddOns`
+   - **macOS:** usually `/Applications/World of Warcraft/_forever_/Interface/AddOns`
+   - **Linux:** the same path inside your Wine prefix
+4. Start the game. On the character screen, click **AddOns** and make sure Playbook is ticked. In game, type `/pb`.
+
+To update by hand, quit the game and replace the folder. Your settings are kept.
+
+Something wrong, or know a better way to play your class? [Tell us](https://github.com/j1d2/wow-forever-macros/issues/new/choose).
+
+The design is in [docs/playbook-design.md](docs/playbook-design.md), and how a release is made is in [docs/releasing.md](docs/releasing.md).
 
 ## What the macros do not do
 
