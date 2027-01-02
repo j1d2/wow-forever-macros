@@ -55,7 +55,7 @@ step|protection|Guardian's Favor|2|Blessing of Protection comes back 2 minutes s
 step|protection|Templar's Bulwark|1|An instant shield that absorbs as much damage as your full health for 8 seconds.
 step|protection|Shield Specialization|2|Your shield blocks 30% more, and a block gives back 4% of your mana (at most every 3 seconds).
 step|protection|Toughness|2|4% more armor from your gear.
-step|protection|Swift Judgement|1|A second Judgement with its own cooldown: more damage and threat, and your seal stays up.
+step|protection|Swift Judgement|1|An emergency taunt: a second Judgement for when the first isn't ready. 1 minute wait.
 step|protection|Improved Righteous Fury|3|While Righteous Fury is on, you take 12% less damage from everything.
 step|protection|Toughness|3|6% more armor from your gear in all.
 step|protection|Holy Shield|1|30% more block for 10 seconds; each block hits the attacker with Holy damage and extra threat.
@@ -112,7 +112,7 @@ step|protection-group|Sacred Duty|2|Your shields come back a minute sooner, and 
 step|protection-group|Templar's Bulwark|1|An instant shield that absorbs as much damage as your full health for 8 seconds.
 step|protection-group|Shield Specialization|2|Your shield blocks 30% more, and a block gives back 4% of your mana (at most every 3 seconds).
 step|protection-group|Toughness|2|4% more armor from your gear.
-step|protection-group|Swift Judgement|1|A second Judgement with its own cooldown: more damage and threat, and your seal stays up.
+step|protection-group|Swift Judgement|1|An emergency taunt: a second Judgement for when the first isn't ready. 1 minute wait.
 step|protection-group|Improved Righteous Fury|3|While Righteous Fury is on, you take 12% less damage from everything.
 step|protection-group|Toughness|3|6% more armor from your gear in all.
 step|protection-group|Holy Shield|1|30% more block for 10 seconds; each block hits the attacker with Holy damage and extra threat.

@@ -159,8 +159,9 @@ end
 -- @param macros the character's macros: list of { index, name, body }
 -- @param dataBody the macro's current text in Playbook's data, or nil
 -- @param wantIcon the icon Playbook would give it now, or nil not to compare icons
+-- @param wantName the name Playbook would give it now, or nil not to compare names
 -- @return { index, state = "on"|"update"|"edited" } or { state = "unsure" }, or nil when it's gone
-function R.Owned(made, macros, dataBody, wantIcon)
+function R.Owned(made, macros, dataBody, wantIcon, wantName)
     if made == nil then
         return nil
     end
@@ -168,9 +169,10 @@ function R.Owned(made, macros, dataBody, wantIcon)
     for _, macro in ipairs(macros) do
         if macro.name == made.name then
             if R.Normalize(macro.body) == stored then
-                -- A newer text, or a different icon (an icon name fixed in the data), is an Update.
+                -- A newer text or name, or a different icon (an icon name fixed in the data), is an Update.
                 local current = (dataBody == nil or R.Normalize(dataBody) == stored)
                     and (wantIcon == nil or made.icon == nil or made.icon == wantIcon)
+                    and (wantName == nil or made.name == wantName)
                 return { index = macro.index, state = current and "on" or "update" }
             end
             named[#named + 1] = macro
@@ -438,8 +440,33 @@ local function KnowsAll(spells, who)
     return true
 end
 
+-- How many levels early a talent can come: the Legacy talent Talented gives talent points from level 5, not 10.
+R.TALENTS_EARLY = 5
+
+--- Whether a character is the level for a later version of a macro. One that adds a talent's spell can
+-- come early, as the talent can (its spells must be known either way).
+-- @param step the version { level, spells }
+-- @param before the spells of the version before it
+-- @param level the character's level
+-- @return true when it is
+local function LevelReached(step, before, level)
+    if step.level <= level then
+        return true
+    end
+    local had = {}
+    for _, spell in ipairs(before) do
+        had[spell[1]] = true
+    end
+    for _, spell in ipairs(step.spells) do
+        if spell[3] == "talent" and not had[spell[1]] then
+            return step.level - R.TALENTS_EARLY <= level
+        end
+    end
+    return false
+end
+
 --- The version of a macro this character should have: the highest later version (steps) whose
--- level is reached and whose spells are all known, else the macro's own text. A new version shows
+-- level is reached (LevelReached) and whose spells are all known, else the macro's own text. A new version shows
 -- as an Update (R.Owned compares against this text), which rewrites the macro in place.
 -- @param macro a data macro, maybe with steps = { { level, body, spells }, ... } (levels going up)
 -- @param who { level, known }
@@ -454,8 +481,9 @@ function R.Current(macro, who)
     for key, value in pairs(macro) do
         copy[key] = value
     end
-    for _, step in ipairs(macro.steps) do
-        if step.level <= who.level and KnowsAll(step.spells, who) then
+    for i, step in ipairs(macro.steps) do
+        local before = i > 1 and macro.steps[i - 1].spells or macro.spells
+        if LevelReached(step, before, who.level) and KnowsAll(step.spells, who) then
             copy.body, copy.spells, copy.version = step.body, step.spells, step.level
         elseif not copy.nextLevel and step.level > (copy.version or 0) then
             copy.nextLevel = step.level
@@ -586,7 +614,8 @@ end
 -- @return nil when talents is nil, else { steps = { { rank, done, pending, left, total } } (one per step,
 --   pending when it's done but not applied yet, total being the points spent once it's done),
 --   next = the first step not done (nil when all are),
---   spent = points spent, extra = points the build never asks for }
+--   spent = points spent, extra = points the build never asks for,
+--   outside = the talents those are in { { spell, name, points (past the plan), planned } } }
 function R.TalentProgress(steps, talents)
     if not talents then
         return nil
@@ -605,12 +634,15 @@ function R.TalentProgress(steps, talents)
         topBySpell[step.spell] = math.max(topBySpell[step.spell] or 0, step.to)
         topByName[step.name:lower()] = math.max(topByName[step.name:lower()] or 0, step.to)
     end
-    local extra = 0
+    local extra, outside = 0, {}
     for _, talent in ipairs(talents) do
         local top = topBySpell[talent.spell] or (talent.name and topByName[talent.name:lower()]) or 0
-        extra = extra + math.max(0, talent.rank - top)
+        if talent.rank > top then
+            extra = extra + talent.rank - top
+            outside[#outside + 1] = { spell = talent.spell, name = talent.name, points = talent.rank - top, planned = top }
+        end
     end
-    local progress = { steps = {}, spent = spent, extra = extra }
+    local progress = { steps = {}, spent = spent, extra = extra, outside = outside }
     local total = spent
     for i, step in ipairs(steps) do
         local talent = bySpell[step.spell] or byName[step.name:lower()]
@@ -646,6 +678,43 @@ function R.TalentStatus(steps, progress, staged)
         text = text .. string.format("\n%d of them are outside this plan.", progress.extra)
     end
     return text
+end
+
+-- The most talents outside the plan the details box names: two lines of it.
+local OUTSIDE_NAMED = 4
+
+--- A line for each talent with points the plan doesn't ask for: its name, its tree and how many.
+-- @param progress from R.TalentProgress, or nil when unknown
+-- @param trees the class's talents { { tree, spell, name } } from Playbook's data, or nil
+-- @return list of texts, such as "Deflection (Retribution): 3"
+function R.OutsideLines(progress, trees)
+    local lines = {}
+    for _, talent in ipairs(progress and progress.outside or {}) do
+        local tree
+        for _, row in ipairs(trees or {}) do
+            if row[2] == talent.spell or (talent.name and row[3]:lower() == talent.name:lower()) then
+                tree = row[1]
+            end
+        end
+        lines[#lines + 1] = string.format(talent.planned > 0 and "%s%s: %d more than the plan's %d" or "%s%s: %d",
+            talent.name or "A talent with no name", tree and " (" .. tree .. ")" or "", talent.points, talent.planned)
+    end
+    return lines
+end
+
+--- What the details box says about points outside the plan, until a talent is picked.
+-- @param progress, trees as for R.OutsideLines
+-- @return the text, empty when there are none
+function R.OutsideText(progress, trees)
+    local lines = R.OutsideLines(progress, trees)
+    if #lines == 0 then
+        return ""
+    end
+    local more = #lines - OUTSIDE_NAMED
+    if more > 1 then
+        lines[OUTSIDE_NAMED + 1] = string.format("and %d more talents", more)
+    end
+    return "Outside this plan: " .. table.concat(lines, "; ", 1, math.min(#lines, OUTSIDE_NAMED + 1)) .. "."
 end
 
 -- Trainer -----------------------------------------------------------------------------------------
@@ -717,12 +786,65 @@ function R.TrainerStart(rows, level)
     return start
 end
 
---- A row's name line: the spell, its rank after the first, and the verdict in its color.
--- @param row a trainer row
+--- The ranks the character has. A rank under one it has counts too: the game may only name the highest.
+-- @param rows from R.TrainerRows
+-- @param isKnown function(spell ID) -> true when the character has that rank
+-- @return { [row] = true }
+function R.TrainerLearned(rows, isKnown)
+    local top, learned = {}, {} -- top: the highest rank known, by spell name
+    for _, row in ipairs(rows) do
+        if isKnown(row.spell) then
+            top[row.name] = math.max(top[row.name] or 0, row.rank)
+        end
+    end
+    for _, row in ipairs(rows) do
+        if row.rank <= (top[row.name] or 0) then
+            learned[row] = true
+        end
+    end
+    return learned
+end
+
+--- The line over the list: the character's level, and what's left to train up to it. A later rank of a
+-- talent's spell counts only once the character has the talent.
+-- @param rows from R.TrainerRows
+-- @param learned from R.TrainerLearned
+-- @param level the character's level
 -- @return the text
-function R.TrainerName(row)
+function R.TrainerStatus(rows, learned, level)
+    local text = string.format("Your level: %d", level)
+    if next(learned) == nil then
+        return text -- every character starts with a spell: none at all means the game didn't say
+    end
+    local names, left = {}, {}
+    for row in pairs(learned) do
+        names[row.name] = true
+    end
+    for _, row in ipairs(rows) do
+        if row.how == "train" and row.level <= level and not learned[row] and (not row.talent or names[row.name]) then
+            left[#left + 1] = row
+        end
+    end
+    if #left == 0 then
+        return text .. ". Nothing to train right now."
+    elseif #left == 1 then
+        return string.format("%s. 1 to train: %s%s.", text, left[1].name,
+            left[1].rank > 1 and ", rank " .. left[1].rank or "")
+    end
+    return string.format("%s. %d to train, the first at level %d.", text, #left, left[1].level)
+end
+
+--- A row's name line: the spell, its rank after the first, and the verdict in its color, or a tick
+-- once the character has it.
+-- @param row a trainer row
+-- @param learned true when the character has this rank
+-- @return the text
+function R.TrainerName(row, learned)
     local how = R.TRAINER_HOW[row.how] or R.TRAINER_HOW.skip
     local rank = row.rank > 1 and string.format(" |cff888888Rank %d|r", row.rank) or ""
+    if learned then
+        return string.format("%s%s  %s |cff999999Learned|r", row.name, rank, R.DONE_MARK)
+    end
     return string.format("%s%s  |cff%s%s|r", row.name, rank, how.color, how.label)
 end
 

@@ -510,7 +510,7 @@ ns.Data = {
             spells = { { "Blessing of Might", 4, "trainer" } },
         },
         {
-            key = "paladin/blessing-or-hammer", class = "paladin", name = "Blessing, or Hammer of Wrath in combat", button = "Blessing Hammer",
+            key = "paladin/blessing-or-hammer", class = "paladin", name = "Blessing, or Hammer of Wrath in combat", button = "Might or Hammer",
             races = { }, level = 4, trees = { "retribution" },
             use = "leveling, dungeons",
             about = "Blessing of Might on your friend, else you. In a fight, from 44: Hammer of Wrath, once the enemy has 20% health or less.",
@@ -524,10 +524,10 @@ ns.Data = {
             },
         },
         {
-            key = "paladin/blessing-or-swift-judgement", class = "paladin", name = "Blessing, or Swift Judgement in combat", button = "Blessing Swift",
+            key = "paladin/blessing-or-swift-judgement", class = "paladin", name = "Blessing, or Swift Judgement in combat", button = "Might or Taunt",
             races = { }, level = 4, trees = { "protection" },
             use = "leveling, dungeons",
-            about = "Blessing of Might on your friend, else you. In a fight: Swift Judgement (a talent), a second taunt when Judgement waits.",
+            about = "Blessing of Might on your friend, else you. In a fight: Swift Judgement (a talent), your emergency taunt when Judgement waits.",
             body = "#showtooltip Blessing of Might\
 /cast [help,nodead][@player] Blessing of Might",
             spells = { { "Blessing of Might", 4, "trainer" } },
@@ -538,7 +538,7 @@ ns.Data = {
             },
         },
         {
-            key = "paladin/blessing-or-vigil", class = "paladin", name = "Blessing, or Light's Vigil in combat", button = "Vigil",
+            key = "paladin/blessing-or-vigil", class = "paladin", name = "Blessing, or Light's Vigil in combat", button = "Might or Vigil",
             races = { }, level = 4, trees = { "holy" },
             use = "leveling, dungeons",
             about = "Blessing of Might. In combat from 52: Light's Vigil on friend, enemy's target or you; then Shock on them heals their party.",
