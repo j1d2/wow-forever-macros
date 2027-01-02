@@ -13,7 +13,7 @@ Only an active racial can go in a macro. "Not yet" means nobody has checked it i
 | Racial | Kind | Checked in game | What it does |
 | --- | --- | --- | --- |
 | Escape Artist | active | Not yet | Frees you from anything that slows or holds you, and keeps it off for 3 sec. 2 min cooldown. |
-| Eureka! | active | Not yet | Damage abilities do 10% more and cost 10% less for 8 sec; a priest's heals too. 2 min cooldown. |
+| Eureka! | active | Not yet | Direct damage does 10% more and costs 10% less for 8 sec, and a priest's direct heals too. 2 min cooldown. |
 | Expansive Mind | passive | Not yet | Maximum mana +5%. |
 | Engineering Specialization | passive | Not yet | Engineering devices fail or backfire 20% less often when you use them. |
 

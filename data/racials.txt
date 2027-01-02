@@ -13,13 +13,13 @@
 # 2026 say the same, but for Skysight's time: 15 seconds in the notes, 30 in the tooltip.
 # So are all of the dwarf's, gnome's, human's, night elf's and troll's: Stoneform (20594), Find Treasure (2481),
 # Artisan's Precision (1259719), Big Game Hunter (1259721), Escape Artist (20589), Eureka! (1259812, 1259813, 1259817,
-# 1259821, 1259823: one per class), Expansive Mind (20591), Engineering Specialization (20593), Will to Survive
+# 1259821, 1259823: one per class; all but the mage's say damage over time doesn't count), Expansive Mind (20591), Engineering Specialization (20593), Will to Survive
 # (1259718), Perception (20600), Ruthless (20597), The Human Spirit (20598), Shadowmeld (20580), Elune's Light
 # (1259799), Quickness (20582), Wisp Spirit (20585), Berserking (20554), Rapid Regeneration (1260270),
 # Regeneration (20555) and Beast Slaying (20557).
 #
-# License: the effect text is summed up from warcraft.wiki.gg, whose text is CC BY-SA 4.0, so
-# this file's effect column is shared under CC BY-SA 4.0 too (see the README's License).
+# License: part of the effect text is summed up from warcraft.wiki.gg, whose text is CC BY-SA 4.0, so
+# this file's whole effect column is shared under CC BY-SA 4.0 too (see the README's License).
 #
 # Marked "yes 1.60.1.71542" on 2026-12-21: the Playbook test scan found the name on an Orc,
 # a Tauren and an Undead character.
@@ -50,7 +50,7 @@ dwarf|Find Treasure|active|no|Shows nearby treasure on the minimap until you tur
 dwarf|Artisan's Precision|passive|no|Chance to hit with attacks and spells +1%.
 dwarf|Big Game Hunter|passive|no|Damage against Beasts +5%.
 gnome|Escape Artist|active|no|Frees you from anything that slows or holds you, and keeps it off for 3 sec. 2 min cooldown.
-gnome|Eureka!|active|no|Damage abilities do 10% more and cost 10% less for 8 sec; a priest's heals too. 2 min cooldown.
+gnome|Eureka!|active|no|Direct damage does 10% more and costs 10% less for 8 sec, and a priest's direct heals too. 2 min cooldown.
 gnome|Expansive Mind|passive|no|Maximum mana +5%.
 gnome|Engineering Specialization|passive|no|Engineering devices fail or backfire 20% less often when you use them.
 human|Will to Survive|active|no|Removes all Stuns on you. 3 min cooldown.

@@ -748,6 +748,19 @@ Check("real data: a priest healer's level 30 spells are dimmed on their keys, th
 Check("real data: classes, races and statuses for every macro", realOk
     and R.Race("Scourge", "Horde", real)[1] == "undead")
 
+-- From the game's race token to what Key Plans offers for a key, with the racials known by name.
+for _, want in ipairs({ { "NightElf", "Alliance", "Shadowmeld", "Elune's Light" },
+    { "Gnome", "Alliance", "Escape Artist", "Eureka!" }, { "Dwarf", "Alliance", "Stoneform", "Find Treasure" },
+    { "Human", "Alliance", "Will to Survive", "Perception" }, { "Troll", "Horde", "Berserking", "Rapid Regeneration" } }) do
+    local race = R.Race(want[1], want[2], real)[1]
+    local who = { class = "warrior", race = race, level = 30, known = function() return true end }
+    local offered = {}
+    for _, choice in ipairs(R.KeyChoices(real, who, real.keyPlans.warrior.plans[1], "battle", race, {})) do
+        offered[choice.name] = choice.kind == "spell" and choice.ready
+    end
+    Check("real data: Key Plans offers a " .. race .. " both racials", offered[want[3]] == true and offered[want[4]] == true)
+end
+
 if failures > 0 then
     print(string.format("%d check(s) failed", failures))
     os.exit(1)
