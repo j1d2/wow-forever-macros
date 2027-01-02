@@ -25,6 +25,7 @@ Keys easiest to press first. Keys 1, 2, 3, 4, 5, 6 are on the main action bar, w
 | T | Barkskin, level 44 | Barkskin, level 44 | Barkskin, level 44 |
 | 6 | Innervate, level 40 | Free | Shifting Power |
 | ` | Travel Form, level 30 | Travel Form, level 30 | Travel Form, level 30 |
+| F1 | Elune's Light (Night Elf) | Elune's Light (Night Elf) | Elune's Light (Night Elf) |
 
 - **Wrath** (2): Your main caster spell before 10: pull from range.
 - **Maul** (2): Your main rage spender.
@@ -45,6 +46,7 @@ Keys easiest to press first. Keys 1, 2, 3, 4, 5, 6 are on the main action bar, w
 - **Shifting Power** (6): A talent, from about 40: mana into 40 energy, when you're under 50.
 - **Innervate** (6): From 40: a lot of mana back in 20 seconds, for you or the healer. 6 minute wait.
 - **Travel Form** (`): From 30, outside only: 40% faster, and it frees you from a root or a slow.
+- **Elune's Light** (F1): 10% more crit chance for 15 seconds. For a boss or a strong enemy. 3 minute wait.
 
 **Feral tank, for tanking while you level:** these keys change; the rest stay as above.
 

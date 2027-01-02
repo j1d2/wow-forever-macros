@@ -44,7 +44,7 @@ key|ten|all|E|spell|Immolation Trap|any|In melee, drop it at your feet: it burns
 
 # Three more keys (2026-12-31): 6, T and `, as ten ran out while leveling. Nothing on the ten moved. They hold
 # long cooldowns, emergencies and spells no macro can fold in; 6 is on the main bar, so it can differ
-# per stance or page. Z, X, C, V and B stay with the game, and F1 to F4 are free. What each spell does is from its
+# per stance or page. Z, X, C, V and B stay with the game, and F1 to F4 are the last resort. What each spell does is from its
 # Forever tooltip; the levels of talents are from talents.txt.
 key|ten|all|T|spell|Intimidation|any|A talent, from 30: your pet's next hit stuns the enemy for 3 seconds. 1 minute wait.
 key|ten|all|6|spell|Serpent Sting|any|Damage over 15 seconds. Put it back on a boss when it runs out.
@@ -56,3 +56,7 @@ key|ten|all|`|spell|Deterrence|any|A talent: you dodge and parry 25% more for 10
 # Shot. Survival takes Summon Hawk (Q, in a fight), not Counterattack or Deterrence: T is its other trap.
 key|ten|all|T|spell|Sniper Shot|any|A talent, from 40: a very big shot from up to 45 yards. Stand still for its 4 seconds. 15 second wait.|marksmanship-group
 key|ten|all|T|spell|Explosive Trap|any|From 34, in the middle of a pack: burns all within 10 yards. Your traps share one 30 second wait.|survival-group
+# F1 is the race's damage racial, in every build (2027-01-01): a long cooldown to press by hand, and no class has a
+# key among the 13 that stays empty in every build. What each does is from its Forever tooltip (data/racials.txt).
+key|ten|all|F1|spell|Berserking|troll|You attack and cast 10% faster for 15 seconds. For a boss or a strong enemy. 3 minute wait.
+key|ten|all|F1|spell|Elune's Light|night-elf|10% more crit chance for 15 seconds. For a boss or a strong enemy. 3 minute wait.

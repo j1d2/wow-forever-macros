@@ -25,6 +25,7 @@ Keys easiest to press first. Keys 1, 2, 3, 4, 5, 6 are on the main action bar. P
 | T | Intimidation |
 | 6 | Serpent Sting, level 4 |
 | ` | Volley, level 40 |
+| F1 | Berserking (Troll), Elune's Light (Night Elf) |
 
 - **Multi-Shot** (3): Several mobs: hits three. Shares its cooldown with Aimed Shot.
 - **Concussive Shot** (4): Slows a mob that runs at you or away.
@@ -35,6 +36,8 @@ Keys easiest to press first. Keys 1, 2, 3, 4, 5, 6 are on the main action bar. P
 - **Intimidation** (T): A talent, from 30: your pet's next hit stuns the enemy for 3 seconds. 1 minute wait.
 - **Serpent Sting** (6): Damage over 15 seconds. Put it back on a boss when it runs out.
 - **Volley** (`): From 40, on a pack the tank holds: arrows rain down on all of them. 30 second wait.
+- **Berserking** (F1): You attack and cast 10% faster for 15 seconds. For a boss or a strong enemy. 3 minute wait.
+- **Elune's Light** (F1): 10% more crit chance for 15 seconds. For a boss or a strong enemy. 3 minute wait.
 
 **Marksmanship, for leveling with your own shots:** these keys change; the rest stay as above.
 

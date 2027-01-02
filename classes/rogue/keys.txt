@@ -52,7 +52,7 @@ key|ten|stealth|3|macro|pick-pocket-then-premeditation|any||subtlety,subtlety-gr
 
 # Three more keys (2026-12-31): 6, T and `, as ten ran out while leveling. Nothing on the ten moved. They hold
 # long cooldowns, emergencies and spells no macro can fold in; 6 is on the main bar, so it can differ
-# per stance or page. Z, X, C, V and B stay with the game, and F1 to F4 are free. What each spell does is from its
+# per stance or page. Z, X, C, V and B stay with the game, and F1 to F4 are the last resort. What each spell does is from its
 # Forever tooltip; the levels of talents are from talents.txt.
 key|ten|all|T|spell|Kidney Shot|any|From 30: spends your combo points to stun an enemy, 1 second for each point.
 key|ten|fight|6|spell|Blind|any|From 34: an enemy wanders off for 10 seconds, until something hurts it. For a second one, or to get away.
@@ -65,3 +65,8 @@ key|ten|all|Q|macro|stealth|any||combat-group
 key|ten|fight|3|macro|cold-blood-eviscerate|any||combat-group
 key|ten|all|F|macro|gouge-then-ghostly|any||subtlety-group
 key|ten|fight|6|spell|Gouge|any|From 6: the enemy stands still for 4 seconds, until something hurts it. It must face you.|subtlety-group
+# F1 is the race's damage racial, in every build (2027-01-01): a long cooldown to press by hand, and no class has a
+# key among the 13 that stays empty in every build. What each does is from its Forever tooltip (data/racials.txt).
+key|ten|all|F1|spell|Berserking|troll|You attack 10% faster for 15 seconds. For a boss or a strong enemy. 3 minute wait.
+key|ten|all|F1|spell|Eureka!|gnome|Your hits do 10% more and cost 10% less Energy for 8 seconds, but not your bleeds. Fill your Energy first. 2 minute wait.
+key|ten|all|F1|spell|Elune's Light|night-elf|10% more crit chance for 15 seconds. For a boss or a strong enemy. 3 minute wait.

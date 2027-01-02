@@ -25,6 +25,7 @@ Keys easiest to press first. Keys 1, 2, 3, 4, 5, 6 are on the main action bar. P
 | T | Death Coil, level 42 |
 | 6 | Siphon Life |
 | ` | Curse of the Elements, level 20 |
+| F1 | Berserking (Troll), Eureka! (Gnome) |
 
 - **Life Tap** (3): Low on mana but high on health? Trade health for mana.
 - **Shoot** (1): Your wand: finish a mob without starting a new DoT or channel. Stand still for it.
@@ -37,6 +38,8 @@ Keys easiest to press first. Keys 1, 2, 3, 4, 5, 6 are on the main action bar. P
 - **Death Coil** (T): From 42: the mob runs for 3 seconds, and you heal for the damage.
 - **Siphon Life** (6): A talent: drains health to you for 30 seconds. For a boss or a very strong enemy.
 - **Curse of the Elements** (`): From 20, on a boss: all magic hurts it more, for 5 minutes. One warlock is enough for this.
+- **Berserking** (F1): You cast 10% faster for 15 seconds. For a boss, or a run of Shadow Bolts. 3 minute wait.
+- **Eureka!** (F1): Direct spells such as Shadow Bolt do 10% more and cost 10% less for 8 seconds. Not your DoTs. 2 minute wait.
 
 **Demonology, for leveling with a strong demon:** these keys change; the rest stay as above.
 

@@ -71,7 +71,7 @@ key|ten|all|G|macro|buffs-or-hurricane|any||balance
 
 # Three more keys (2026-12-31): 6, T and `, as ten ran out while leveling. Nothing on the ten moved. They hold
 # long cooldowns, emergencies and spells no macro can fold in; 6 is on the main bar, so it can differ
-# per stance or page. Z, X, C, V and B stay with the game, and F1 to F4 are free. What each spell does is from its
+# per stance or page. Z, X, C, V and B stay with the game, and F1 to F4 are the last resort. What each spell does is from its
 # Forever tooltip; the levels of talents are from talents.txt.
 key|ten|cat|6|spell|Innervate|any|From 40: a lot of mana back in 20 seconds. Leave Cat Form first. 6 minute wait.|balance,restoration,restoration-group
 key|ten|cat|6|spell|Shifting Power|any|A talent, from about 40: mana into 40 energy, when you're under 50.
@@ -81,3 +81,6 @@ key|ten|all|`|spell|Travel Form|any|From 30, outside only: 40% faster, and it fr
 key|ten|all|T|spell|Lacerate|any|A talent, from 25, in Bear Form: a bleed with big threat. Up to 5 on a boss, and don't let them run out.|bear,bear-group
 key|ten|bear|6|spell|Challenging Roar|any|From 28: every enemy near you attacks you for 6 seconds. 10 minute wait.|bear,bear-group
 key|ten|all|`|spell|Rebirth|any|From 20: brings a dead friend back in the middle of a fight. 30 minute wait.|restoration,restoration-group
+# F1 is the race's damage racial, in every build (2027-01-01): a long cooldown to press by hand, and no class has a
+# key among the 13 that stays empty in every build. What each does is from its Forever tooltip (data/racials.txt).
+key|ten|all|F1|spell|Elune's Light|night-elf|10% more crit chance for 15 seconds. For a boss or a strong enemy. 3 minute wait.

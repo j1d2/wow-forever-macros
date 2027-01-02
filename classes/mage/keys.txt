@@ -75,7 +75,7 @@ key|ten|all|R|spell|Pyroblast|any|Talent from 23: a slow, big opener. From 28, c
 
 # Three more keys (2026-12-31): 6, T and `, as ten ran out while leveling. Nothing on the ten moved. They hold
 # long cooldowns, emergencies and spells no macro can fold in; 6 is on the main bar, so it can differ
-# per stance or page. Z, X, C, V and B stay with the game, and F1 to F4 are free. What each spell does is from its
+# per stance or page. Z, X, C, V and B stay with the game, and F1 to F4 are the last resort. What each spell does is from its
 # Forever tooltip; the levels of talents are from talents.txt.
 key|ten|all|T|macro|ice-block|any|
 key|ten|all|6|spell|Ice Barrier|any|A talent, from about 42: a shield that takes damage for you. Put it up before a hard fight.
@@ -90,3 +90,7 @@ key|ten|all|T|spell|Combustion|any|A talent: your big hits come more often, unti
 key|ten|all|6|spell|Arcane Explosion|any|3 or more enemies close to you: instant hits all around you.|fire
 key|ten|all|`|spell|Arcane Missiles|any|Free and twice as fast when Missile Barrage lights up: cast it then.|fire
 key|ten|all|6|spell|Flamestrike|any|On a pack the tank holds: burns the ground under them.|fire-group
+# F1 is the race's damage racial, in every build (2027-01-01): a long cooldown to press by hand, and no class has a
+# key among the 13 that stays empty in every build. What each does is from its Forever tooltip (data/racials.txt).
+key|ten|all|F1|spell|Berserking|troll|You cast 10% faster for 15 seconds. Press it just before a run of casts, on a boss or a big pack. 3 minute wait.
+key|ten|all|F1|spell|Eureka!|gnome|Your damage spells hit 10% harder and cost 10% less mana for 8 seconds. For a boss or a big pack. 2 minute wait.

@@ -21,8 +21,7 @@ key|ten|all|Q|spell|Immolate|any|On mobs with a lot of health, after your other 
 key|ten|all|R|spell|Health Funnel|any|Heals your demon. Between pulls a bandage or a new demon is often better.
 key|ten|all|G|macro|mouseover-corruption|any|
 key|ten|all|5|spell|Blood Fury|orc|More spell power for 15 seconds: use it on a tough mob.
-# For the other races 5 is a second escape. (Troll Berserking and the gnome's Eureka! raise damage too; they have no
-# key here yet.)
+# For the other races 5 is a second escape. (Troll Berserking and the gnome's Eureka! are on F1, so they keep it.)
 key|ten|all|5|spell|Howl of Terror|human,gnome,undead,troll|From 40: up to 5 enemies near you run for 10 seconds or more. The cast is 2 seconds. Then go, as they come back.
 
 # Keys for the other talent builds (talents.txt): a row ending in |<builds> replaces the usual row on
@@ -41,7 +40,7 @@ key|ten|all|G|spell|Bane of Agony|any|On a mob that will live a while: damage th
 
 # Three more keys (2026-12-31): 6, T and `, as ten ran out while leveling. Nothing on the ten moved. They hold
 # long cooldowns, emergencies and spells no macro can fold in; 6 is on the main bar, so it can differ
-# per stance or page. Z, X, C, V and B stay with the game, and F1 to F4 are free. What each spell does is from its
+# per stance or page. Z, X, C, V and B stay with the game, and F1 to F4 are the last resort. What each spell does is from its
 # Forever tooltip; the levels of talents are from talents.txt.
 key|ten|all|T|spell|Death Coil|any|From 42: the mob runs for 3 seconds, and you heal for the damage.
 key|ten|all|6|spell|Siphon Life|any|A talent: drains health to you for 30 seconds. For a boss or a very strong enemy.
@@ -57,3 +56,7 @@ key|ten|all|R|macro|funnel-then-soul-fire|any||demonology-group
 # Bane. Corruption can't go in a cast sequence: Forever has an item with that name.
 key|ten|all|2|macro|bane-then-incinerate|any||destruction-group
 key|ten|all|G|macro|mouseover-corruption|any||destruction-group
+# F1 is the race's damage racial, in every build (2027-01-01): a long cooldown to press by hand, and no class has a
+# key among the 13 that stays empty in every build. What each does is from its Forever tooltip (data/racials.txt).
+key|ten|all|F1|spell|Berserking|troll|You cast 10% faster for 15 seconds. For a boss, or a run of Shadow Bolts. 3 minute wait.
+key|ten|all|F1|spell|Eureka!|gnome|Direct spells such as Shadow Bolt do 10% more and cost 10% less for 8 seconds. Not your DoTs. 2 minute wait.
