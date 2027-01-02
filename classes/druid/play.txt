@@ -43,6 +43,8 @@
 # seconds, hitting Skull, walking to the tank, selecting the tank, who to save first, stopping a heal,
 # not healing yourself while you tank, offering to tank, where to stand on a
 # boss, watching the healer's mana, starting from far away, health potions, drinking, and running back the way you came.
+# Damage racials (2027-01-01): what each does is from its tooltip. When to press Elune's Light: our own advice.
+# Open question: whether it works in Bear, Cat or Moonkin Form, so no step says so. No healer step: its tooltip doesn't name heals.
 role|feral-dps|Damage: dungeons|cat,bear,caster|feral,feral-group
 role|feral-solo|Solo: leveling|cat,bear,caster|feral,feral-group
 role|tank|Tank: dungeons|bear,caster,cat|bear,bear-group
@@ -78,6 +80,7 @@ tip|tank|boss|spell|Maul|any|Your main hit until 25. After that, only above abou
 tip|tank|boss|spell|Demoralizing Roar|any|Keep it on the boss: it hits softer. It lasts 30 seconds.
 tip|tank|boss|spell|Barkskin|any|From 44, and it works in Bear Form: 20% less damage from hits for 15 seconds. Just before the big ones. 1 minute wait.
 tip|tank|boss|do|Turn it around|any|Face the boss away from the group. Some hit everyone in front of them.
+tip|tank|boss|spell|Elune's Light|night-elf|10% more crit chance for 15 seconds. More damage is more threat. 3 minute wait.
 
 when|tank|trouble|When it goes wrong|Get loose enemies off the healer first, and stay in Bear Form.
 tip|tank|trouble|spell|Growl|any|One loose enemy: Growl at it, then hit it so it stays. Ready again after 8 seconds.
@@ -119,6 +122,7 @@ tip|feral-dps|pack|spell|Claw|any|Back on Skull, build your points with this in 
 tip|feral-dps|pack|do|Points don't move|any|Combo points belong to one enemy. Rake or Claw another one, and they're lost. So spend them before you Tab.
 tip|feral-dps|pack|spell|Ferocious Bite|any|From 24, on Skull at 4 or 5 combo points. In a pack it often dies before Rip has done its work.
 tip|feral-dps|pack|spell|Rip|any|At 5 combo points, only on a strong one that will live a while. From 20 to 24 it's the only way to spend them.
+tip|feral-dps|pack|spell|Elune's Light|night-elf|10% more crit chance for 15 seconds. For a boss, or a big pack. 3 minute wait.
 
 when|feral-dps|group|Helping the group|You can heal and bring back the dead. Do it when it saves someone: it's worth more than damage.
 tip|feral-dps|group|macro|regrowth|any|From 12: someone is low, and the healer is busy? Click them, press it. It drops your form. Then shift back.
@@ -172,6 +176,7 @@ tip|feral-solo|many|spell|Enrage|any|From 12, at the start: 30 rage over 10 seco
 tip|bear-solo|many|macro|enrage-then-primal-bite|any|Until 40 it's Enrage, for rage at the start. From 40 it's Primal Bite: a hard hit, whenever it's ready.
 tip|feral-solo,bear-solo|many|spell|Demoralizing Roar|any|Early: every enemy near you hits softer for 30 seconds.
 tip|feral-solo,bear-solo|many|spell|Swipe|any|From 16, again and again: it hits 3 enemies near you. Until 16, and for the last one, use Maul.
+tip|feral-solo,bear-solo|many|spell|Elune's Light|night-elf|10% more crit chance for 15 seconds, to kill the first one sooner. 3 minute wait.
 
 when|feral-solo,bear-solo|rest|Between fights|Your heals and your forms mean you hardly ever sit down.
 tip|feral-solo,bear-solo|rest|macro|healing-touch|any|Leave your form first, as this key does something else in it. A big heal, when nothing is hitting you.
@@ -203,6 +208,7 @@ tip|balance-dps|one|spell|Moonfire|any|Second: a hit, then damage over time. It 
 tip|balance-dps|one|spell|Wrath|any|Your main spell, again and again. From about 33 (Eclipse), one Wrath makes your next two Starfires faster.
 tip|balance-dps|one|spell|Starfire|any|From about 33: two after each Wrath, then Wrath again. Before Eclipse it's too slow, so leave it alone.
 tip|balance-dps|one|do|Clearcasting|any|From 20, when it shows, your next spell is free. Wrath doesn't use it up, so spend it on Starfire or Moonfire.
+tip|balance-dps|one|spell|Elune's Light|night-elf|10% more crit chance for 15 seconds. Best on a boss. 3 minute wait.
 
 when|balance-dps|pack|A pack|A pack is a group. How many are there, and will they live long enough?
 tip|balance-dps|pack|spell|Insect Swarm|any|A talent, from 25: on each enemy that will live a while. One enemy at a time: this, then Moonfire, then Tab.
@@ -324,6 +330,7 @@ tip|resto-solo|one|spell|Moonfire|any|From 4, as it comes close: a hit, then dam
 tip|resto-solo|one|spell|Entangling Roots|any|From 8: it's stuck, so you can cast in peace. If it gets free, root it again.
 tip|resto-solo|one|macro|regrowth|any|From 12, when you've lost a lot of health. It goes on healing for 21 seconds.
 tip|resto-solo|one|macro|bear-then-swiftmend|any|Until 30 it's Bear Form: low on mana? Finish the enemy as a bear, with Maul. From 30 it's Swiftmend: a big heal at once.
+tip|balance-solo,resto-solo|one|spell|Elune's Light|night-elf|10% more crit chance for 15 seconds. For a strong enemy. 3 minute wait.
 
 when|resto-solo|many|Two or more|Hold one, fight the other, and keep your heals on yourself.
 tip|resto-solo|many|spell|Entangling Roots|any|From 8: on one of them, then step away from it. Leave it alone until the other is dead.

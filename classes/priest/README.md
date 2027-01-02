@@ -98,6 +98,8 @@ Short steps for each role, in order. Playbook's How to Play screen shows the sam
 | 3 (Page 2) | Quick Heal | Your main heal until 16. From 20 it's Flash Heal: quick but expensive, so only when the tank could die. |
 | Q | Shield | Before a hard hit, not after it. Then you can't shield that person again for 15 seconds. |
 |  | Stop a heal you don't need | Is the tank full before your cast ends? Take a step: the cast stops, and you keep the mana. |
+| F1 | Berserking (troll) | The tank is losing health fast? You cast your heals 10% faster for 15 seconds. 3 minute wait. |
+| F1 | Eureka! (gnome) | Direct heals, such as Heal and Flash Heal, do 10% more and cost 10% less for 8 seconds. Not Renew. 2 minute wait. |
 
 **Others are hurt too.** Keep the tank alive first, then whoever is closest to dying.
 
@@ -166,6 +168,9 @@ Short steps for each role, in order. Playbook's How to Play screen shows the sam
 | G | Psychic Scream | From 14, too many: 2 of them run for 8 seconds, and more from 28. Open ground only. Pain on them can end it early. |
 | ` | Shackle Undead | From 20: holds one undead enemy for 30 seconds, while you kill the other. Don't hit it. |
 |  | Don't: Fade | It's for groups. When you're alone, there's nobody else for them to go to. |
+| F1 | Berserking (troll) | You cast 10% faster for 15 seconds, to kill the first one sooner. 3 minute wait. |
+| F1 | Eureka! (gnome) | Just before Mind Blast: direct hits do 10% more and cost 10% less for 8 seconds. Not your DoTs. 2 minute wait. |
+| F1 | Elune's Light (night-elf) | 10% more crit chance for 15 seconds, to kill the first one sooner. 3 minute wait. |
 
 **Between fights.** A full mana bar is your best protection.
 
@@ -211,6 +216,8 @@ Short steps for each role, in order. Playbook's How to Play screen shows the sam
 | 3 (Page 2) | Quick Heal | Your main heal until 16. From 20 it's Flash Heal: quick but expensive, so only when the tank could die. |
 | Q | Shield | Before a hard hit, not after it. Then you can't shield that person again for 15 seconds. |
 |  | Stop a heal you don't need | Is the tank full before your cast ends? Take a step: the cast stops, and you keep the mana. |
+| F1 | Berserking (troll) | The tank is losing health fast? You cast your heals 10% faster for 15 seconds. 3 minute wait. |
+| F1 | Eureka! (gnome) | Direct heals, such as Heal and Flash Heal, do 10% more and cost 10% less for 8 seconds. Not Renew. 2 minute wait. |
 
 **Others are hurt too.** Keep the tank alive first, then whoever is closest to dying.
 
@@ -269,6 +276,8 @@ Short steps for each role, in order. Playbook's How to Play screen shows the sam
 | 3 (Page 2) | Quick Heal | Your main heal until 16. From 20 it's Flash Heal: quick but expensive, so only when the tank could die. |
 | Q | Shield | Before a hard hit, not after it. Then you can't shield that person again for 15 seconds. |
 |  | Stop a heal you don't need | Is the tank full before your cast ends? Take a step: the cast stops, and you keep the mana. |
+| F1 | Berserking (troll) | The tank is losing health fast? You cast your heals 10% faster for 15 seconds. 3 minute wait. |
+| F1 | Eureka! (gnome) | Direct heals, such as Heal and Flash Heal, do 10% more and cost 10% less for 8 seconds. Not Renew. 2 minute wait. |
 
 **Others are hurt too.** Keep the tank alive first, then whoever is closest to dying.
 
@@ -336,6 +345,9 @@ Short steps for each role, in order. Playbook's How to Play screen shows the sam
 | G | Psychic Scream | From 14, too many: 2 of them run for 8 seconds, and more from 28. Open ground only. Pain on them can end it early. |
 | ` | Shackle Undead | From 20: holds one undead enemy for 30 seconds, while you kill the other. Don't hit it. |
 |  | Don't: Fade | It's for groups. When you're alone, there's nobody else for them to go to. |
+| F1 | Berserking (troll) | You cast 10% faster for 15 seconds, to kill the first one sooner. 3 minute wait. |
+| F1 | Eureka! (gnome) | Just before Mind Blast: direct hits do 10% more and cost 10% less for 8 seconds. Not your DoTs. 2 minute wait. |
+| F1 | Elune's Light (night-elf) | 10% more crit chance for 15 seconds, to kill the first one sooner. 3 minute wait. |
 
 **Between fights.** A full mana bar is your best protection.
 
@@ -389,6 +401,9 @@ Short steps for each role, in order. Playbook's How to Play screen shows the sam
 | 3 (Page 1) | Mind Flay | A talent, from about 22: then stay on Skull with this, and Mind Blast whenever it's ready. |
 | F | Vampiric Embrace | The party is hurt: on Skull. You need mana: on one that's nearly dead, for Spirit Tap. |
 | 1 | Shoot | Finish enemies with your wand. A kill by you sets off Spirit Tap: your mana comes back faster. |
+| F1 | Berserking (troll) | You cast 10% faster for 15 seconds. For a boss, or a big pack. 3 minute wait. |
+| F1 | Eureka! (gnome) | For a boss, just before Mind Blast: direct hits do 10% more and cost 10% less for 8 seconds. Not your DoTs. 2 minute wait. |
+| F1 | Elune's Light (night-elf) | 10% more crit chance for 15 seconds. For a boss, or a big pack. 3 minute wait. |
 
 **When it goes wrong.** Stop the enemy that's on you, or help the healer.
 
@@ -433,6 +448,9 @@ Short steps for each role, in order. Playbook's How to Play screen shows the sam
 | G | Psychic Scream | From 14, too many: 2 of them run for 8 seconds, and more from 28. Open ground only. Pain on them can end it early. |
 | ` | Shackle Undead | From 20: holds one undead enemy for 30 seconds, while you kill the other. Don't hit it. |
 |  | Don't: Fade | It's for groups. When you're alone, there's nobody else for them to go to. |
+| F1 | Berserking (troll) | You cast 10% faster for 15 seconds, to kill the first one sooner. 3 minute wait. |
+| F1 | Eureka! (gnome) | Just before Mind Blast: direct hits do 10% more and cost 10% less for 8 seconds. Not your DoTs. 2 minute wait. |
+| F1 | Elune's Light (night-elf) | 10% more crit chance for 15 seconds, to kill the first one sooner. 3 minute wait. |
 
 **Between fights.** A full mana bar is your best protection.
 
@@ -476,6 +494,8 @@ Short steps for each role, in order. Playbook's How to Play screen shows the sam
 | 3 (Page 2) | Quick Heal | Your main heal until 16. From 20 it's Flash Heal: quick but expensive, so only when the tank could die. |
 | Q | Shield | Before a hard hit, not after it. Then you can't shield that person again for 15 seconds. |
 |  | Stop a heal you don't need | Is the tank full before your cast ends? Take a step: the cast stops, and you keep the mana. |
+| F1 | Berserking (troll) | The tank is losing health fast? You cast your heals 10% faster for 15 seconds. 3 minute wait. |
+| F1 | Eureka! (gnome) | Direct heals, such as Heal and Flash Heal, do 10% more and cost 10% less for 8 seconds. Not Renew. 2 minute wait. |
 
 **Others are hurt too.** Keep the tank alive first, then whoever is closest to dying.
 

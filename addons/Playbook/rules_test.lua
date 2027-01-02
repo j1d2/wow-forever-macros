@@ -798,6 +798,41 @@ for race, racial in pairs(DAMAGE_RACIALS) do
     Check("real data: " .. racial .. " is on its key for every " .. race, seen > 0 and #missing == 0)
 end
 
+-- How to Play has a step for it in every role, showing that key. NO_STEP lists the roles left out on purpose
+-- (why is in each play.txt): a racial that does nothing much there, or that its tooltip doesn't say helps heals.
+local NO_STEP = {
+    ["troll mage frost-farm"] = true,
+    ["gnome warlock affliction-dps"] = true, ["gnome warlock affliction-solo"] = true,
+    ["orc shaman off-heal"] = true, ["orc shaman resto-heal"] = true,
+    ["night-elf druid resto-heal"] = true,
+    ["night-elf priest disc-heal"] = true, ["night-elf priest holy-heal"] = true,
+    ["night-elf priest holy-group-heal"] = true, ["night-elf priest shadow-heal"] = true,
+}
+for race, racial in pairs(DAMAGE_RACIALS) do
+    local wrong = {}
+    for _, class in ipairs(RACE_CLASSES[race]) do
+        local who = { class = class, race = race, level = 60, known = function() return true end }
+        local block = R.KeyBlock(real, class)
+        for _, build in ipairs(R.TalentBuilds(real, class)) do
+            local view = { block = block, plan = R.KeyPlanForBuild(R.PlanFor(block), build.slug), edits = {} }
+            for _, role in ipairs(R.PlayRoles(real, class, build.slug)) do
+                local key
+                for _, when in ipairs(role.whens) do
+                    for _, step in ipairs(R.PlaySteps(real, who, view, role, when)) do
+                        key = step.name == racial and (step.key or "none") or key
+                    end
+                end
+                local name = race .. " " .. class .. " " .. role.slug
+                if key ~= (not NO_STEP[name] and RacialKey(race, class) or nil) then
+                    wrong[#wrong + 1] = name .. " " .. tostring(key)
+                end
+            end
+        end
+    end
+    Check("real data: How to Play says when to press " .. racial .. (#wrong > 0 and ": " .. table.concat(wrong, ", ") or ""),
+        #wrong == 0)
+end
+
 if failures > 0 then
     print(string.format("%d check(s) failed", failures))
     os.exit(1)

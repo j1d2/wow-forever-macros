@@ -12,6 +12,7 @@ All notable changes to Playbook are listed here. The format follows
 - **Trainer:** spells you have get a tick, and the line at the top says how many are left to train at your level.
 - **Key Plans:** dwarves, gnomes, humans, night elves and trolls can now put their racials on a key, such as Stoneform, Eureka!, Will to Survive, Elune's Light and Berserking.
 - **Key Plans, damage racials:** F1 is now Blood Fury for orcs, Berserking for trolls, Eureka! for gnomes and Elune's Light for night elves, in every class and build. An orc warlock keeps Blood Fury on 5. Nothing else moved. Put it on a bar button, then give that button F1 in the game's keybindings.
+- **How to Play:** new steps say when to press your race's damage racial, for orcs, trolls, gnomes and night elves.
 
 ### Changed
 

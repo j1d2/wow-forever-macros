@@ -35,6 +35,7 @@
 #
 # Our own advice, from no guide: hitting Skull from behind, waiting 3 seconds, asking the tank who to
 # sap, stopping and walking to the tank, Gouge on a loose enemy, checking your poisons and powders, and running back the way you came.
+# Damage racials (2027-01-01): what each does is from its tooltip. When to press them: our own advice.
 role|combat-dps|Damage: dungeons|fight,stealth|combat
 role|combat-group-dps|Damage: dungeons|fight,stealth|combat-group
 role|combat-solo|Solo: leveling|fight,stealth|combat
@@ -95,6 +96,9 @@ tip|subtlety-dps,subtlety-group-dps|pack|macro|slice-then-death-mark|any|Until 4
 tip|subtlety-dps,subtlety-group-dps|pack|spell|Eviscerate|any|From 44, when Skull is nearly dead: spend your points here. It's too late for Death Mark or Rupture then.
 tip|combat-dps,combat-group-dps|pack|do|Don't wake the sapped one|any|Any damage ends a Sap or a sheep. No Blade Flurry when one of them is near you.
 tip|assassination-dps,subtlety-dps,subtlety-group-dps|pack|do|Don't wake the sapped one|any|Any damage ends a Sap or a sheep. Leave it until the others are dead.
+tip|combat-dps,assassination-dps,subtlety-dps,combat-group-dps,subtlety-group-dps|pack|spell|Berserking|troll|You attack 10% faster for 15 seconds. Good on a big pack, or on a boss. 3 minute wait.
+tip|combat-dps,assassination-dps,subtlety-dps,combat-group-dps,subtlety-group-dps|pack|spell|Eureka!|gnome|Your hits do 10% more and cost 10% less Energy for 8 seconds. Not your bleeds. Fill your Energy first. 2 minute wait.
+tip|combat-dps,assassination-dps,subtlety-dps,combat-group-dps,subtlety-group-dps|pack|spell|Elune's Light|night-elf|10% more crit chance for 15 seconds. Good on a big pack, or on a boss. 3 minute wait.
 
 # Dungeons: casters, trouble and rest
 
@@ -170,6 +174,10 @@ tip|combat-solo,assassination-solo,subtlety-solo,combat-group-solo,subtlety-grou
 tip|combat-solo,assassination-solo,combat-group-solo|many|spell|Slice and Dice|any|The first one is nearly dead? Spend your points here: you stay fast for the next one. Points don't move with you.
 tip|subtlety-solo,subtlety-group-solo|many|do|Spend your points|any|Combo points stay on the enemy you hit. Build on another one, and they're lost. So use them before you switch.
 tip|combat-solo,assassination-solo,subtlety-solo,combat-group-solo,subtlety-group-solo|many|spell|Gouge|any|On the second one: it stands still for 4 seconds, if you don't hit it. It must face you.
+tip|combat-solo,assassination-solo,subtlety-solo,combat-group-solo,subtlety-group-solo|many|spell|Blood Fury|orc|10% more attack power for 15 seconds. For two enemies, or one strong one. 2 minute wait.
+tip|combat-solo,assassination-solo,subtlety-solo,combat-group-solo,subtlety-group-solo|many|spell|Berserking|troll|You attack 10% faster for 15 seconds. For two enemies, or one strong one. 3 minute wait.
+tip|combat-solo,assassination-solo,subtlety-solo,combat-group-solo,subtlety-group-solo|many|spell|Eureka!|gnome|Your hits do 10% more and cost 10% less Energy for 8 seconds. Not your bleeds. Fill your Energy first. 2 minute wait.
+tip|combat-solo,assassination-solo,subtlety-solo,combat-group-solo,subtlety-group-solo|many|spell|Elune's Light|night-elf|10% more crit chance for 15 seconds. For two enemies, or one strong one. 3 minute wait.
 
 when|combat-solo,assassination-solo,subtlety-solo,combat-group-solo,subtlety-group-solo|rest|Between fights|You have no heal of your own, so always carry bandages and food.
 tip|combat-solo,assassination-solo,subtlety-solo,combat-group-solo,subtlety-group-solo|rest|do|Bandage first, then eat|any|Learn First Aid: a bandage heals faster than food. It teaches you to make healing potions too.

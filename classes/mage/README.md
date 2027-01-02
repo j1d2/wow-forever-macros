@@ -142,6 +142,8 @@ Short steps for each role, in order. Playbook's How to Play screen shows the sam
 | E | Fire Blast | Until you have Ice Lance: to finish an enemy. After that, leave it: using one makes you wait 8 seconds for both. |
 | ` | Cold Snap | A talent, from about 34: Cone of Cold is ready again at once, and so are your other Frost spells. 10 minute wait. |
 | F1 | Blood Fury (orc) | 10% more spell power for 15 seconds. Press it when Fingers of Frost lights up. 2 minute wait. |
+| F1 | Berserking (troll) | You cast 10% faster for 15 seconds. For a boss: press it, then keep casting Frostbolt. 3 minute wait. |
+| F1 | Eureka! (gnome) | Your damage spells do 10% more and cost 10% less for 8 seconds. Press it when Fingers of Frost lights up. 2 minute wait. |
 
 **A pack.** A pack is a group. Area spells cost a lot, so use them on 3 or more. On 1 or 2, stay on Skull.
 
@@ -205,6 +207,8 @@ Short steps for each role, in order. Playbook's How to Play screen shows the sam
 | F | Fire Blast | Until you have Ice Lance: to finish an enemy. After that, leave it: using one makes you wait 8 seconds for both. |
 |  | Cold Snap | A talent, from about 32: Cone of Cold is ready again at once, and so are your other Frost spells. 10 minute wait. |
 | F1 | Blood Fury (orc) | 10% more spell power for 15 seconds. Press it when Fingers of Frost lights up. 2 minute wait. |
+| F1 | Berserking (troll) | You cast 10% faster for 15 seconds. For a boss: press it, then keep casting Frostbolt. 3 minute wait. |
+| F1 | Eureka! (gnome) | Your damage spells do 10% more and cost 10% less for 8 seconds. Press it when Fingers of Frost lights up. 2 minute wait. |
 
 **A pack.** A pack is a group. Area spells cost a lot, so use them on 3 or more. On 1 or 2, stay on Skull.
 
@@ -269,6 +273,8 @@ Short steps for each role, in order. Playbook's How to Play screen shows the sam
 | F | Fire Blast | Until you have Ice Lance: to finish an enemy. After that, leave it: using one makes you wait 8 seconds for both. |
 | 6 | Cold Snap | A talent, from about 32: Cone of Cold is ready again at once, and so are your other Frost spells. 10 minute wait. |
 | F1 | Blood Fury (orc) | 10% more spell power for 15 seconds. Press it when Fingers of Frost lights up. 2 minute wait. |
+| F1 | Berserking (troll) | You cast 10% faster for 15 seconds. For a boss: press it, then keep casting Frostbolt. 3 minute wait. |
+| F1 | Eureka! (gnome) | Your damage spells do 10% more and cost 10% less for 8 seconds. Press it when Fingers of Frost lights up. 2 minute wait. |
 
 **A pack.** A pack is a group. Area spells cost a lot, so use them on 3 or more. On 1 or 2, stay on Skull.
 
@@ -342,6 +348,9 @@ Short steps for each role, in order. Playbook's How to Play screen shows the sam
 | F | Cone of Cold | From 26: slows everything in front of you, so you can keep walking away. |
 | G | Counterspell | From 24, a caster: stops its spell, and that kind of magic for 10 seconds. Best on a healer. |
 |  | Three or more? Leave | You can only sheep one. Freeze them, and go before your mana is gone. |
+| F1 | Blood Fury (orc) | 10% more spell power for 15 seconds, to kill the first one sooner. 2 minute wait. |
+| F1 | Berserking (troll) | You cast 10% faster for 15 seconds, to kill the first one sooner. 3 minute wait. |
+| F1 | Eureka! (gnome) | Your damage spells do 10% more and cost 10% less for 8 seconds, to kill the first one sooner. 2 minute wait. |
 
 **Between fights.** A full mana bar is your best protection.
 
@@ -398,6 +407,9 @@ Short steps for each role, in order. Playbook's How to Play screen shows the sam
 | R | Cone of Cold | From 26: slows everything in front of you, so you can keep walking away. |
 | T | Counterspell | From 24, a caster: stops its spell, and that kind of magic for 10 seconds. Best on a healer. |
 |  | Three or more? Leave | You can only sheep one, so freeze them and go. |
+| F1 | Blood Fury (orc) | 10% more spell power for 15 seconds, to kill the first one sooner. 2 minute wait. |
+| F1 | Berserking (troll) | You cast 10% faster for 15 seconds, to kill the first one sooner. 3 minute wait. |
+| F1 | Eureka! (gnome) | Your damage spells do 10% more and cost 10% less for 8 seconds, to kill the first one sooner. 2 minute wait. |
 
 **Between fights.** A full mana bar is your best protection.
 
@@ -454,6 +466,9 @@ Short steps for each role, in order. Playbook's How to Play screen shows the sam
 | R | Cone of Cold | From 26: slows everything in front of you, so you can keep walking away. |
 | T | Counterspell | From 24, a caster: stops its spell, and that kind of magic for 10 seconds. Best on a healer. |
 |  | Three or more? Leave | You can only sheep one, so freeze them and go. From about 24 you can fight packs: see AoE farming. |
+| F1 | Blood Fury (orc) | 10% more spell power for 15 seconds, to kill the first one sooner. 2 minute wait. |
+| F1 | Berserking (troll) | You cast 10% faster for 15 seconds, to kill the first one sooner. 3 minute wait. |
+| F1 | Eureka! (gnome) | Your damage spells do 10% more and cost 10% less for 8 seconds, to kill the first one sooner. 2 minute wait. |
 
 **Between fights.** A full mana bar is your best protection.
 
@@ -499,6 +514,8 @@ Short steps for each role, in order. Playbook's How to Play screen shows the sam
 | Q | Frost Nova | When they reach you: all of them freeze, for up to 8 seconds. |
 |  | Walk away, then again | Go as far as you can, turn around, and cast Blizzard on them again. It can end the freeze early, but it slows them. |
 | R | Cone of Cold | From 26, when they're close and Frost Nova isn't ready: it hits and slows all in front of you. Then walk. |
+| F1 | Blood Fury (orc) | 10% more spell power for 15 seconds. Press it just before Blizzard. 2 minute wait. |
+| F1 | Eureka! (gnome) | Your damage spells do 10% more and cost 10% less for 8 seconds. Press it just before Blizzard. 2 minute wait. |
 
 **Nearly dead.** Quick hits now: they won't live through another Blizzard.
 
@@ -559,6 +576,8 @@ Short steps for each role, in order. Playbook's How to Play screen shows the sam
 | --- | --- | --- |
 | ` | Arcane Explosion | From 14, once the tank has them all: stand next to the pack, and press it again and again. It reaches 10 yards. |
 | F1 | Blood Fury (orc) | 10% more spell power for 15 seconds. Good on a big pack, or a boss. 2 minute wait. |
+| F1 | Berserking (troll) | Keep it for a boss: you cast 10% faster for 15 seconds. Arcane Explosion has no cast time to shorten. 3 minute wait. |
+| F1 | Eureka! (gnome) | Your damage spells do 10% more and cost 10% less for 8 seconds. Good on a big pack, or a boss. 2 minute wait. |
 
 **Helping the group.** Take one enemy out of the fight, and stop the spells that hurt.
 
@@ -619,6 +638,8 @@ Short steps for each role, in order. Playbook's How to Play screen shows the sam
 |  | Flamestrike | From 16, as the tank gathers them: it takes 3 seconds. It costs a lot, so only with plenty of mana. |
 | 4 | Arcane Explosion | From 14, once the tank has them all: stand next to the pack, and press it again and again. It reaches 10 yards. |
 | F1 | Blood Fury (orc) | 10% more spell power for 15 seconds. Good on a big pack, or a boss. 2 minute wait. |
+| F1 | Berserking (troll) | Keep it for a boss: you cast 10% faster for 15 seconds. Arcane Explosion has no cast time to shorten. 3 minute wait. |
+| F1 | Eureka! (gnome) | Your damage spells do 10% more and cost 10% less for 8 seconds. Good on a big pack, or a boss. 2 minute wait. |
 
 **Helping the group.** Take one enemy out of the fight, and stop the spells that hurt.
 
@@ -680,6 +701,9 @@ Short steps for each role, in order. Playbook's How to Play screen shows the sam
 |  | Don't hit the sheep | Any damage ends it. Kill the other one, drink if there's time, then start on the sheep. It heals fast while it's a sheep. |
 | G | Counterspell | From 24, a caster: stops its spell, and that kind of magic for 10 seconds. Best on a healer. |
 |  | Three or more? Leave | You can only sheep one. Freeze them, and go before your mana is gone. |
+| F1 | Blood Fury (orc) | 10% more spell power for 15 seconds, to kill the first one sooner. 2 minute wait. |
+| F1 | Berserking (troll) | You cast 10% faster for 15 seconds, to kill the first one sooner. 3 minute wait. |
+| F1 | Eureka! (gnome) | Your damage spells do 10% more and cost 10% less for 8 seconds, to kill the first one sooner. 2 minute wait. |
 
 **Between fights.** A full mana bar is your best protection.
 
@@ -732,6 +756,9 @@ Short steps for each role, in order. Playbook's How to Play screen shows the sam
 |  | Don't hit the sheep | Any damage ends it. Kill the other one, drink if there's time, then start on the sheep. It heals fast while it's a sheep. |
 | G | Counterspell | From 24, a caster: stops its spell, and that kind of magic for 10 seconds. Best on a healer. |
 |  | Three or more? Leave | You can only sheep one. Freeze them, and go before your mana is gone. |
+| F1 | Blood Fury (orc) | 10% more spell power for 15 seconds, to kill the first one sooner. 2 minute wait. |
+| F1 | Berserking (troll) | You cast 10% faster for 15 seconds, to kill the first one sooner. 3 minute wait. |
+| F1 | Eureka! (gnome) | Your damage spells do 10% more and cost 10% less for 8 seconds, to kill the first one sooner. 2 minute wait. |
 
 **Between fights.** A full mana bar is your best protection.
 
@@ -776,6 +803,8 @@ Short steps for each role, in order. Playbook's How to Play screen shows the sam
 | 2 | Fireball | Your main spell: cast it when nothing above fits. |
 | T | Combustion | A talent, from about 50: your big hits come more often, until you've had 3. For bosses. 3 minute wait. |
 | F1 | Blood Fury (orc) | 10% more spell power for 15 seconds. Best just before a fast Pyroblast. 2 minute wait. |
+| F1 | Berserking (troll) | You cast 10% faster for 15 seconds. For a boss: press it, then keep casting Fireball. 3 minute wait. |
+| F1 | Eureka! (gnome) | Your damage spells do 10% more and cost 10% less for 8 seconds. Best just before a fast Pyroblast. 2 minute wait. |
 
 **A pack.** A pack is a group. Area spells cost a lot, so use them on 3 or more. On 1 or 2, stay on Skull.
 
@@ -835,6 +864,8 @@ Short steps for each role, in order. Playbook's How to Play screen shows the sam
 | 2 | Fireball | Your main spell: cast it when nothing above fits. |
 | T | Combustion | A talent, from about 43: after 5 Scorches. Your big hits come more often, until you've had 3. 3 minute wait. |
 | F1 | Blood Fury (orc) | 10% more spell power for 15 seconds. Best just before a fast Pyroblast. 2 minute wait. |
+| F1 | Berserking (troll) | You cast 10% faster for 15 seconds. For a boss: press it, then keep casting Fireball. 3 minute wait. |
+| F1 | Eureka! (gnome) | Your damage spells do 10% more and cost 10% less for 8 seconds. Best just before a fast Pyroblast. 2 minute wait. |
 
 **A pack.** A pack is a group. Area spells cost a lot, so use them on 3 or more. On 1 or 2, stay on Skull.
 
@@ -903,6 +934,9 @@ Short steps for each role, in order. Playbook's How to Play screen shows the sam
 | F | Cone of Cold | From 26: slows everything in front of you, so you can keep walking away. |
 | G | Counterspell | From 24, a caster: stops its spell, and that kind of magic for 10 seconds. Best on a healer. |
 |  | Three or more? Leave | You can only sheep one. Freeze them, and go before your mana is gone. |
+| F1 | Blood Fury (orc) | 10% more spell power for 15 seconds, to kill the first one sooner. 2 minute wait. |
+| F1 | Berserking (troll) | You cast 10% faster for 15 seconds, to kill the first one sooner. 3 minute wait. |
+| F1 | Eureka! (gnome) | Your damage spells do 10% more and cost 10% less for 8 seconds, to kill the first one sooner. 2 minute wait. |
 
 **Between fights.** A full mana bar is your best protection.
 
@@ -955,6 +989,9 @@ Short steps for each role, in order. Playbook's How to Play screen shows the sam
 |  | Cone of Cold | From 26: slows everything in front of you, so you can keep walking away. |
 | G | Counterspell | From 24, a caster: stops its spell, and that kind of magic for 10 seconds. Best on a healer. |
 |  | Three or more? Leave | You can only sheep one. Freeze them, and go before your mana is gone. |
+| F1 | Blood Fury (orc) | 10% more spell power for 15 seconds, to kill the first one sooner. 2 minute wait. |
+| F1 | Berserking (troll) | You cast 10% faster for 15 seconds, to kill the first one sooner. 3 minute wait. |
+| F1 | Eureka! (gnome) | Your damage spells do 10% more and cost 10% less for 8 seconds, to kill the first one sooner. 2 minute wait. |
 
 **Between fights.** A full mana bar is your best protection.
 

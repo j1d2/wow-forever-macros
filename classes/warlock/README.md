@@ -109,6 +109,7 @@ Short steps for each role, in order. Playbook's How to Play screen shows the sam
 |  | Hellfire | From 30, on 3 or more, once the tank has them all: stand in the middle. You burn as well, so tell the healer first. |
 |  | Stop it in time | Hellfire hits you as hard as it hits them. Stay where the healer can see you, and step away at half health. |
 | 5 | Blood Fury (orc) | 10% more spell power for 15 seconds. Use it on a big pack, or on a boss. 2 minute wait. |
+| F1 | Berserking (troll) | You cast 10% faster for 15 seconds. Use it on a big pack, or on a boss. 3 minute wait. |
 
 **Your demon in a dungeon.** It hits what the tank holds, and nothing else.
 
@@ -173,6 +174,8 @@ Short steps for each role, in order. Playbook's How to Play screen shows the sam
 |  | Hellfire | From 30, on 3 or more, once the tank has them all: stand in the middle. You burn as well, so tell the healer first. |
 |  | Stop it in time | Hellfire hits you as hard as it hits them. Stay where the healer can see you, and step away at half health. |
 | 5 | Blood Fury (orc) | 10% more spell power for 15 seconds. Use it on a big pack, or on a boss. 2 minute wait. |
+| F1 | Berserking (troll) | You cast 10% faster for 15 seconds. Use it on a big pack, or on a boss. 3 minute wait. |
+| F1 | Eureka! (gnome) | For a boss: Shadow Bolts do 10% more and cost 10% less for 8 seconds. Not your DoTs. 2 minute wait. |
 
 **Your demon in a dungeon.** It hits what the tank holds, and nothing else.
 
@@ -244,6 +247,7 @@ Short steps for each role, in order. Playbook's How to Play screen shows the sam
 |  | Kill the first one | The one in fear only gets Corruption. A big hit, like Immolate or Shadow Bolt, can end its fear. |
 |  | Look where it runs | Fight far from other packs, or it brings them back. And Fear doesn't work on undead or machines. |
 | 5 | Blood Fury (orc) | 10% more spell power for 15 seconds. For two enemies, or one strong one. 2 minute wait. |
+| F1 | Berserking (troll) | You cast 10% faster for 15 seconds. For two enemies, or one strong one. 3 minute wait. |
 
 **Between fights.** Turn spare health into mana, and fill up before you go on.
 
@@ -307,6 +311,8 @@ Short steps for each role, in order. Playbook's How to Play screen shows the sam
 |  | Kill the first one | The one in fear only gets Corruption. A big hit, like Immolate or Shadow Bolt, can end its fear. |
 |  | Look where it runs | Fight far from other packs, or it brings them back. And Fear doesn't work on undead or machines. |
 | 5 | Blood Fury (orc) | 10% more spell power for 15 seconds. For two enemies, or one strong one. 2 minute wait. |
+| F1 | Berserking (troll) | You cast 10% faster for 15 seconds. For two enemies, or one strong one. 3 minute wait. |
+| F1 | Eureka! (gnome) | On the first one: Shadow Bolts do 10% more and cost 10% less for 8 seconds. Not your DoTs. 2 minute wait. |
 
 **Between fights.** Turn spare health into mana, and fill up before you go on.
 
@@ -354,6 +360,8 @@ Short steps for each role, in order. Playbook's How to Play screen shows the sam
 | 2 | DoT Main | Now your wand: press until it shoots, then stop. From 30 it's Drain Life: keep pressing, and stand within 20 yards. |
 |  | Brand it again | From 27 a brand is gone after 6 hits or 10 seconds. Then cast Searing Pain again. Tank losing the enemy? Stop that. |
 | 5 | Blood Fury (orc) | 10% more spell power for 15 seconds. Best on a boss, with all your spells on it. 2 minute wait. |
+| F1 | Berserking (troll) | You cast 10% faster for 15 seconds. Best on a boss. 3 minute wait. |
+| F1 | Eureka! (gnome) | Direct spells such as Searing Pain do 10% more and cost 10% less for 8 seconds. Not your DoTs. Best on a boss. 2 minute wait. |
 
 **A pack.** A pack is a group. Three or more: hurt them all. One or two: stay on Skull.
 
@@ -420,6 +428,8 @@ Short steps for each role, in order. Playbook's How to Play screen shows the sam
 | ` | Curse of the Elements | A boss, from 20: all magic hurts it more, for 5 minutes. It fits next to your Bane. One warlock is enough for this. |
 | R | Soul Fire | From 48, on an enemy under 35% health: right after a Searing Pain it's faster, and costs no Soul Shard. |
 | 5 | Blood Fury (orc) | 10% more spell power for 15 seconds. Best on a boss, with all your spells on it. 2 minute wait. |
+| F1 | Berserking (troll) | You cast 10% faster for 15 seconds. Best on a boss. 3 minute wait. |
+| F1 | Eureka! (gnome) | Direct spells such as Searing Pain do 10% more and cost 10% less for 8 seconds. Not your DoTs. Best on a boss. 2 minute wait. |
 
 **A pack.** A pack is a group. Three or more: hurt them all. One or two: stay on Skull.
 
@@ -501,6 +511,8 @@ Short steps for each role, in order. Playbook's How to Play screen shows the sam
 |  | Kill the first one | The one in fear only gets Corruption. A big hit, like Immolate or Shadow Bolt, can end its fear. |
 |  | Look where it runs | Fight far from other packs, or it brings them back. And Fear doesn't work on undead or machines. |
 | 5 | Blood Fury (orc) | 10% more spell power for 15 seconds. For two enemies, or one strong one. 2 minute wait. |
+| F1 | Berserking (troll) | You cast 10% faster for 15 seconds. For two enemies, or one strong one. 3 minute wait. |
+| F1 | Eureka! (gnome) | On your demon's enemy: Searing Pain does 10% more and costs 10% less for 8 seconds. Not your DoTs. 2 minute wait. |
 
 **Between fights.** Turn spare health into mana, and fill up before you go on.
 
@@ -567,6 +579,8 @@ Short steps for each role, in order. Playbook's How to Play screen shows the sam
 |  | Kill the first one | The one in fear only gets Corruption. A big hit, like Immolate or Shadow Bolt, can end its fear. |
 |  | Look where it runs | Fight far from other packs, or it brings them back. And Fear doesn't work on undead or machines. |
 | 5 | Blood Fury (orc) | 10% more spell power for 15 seconds. For two enemies, or one strong one. 2 minute wait. |
+| F1 | Berserking (troll) | You cast 10% faster for 15 seconds. For two enemies, or one strong one. 3 minute wait. |
+| F1 | Eureka! (gnome) | On your demon's enemy: Searing Pain does 10% more and costs 10% less for 8 seconds. Not your DoTs. 2 minute wait. |
 
 **Between fights.** Turn spare health into mana, and fill up before you go on.
 
@@ -612,6 +626,8 @@ Short steps for each role, in order. Playbook's How to Play screen shows the sam
 | R | Shadowburn | A talent, from 20: the last hit, as a kill gives your Soul Shard back. From about 39 it always comes back: every 15 seconds. |
 | 2 | Bolt | All the time in between. It's Shadow Bolt, and from 40 Incinerate: 25% more damage while Immolate burns. |
 | 5 | Blood Fury (orc) | 10% more spell power for 15 seconds. Best on a boss, with all your spells on it. 2 minute wait. |
+| F1 | Berserking (troll) | You cast 10% faster for 15 seconds. Best on a boss, with all your spells on it. 3 minute wait. |
+| F1 | Eureka! (gnome) | Direct spells such as Shadow Bolt do 10% more and cost 10% less for 8 seconds. Not your DoTs. Best on a boss. 2 minute wait. |
 
 **A pack.** A pack is a group. Three or more: hurt them all. One or two: stay on Skull.
 
@@ -686,6 +702,8 @@ Short steps for each role, in order. Playbook's How to Play screen shows the sam
 | 6 | Hellfire | From 30, on 3 or more, once the tank has them all: stand in the middle. You burn as well, so tell the healer first. |
 |  | Stop it in time | Hellfire hits you as hard as it hits them. Stay where the healer can see you, and step away at half health. |
 | 5 | Blood Fury (orc) | 10% more spell power for 15 seconds. Use it on a big pack, or on a boss. 2 minute wait. |
+| F1 | Berserking (troll) | You cast 10% faster for 15 seconds. Use it on a big pack, or on a boss. 3 minute wait. |
+| F1 | Eureka! (gnome) | For a boss: direct spells such as Shadow Bolt do 10% more and cost 10% less for 8 seconds. Not your DoTs. 2 minute wait. |
 
 **Your demon in a dungeon.** It hits what the tank holds, and nothing else.
 
@@ -755,6 +773,8 @@ Short steps for each role, in order. Playbook's How to Play screen shows the sam
 |  | Kill the first one | Leave the one in fear alone. A big hit, like Shadow Bolt or Conflagrate, can end its fear. |
 |  | Look where it runs | Fight far from other packs, or it brings them back. And Fear doesn't work on undead or machines. |
 | 5 | Blood Fury (orc) | 10% more spell power for 15 seconds. For two enemies, or one strong one. 2 minute wait. |
+| F1 | Berserking (troll) | You cast 10% faster for 15 seconds. For two enemies, or one strong one. 3 minute wait. |
+| F1 | Eureka! (gnome) | On the first one: Shadow Bolts do 10% more and cost 10% less for 8 seconds. Not your DoTs. 2 minute wait. |
 
 **Between fights.** Turn spare health into mana, and fill up before you go on.
 
@@ -816,6 +836,8 @@ Short steps for each role, in order. Playbook's How to Play screen shows the sam
 |  | Kill the first one | Leave the one in fear alone. A big hit, like Shadow Bolt or Conflagrate, can end its fear. |
 |  | Look where it runs | Fight far from other packs, or it brings them back. And Fear doesn't work on undead or machines. |
 | 5 | Blood Fury (orc) | 10% more spell power for 15 seconds. For two enemies, or one strong one. 2 minute wait. |
+| F1 | Berserking (troll) | You cast 10% faster for 15 seconds. For two enemies, or one strong one. 3 minute wait. |
+| F1 | Eureka! (gnome) | On the first one: Shadow Bolts do 10% more and cost 10% less for 8 seconds. Not your DoTs. 2 minute wait. |
 
 **Between fights.** Turn spare health into mana, and fill up before you go on.
 

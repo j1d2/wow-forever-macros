@@ -108,6 +108,8 @@ Short steps for each role, in order. Playbook's How to Play screen shows the sam
 | 5 | Rapid Fire | From 26: 40% faster shots for 15 seconds. From 40 it goes with Bestial Wrath. 5 minute wait, and 3 from about 55. |
 | 6 | Serpent Sting | It lasts 15 seconds, and Solo Main is slow to put it back. So press this one when it's gone. |
 | F1 | Blood Fury (orc) | 10% more attack power for 15 seconds. Press it together with your other big ones. 2 minute wait. |
+| F1 | Berserking (troll) | You attack and cast 10% faster for 15 seconds. Press it together with Rapid Fire. 3 minute wait. |
+| F1 | Elune's Light (night-elf) | 10% more crit chance for 15 seconds. Press it together with Rapid Fire. 3 minute wait. |
 
 **A pack.** A pack is a group. Stay on Skull, and hit the rest only when the tank has them all.
 
@@ -196,6 +198,8 @@ Short steps for each role, in order. Playbook's How to Play screen shows the sam
 | 5 | Rapid Fire | From 26: 40% faster shots for 15 seconds. Give your pet a head start. From 40 it goes with Bestial Wrath. 5 minute wait. |
 | F | Pet | From 12: heal your pet early, not when it's nearly dead. If it dies, the enemy turns to you. |
 | F1 | Blood Fury (orc) | 10% more attack power for 15 seconds. Press it together with your other big ones. 2 minute wait. |
+| F1 | Berserking (troll) | You attack and cast 10% faster for 15 seconds. Press it together with Rapid Fire. 3 minute wait. |
+| F1 | Elune's Light (night-elf) | 10% more crit chance for 15 seconds. Press it together with Rapid Fire. 3 minute wait. |
 
 **An enemy is on you.** Give it back to your pet, or slow it down and step away.
 
@@ -236,6 +240,8 @@ Short steps for each role, in order. Playbook's How to Play screen shows the sam
 | 5 | Cheetah Rapid | In a fight, from 26, it's Rapid Fire: 40% faster shots for 15 seconds. 3 minute wait. |
 | 6 | Serpent Sting | It lasts 15 seconds, and Solo Main is slow to put it back. So press this one when it's gone. |
 | F1 | Blood Fury (orc) | 10% more attack power for 15 seconds. Press it together with your other big ones. 2 minute wait. |
+| F1 | Berserking (troll) | You attack and cast 10% faster for 15 seconds. Press it together with Rapid Fire. 3 minute wait. |
+| F1 | Elune's Light (night-elf) | 10% more crit chance for 15 seconds. Press it together with Rapid Fire. 3 minute wait. |
 
 **A pack.** A pack is a group. Stay on Skull, and hit the rest only when the tank has them all.
 
@@ -299,6 +305,8 @@ Short steps for each role, in order. Playbook's How to Play screen shows the sam
 | T | Sniper Shot | A talent, from 40: a very big shot, from up to 45 yards. Stand still for its 4 seconds. Ready again after 15. |
 | 6 | Serpent Sting | It lasts 15 seconds, and Solo Main is slow to put it back. So press this one when it's gone. |
 | F1 | Blood Fury (orc) | 10% more attack power for 15 seconds. Press it together with your other big ones. 2 minute wait. |
+| F1 | Berserking (troll) | You attack and cast 10% faster for 15 seconds. Press it together with Rapid Fire. 3 minute wait. |
+| F1 | Elune's Light (night-elf) | 10% more crit chance for 15 seconds. Press it together with Rapid Fire. 3 minute wait. |
 
 **A pack.** A pack is a group. Stay on Skull, and hit the rest only when the tank has them all.
 
@@ -387,6 +395,8 @@ Short steps for each role, in order. Playbook's How to Play screen shows the sam
 | 5 | Cheetah Rapid | In a fight, from 26, it's Rapid Fire: 40% faster shots for 15 seconds. Give your pet a head start. 3 minute wait. |
 | F | Pet | From 12: heal your pet early, not when it's nearly dead. If it dies, the enemy turns to you. |
 | F1 | Blood Fury (orc) | 10% more attack power for 15 seconds. Press it together with your other big ones. 2 minute wait. |
+| F1 | Berserking (troll) | You attack and cast 10% faster for 15 seconds. Press it together with Rapid Fire. 3 minute wait. |
+| F1 | Elune's Light (night-elf) | 10% more crit chance for 15 seconds. Press it together with Rapid Fire. 3 minute wait. |
 
 **An enemy is on you.** Give it back to your pet, or slow it down and step away.
 
@@ -455,6 +465,8 @@ Short steps for each role, in order. Playbook's How to Play screen shows the sam
 | T | Sniper Shot | A talent, from 40: once your pet holds the enemy well, as it hits very hard. Stand still for its 4 seconds. |
 | F | Pet | From 12: heal your pet early, not when it's nearly dead. If it dies, the enemy turns to you. |
 | F1 | Blood Fury (orc) | 10% more attack power for 15 seconds. Press it together with your other big ones. 2 minute wait. |
+| F1 | Berserking (troll) | You attack and cast 10% faster for 15 seconds. Press it together with Rapid Fire. 3 minute wait. |
+| F1 | Elune's Light (night-elf) | 10% more crit chance for 15 seconds. Press it together with Rapid Fire. 3 minute wait. |
 
 **An enemy is on you.** Give it back to your pet, or slow it down and step away.
 
@@ -496,6 +508,8 @@ Short steps for each role, in order. Playbook's How to Play screen shows the sam
 | 6 | Serpent Sting | Gone after 15 seconds? From 30, Strider Kick makes you faster: run out 8 yards, sting, run back in. |
 | T | Counterattack | A talent. It lights up after you parry (block a hit with your weapon). Press it then: extra damage. |
 | F1 | Blood Fury (orc) | 10% more attack power for 15 seconds. Press it together with your other big ones. 2 minute wait. |
+| F1 | Berserking (troll) | You attack and cast 10% faster for 15 seconds. Press it together with Rapid Fire. 3 minute wait. |
+| F1 | Elune's Light (night-elf) | 10% more crit chance for 15 seconds. Press it together with Rapid Fire. 3 minute wait. |
 
 **A pack.** A pack is a group. Stay on Skull, and hit the rest only when the tank has them all.
 
@@ -558,6 +572,8 @@ Short steps for each role, in order. Playbook's How to Play screen shows the sam
 | 5 | Rapid Fire | From 26: you attack 40% faster for 15 seconds, with shots and in melee. 5 minute wait. |
 | 6 | Serpent Sting | Gone after 15 seconds? From 30, Strider Kick makes you faster: run out 8 yards, sting, run back in. |
 | F1 | Blood Fury (orc) | 10% more attack power for 15 seconds. Press it together with your other big ones. 2 minute wait. |
+| F1 | Berserking (troll) | You attack and cast 10% faster for 15 seconds. Press it together with Rapid Fire. 3 minute wait. |
+| F1 | Elune's Light (night-elf) | 10% more crit chance for 15 seconds. Press it together with Rapid Fire. 3 minute wait. |
 
 **A pack.** A pack is a group. Stay on Skull, and hit the rest only when the tank has them all.
 
@@ -645,6 +661,8 @@ Short steps for each role, in order. Playbook's How to Play screen shows the sam
 | ` | Deterrence | A talent, from 20: for 10 seconds you dodge and parry 25% more. A dodge lights up Mongoose Bite. 5 minute wait. |
 | F | Pet | From 12: heal your pet early, not when it's nearly dead. If it dies, the enemy turns to you. |
 | F1 | Blood Fury (orc) | 10% more attack power for 15 seconds. Press it together with your other big ones. 2 minute wait. |
+| F1 | Berserking (troll) | You attack and cast 10% faster for 15 seconds. Press it together with Rapid Fire. 3 minute wait. |
+| F1 | Elune's Light (night-elf) | 10% more crit chance for 15 seconds. Press it together with Rapid Fire. 3 minute wait. |
 
 **When it goes wrong.** Close is fine for you, but leave before your health is gone.
 
@@ -711,6 +729,8 @@ Short steps for each role, in order. Playbook's How to Play screen shows the sam
 | 5 | Rapid Fire | From 26: you attack 40% faster for 15 seconds, with shots and in melee. Give your pet a head start. 5 minute wait. |
 | F | Pet | From 12: heal your pet early, not when it's nearly dead. If it dies, the enemy turns to you. |
 | F1 | Blood Fury (orc) | 10% more attack power for 15 seconds. Press it together with your other big ones. 2 minute wait. |
+| F1 | Berserking (troll) | You attack and cast 10% faster for 15 seconds. Press it together with Rapid Fire. 3 minute wait. |
+| F1 | Elune's Light (night-elf) | 10% more crit chance for 15 seconds. Press it together with Rapid Fire. 3 minute wait. |
 
 **When it goes wrong.** Close is fine for you, but leave before your health is gone.
 
