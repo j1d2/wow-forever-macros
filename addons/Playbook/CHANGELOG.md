@@ -16,6 +16,8 @@ All notable changes to Playbook are listed here. The format follows
 - **Talents early:** with the Legacy talent Talented, a macro now gets its better version as soon as you have the talent, up to 5 levels sooner.
 - **Paladin:** the blessing buttons have clearer names: Might or Taunt, Might or Hammer and Might or Vigil. If you have one turned on, click Update to rename it.
 - **Paladin tank, How to Play:** Holy Shield comes first in a pack, Judgement has its own step, and Swift Judgement is now your emergency taunt for when an enemy gets to your healer.
+- **Hunter:** Volley now says it has a 30 second wait, as Blizzard added one on December 4.
+- **Wands and Auto Shot:** the steps and keys now say to stand still, as both need it before they fire.
 
 ## [0.6.0] - 2027-01-01
 

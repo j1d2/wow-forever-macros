@@ -221,7 +221,7 @@ local steps = {
         { kind = "spell", name = "Blood Fury", races = { "orc" }, text = "10% more attack power for 15 seconds. Press it together with your other big ones. 2 minute wait." }, -- 14
         { kind = "spell", name = "Multi-Shot", races = { }, text = "From 18, once the tank has them all: hits 3. It shares a wait with Aimed Shot, so use this one on packs." }, -- 15
         { kind = "spell", name = "Explosive Trap", races = { }, text = "From 34: run in and drop it under the pack. It burns all within 10 yards, and can turn them to you, so not too early." }, -- 16
-        { kind = "spell", name = "Volley", races = { }, text = "From 40, a big pack: arrows on the ground under them. Stand still for its 6 seconds. It costs a lot of mana." }, -- 17
+        { kind = "spell", name = "Volley", races = { }, text = "From 40, a big pack: arrows on the ground under them. Stand still for its 6 seconds. 30 second wait. It costs a lot of mana." }, -- 17
         { kind = "spell", name = "Freezing Trap", races = { }, text = "From 20: lay it where you stand. One enemy that walks onto it is stuck in ice for 10 seconds (20 at level 60)." }, -- 18
         { kind = "do", name = "Don't break the ice", races = { }, text = "Any damage wakes a frozen enemy. No Multi-Shot, Volley or Explosive Trap near it, and keep your pet off it." }, -- 19
         { kind = "do", name = "Walk to the tank", races = { }, text = "Stop shooting, and bring the enemy to the tank. If you run away, the tank can't reach it." }, -- 20
@@ -236,7 +236,7 @@ local steps = {
         { kind = "macro", name = "hunter/cheetah-or-bestial-wrath", races = { }, text = "From 20, only when nothing can hit you: 30% faster. A hit slows you. Go back to Aspect of the Hawk before the next fight." }, -- 29
         { kind = "spell", name = "Read Leyline", races = { "skyborne-high-order" }, text = "After a fight: your health and mana come back 50% faster for 15 seconds, or twice that near a ley line. 2 minute wait." }, -- 30
         { kind = "do", name = "Start from far away", races = { }, text = "Your shots reach 35 yards. Auto Shot first, and from 4 Serpent Sting. The enemy loses health while it walks to you." }, -- 31
-        { kind = "macro", name = "hunter/solo-main", races = { }, text = "From 6: marks the enemy, stings it, then Arcane Shot each time it's ready. Auto Shot goes on by itself." }, -- 32
+        { kind = "macro", name = "hunter/solo-main", races = { }, text = "From 6: marks the enemy, stings it, then Arcane Shot each time it's ready. Stand still: Auto Shot needs that." }, -- 32
         { kind = "spell", name = "Concussive Shot", races = { }, text = "From 8, when it runs at you: half as fast for 4 seconds. Walk away from it, and shoot some more." }, -- 33
         { kind = "do", name = "Mind the 8 yards", races = { }, text = "Closer than 8 yards, your shots don't work. Step back if it's slowed. If not, step up to it and fight." }, -- 34
         { kind = "spell", name = "Aspect of the Monkey", races = { }, text = "From 4: keep it on until 10, as you dodge more hits. At 10 you get Aspect of the Hawk." }, -- 35
@@ -288,7 +288,7 @@ local steps = {
         { kind = "spell", name = "Multi-Shot", races = { }, text = "From 18, once the tank has them all, before you run in: hits 3. From 30 Strider Kick has to wait for it." }, -- 81
         { kind = "spell", name = "Deterrence", races = { }, text = "A talent, from 20: for 10 seconds you dodge and parry 25% more. Stay in melee and fight on. 5 minute wait." }, -- 82
         { kind = "spell", name = "Summon Hawk", races = { }, text = "A talent, from 48: in a fight it's on your Hawk key. Press it when nothing else here is ready. A hawk flies for 18 seconds." }, -- 83
-        { kind = "macro", name = "hunter/survival-main", races = { }, text = "From 6: marks the enemy, stings it, then Arcane Shot each time it's ready. Auto Shot goes on by itself." }, -- 84
+        { kind = "macro", name = "hunter/survival-main", races = { }, text = "From 6: marks the enemy, stings it, then Arcane Shot each time it's ready. Stand still: Auto Shot needs that." }, -- 84
         { kind = "macro", name = "hunter/survival-melee", races = { }, text = "The enemy is next to you? Keep pressing it: Raptor Strike, until it's dead." }, -- 85
         { kind = "macro", name = "hunter/survival-main", races = { }, text = "From over 35 yards, press it once: it marks the enemy and sends your pet. You're too far to shoot yet, and that's the idea." }, -- 86
         { kind = "do", name = "Wait for a few hits", races = { }, text = "Let your pet hit it a few times. Then walk closer and keep pressing Surv Main. From 30, run in after the first Arcane Shot." }, -- 87
@@ -638,7 +638,7 @@ local steps = {
         { kind = "macro", name = "priest/mouseover-shield", races = { }, text = "On yourself, just before you start. While it holds, hits don't slow your casts. An easy enemy? Leave it out." }, -- 33
         { kind = "do", name = "Start from far away", races = { }, text = "Your spells reach 30 yards. The enemy loses health while it walks to you." }, -- 34
         { kind = "macro", name = "priest/disc-solo-main", races = { }, text = "Press it until your wand starts, then stop. Holy Fire opens from 20, and Penance from 30." }, -- 35
-        { kind = "spell", name = "Shoot", races = { }, text = "If your wand stops, press this once. It's free, and your mana comes back while you shoot." }, -- 36
+        { kind = "spell", name = "Shoot", races = { }, text = "Your wand stopped? Stand still and press this once. It's free, and your mana comes back while you shoot." }, -- 36
         { kind = "macro", name = "priest/mind-blast-then-penance", races = { }, text = "A longer fight: again whenever it's ready. From 30 it's Penance." }, -- 37
         { kind = "spell", name = "Smite", races = { }, text = "Until 40, only when the enemy has a lot of health left, or you have no wand. After that, between Penances." }, -- 38
         { kind = "spell", name = "Shadow Word: Pain", races = { }, text = "Is someone else after the same enemy? Start with this: it's instant, so the kill counts for you." }, -- 39

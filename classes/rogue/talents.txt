@@ -7,7 +7,7 @@
 # Subtlety (big openers from Stealth). The why lines are ours. Wowhead, Icy Veins, Method,
 # Timesaver and Warcraft Tavern were compared (read 2026-12-27): all call Combat the leveling pick.
 #
-# Combat follows Wowhead's Forever Combat leveling guide (modified 2026-12-02, layout vkndmh, build
+# Combat follows Wowhead's Forever Combat leveling guide (modified 2026-12-27, layout vkndmh, build
 # 02510320201-3200330112012321551): 16 Assassination, 35 Combat. Timesaver's Combat build is the
 # same split; Icy Veins' is 16/35/0 too, with Combat's talents in a slightly different order.
 #

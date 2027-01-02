@@ -13,11 +13,11 @@ Only an active racial can go in a macro. "Not yet" means nobody has checked it i
 | Racial | Kind | Checked in game | What it does |
 | --- | --- | --- | --- |
 | War Stomp | active | Yes | Stuns up to 5 enemies within 8 yards for 2 sec. 0.5 sec cast, 1.5 min cooldown. |
-| Cultivation | active | Yes | Grows a copy of a nearby herb that you can gather without Herbalism. |
+| Cultivation | active | Yes | Grows a copy of a nearby herb that you can gather without Herbalism. 15 min cooldown. |
 | Plainsrunning | passive | Yes | Movement speed +2% every 5 sec spent moving, up to +60%. |
-| Endurance | passive | Yes | Not known yet. |
+| Endurance | passive | Yes | Health +5%. |
 
-What each racial does is summed up from the Forever sections of [warcraft.wiki.gg](https://warcraft.wiki.gg/wiki/World_of_Warcraft:_Forever) (CC BY-SA 4.0).
+What each racial does is summed up from the Forever sections of [warcraft.wiki.gg](https://warcraft.wiki.gg/wiki/World_of_Warcraft:_Forever) (CC BY-SA 4.0), and for some from Forever's own tooltips.
 
 ## Macros for this race
 

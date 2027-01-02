@@ -12,12 +12,12 @@ Only an active racial can go in a macro. "Not yet" means nobody has checked it i
 
 | Racial | Kind | Checked in game | What it does |
 | --- | --- | --- | --- |
-| Read Leyline | active | Not yet | Health and mana regeneration +50% for 15 sec, twice that near a ley line. 2 min cooldown. |
-| Walk on Air | active | Not yet | Glide down for 10 sec, steering as you go. 2 min cooldown. |
+| Read Leyline | active | Not yet | Health and mana regeneration +50% for 15 sec. Used near a ley line, it's +100% for the next hour. 2 min cooldown. |
+| Walk on Air | active | Not yet | Glide down for 10 sec, steering as you go. 1.5 min cooldown. |
 | Elemental Insight | passive | Not yet | Damage against Elementals +5%. |
-| Wind Blessed | passive | Not yet | Haste +1%. |
+| Wind Blessed | passive | Not yet | Haste +2%. |
 
-What each racial does is summed up from the Forever sections of [warcraft.wiki.gg](https://warcraft.wiki.gg/wiki/World_of_Warcraft:_Forever) (CC BY-SA 4.0).
+What each racial does is summed up from the Forever sections of [warcraft.wiki.gg](https://warcraft.wiki.gg/wiki/World_of_Warcraft:_Forever) (CC BY-SA 4.0), and for some from Forever's own tooltips.
 
 ## Macros for this race
 

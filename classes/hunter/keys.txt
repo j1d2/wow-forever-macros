@@ -48,7 +48,7 @@ key|ten|all|E|spell|Immolation Trap|any|In melee, drop it at your feet: it burns
 # Forever tooltip; the levels of talents are from talents.txt.
 key|ten|all|T|spell|Intimidation|any|A talent, from 30: your pet's next hit stuns the enemy for 3 seconds. 1 minute wait.
 key|ten|all|6|spell|Serpent Sting|any|Damage over 15 seconds. Put it back on a boss when it runs out.
-key|ten|all|`|spell|Volley|any|From 40, on a pack the tank holds: arrows rain down on all of them.
+key|ten|all|`|spell|Volley|any|From 40, on a pack the tank holds: arrows rain down on all of them. 30 second wait.
 key|ten|all|T|spell|Scatter Shot|any|A talent, from about 51: the enemy can't act for 4 seconds, until something hurts it.|marksmanship
 key|ten|all|T|spell|Counterattack|any|A talent: lights up after you parry. A hit that also holds the enemy in place.|survival
 key|ten|all|`|spell|Deterrence|any|A talent: you dodge and parry 25% more for 10 seconds. For when it gets dangerous in melee.|survival

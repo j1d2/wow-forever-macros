@@ -88,7 +88,7 @@ when|bm-dps,mm-dps,sv-dps,mm-group-dps,sv-group-dps|pack|A pack|A pack is a grou
 tip|bm-dps,mm-dps,mm-group-dps|pack|spell|Multi-Shot|any|From 18, once the tank has them all: hits 3. It shares a wait with Aimed Shot, so use this one on packs.
 tip|sv-dps,sv-group-dps|pack|spell|Multi-Shot|any|From 18, once the tank has them all, before you run in: hits 3. From 30 Strider Kick has to wait for it.
 tip|bm-dps,mm-dps,sv-dps,mm-group-dps,sv-group-dps|pack|spell|Explosive Trap|any|From 34: run in and drop it under the pack. It burns all within 10 yards, and can turn them to you, so not too early.
-tip|bm-dps,mm-dps,sv-dps,mm-group-dps,sv-group-dps|pack|spell|Volley|any|From 40, a big pack: arrows on the ground under them. Stand still for its 6 seconds. It costs a lot of mana.
+tip|bm-dps,mm-dps,sv-dps,mm-group-dps,sv-group-dps|pack|spell|Volley|any|From 40, a big pack: arrows on the ground under them. Stand still for its 6 seconds. 30 second wait. It costs a lot of mana.
 tip|bm-dps,mm-dps,sv-dps,mm-group-dps,sv-group-dps|pack|spell|Freezing Trap|any|From 20: lay it where you stand. One enemy that walks onto it is stuck in ice for 10 seconds (20 at level 60).
 tip|bm-dps,mm-dps,sv-dps,mm-group-dps,sv-group-dps|pack|do|Don't break the ice|any|Any damage wakes a frozen enemy. No Multi-Shot, Volley or Explosive Trap near it, and keep your pet off it.
 
@@ -113,8 +113,8 @@ tip|bm-dps,mm-dps,sv-dps,mm-group-dps,sv-group-dps|rest|spell|Read Leyline|skybo
 
 when|bm-solo,mm-solo,sv-solo,mm-group-solo,sv-group-solo|early|Until 10: no pet yet|Shoot while the enemy walks to you, and finish it up close.
 tip|bm-solo,mm-solo,sv-solo,mm-group-solo,sv-group-solo|early|do|Start from far away|any|Your shots reach 35 yards. Auto Shot first, and from 4 Serpent Sting. The enemy loses health while it walks to you.
-tip|bm-solo,mm-solo,mm-group-solo|early|macro|solo-main|any|From 6: marks the enemy, stings it, then Arcane Shot each time it's ready. Auto Shot goes on by itself.
-tip|sv-solo,sv-group-solo|early|macro|survival-main|any|From 6: marks the enemy, stings it, then Arcane Shot each time it's ready. Auto Shot goes on by itself.
+tip|bm-solo,mm-solo,mm-group-solo|early|macro|solo-main|any|From 6: marks the enemy, stings it, then Arcane Shot each time it's ready. Stand still: Auto Shot needs that.
+tip|sv-solo,sv-group-solo|early|macro|survival-main|any|From 6: marks the enemy, stings it, then Arcane Shot each time it's ready. Stand still: Auto Shot needs that.
 tip|bm-solo,mm-solo,sv-solo,mm-group-solo,sv-group-solo|early|spell|Concussive Shot|any|From 8, when it runs at you: half as fast for 4 seconds. Walk away from it, and shoot some more.
 tip|bm-solo,mm-solo,sv-solo,mm-group-solo,sv-group-solo|early|do|Mind the 8 yards|any|Closer than 8 yards, your shots don't work. Step back if it's slowed. If not, step up to it and fight.
 tip|bm-solo,mm-solo,sv-solo,mm-group-solo,sv-group-solo|early|spell|Aspect of the Monkey|any|From 4: keep it on until 10, as you dodge more hits. At 10 you get Aspect of the Hawk.

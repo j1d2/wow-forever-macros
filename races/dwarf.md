@@ -17,7 +17,7 @@ Only an active racial can go in a macro. "Not yet" means nobody has checked it i
 | Artisan's Precision | unknown | Not yet | Not known yet. |
 | Big Game Hunter | unknown | Not yet | Not known yet. |
 
-What each racial does is summed up from the Forever sections of [warcraft.wiki.gg](https://warcraft.wiki.gg/wiki/World_of_Warcraft:_Forever) (CC BY-SA 4.0).
+What each racial does is summed up from the Forever sections of [warcraft.wiki.gg](https://warcraft.wiki.gg/wiki/World_of_Warcraft:_Forever) (CC BY-SA 4.0), and for some from Forever's own tooltips.
 
 ## Macros for this race
 

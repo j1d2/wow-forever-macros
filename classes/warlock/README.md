@@ -27,7 +27,7 @@ Keys easiest to press first. Keys 1, 2, 3, 4, 5, 6 are on the main action bar. P
 | ` | Curse of the Elements, level 20 |
 
 - **Life Tap** (3): Low on mana but high on health? Trade health for mana.
-- **Shoot** (1): Your wand: finish a mob without starting a new DoT or channel.
+- **Shoot** (1): Your wand: finish a mob without starting a new DoT or channel. Stand still for it.
 - **Drain Soul** (E): Finish a mob with it: a kill under Drain Soul gives a Soul Shard.
 - **Drain Life** (F): Heals you while it hurts the mob; your filler from 30.
 - **Immolate** (Q): On mobs with a lot of health, after your other DoTs.

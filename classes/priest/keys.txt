@@ -27,7 +27,7 @@ key|ten|solo|3|spell|Smite|any|Holy damage while the enemy still has a lot of he
 key|ten|heal|3|macro|quick-heal|any|
 key|ten|solo|4|macro|mind-blast-then-penance|any|
 key|ten|heal|4|macro|heal|any|
-key|ten|solo|1|spell|Shoot|any|Your wand: free damage, and mana keeps coming back while you shoot.
+key|ten|solo|1|spell|Shoot|any|Your wand: free damage, and mana keeps coming back while you shoot. Stand still for it.
 key|ten|heal|1|spell|Shoot|any|Your wand: to save mana, finish a runner, or wand the lowest enemy after dotting.
 key|ten|solo|5|macro|dispel-magic|any|
 key|ten|heal|5|macro|dispel-magic|any|
