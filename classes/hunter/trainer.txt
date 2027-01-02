@@ -62,7 +62,7 @@ spell|Trueshot Aura|train|A talent in your plan: each rank adds more ranged atta
 spell|Explosive Trap|train|Burns every mob near it: your area damage before Volley. Each rank hits harder.
 spell|Viper Sting|skip|Drains a caster's mana. Mostly a player-versus-player tool.
 spell|Summon Hawk|train|A talent in your plan: each rank's hawk hits harder.
-spell|Volley|train|Rains arrows on an area for 6 seconds: your area damage from 40. Each rank hits harder.
+spell|Volley|train|Rains arrows on an area for 6 seconds, every 30: your area damage from 40. Each rank hits harder.
 spell|Aspect of the Pack|skip|Cheetah for your whole group, but any hit dazes everyone. Not needed.
 spell|Track Giants|skip|One more tracking spell; buy it if you like.
 spell|Track Giants|train|Improved Tracking adds damage against the kind of mob you track: worth one cheap rank.|survival,survival-group,marksmanship-group

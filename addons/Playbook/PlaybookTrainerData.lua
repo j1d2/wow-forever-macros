@@ -409,7 +409,7 @@ ns.Data.trainer = {
         { name = "Summon Hawk", icon = "ability_hunter_animalhandler", talent = true, uses = "Key Q (Hawk)",
             why = "A talent in your plan: each rank's hawk hits harder.", usesFor = { ["marksmanship"] = "", ["marksmanship-group"] = "", ["survival"] = "" } },
         { name = "Volley", icon = "ability_marksmanship", talent = false, uses = "Key `",
-            why = "Rains arrows on an area for 6 seconds: your area damage from 40. Each rank hits harder.", usesFor = { ["survival"] = "" } },
+            why = "Rains arrows on an area for 6 seconds, every 30: your area damage from 40. Each rank hits harder.", usesFor = { ["survival"] = "" } },
         { name = "Aspect of the Pack", icon = "ability_mount_whitetiger", talent = false, uses = "",
             why = "Cheetah for your whole group, but any hit dazes everyone. Not needed." },
         { name = "Track Giants", icon = "ability_racial_avatar", talent = false, uses = "",

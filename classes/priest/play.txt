@@ -115,7 +115,7 @@ tip|disc-solo,holy-solo,shadow-solo|pull|do|Start from far away|any|Your spells 
 
 when|disc-solo|one|One enemy|A few spells to start, then let your wand finish it.
 tip|disc-solo|one|macro|disc-solo-main|any|Press it until your wand starts, then stop. Holy Fire opens from 20, and Penance from 30.
-tip|disc-solo|one|spell|Shoot|any|If your wand stops, press this once. It's free, and your mana comes back while you shoot.
+tip|disc-solo|one|spell|Shoot|any|Your wand stopped? Stand still and press this once. It's free, and your mana comes back while you shoot.
 tip|disc-solo|one|macro|mind-blast-then-penance|any|A longer fight: again whenever it's ready. From 30 it's Penance.
 tip|disc-solo|one|spell|Smite|any|Until 40, only when the enemy has a lot of health left, or you have no wand. After that, between Penances.
 tip|disc-solo|one|spell|Shadow Word: Pain|any|Is someone else after the same enemy? Start with this: it's instant, so the kill counts for you.
@@ -124,7 +124,7 @@ tip|disc-solo|one|do|Nearly dead? No spells|any|Let the wand do it. A spell now 
 
 when|holy-solo|one|One enemy|A few spells to start, then let your wand finish it.
 tip|holy-solo|one|macro|solo-main|any|Press it until your wand starts, then stop: a big spell, Shadow Word: Pain, Smite, wand. Holy Fire opens from 20.
-tip|holy-solo|one|spell|Shoot|any|If your wand stops, press this once. It's free, and your mana comes back while you shoot.
+tip|holy-solo|one|spell|Shoot|any|Your wand stopped? Stand still and press this once. It's free, and your mana comes back while you shoot.
 tip|holy-solo|one|spell|Mind Blast|any|A longer fight: again whenever it's ready.
 tip|holy-solo|one|spell|Shadow Word: Pain|any|Is someone else after the same enemy? Start with this: it's instant, so the kill counts for you.
 tip|holy-solo|one|macro|mouseover-renew|any|Losing health? Put it on yourself, then go on with your wand.

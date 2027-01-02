@@ -56,4 +56,4 @@ The key plan is built for Combat. Pick Assassination or Subtlety on the **Talent
 - Pick Cheap (3 of the Stealth bar, from 26): on a humanoid, Pick Pocket and Cheap Shot in one press.
 - Subtlety: Premeditation (Stealth bar, 3) from Stealth, before Cheap Shot.
 
-Sources: Wowhead's Forever rogue guides above (Combat leveling modified 2026-12-02, Subtlety 2026-12-24; read 2026-12-27; Assassination and Subtlety rotation pages read 2026-12-27; talent builds pages for Assassination and Combat modified 2026-11-24, Subtlety 2026-12-27, read 2026-12-29), Icy Veins' Forever Assassination leveling guide (updated 2026-11-30), Wowhead Forever spell tooltips and talent data, and warcraft.wiki.gg.
+Sources: Wowhead's Forever rogue guides above (Combat leveling modified 2026-12-27, Subtlety 2026-12-24; read 2026-12-27; Assassination and Subtlety rotation pages read 2026-12-27; talent builds pages for Assassination and Combat modified 2026-11-24, Subtlety 2026-12-27, read 2026-12-29), Icy Veins' Forever Assassination leveling guide (updated 2026-11-30), Wowhead Forever spell tooltips and talent data, and warcraft.wiki.gg.

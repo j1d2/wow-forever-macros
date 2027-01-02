@@ -128,7 +128,7 @@ Don't write a step's key: it's looked up in the key plan. The gate checks that e
 `data/` holds what the checker trusts. Every file says where its lines came from.
 
 - `races.txt`, `classes.txt`: Forever's races and the classes each can be, from Blizzard's own announcement; each class's three talent trees, from Wowhead's Forever class guides.
-- `racials.txt`: each race's four racials (two active, two passive), from the Forever sections of warcraft.wiki.gg.
+- `racials.txt`: each race's four racials (two active, two passive), from the Forever sections of warcraft.wiki.gg, and Forever's tooltips where the wiki is behind.
 - `commands.txt`: slash commands, from Blizzard's Forever interface code; every word was seen in game by Playbook's test scan.
 - `categories.txt`: the categories for `class: any` macros, in Playbook's menu order.
 - `icons.txt`: icons a macro may name with `icon:` (files under `Interface\Icons\`), checked once seen in game.

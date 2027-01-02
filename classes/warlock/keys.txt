@@ -14,7 +14,7 @@ role|dps|Damage|none
 key|ten|all|2|macro|dot-main|any|
 key|ten|all|3|spell|Life Tap|any|Low on mana but high on health? Trade health for mana.
 key|ten|all|4|macro|mouseover-fear|any|
-key|ten|all|1|spell|Shoot|any|Your wand: finish a mob without starting a new DoT or channel.
+key|ten|all|1|spell|Shoot|any|Your wand: finish a mob without starting a new DoT or channel. Stand still for it.
 key|ten|all|E|spell|Drain Soul|any|Finish a mob with it: a kill under Drain Soul gives a Soul Shard.
 key|ten|all|F|spell|Drain Life|any|Heals you while it hurts the mob; your filler from 30.
 key|ten|all|Q|spell|Immolate|any|On mobs with a lot of health, after your other DoTs.
