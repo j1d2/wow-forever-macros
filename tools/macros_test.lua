@@ -1217,6 +1217,12 @@ local function PlayChecks()
         and Bad("role|x|X|heal|main", "keys.txt has no role") and Bad("role|x|X|battle|gone", "talents.txt has no build")
         and Bad("role|x|X|battle|main", "role x has no when row") and Bad("when|solo|b|B|G.", "has 0 steps")
         and Bad("when|solo|b||G.", "a when row has") and Bad((tip .. "do|A|any|B.\n"):rep(7), "has 8 steps"))
+    -- A player sees only the steps for any race and their own, so those are what the limit counts.
+    local stomp, fury = tip .. "spell|War Stomp|tauren|B.\n", tip .. "spell|Blood Fury|orc|B.\n"
+    local five = (tip .. "do|A|any|B.\n"):rep(5)
+    Check("play: the limit counts what one race sees", #Checked(GOOD .. "\n" .. five .. stomp .. fury) == 0
+        and Bad(five .. tip .. "do|A|any|B.\n" .. fury, "has 8 steps for orc")
+        and Bad("when|solo|b|B|G.\ntip|solo|b|spell|War Stomp|tauren|B.", "has 0 steps for every race"))
     talentPlan.builds[2] = { slug = "other", label = "Other", steps = {} }
     Check("play: every build has a role", Has(Checked(GOOD), "no role is for the build \"other\""))
     talentPlan.builds[2] = nil

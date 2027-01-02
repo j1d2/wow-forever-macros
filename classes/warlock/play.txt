@@ -36,6 +36,8 @@
 # while Seduction holds, leaving when
 # there are three, no Fear in a dungeon (the guides only warn that it brings packs), and running back the
 # way you came. Pointing at the second enemy instead of selecting it comes from our own mouseover macros.
+# Damage racials (2027-01-01): what each does is from its tooltip. On a boss with the other long waits, and that Eureka!
+# doesn't help DoTs: Wowhead's rotation pages (modified 2026-12-22 to 24). So Affliction's wand and Drain Life build has no step for it.
 role|affliction-dps|Damage: dungeons|dps|affliction
 role|affliction-group-dps|Damage: dungeons|dps|affliction-group
 role|affliction-solo|Solo: leveling|dps|affliction
@@ -94,6 +96,8 @@ tip|demonology-dps|one|macro|dot-main|any|Now your wand: press until it shoots, 
 tip|demonology-dps|one|do|Brand it again|any|From 27 a brand is gone after 6 hits or 10 seconds. Then cast Searing Pain again. Tank losing the enemy? Stop that.
 tip|demonology-group-dps|one|spell|Soul Fire|any|From 48, on an enemy under 35% health: right after a Searing Pain it's faster, and costs no Soul Shard.
 tip|demonology-dps,demonology-group-dps|one|spell|Blood Fury|orc|10% more spell power for 15 seconds. Best on a boss, with all your spells on it. 2 minute wait.
+tip|demonology-dps,demonology-group-dps|one|spell|Berserking|troll|You cast 10% faster for 15 seconds. Best on a boss. 3 minute wait.
+tip|demonology-dps,demonology-group-dps|one|spell|Eureka!|gnome|Direct spells such as Searing Pain do 10% more and cost 10% less for 8 seconds. Not your DoTs. Best on a boss. 2 minute wait.
 
 when|destruction-dps,destruction-group-dps|one|One enemy or a boss|Keep Immolate burning on it: your other fire spells need it.
 tip|destruction-dps|one|spell|Bane of Agony|any|From 8, on a boss, or on one that will live most of its 24 seconds. It starts slowly, so it's a safe first spell.
@@ -107,6 +111,8 @@ tip|destruction-dps,destruction-group-dps|one|spell|Shadowburn|any|A talent, fro
 tip|destruction-dps|one|macro|shadow-bolt-then-incinerate|any|All the time in between. It's Shadow Bolt, and from 40 Incinerate: 25% more damage while Immolate burns.
 tip|destruction-group-dps|one|macro|bane-then-incinerate|any|All the time in between, keep pressing: Shadow Bolts, and from 40 Incinerate, which hits harder on an enemy with Immolate on it.
 tip|destruction-dps|one|spell|Blood Fury|orc|10% more spell power for 15 seconds. Best on a boss, with all your spells on it. 2 minute wait.
+tip|destruction-dps|one|spell|Berserking|troll|You cast 10% faster for 15 seconds. Best on a boss, with all your spells on it. 3 minute wait.
+tip|destruction-dps|one|spell|Eureka!|gnome|Direct spells such as Shadow Bolt do 10% more and cost 10% less for 8 seconds. Not your DoTs. Best on a boss. 2 minute wait.
 
 # Dungeons: a pack
 
@@ -120,8 +126,12 @@ tip|destruction-group-dps|pack|do|They die fast?|any|Then no Banes: only Immolat
 tip|affliction-dps,demonology-dps,destruction-dps,affliction-group-dps,demonology-group-dps,destruction-group-dps|pack|spell|Hellfire|any|From 30, on 3 or more, once the tank has them all: stand in the middle. You burn as well, so tell the healer first.
 tip|affliction-dps,demonology-dps,destruction-dps,affliction-group-dps,demonology-group-dps,destruction-group-dps|pack|do|Stop it in time|any|Hellfire hits you as hard as it hits them. Stay where the healer can see you, and step away at half health.
 tip|destruction-group-dps|pack|spell|Blood Fury|orc|10% more spell power for 15 seconds. Use it on a big pack, or on a boss. 2 minute wait.
+tip|destruction-group-dps|pack|spell|Berserking|troll|You cast 10% faster for 15 seconds. Use it on a big pack, or on a boss. 3 minute wait.
+tip|destruction-group-dps|pack|spell|Eureka!|gnome|For a boss: direct spells such as Shadow Bolt do 10% more and cost 10% less for 8 seconds. Not your DoTs. 2 minute wait.
 tip|demonology-dps,demonology-group-dps|pack|avoid|Searing Pain|any|Not on a pack: they die too soon for it, and your demon could take them from the tank.
 tip|affliction-dps,affliction-group-dps|pack|spell|Blood Fury|orc|10% more spell power for 15 seconds. Use it on a big pack, or on a boss. 2 minute wait.
+tip|affliction-dps,affliction-group-dps|pack|spell|Berserking|troll|You cast 10% faster for 15 seconds. Use it on a big pack, or on a boss. 3 minute wait.
+tip|affliction-group-dps|pack|spell|Eureka!|gnome|For a boss: Shadow Bolts do 10% more and cost 10% less for 8 seconds. Not your DoTs. 2 minute wait.
 
 # Dungeons: the demon
 
@@ -220,6 +230,9 @@ tip|affliction-solo,demonology-solo,affliction-group-solo,demonology-group-solo|
 tip|destruction-solo,destruction-group-solo|two|do|Kill the first one|any|Leave the one in fear alone. A big hit, like Shadow Bolt or Conflagrate, can end its fear.
 tip|affliction-solo,demonology-solo,destruction-solo,affliction-group-solo,demonology-group-solo,destruction-group-solo|two|do|Look where it runs|any|Fight far from other packs, or it brings them back. And Fear doesn't work on undead or machines.
 tip|affliction-solo,demonology-solo,destruction-solo,affliction-group-solo,demonology-group-solo,destruction-group-solo|two|spell|Blood Fury|orc|10% more spell power for 15 seconds. For two enemies, or one strong one. 2 minute wait.
+tip|affliction-solo,demonology-solo,destruction-solo,affliction-group-solo,demonology-group-solo,destruction-group-solo|two|spell|Berserking|troll|You cast 10% faster for 15 seconds. For two enemies, or one strong one. 3 minute wait.
+tip|destruction-solo,affliction-group-solo,destruction-group-solo|two|spell|Eureka!|gnome|On the first one: Shadow Bolts do 10% more and cost 10% less for 8 seconds. Not your DoTs. 2 minute wait.
+tip|demonology-solo,demonology-group-solo|two|spell|Eureka!|gnome|On your demon's enemy: Searing Pain does 10% more and costs 10% less for 8 seconds. Not your DoTs. 2 minute wait.
 
 when|affliction-solo,demonology-solo,destruction-solo,affliction-group-solo,demonology-group-solo,destruction-group-solo|rest|Between fights|Turn spare health into mana, and fill up before you go on.
 tip|destruction-solo,destruction-group-solo|rest|spell|Life Tap|any|From 6. More health than mana? Press it, but keep enough health for a surprise.

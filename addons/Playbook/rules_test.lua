@@ -647,6 +647,7 @@ local RACE_CLASSES = {
     troll = { "hunter", "mage", "priest", "rogue", "shaman", "warlock", "warrior" },
     gnome = { "mage", "priest", "rogue", "warlock", "warrior" },
     ["night-elf"] = { "druid", "hunter", "priest", "rogue", "warrior" },
+    orc = { "hunter", "mage", "rogue", "shaman", "warlock", "warrior" },
 }
 local realNs = {}
 local real = assert(loadfile(here .. "/PlaybookData.lua"))("Playbook", realNs)
@@ -691,7 +692,11 @@ for class in pairs(real.play) do
         for _, role in ipairs(roles) do
             playRoles[class] = (playRoles[class] or 0) + 1
             for _, when in ipairs(role.whens) do
-                playOk = playOk and #when.tips >= 1 and #when.tips <= 7
+                for _, race in ipairs(real.races) do -- what one race sees, as the screen shows it
+                    local shown = #R.PlaySteps(real, { class = class, race = race[1], level = 60,
+                        known = function() return true end }, nil, role, when)
+                    playOk = playOk and shown >= 1 and shown <= 7
+                end
                 for _, tip in ipairs(when.tips) do
                     playOk = playOk and not (tip.kind == "spell" and skipped[tip.name])
                 end
@@ -768,7 +773,12 @@ for _, want in ipairs({ { "NightElf", "Alliance", "Shadowmeld", "Elune's Light" 
 end
 
 -- A race's damage racial sits on F1, in every talent build and role of every class the race can be.
-for race, racial in pairs({ troll = "Berserking", gnome = "Eureka!", ["night-elf"] = "Elune's Light" }) do
+-- An orc warlock's Blood Fury was on 5 first, and stays there.
+local DAMAGE_RACIALS = { troll = "Berserking", gnome = "Eureka!", ["night-elf"] = "Elune's Light", orc = "Blood Fury" }
+local function RacialKey(race, class)
+    return race == "orc" and class == "warlock" and "5" or "F1"
+end
+for race, racial in pairs(DAMAGE_RACIALS) do
     local missing, seen = {}, 0
     for _, row in ipairs(real.races) do
         for _, class in ipairs(row[1] == race and RACE_CLASSES[race] or {}) do
@@ -776,7 +786,7 @@ for race, racial in pairs({ troll = "Berserking", gnome = "Eureka!", ["night-elf
             for _, build in ipairs(R.TalentBuilds(real, class)) do
                 local plan = R.KeyPlanForBuild(R.PlanFor(block), build.slug)
                 for _, role in ipairs(block.roles) do
-                    local entry = R.KeyMap(plan, role[1], race, {}).F1
+                    local entry = R.KeyMap(plan, role[1], race, {})[RacialKey(race, class)]
                     seen = seen + 1
                     if not (entry and entry.kind == "spell" and entry.name == racial) then
                         missing[#missing + 1] = class .. " " .. build.slug .. " " .. role[1]
@@ -785,7 +795,42 @@ for race, racial in pairs({ troll = "Berserking", gnome = "Eureka!", ["night-elf
             end
         end
     end
-    Check("real data: " .. racial .. " is on F1 for every " .. race, seen > 0 and #missing == 0)
+    Check("real data: " .. racial .. " is on its key for every " .. race, seen > 0 and #missing == 0)
+end
+
+-- How to Play has a step for it in every role, showing that key. NO_STEP lists the roles left out on purpose
+-- (why is in each play.txt): a racial that does nothing much there, or that its tooltip doesn't say helps heals.
+local NO_STEP = {
+    ["troll mage frost-farm"] = true,
+    ["gnome warlock affliction-dps"] = true, ["gnome warlock affliction-solo"] = true,
+    ["orc shaman off-heal"] = true, ["orc shaman resto-heal"] = true,
+    ["night-elf druid resto-heal"] = true,
+    ["night-elf priest disc-heal"] = true, ["night-elf priest holy-heal"] = true,
+    ["night-elf priest holy-group-heal"] = true, ["night-elf priest shadow-heal"] = true,
+}
+for race, racial in pairs(DAMAGE_RACIALS) do
+    local wrong = {}
+    for _, class in ipairs(RACE_CLASSES[race]) do
+        local who = { class = class, race = race, level = 60, known = function() return true end }
+        local block = R.KeyBlock(real, class)
+        for _, build in ipairs(R.TalentBuilds(real, class)) do
+            local view = { block = block, plan = R.KeyPlanForBuild(R.PlanFor(block), build.slug), edits = {} }
+            for _, role in ipairs(R.PlayRoles(real, class, build.slug)) do
+                local key
+                for _, when in ipairs(role.whens) do
+                    for _, step in ipairs(R.PlaySteps(real, who, view, role, when)) do
+                        key = step.name == racial and (step.key or "none") or key
+                    end
+                end
+                local name = race .. " " .. class .. " " .. role.slug
+                if key ~= (not NO_STEP[name] and RacialKey(race, class) or nil) then
+                    wrong[#wrong + 1] = name .. " " .. tostring(key)
+                end
+            end
+        end
+    end
+    Check("real data: How to Play says when to press " .. racial .. (#wrong > 0 and ": " .. table.concat(wrong, ", ") or ""),
+        #wrong == 0)
 end
 
 if failures > 0 then

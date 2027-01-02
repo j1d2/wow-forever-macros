@@ -25,7 +25,7 @@ Keys easiest to press first. Keys 1, 2, 3, 4, 5, 6 are on the main action bar, w
 | T | [Disarm, then Shield Slam](#disarm-then-shield-slam), level 18 | [Disarm, then Shield Slam](#disarm-then-shield-slam), level 18 | [Disarm, then Shield Slam](#disarm-then-shield-slam), level 18 |
 | 6 | Retaliation, level 20 | Last Stand | Free |
 | ` | Shield Wall, level 28 | Shield Wall, level 28 | Shield Wall, level 28 |
-| F1 | Berserking (Troll), Eureka! (Gnome), Elune's Light (Night Elf) | Berserking (Troll), Eureka! (Gnome), Elune's Light (Night Elf) | Berserking (Troll), Eureka! (Gnome), Elune's Light (Night Elf) |
+| F1 | Berserking (Troll), Eureka! (Gnome), Elune's Light (Night Elf), Blood Fury (Orc) | Berserking (Troll), Eureka! (Gnome), Elune's Light (Night Elf), Blood Fury (Orc) | Berserking (Troll), Eureka! (Gnome), Elune's Light (Night Elf), Blood Fury (Orc) |
 
 - **Heroic Strike** (3): Rage dump: only when rage is about 30 or more, as it replaces your next swing.
 - **Victory Rush** (1): From 20: lights up for 20 seconds after a kill. A free hit that heals you for 10% of your health.
@@ -38,6 +38,7 @@ Keys easiest to press first. Keys 1, 2, 3, 4, 5, 6 are on the main action bar, w
 - **Berserking** (F1): You attack 10% faster for 15 seconds. For a boss or a strong enemy. 3 minute wait.
 - **Eureka!** (F1): Your abilities hit 10% harder and cost 10% less rage for 8 seconds, but not Rend. Have some rage first. 2 minute wait.
 - **Elune's Light** (F1): 10% more crit chance for 15 seconds. For a boss or a strong enemy. 3 minute wait.
+- **Blood Fury** (F1): 10% more attack power for 15 seconds. For a boss or a strong enemy. 2 minute wait.
 
 **Arms, for leveling with a two-hander:** these keys change; the rest stay as above.
 
@@ -141,6 +142,10 @@ Short steps for each role, in order. Playbook's How to Play screen shows the sam
 | E | Shield Bash | Stops a spell and blocks that kind of magic for 6 seconds. Save it for the spell that hurts most. |
 | ` | Shield Wall | 60% less damage for 12 seconds. Press it just before the big hits, not when you're nearly dead. |
 |  | Turn it around | Face the boss away from the group. Some hit everyone in front of them. |
+| F1 | Blood Fury (orc) | 10% more attack power for 15 seconds. More damage is more threat. 2 minute wait. |
+| F1 | Berserking (troll) | You attack 10% faster for 15 seconds. More damage is more threat. 3 minute wait. |
+| F1 | Eureka! (gnome) | Your abilities hit 10% harder and cost 10% less rage for 8 seconds. More damage is more threat. 2 minute wait. |
+| F1 | Elune's Light (night-elf) | 10% more crit chance for 15 seconds. More damage is more threat. 3 minute wait. |
 
 **When it goes wrong.** Get loose enemies off the healer first.
 
@@ -197,6 +202,10 @@ Short steps for each role, in order. Playbook's How to Play screen shows the sam
 | T | Disarm | An enemy with a weapon: takes it away for 10 seconds, in Defensive Stance. |
 | 6 (Defensive Stance) | Last Stand | A talent: 30% more health for 20 seconds. Press it before you're nearly dead. |
 | ` | Shield Wall | From 28, Defensive Stance: 60% less damage for 12 seconds. Press it at about half health. |
+| F1 | Blood Fury (orc) | 10% more attack power for 15 seconds, to end it sooner. 2 minute wait. |
+| F1 | Berserking (troll) | You attack 10% faster for 15 seconds, to end it sooner. 3 minute wait. |
+| F1 | Eureka! (gnome) | Your abilities hit 10% harder and cost 10% less rage for 8 seconds, but not Rend. Have some rage first. 2 minute wait. |
+| F1 | Elune's Light (night-elf) | 10% more crit chance for 15 seconds, to end it sooner. 3 minute wait. |
 
 **Between fights.** Less sitting down is what makes a warrior fast.
 
@@ -239,6 +248,10 @@ Short steps for each role, in order. Playbook's How to Play screen shows the sam
 | 4 (Battle Stance) | Spearing Strike | A talent. It gives you 15 rage, so press it when you're short. |
 |  | Execute | Under 20% health. In a group the kill is worth the rage. |
 | 6 (Berserker Stance) | Recklessness | From 50, Berserker Stance: a boss's last 20%. You take 20% more damage, so tell the healer. |
+| F1 | Blood Fury (orc) | 10% more attack power for 15 seconds. On a boss, together with your other big ones. 2 minute wait. |
+| F1 | Berserking (troll) | You attack 10% faster for 15 seconds. On a boss, together with your other big ones. 3 minute wait. |
+| F1 | Eureka! (gnome) | Your abilities hit 10% harder and cost 10% less rage for 8 seconds, but not Rend. Have some rage first. 2 minute wait. |
+| F1 | Elune's Light (night-elf) | 10% more crit chance for 15 seconds. On a boss, together with your other big ones. 3 minute wait. |
 
 **A pack.** Save rage for Sweeping Strikes: that's your big moment.
 
@@ -293,6 +306,10 @@ Short steps for each role, in order. Playbook's How to Play screen shows the sam
 | E | Shield Bash | A caster: stop its spell with this. It needs a shield. Casters don't give you blocks, so save rage for it. |
 | 6 (Defensive Stance) | Disarm | An enemy with a weapon: takes it away for 10 seconds, in Defensive Stance. |
 | 6 (Berserker Stance) | Recklessness | From 50, Berserker Stance: far more crits for 15 seconds, but you take 20% more damage. To finish it off. |
+| F1 | Blood Fury (orc) | 10% more attack power for 15 seconds, to end it sooner. 2 minute wait. |
+| F1 | Berserking (troll) | You attack 10% faster for 15 seconds, to end it sooner. 3 minute wait. |
+| F1 | Eureka! (gnome) | Your abilities hit 10% harder and cost 10% less rage for 8 seconds, but not Rend. Have some rage first. 2 minute wait. |
+| F1 | Elune's Light (night-elf) | 10% more crit chance for 15 seconds, to end it sooner. 3 minute wait. |
 
 **Between fights.** Less sitting down is what makes a warrior fast.
 
@@ -333,6 +350,10 @@ Short steps for each role, in order. Playbook's How to Play screen shows the sam
 | 2 (Battle Stance) | Solo Main | In Battle Stance: Rend, and Overpower when it lights up. Wait for the tank before you Charge. |
 | 4 (Berserker Stance) | Reckless Swings | A talent: more rage from your next 4 hits, for a quarter of your base health. Watch your health. |
 | G | Death Wish | A talent: 20% more damage for 30 seconds. Best on a boss's last 20%. |
+| F1 | Blood Fury (orc) | 10% more attack power for 15 seconds. On a boss, together with Death Wish. 2 minute wait. |
+| F1 | Berserking (troll) | You attack 10% faster for 15 seconds. On a boss, together with Death Wish. 3 minute wait. |
+| F1 | Eureka! (gnome) | Your abilities hit 10% harder and cost 10% less rage for 8 seconds, but not Rend. Have some rage first. 2 minute wait. |
+| F1 | Elune's Light (night-elf) | 10% more crit chance for 15 seconds. On a boss, together with Death Wish. 3 minute wait. |
 
 **A pack.** This is where Fury is strong: hit as many as you can.
 
@@ -386,6 +407,10 @@ Short steps for each role, in order. Playbook's How to Play screen shows the sam
 | E | Shield Bash | A caster: stop its spell with this. It needs a shield. Casters don't give you blocks, so save rage for it. |
 | 6 (Defensive Stance) | Disarm | An enemy with a weapon: takes it away for 10 seconds, in Defensive Stance. |
 | G | Death Wish | A talent: 20% more damage for 30 seconds, and you can't be feared. |
+| F1 | Blood Fury (orc) | 10% more attack power for 15 seconds, to end it sooner. 2 minute wait. |
+| F1 | Berserking (troll) | You attack 10% faster for 15 seconds, to end it sooner. 3 minute wait. |
+| F1 | Eureka! (gnome) | Your abilities hit 10% harder and cost 10% less rage for 8 seconds, but not Rend. Have some rage first. 2 minute wait. |
+| F1 | Elune's Light (night-elf) | 10% more crit chance for 15 seconds, to end it sooner. 3 minute wait. |
 
 **Between fights.** Less sitting down is what makes a warrior fast.
 

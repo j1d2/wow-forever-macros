@@ -5,7 +5,7 @@
 # role|slug|label|key roles|builds    what the player is doing; the keys.txt roles its keys are looked
 #                                     up in, first one first; and the talent builds it's for
 # when|roles|slug|label|goal          a situation, for one or more roles, and its goal in one sentence
-# tip|roles|when|kind|name|races|text one step, in order (1 to 7 for each situation)
+# tip|roles|when|kind|name|races|text one step, in order (1 to 7 for each situation and race)
 #   kind: macro (name = a .macro file here), spell (data/spells or a racial), avoid (a spell to leave
 #   alone) or do (name = a short title); races: any, or a list for a racial; text: 140 letters at most
 #
@@ -21,7 +21,7 @@
 # 8 yards; Aspect of the Monkey before 10); Timesaver (no spells on an enemy under 30% health; the pet quest at 10; ammo).
 # Passive pets still go where a macro sends them: Endgame Tools' macro page.
 # Growl on when solo: Method and its tooltip (a taunt).
-# No steps for the troll, night elf and dwarf racials yet.
+# Damage racials (2027-01-01): what each does is from its tooltip. Pressing them with Rapid Fire: Icy Veins' Survival guide (updated 2026-11-20). Dwarf Stoneform has no step yet.
 #
 # Where sources differ:
 # - Traps share one wait (Method, RankedBoost) or fire and frost traps each have their own (wcfinfo's macro
@@ -83,6 +83,8 @@ tip|bm-dps,mm-dps,mm-group-dps|boss|spell|Serpent Sting|any|It lasts 15 seconds,
 tip|sv-dps,sv-group-dps|boss|spell|Serpent Sting|any|Gone after 15 seconds? From 30, Strider Kick makes you faster: run out 8 yards, sting, run back in.
 tip|sv-dps|boss|spell|Counterattack|any|A talent. It lights up after you parry (block a hit with your weapon). Press it then: extra damage.
 tip|bm-dps,mm-dps,sv-dps,mm-group-dps,sv-group-dps|boss|spell|Blood Fury|orc|10% more attack power for 15 seconds. Press it together with your other big ones. 2 minute wait.
+tip|bm-dps,mm-dps,sv-dps,mm-group-dps,sv-group-dps|boss|spell|Berserking|troll|You attack and cast 10% faster for 15 seconds. Press it together with Rapid Fire. 3 minute wait.
+tip|bm-dps,mm-dps,sv-dps,mm-group-dps,sv-group-dps|boss|spell|Elune's Light|night-elf|10% more crit chance for 15 seconds. Press it together with Rapid Fire. 3 minute wait.
 
 when|bm-dps,mm-dps,sv-dps,mm-group-dps,sv-group-dps|pack|A pack|A pack is a group. Stay on Skull, and hit the rest only when the tank has them all.
 tip|bm-dps,mm-dps,mm-group-dps|pack|spell|Multi-Shot|any|From 18, once the tank has them all: hits 3. It shares a wait with Aimed Shot, so use this one on packs.
@@ -169,6 +171,8 @@ tip|mm-group-solo|hard|spell|Sniper Shot|any|A talent, from 40: once your pet ho
 tip|sv-solo|hard|spell|Deterrence|any|A talent, from 20: for 10 seconds you dodge and parry 25% more. A dodge lights up Mongoose Bite. 5 minute wait.
 tip|bm-solo,mm-solo,sv-solo,mm-group-solo,sv-group-solo|hard|macro|pet|any|From 12: heal your pet early, not when it's nearly dead. If it dies, the enemy turns to you.
 tip|bm-solo,mm-solo,sv-solo,mm-group-solo,sv-group-solo|hard|spell|Blood Fury|orc|10% more attack power for 15 seconds. Press it together with your other big ones. 2 minute wait.
+tip|bm-solo,mm-solo,sv-solo,mm-group-solo,sv-group-solo|hard|spell|Berserking|troll|You attack and cast 10% faster for 15 seconds. Press it together with Rapid Fire. 3 minute wait.
+tip|bm-solo,mm-solo,sv-solo,mm-group-solo,sv-group-solo|hard|spell|Elune's Light|night-elf|10% more crit chance for 15 seconds. Press it together with Rapid Fire. 3 minute wait.
 
 when|bm-solo,mm-solo,mm-group-solo|trouble|An enemy is on you|Give it back to your pet, or slow it down and step away.
 

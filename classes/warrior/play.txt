@@ -5,7 +5,7 @@
 # role|slug|label|key roles|builds    what the player is doing; the keys.txt roles its keys are looked
 #                                     up in, first one first; and the talent builds it's for
 # when|roles|slug|label|goal          a situation, for one or more roles, and its goal in one sentence
-# tip|roles|when|kind|name|races|text one step, in order (1 to 7 for each situation)
+# tip|roles|when|kind|name|races|text one step, in order (1 to 7 for each situation and race)
 #   kind: macro (name = a .macro file here), spell (data/spells or a racial), avoid (a spell to leave
 #   alone) or do (name = a short title); races: any, or a list for a racial; text: 140 letters at most
 #
@@ -25,6 +25,7 @@
 # Our own macros, on no page we found: Taunt Rush, and the Charge line in Revenge Block.
 # Our own advice, from no guide: marking a target, corners, facing, watching the group, waiting for the
 # tank, Intimidating Shout to get away, and running.
+# Damage racials (2027-01-01): what each does is from its tooltip. When to press them: our own advice.
 role|tank|Tank: dungeons|defensive,battle|protection,protection-group
 role|prot-solo|Solo: leveling|battle,defensive|protection,protection-group
 role|arms-dps|Damage: dungeons|battle,berserker,defensive|arms,arms-group
@@ -57,6 +58,10 @@ tip|tank|boss|macro|thunder-shout|any|Keep both on the boss: it attacks slower a
 tip|tank|boss|spell|Shield Bash|any|Stops a spell and blocks that kind of magic for 6 seconds. Save it for the spell that hurts most.
 tip|tank|boss|spell|Shield Wall|any|60% less damage for 12 seconds. Press it just before the big hits, not when you're nearly dead.
 tip|tank|boss|do|Turn it around|any|Face the boss away from the group. Some hit everyone in front of them.
+tip|tank|boss|spell|Blood Fury|orc|10% more attack power for 15 seconds. More damage is more threat. 2 minute wait.
+tip|tank|boss|spell|Berserking|troll|You attack 10% faster for 15 seconds. More damage is more threat. 3 minute wait.
+tip|tank|boss|spell|Eureka!|gnome|Your abilities hit 10% harder and cost 10% less rage for 8 seconds. More damage is more threat. 2 minute wait.
+tip|tank|boss|spell|Elune's Light|night-elf|10% more crit chance for 15 seconds. More damage is more threat. 3 minute wait.
 
 when|tank|trouble|When it goes wrong|Get loose enemies off the healer first.
 tip|tank|trouble|spell|Taunt|any|One loose enemy: Taunt it, then hit it so it stays. Ready again after 8 seconds.
@@ -98,6 +103,10 @@ tip|arms-dps|one|macro|hamstring-then-slam|any|From about 39 (Improved Slam) it'
 tip|arms-dps|one|spell|Spearing Strike|any|A talent. It gives you 15 rage, so press it when you're short.
 tip|arms-dps|one|spell|Execute|any|Under 20% health. In a group the kill is worth the rage.
 tip|arms-dps|one|spell|Recklessness|any|From 50, Berserker Stance: a boss's last 20%. You take 20% more damage, so tell the healer.
+tip|arms-dps|one|spell|Blood Fury|orc|10% more attack power for 15 seconds. On a boss, together with your other big ones. 2 minute wait.
+tip|arms-dps|one|spell|Berserking|troll|You attack 10% faster for 15 seconds. On a boss, together with your other big ones. 3 minute wait.
+tip|arms-dps|one|spell|Eureka!|gnome|Your abilities hit 10% harder and cost 10% less rage for 8 seconds, but not Rend. Have some rage first. 2 minute wait.
+tip|arms-dps|one|spell|Elune's Light|night-elf|10% more crit chance for 15 seconds. On a boss, together with your other big ones. 3 minute wait.
 
 when|arms-solo|one|One enemy|Keep Rend on it, and save rage for the big hits.
 tip|arms-solo|one|do|Stay in Battle Stance|any|Charge and Overpower only work there. From 36, go to Berserker Stance just for Whirlwind, then come back.
@@ -115,6 +124,10 @@ tip|fury-dps|one|spell|Execute|any|From 24, for an enemy under 20% health.
 tip|fury-dps|one|macro|solo-main|any|In Battle Stance: Rend, and Overpower when it lights up. Wait for the tank before you Charge.
 tip|fury-dps|one|spell|Reckless Swings|any|A talent: more rage from your next 4 hits, for a quarter of your base health. Watch your health.
 tip|fury-dps|one|spell|Death Wish|any|A talent: 20% more damage for 30 seconds. Best on a boss's last 20%.
+tip|fury-dps|one|spell|Blood Fury|orc|10% more attack power for 15 seconds. On a boss, together with Death Wish. 2 minute wait.
+tip|fury-dps|one|spell|Berserking|troll|You attack 10% faster for 15 seconds. On a boss, together with Death Wish. 3 minute wait.
+tip|fury-dps|one|spell|Eureka!|gnome|Your abilities hit 10% harder and cost 10% less rage for 8 seconds, but not Rend. Have some rage first. 2 minute wait.
+tip|fury-dps|one|spell|Elune's Light|night-elf|10% more crit chance for 15 seconds. On a boss, together with Death Wish. 3 minute wait.
 
 when|fury-solo|one|One enemy|Charge in, keep hitting, and go straight to the next one.
 tip|fury-solo|one|do|Mostly Battle Stance|any|You take less damage there. From 36, Berserker Stance for two or more. A swap keeps only 10 rage, so don't go back and forth.
@@ -160,6 +173,10 @@ tip|prot-solo|hard|spell|Last Stand|any|A talent: 30% more health for 20 seconds
 tip|prot-solo|hard|spell|Shield Wall|any|From 28, Defensive Stance: 60% less damage for 12 seconds. Press it at about half health.
 tip|arms-solo|hard|spell|Recklessness|any|From 50, Berserker Stance: far more crits for 15 seconds, but you take 20% more damage. To finish it off.
 tip|fury-solo|hard|spell|Death Wish|any|A talent: 20% more damage for 30 seconds, and you can't be feared.
+tip|arms-solo,fury-solo,prot-solo|hard|spell|Blood Fury|orc|10% more attack power for 15 seconds, to end it sooner. 2 minute wait.
+tip|arms-solo,fury-solo,prot-solo|hard|spell|Berserking|troll|You attack 10% faster for 15 seconds, to end it sooner. 3 minute wait.
+tip|arms-solo,fury-solo,prot-solo|hard|spell|Eureka!|gnome|Your abilities hit 10% harder and cost 10% less rage for 8 seconds, but not Rend. Have some rage first. 2 minute wait.
+tip|arms-solo,fury-solo,prot-solo|hard|spell|Elune's Light|night-elf|10% more crit chance for 15 seconds, to end it sooner. 3 minute wait.
 
 when|arms-solo,fury-solo,prot-solo|rest|Between fights|Less sitting down is what makes a warrior fast.
 tip|prot-solo|rest|macro|stance-swap|any|Until 25: back to Battle Stance, so you can Charge the next one.

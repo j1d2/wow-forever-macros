@@ -60,3 +60,4 @@ key|ten|all|T|spell|Explosive Trap|any|From 34, in the middle of a pack: burns a
 # key among the 13 that stays empty in every build. What each does is from its Forever tooltip (data/racials.txt).
 key|ten|all|F1|spell|Berserking|troll|You attack and cast 10% faster for 15 seconds. For a boss or a strong enemy. 3 minute wait.
 key|ten|all|F1|spell|Elune's Light|night-elf|10% more crit chance for 15 seconds. For a boss or a strong enemy. 3 minute wait.
+key|ten|all|F1|spell|Blood Fury|orc|10% more attack power for 15 seconds. For a boss or a strong enemy. 2 minute wait.

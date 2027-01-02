@@ -17,6 +17,8 @@
 # Embrace on a dying one for Spirit Tap: Wowhead's Shadow guides.
 # Our own advice, from no guide: selecting the tank, stepping aside to stop a cast, walking to the tank,
 # who to save first, the 3 second wait, pulling from far away, and Fade doing nothing when you're alone.
+# Damage racials (2027-01-01): what each does is from its tooltip. When to press them: our own advice.
+# No healer step for Elune's Light: its tooltip doesn't name heals.
 role|disc-heal|Healer: dungeons|heal,solo|discipline,discipline-group
 role|disc-solo|Solo: leveling|solo,heal|discipline,discipline-group
 role|holy-heal|Healer: dungeons|heal,solo|holy
@@ -46,6 +48,8 @@ tip|disc-heal,holy-heal,holy-group-heal,shadow-heal|tank|macro|heal|any|Your mai
 tip|disc-heal,holy-heal,holy-group-heal,shadow-heal|tank|macro|quick-heal|any|Your main heal until 16. From 20 it's Flash Heal: quick but expensive, so only when the tank could die.
 tip|disc-heal,holy-heal,holy-group-heal,shadow-heal|tank|macro|mouseover-shield|any|Before a hard hit, not after it. Then you can't shield that person again for 15 seconds.
 tip|disc-heal,holy-heal,holy-group-heal,shadow-heal|tank|do|Stop a heal you don't need|any|Is the tank full before your cast ends? Take a step: the cast stops, and you keep the mana.
+tip|disc-heal,holy-heal,holy-group-heal,shadow-heal|tank|spell|Berserking|troll|The tank is losing health fast? You cast your heals 10% faster for 15 seconds. 3 minute wait.
+tip|disc-heal,holy-heal,holy-group-heal,shadow-heal|tank|spell|Eureka!|gnome|Direct heals, such as Heal and Flash Heal, do 10% more and cost 10% less for 8 seconds. Not Renew. 2 minute wait.
 
 when|disc-heal,holy-heal,holy-group-heal,shadow-heal|group|Others are hurt too|Keep the tank alive first, then whoever is closest to dying.
 tip|disc-heal,holy-heal,holy-group-heal,shadow-heal|group|do|Click who you heal|any|Click the hurt player's frame, heal, then click the tank's frame again.
@@ -97,6 +101,9 @@ tip|shadow-dps|pack|spell|Devouring Plague|any|On the enemy that dies first. Wit
 tip|shadow-dps|pack|spell|Mind Flay|any|A talent, from about 22: then stay on Skull with this, and Mind Blast whenever it's ready.
 tip|shadow-dps|pack|spell|Vampiric Embrace|any|The party is hurt: on Skull. You need mana: on one that's nearly dead, for Spirit Tap.
 tip|shadow-dps|pack|spell|Shoot|any|Finish enemies with your wand. A kill by you sets off Spirit Tap: your mana comes back faster.
+tip|shadow-dps|pack|spell|Berserking|troll|You cast 10% faster for 15 seconds. For a boss, or a big pack. 3 minute wait.
+tip|shadow-dps|pack|spell|Eureka!|gnome|For a boss, just before Mind Blast: direct hits do 10% more and cost 10% less for 8 seconds. Not your DoTs. 2 minute wait.
+tip|shadow-dps|pack|spell|Elune's Light|night-elf|10% more crit chance for 15 seconds. For a boss, or a big pack. 3 minute wait.
 
 when|shadow-dps|trouble|When it goes wrong|Stop the enemy that's on you, or help the healer.
 tip|shadow-dps|trouble|spell|Fade|any|An enemy comes for you? Press it, and stop casting. After 10 seconds it comes back, unless the tank has it.
@@ -147,6 +154,9 @@ tip|shadow-solo|many|macro|renew-then-vampiric-embrace|any|Renew on yourself. Fr
 tip|disc-solo,holy-solo,shadow-solo|many|spell|Psychic Scream|any|From 14, too many: 2 of them run for 8 seconds, and more from 28. Open ground only. Pain on them can end it early.
 tip|disc-solo,holy-solo,shadow-solo|many|spell|Shackle Undead|any|From 20: holds one undead enemy for 30 seconds, while you kill the other. Don't hit it.
 tip|disc-solo,holy-solo,shadow-solo|many|avoid|Fade|any|It's for groups. When you're alone, there's nobody else for them to go to.
+tip|disc-solo,holy-solo,shadow-solo|many|spell|Berserking|troll|You cast 10% faster for 15 seconds, to kill the first one sooner. 3 minute wait.
+tip|disc-solo,holy-solo,shadow-solo|many|spell|Eureka!|gnome|Direct spells, such as Smite and Mind Blast, do 10% more and cost 10% less for 8 seconds. Not your DoTs. 2 minute wait.
+tip|disc-solo,holy-solo,shadow-solo|many|spell|Elune's Light|night-elf|10% more crit chance for 15 seconds, to kill the first one sooner. 3 minute wait.
 
 when|disc-solo,holy-solo,shadow-solo|rest|Between fights|A full mana bar is your best protection.
 tip|disc-solo,holy-solo,shadow-solo|rest|do|Drink at half mana|any|That's every fight or two. With no mana you can't shield, heal or fear. Always carry water.

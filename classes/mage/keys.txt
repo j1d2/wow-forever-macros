@@ -94,3 +94,4 @@ key|ten|all|6|spell|Flamestrike|any|On a pack the tank holds: burns the ground u
 # key among the 13 that stays empty in every build. What each does is from its Forever tooltip (data/racials.txt).
 key|ten|all|F1|spell|Berserking|troll|You cast 10% faster for 15 seconds. Press it just before a run of casts, on a boss or a big pack. 3 minute wait.
 key|ten|all|F1|spell|Eureka!|gnome|Your damage spells hit 10% harder and cost 10% less mana for 8 seconds. For a boss or a big pack. 2 minute wait.
+key|ten|all|F1|spell|Blood Fury|orc|10% more spell power for 15 seconds. For a boss or a big pack. 2 minute wait.

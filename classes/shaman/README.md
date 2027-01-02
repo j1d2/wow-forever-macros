@@ -25,7 +25,7 @@ Keys easiest to press first. Keys 1, 2, 3, 4, 5, 6 are on the main action bar. P
 | T | Frost Shock, level 20 |
 | 6 | Tremor Totem, level 18 |
 | ` | Cure Poison, level 16 |
-| F1 | Berserking (Troll) |
+| F1 | Berserking (Troll), Blood Fury (Orc) |
 
 - **Lightning Shield** (4): Keep it up, and recast it between pulls: your most mana-efficient spell.
 - **Flame Shock** (E): Pull with it instead of Lightning Bolt, or on a second mob.
@@ -36,6 +36,7 @@ Keys easiest to press first. Keys 1, 2, 3, 4, 5, 6 are on the main action bar. P
 - **Tremor Totem** (6): From 18: frees your group from fear and sleep. Drop it before an enemy that does that.
 - **Cure Poison** (`): From 16: takes a poison off you or a friend.
 - **Berserking** (F1): You attack and cast 10% faster for 15 seconds. For a boss or a strong enemy. 3 minute wait.
+- **Blood Fury** (F1): 10% more attack and spell power for 15 seconds. For a boss or a strong enemy. 2 minute wait.
 
 **Elemental, for dungeons, raids and area damage:** these keys change; the rest stay as above.
 
@@ -97,8 +98,9 @@ Short steps for each role, in order. Playbook's How to Play screen shows the sam
 | E | Flame Shock | From 10, on a boss: damage over time. Put it back when it runs out. Shocks share one wait, 6 seconds. |
 | Q | Stormstrike | A talent, from 25. It costs a lot, so not often until about 31. Then use it whenever it's ready: it helps your mana. |
 | 2 | Solo Main | In a fight it's Earth Shock. Best right after Stormstrike: 20% harder. It makes a lot of threat. |
-|  | Blood Fury (orc) | 10% more attack and spell power for 15 seconds. Good on a boss. 2 minute wait. |
+| F1 | Blood Fury (orc) | 10% more attack and spell power for 15 seconds. Good on a boss. 2 minute wait. |
 |  | Low on mana? Just swing | Leave the shocks out for a while. Your weapon and your imbue cost nothing. |
+| F1 | Berserking (troll) | You attack and cast 10% faster for 15 seconds. Good on a boss. 3 minute wait. |
 
 **A pack.** A pack is a group. Fire Nova hits all of them, but wait for the tank.
 
@@ -158,7 +160,8 @@ Short steps for each role, in order. Playbook's How to Play screen shows the sam
 | 3 | Shock Bolt | From 39 it's Lightning Bolt: at 5 stacks of Maelstrom Weapon, as each makes it 20% quicker. Until then it stops a spell. |
 | 2 | Solo Main | In a fight it's Earth Shock. Under 5 stacks, press it after Stormstrike: it hits 20% harder. |
 | T | Rage of the Farseer | A talent, from 40: you attack 30% faster for 25 seconds. On a boss, early, so you can use it again. 3 minute wait. |
-|  | Blood Fury (orc) | 10% more attack and spell power for 15 seconds. Good on a boss. 2 minute wait. |
+| F1 | Blood Fury (orc) | 10% more attack and spell power for 15 seconds. Good on a boss. 2 minute wait. |
+| F1 | Berserking (troll) | You attack and cast 10% faster for 15 seconds. Good on a boss. 3 minute wait. |
 
 **A pack.** A pack is a group. Fire Nova hits all of them, but wait for the tank.
 
@@ -227,7 +230,8 @@ Short steps for each role, in order. Playbook's How to Play screen shows the sam
 | F | Fire Nova | From 12: hits every enemy within 10 yards of your totem. It costs a lot, so on one enemy only with mana to spare. |
 | 1 | Healing Wave | Heal early: two enemies hurt you twice as fast, and each hit slows the heal. |
 |  | War Stomp (tauren) | Stuns up to 5 enemies near you for 2 seconds. Start a heal right after it. |
-|  | Blood Fury (orc) | 10% more attack and spell power for 15 seconds, to kill the first one sooner. 2 minute wait. |
+| F1 | Blood Fury (orc) | 10% more attack and spell power for 15 seconds, to kill the first one sooner. 2 minute wait. |
+| F1 | Berserking (troll) | You attack and cast 10% faster for 15 seconds, to kill the first one sooner. 3 minute wait. |
 
 **Between fights.** Heal, drink, and don't start the next one too soon.
 
@@ -281,7 +285,8 @@ Short steps for each role, in order. Playbook's How to Play screen shows the sam
 | F | Fire Nova | From 12: hits every enemy within 10 yards of your totem. It costs a lot, so on one enemy only with mana to spare. |
 | 1 | Healing Wave | Heal early: two enemies hurt you twice as fast, and each hit slows the heal. |
 |  | War Stomp (tauren) | Stuns up to 5 enemies near you for 2 seconds. Start a heal right after it. |
-|  | Blood Fury (orc) | 10% more attack and spell power for 15 seconds, to kill the first one sooner. 2 minute wait. |
+| F1 | Blood Fury (orc) | 10% more attack and spell power for 15 seconds, to kill the first one sooner. 2 minute wait. |
+| F1 | Berserking (troll) | You attack and cast 10% faster for 15 seconds, to kill the first one sooner. 3 minute wait. |
 
 **Between fights.** Heal, drink, and don't start the next one too soon.
 
@@ -336,6 +341,8 @@ Short steps for each role, in order. Playbook's How to Play screen shows the sam
 | 3 | Interrupt | Stops a spell. It's the same Earth Shock, with a 6 second wait, so hold it if the boss casts something nasty. |
 | 6 | Tremor Totem | From 18, for a boss that fears or puts people to sleep: it keeps freeing everyone within 30 yards. |
 |  | Turn it around | Face the boss away from the group. Some hit everyone in front of them. |
+| F1 | Blood Fury (orc) | 10% more attack and spell power for 15 seconds. More damage is more threat. 2 minute wait. |
+| F1 | Berserking (troll) | You attack and cast 10% faster for 15 seconds. More damage is more threat. 3 minute wait. |
 
 **When it goes wrong.** Get loose enemies off the healer first.
 
@@ -367,8 +374,9 @@ Short steps for each role, in order. Playbook's How to Play screen shows the sam
 | E | Flame Shock | From 10, on an enemy that lives long enough to burn. Put it back when it runs out. Shocks share one wait, 6 seconds. |
 | 2 | Bolt Main | Until 38: Lightning Bolt to start, then Earth Shock in the fight. From 38 it's always Lightning Bolt. |
 |  | Lightning Mastery | A talent, from about 48. Bolt Main uses it by itself: 15 seconds of faster bolts, every 2 minutes. |
-|  | Blood Fury (orc) | 10% more spell power for 15 seconds. Best together with Lightning Mastery. 2 minute wait. |
+| F1 | Blood Fury (orc) | 10% more spell power for 15 seconds. Best together with Lightning Mastery. 2 minute wait. |
 |  | Low on mana? Melee | Walk up and use your weapon until some mana is back. Before 38 that's a normal part of each fight. |
+| F1 | Berserking (troll) | You cast 10% faster for 15 seconds. Good on a boss. 3 minute wait. |
 
 **A pack.** A pack is a group. This is what you're best at, but it empties your mana fast.
 
@@ -441,7 +449,8 @@ Short steps for each role, in order. Playbook's How to Play screen shows the sam
 | R | Earthbind Totem | From about 33 it holds them all for 5 seconds. Step back 10 yards and cast. Ready again after 15 seconds. |
 | 1 | Healing Wave | Heal early: two enemies hurt you twice as fast, and each hit slows the heal. |
 |  | War Stomp (tauren) | Stuns up to 5 enemies near you for 2 seconds. Start a heal right after it. |
-|  | Blood Fury (orc) | 10% more attack and spell power for 15 seconds, to kill the first one sooner. 2 minute wait. |
+| F1 | Blood Fury (orc) | 10% more attack and spell power for 15 seconds, to kill the first one sooner. 2 minute wait. |
+| F1 | Berserking (troll) | You attack and cast 10% faster for 15 seconds, to kill the first one sooner. 3 minute wait. |
 
 **Between fights.** Heal, drink, and don't start the next one too soon.
 
@@ -481,6 +490,7 @@ Short steps for each role, in order. Playbook's How to Play screen shows the sam
 | 1 | Healing Wave | Your main heal. From 18 it takes up to 3 seconds, so start before the tank is low. Stand still for it. |
 |  | Stop a heal you don't need | Is the tank full before your cast ends? Take a step: the cast stops, and you keep the mana. |
 |  | Small wound, small heal | Your spellbook keeps the older ranks of Healing Wave. They cost less, so use one when little health is missing. |
+| F1 | Berserking (troll) | The tank is losing health fast? You cast your heals 10% faster for 15 seconds. 3 minute wait. |
 
 **Others are hurt too.** Keep the tank alive first, then whoever is closest to dying.
 
@@ -534,6 +544,7 @@ Short steps for each role, in order. Playbook's How to Play screen shows the sam
 | F | Swift Heal | The tank is nearly dead? From 30, a big Healing Wave lands at once. 3 minute wait. Until 30 it's only your weapon's imbue. |
 |  | Stop a heal you don't need | Is the tank full before your cast ends? Take a step: the cast stops, and you keep the mana. |
 |  | Small wound, small heal | Your spellbook keeps the older ranks of Healing Wave. They cost less, so use one when little health is missing. |
+| F1 | Berserking (troll) | The tank is losing health fast? You cast your heals 10% faster for 15 seconds. 3 minute wait. |
 
 **Others are hurt too.** Keep the tank alive first, then whoever is closest to dying.
 
@@ -600,6 +611,8 @@ Short steps for each role, in order. Playbook's How to Play screen shows the sam
 | 1 | Healing Wave | Heal early: two enemies hurt you twice as fast, and each hit slows the heal. |
 | 5 | Wolf Tide | From 25, in a long fight: Mana Tide, mana for 12 seconds. 5 minute wait. Before 25 it's only Ghost Wolf. |
 |  | War Stomp (tauren) | Stuns up to 5 enemies near you for 2 seconds. Start a heal right after it. |
+| F1 | Blood Fury (orc) | 10% more attack and spell power for 15 seconds, to kill the first one sooner. 2 minute wait. |
+| F1 | Berserking (troll) | You attack and cast 10% faster for 15 seconds, to kill the first one sooner. 3 minute wait. |
 
 **Between fights.** Heal, drink, and don't start the next one too soon.
 

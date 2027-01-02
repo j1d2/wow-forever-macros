@@ -28,6 +28,8 @@
 # Our own advice, from no guide: handing out water, waiting 3 seconds, hitting Skull, walking to the tank, asking for a drink
 # break, which enemy to sheep, looking before you Blink, which enemies to farm and starting with three,
 # Ice Block to wait for Frost Nova, and running back the way you came.
+# Damage racials (2027-01-01): what each does is from its tooltip. When to press them: our own advice.
+# No step for Berserking in the farming role: nothing we found says it speeds up Blizzard.
 role|frost-dps|Damage: dungeons|dps|frost
 role|frost-group-dps|Damage: dungeons|dps|frost-group
 role|frost-aoe-dps|Damage: dungeons|dps|frost-aoe
@@ -71,6 +73,8 @@ tip|frost-dps,frost-group-dps,frost-aoe-dps|one|spell|Fire Blast|any|Until you h
 tip|frost-dps|one|spell|Cold Snap|any|A talent, from about 34: Cone of Cold is ready again at once, and so are your other Frost spells. 10 minute wait.
 tip|frost-group-dps,frost-aoe-dps|one|spell|Cold Snap|any|A talent, from about 32: Cone of Cold is ready again at once, and so are your other Frost spells. 10 minute wait.
 tip|frost-dps,frost-group-dps,frost-aoe-dps|one|spell|Blood Fury|orc|10% more spell power for 15 seconds. Press it when Fingers of Frost lights up. 2 minute wait.
+tip|frost-dps,frost-group-dps,frost-aoe-dps|one|spell|Berserking|troll|You cast 10% faster for 15 seconds. For a boss: press it, then keep casting Frostbolt. 3 minute wait.
+tip|frost-dps,frost-group-dps,frost-aoe-dps|one|spell|Eureka!|gnome|Your damage spells do 10% more and cost 10% less for 8 seconds. Press it when Fingers of Frost lights up. 2 minute wait.
 
 when|arcane-dps|one|One enemy or a boss|Go down this list, and press the first one that fits right now.
 tip|arcane-dps|one|spell|Arcane Missiles|any|From 8. Cast it at once when Missile Barrage lights up (a talent, from about 16): free, and twice as fast. Or after 2 Blasts.
@@ -105,6 +109,8 @@ tip|fire-group-dps|one|macro|wand-then-arcane-missiles|any|Only when mana is low
 tip|fire-group-dps|one|spell|Fireball|any|Your main spell: cast it when nothing above fits.
 tip|fire-group-dps|one|spell|Combustion|any|A talent, from about 43: after 5 Scorches. Your big hits come more often, until you've had 3. 3 minute wait.
 tip|fire-dps,fire-group-dps|one|spell|Blood Fury|orc|10% more spell power for 15 seconds. Best just before a fast Pyroblast. 2 minute wait.
+tip|fire-dps,fire-group-dps|one|spell|Berserking|troll|You cast 10% faster for 15 seconds. For a boss: press it, then keep casting Fireball. 3 minute wait.
+tip|fire-dps,fire-group-dps|one|spell|Eureka!|gnome|Your damage spells do 10% more and cost 10% less for 8 seconds. Best just before a fast Pyroblast. 2 minute wait.
 
 # Dungeons: a pack
 
@@ -117,6 +123,8 @@ tip|frost-dps,frost-group-dps,frost-aoe-dps|pack|spell|Ice Lance|any|A talent. W
 tip|frost-dps,frost-group-dps,frost-aoe-dps|pack|spell|Arcane Explosion|any|From 14: hits all within 10 yards of you. For a pack that's nearly dead, or that won't stand still in Blizzard.
 tip|arcane-dps,arcane-group-dps,fire-dps,fire-group-dps|pack|spell|Arcane Explosion|any|From 14, once the tank has them all: stand next to the pack, and press it again and again. It reaches 10 yards.
 tip|arcane-dps,arcane-group-dps|pack|spell|Blood Fury|orc|10% more spell power for 15 seconds. Good on a big pack, or a boss. 2 minute wait.
+tip|arcane-dps,arcane-group-dps|pack|spell|Berserking|troll|Keep it for a boss: you cast 10% faster for 15 seconds. Arcane Explosion has no cast time to shorten. 3 minute wait.
+tip|arcane-dps,arcane-group-dps|pack|spell|Eureka!|gnome|Your damage spells do 10% more and cost 10% less for 8 seconds. Good on a big pack, or a boss. 2 minute wait.
 
 # Dungeons: sheep, casters and curses
 
@@ -203,6 +211,9 @@ tip|frost-solo,frost-group-solo,frost-aoe-solo,arcane-solo,arcane-group-solo,fir
 tip|frost-solo,arcane-solo,arcane-group-solo,fire-solo,fire-group-solo|many|do|Three or more? Leave|any|You can only sheep one. Freeze them, and go before your mana is gone.
 tip|frost-group-solo|many|do|Three or more? Leave|any|You can only sheep one, so freeze them and go.
 tip|frost-aoe-solo|many|do|Three or more? Leave|any|You can only sheep one, so freeze them and go. From about 24 you can fight packs: see AoE farming.
+tip|frost-solo,frost-group-solo,frost-aoe-solo,arcane-solo,arcane-group-solo,fire-solo,fire-group-solo|many|spell|Blood Fury|orc|10% more spell power for 15 seconds, to kill the first one sooner. 2 minute wait.
+tip|frost-solo,frost-group-solo,frost-aoe-solo,arcane-solo,arcane-group-solo,fire-solo,fire-group-solo|many|spell|Berserking|troll|You cast 10% faster for 15 seconds, to kill the first one sooner. 3 minute wait.
+tip|frost-solo,frost-group-solo,frost-aoe-solo,arcane-solo,arcane-group-solo,fire-solo,fire-group-solo|many|spell|Eureka!|gnome|Your damage spells do 10% more and cost 10% less for 8 seconds, to kill the first one sooner. 2 minute wait.
 
 # AoE farming (the farming build only)
 
@@ -219,6 +230,8 @@ tip|frost-farm|pack|spell|Blizzard|any|On the ground they have to cross to get t
 tip|frost-farm|pack|spell|Frost Nova|any|When they reach you: all of them freeze, for up to 8 seconds.
 tip|frost-farm|pack|do|Walk away, then again|any|Go as far as you can, turn around, and cast Blizzard on them again. It can end the freeze early, but it slows them.
 tip|frost-farm|pack|spell|Cone of Cold|any|From 26, when they're close and Frost Nova isn't ready: it hits and slows all in front of you. Then walk.
+tip|frost-farm|pack|spell|Blood Fury|orc|10% more spell power for 15 seconds. Press it just before Blizzard. 2 minute wait.
+tip|frost-farm|pack|spell|Eureka!|gnome|Your damage spells do 10% more and cost 10% less for 8 seconds. Press it just before Blizzard. 2 minute wait.
 
 when|frost-farm|finish|Nearly dead|Quick hits now: they won't live through another Blizzard.
 tip|frost-farm|finish|spell|Arcane Explosion|any|It hits all within 10 yards of you, and you can walk while you press it. Only when they're slowed or frozen.

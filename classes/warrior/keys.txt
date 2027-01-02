@@ -109,3 +109,4 @@ key|ten|berserker|6|spell|Recklessness|any|From 50: double your crit chance for 
 key|ten|all|F1|spell|Berserking|troll|You attack 10% faster for 15 seconds. For a boss or a strong enemy. 3 minute wait.
 key|ten|all|F1|spell|Eureka!|gnome|Your abilities hit 10% harder and cost 10% less rage for 8 seconds, but not Rend. Have some rage first. 2 minute wait.
 key|ten|all|F1|spell|Elune's Light|night-elf|10% more crit chance for 15 seconds. For a boss or a strong enemy. 3 minute wait.
+key|ten|all|F1|spell|Blood Fury|orc|10% more attack power for 15 seconds. For a boss or a strong enemy. 2 minute wait.

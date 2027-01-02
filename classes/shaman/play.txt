@@ -33,7 +33,8 @@
 # - Fire Nova on one enemy: whenever it's ready (Wowhead's level 20 and 30 pages, Method) or not at all (its leveling
 #   guides' single-target lists). It costs a lot, so we say only with mana to spare.
 # - The level 20 and 30 pages are from the beta. Nothing is taken from them that a newer page or tooltip contradicts.
-# Troll Berserking and dwarf Stoneform have no step yet.
+# Damage racials (2027-01-01): what each does is from its tooltip. When to press them: our own advice.
+# No healer step for Blood Fury: its tooltip doesn't name heals. Dwarf Stoneform has no step yet.
 #
 # Our own advice, from no guide: selecting the tank, clicking who you heal, stopping a heal, who to save first,
 # healing yourself at about half health, waiting 3 seconds, not standing in front of a boss, waiting to stand up
@@ -68,6 +69,7 @@ tip|resto-heal|tank|spell|Lesser Healing Wave|any|From 20: only 1.5 seconds, but
 tip|resto-heal|tank|macro|imbue-then-swift-heal|any|The tank is nearly dead? From 30, a big Healing Wave lands at once. 3 minute wait. Until 30 it's only your weapon's imbue.
 tip|off-heal,resto-heal|tank|do|Stop a heal you don't need|any|Is the tank full before your cast ends? Take a step: the cast stops, and you keep the mana.
 tip|off-heal,resto-heal|tank|do|Small wound, small heal|any|Your spellbook keeps the older ranks of Healing Wave. They cost less, so use one when little health is missing.
+tip|off-heal,resto-heal|tank|spell|Berserking|troll|The tank is losing health fast? You cast your heals 10% faster for 15 seconds. 3 minute wait.
 
 when|off-heal,resto-heal|group|Others are hurt too|Keep the tank alive first, then whoever is closest to dying.
 tip|off-heal,resto-heal|group|do|Click who you heal|any|Click the hurt player's frame, heal, then click the tank's frame again.
@@ -120,6 +122,8 @@ tip|enh-tank|boss|macro|solo-main|any|Earth Shock, right after Stormstrike: your
 tip|enh-tank|boss|macro|interrupt-earth-shock|any|Stops a spell. It's the same Earth Shock, with a 6 second wait, so hold it if the boss casts something nasty.
 tip|enh-tank|boss|spell|Tremor Totem|any|From 18, for a boss that fears or puts people to sleep: it keeps freeing everyone within 30 yards.
 tip|enh-tank|boss|do|Turn it around|any|Face the boss away from the group. Some hit everyone in front of them.
+tip|enh-tank|boss|spell|Blood Fury|orc|10% more attack and spell power for 15 seconds. More damage is more threat. 2 minute wait.
+tip|enh-tank|boss|spell|Berserking|troll|You attack and cast 10% faster for 15 seconds. More damage is more threat. 3 minute wait.
 
 when|enh-tank|trouble|When it goes wrong|Get loose enemies off the healer first.
 tip|enh-tank|trouble|macro|interrupt-earth-shock|any|One loose enemy: Tab to it and press. It works up to 20 yards away. Then keep hitting it, so it stays.
@@ -150,6 +154,7 @@ tip|enh-group-dps|one|macro|solo-main|any|In a fight it's Earth Shock. Under 5 s
 tip|enh-group-dps|one|spell|Rage of the Farseer|any|A talent, from 40: you attack 30% faster for 25 seconds. On a boss, early, so you can use it again. 3 minute wait.
 tip|enh-dps,enh-group-dps|one|spell|Blood Fury|orc|10% more attack and spell power for 15 seconds. Good on a boss. 2 minute wait.
 tip|enh-dps|one|do|Low on mana? Just swing|any|Leave the shocks out for a while. Your weapon and your imbue cost nothing.
+tip|enh-dps,enh-group-dps|one|spell|Berserking|troll|You attack and cast 10% faster for 15 seconds. Good on a boss. 3 minute wait.
 
 when|enh-dps,enh-group-dps|pack|A pack|A pack is a group. Fire Nova hits all of them, but wait for the tank.
 tip|enh-dps|pack|spell|Searing Totem|any|First, next to the pack: Fire Nova comes out of your fire totem.
@@ -166,6 +171,7 @@ tip|ele-dps|one|macro|bolt-main|any|Until 38: Lightning Bolt to start, then Eart
 tip|ele-dps|one|do|Lightning Mastery|any|A talent, from about 48. Bolt Main uses it by itself: 15 seconds of faster bolts, every 2 minutes.
 tip|ele-dps|one|spell|Blood Fury|orc|10% more spell power for 15 seconds. Best together with Lightning Mastery. 2 minute wait.
 tip|ele-dps|one|do|Low on mana? Melee|any|Walk up and use your weapon until some mana is back. Before 38 that's a normal part of each fight.
+tip|ele-dps|one|spell|Berserking|troll|You cast 10% faster for 15 seconds. Good on a boss. 3 minute wait.
 
 when|ele-dps|pack|A pack|A pack is a group. This is what you're best at, but it empties your mana fast.
 tip|ele-dps|pack|spell|Magma Totem|any|From 26, in the middle of them: burns all within 8 yards. Only if they'll live a while. Until then, Searing Totem.
@@ -246,7 +252,8 @@ tip|ele-solo|many|spell|Earthbind Totem|any|From about 33 it holds them all for 
 tip|enh-solo,ele-solo,resto-solo,enh-group-solo|many|macro|smart-healing-wave|any|Heal early: two enemies hurt you twice as fast, and each hit slows the heal.
 tip|resto-solo|many|macro|wolf-or-mana-tide|any|From 25, in a long fight: Mana Tide, mana for 12 seconds. 5 minute wait. Before 25 it's only Ghost Wolf.
 tip|enh-solo,ele-solo,resto-solo,enh-group-solo|many|spell|War Stomp|tauren|Stuns up to 5 enemies near you for 2 seconds. Start a heal right after it.
-tip|enh-solo,ele-solo,enh-group-solo|many|spell|Blood Fury|orc|10% more attack and spell power for 15 seconds, to kill the first one sooner. 2 minute wait.
+tip|enh-solo,ele-solo,resto-solo,enh-group-solo|many|spell|Blood Fury|orc|10% more attack and spell power for 15 seconds, to kill the first one sooner. 2 minute wait.
+tip|enh-solo,ele-solo,resto-solo,enh-group-solo|many|spell|Berserking|troll|You attack and cast 10% faster for 15 seconds, to kill the first one sooner. 3 minute wait.
 
 when|enh-solo,ele-solo,resto-solo,enh-group-solo|rest|Between fights|Heal, drink, and don't start the next one too soon.
 tip|enh-solo,ele-solo,resto-solo,enh-group-solo|rest|macro|smart-healing-wave|any|Heal yourself first, then drink. That way you get the mana back too.

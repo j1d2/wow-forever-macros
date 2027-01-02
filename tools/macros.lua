@@ -2338,7 +2338,7 @@ end
 
 -- How to play -------------------------------------------------------------------------------
 
--- The most steps a situation has (few enough to read between fights),
+-- The most steps a situation has for one race (few enough to read between fights),
 -- the longest step or goal, and the longest title of a "do" step.
 M.MAX_TIPS, M.MAX_TIP_LETTERS, M.MAX_TIP_TITLE = 7, 140, 30
 M.TIP_KINDS = { macro = true, spell = true, avoid = true, ["do"] = true }
@@ -2466,6 +2466,27 @@ local function TipProblem(tip, role, class, known, data)
         or nil
 end
 
+--- How many of a situation's steps a player sees: the ones for any race, and their own race's.
+-- @param tips the situation's steps
+-- @return the number for any race; the most one race sees; that race's slug, or nil when no race has its own
+local function TipCounts(tips)
+    local everyone, own = 0, {}
+    for _, tip in ipairs(tips) do
+        everyone = everyone + (#tip.races == 0 and 1 or 0)
+        for _, race in ipairs(tip.races) do
+            own[race] = (own[race] or 0) + 1
+        end
+    end
+    local most, which = 0, nil
+    for race, count in pairs(own) do
+        -- pairs has no order: the first race by name, so the message is the same each time.
+        if count > most or (count == most and race < which) then
+            most, which = count, race
+        end
+    end
+    return everyone, everyone + most, which
+end
+
 --- Check a class's play.txt against its key plan, talent plan, macros and spells.
 -- @param play from M.ParsePlay
 -- @param class the class slug
@@ -2514,9 +2535,10 @@ function M.CheckPlay(play, class, macroKeys, data, keyPlan, talentPlan)
             if when.slug == "" or when.label == "" or when.goal == "" or M.Letters(when.goal) > M.MAX_TIP_LETTERS then
                 Problem(when.line, "a when row has a slug, a label and a goal of at most %d letters", M.MAX_TIP_LETTERS)
             end
-            if #when.tips == 0 or #when.tips > M.MAX_TIPS then
-                Problem(when.line, "%s of role %s has %d steps; it takes 1 to %d", when.slug, role.slug, #when.tips,
-                    M.MAX_TIPS)
+            local everyone, most, race = TipCounts(when.tips)
+            if everyone == 0 or most > M.MAX_TIPS then
+                Problem(when.line, "%s of role %s has %d steps%s; it takes 1 to %d", when.slug, role.slug,
+                    everyone == 0 and 0 or most, everyone > 0 and race and (" for " .. race) or " for every race", M.MAX_TIPS)
             end
             for _, tip in ipairs(when.tips) do
                 local problem = TipProblem(tip, role, class, known, data)

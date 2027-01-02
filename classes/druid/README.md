@@ -135,6 +135,7 @@ Short steps for each role, in order. Playbook's How to Play screen shows the sam
 |  | Points don't move | Combo points belong to one enemy. Rake or Claw another one, and they're lost. So spend them before you Tab. |
 | 5 (Cat Form) | Ferocious Bite | From 24, on Skull at 4 or 5 combo points. In a pack it often dies before Rip has done its work. |
 | 3 (Cat Form) | Rip | At 5 combo points, only on a strong one that will live a while. From 20 to 24 it's the only way to spend them. |
+| F1 | Elune's Light (night-elf) | 10% more crit chance for 15 seconds. For a boss, or a big pack. 3 minute wait. |
 
 **Helping the group.** You can heal and bring back the dead. Do it when it saves someone: it's worth more than damage.
 
@@ -200,6 +201,7 @@ Short steps for each role, in order. Playbook's How to Play screen shows the sam
 | 1 (Bear Form) | Enrage | From 12, at the start: 30 rage over 10 seconds. You have less armor while it lasts. |
 | 3 (Bear Form) | Demoralizing Roar | Early: every enemy near you hits softer for 30 seconds. |
 | 4 (Bear Form) | Swipe | From 16, again and again: it hits 3 enemies near you. Until 16, and for the last one, use Maul. |
+| F1 | Elune's Light (night-elf) | 10% more crit chance for 15 seconds, to kill the first one sooner. 3 minute wait. |
 
 **Between fights.** Your heals and your forms mean you hardly ever sit down.
 
@@ -257,6 +259,7 @@ Short steps for each role, in order. Playbook's How to Play screen shows the sam
 | 3 (Bear Form) | Demoralizing Roar | Keep it on the boss: it hits softer. It lasts 30 seconds. |
 | Q | Barkskin | From 44, and it works in Bear Form: 20% less damage from hits for 15 seconds. Just before the big ones. 1 minute wait. |
 |  | Turn it around | Face the boss away from the group. Some hit everyone in front of them. |
+| F1 | Elune's Light (night-elf) | 10% more crit chance for 15 seconds. More damage is more threat. 3 minute wait. |
 
 **When it goes wrong.** Get loose enemies off the healer first, and stay in Bear Form.
 
@@ -323,6 +326,7 @@ Short steps for each role, in order. Playbook's How to Play screen shows the sam
 | 1 (Bear Form) | Bite | Until 40 it's Enrage, for rage at the start. From 40 it's Primal Bite: a hard hit, whenever it's ready. |
 | 3 (Bear Form) | Demoralizing Roar | Early: every enemy near you hits softer for 30 seconds. |
 | 4 (Bear Form) | Swipe | From 16, again and again: it hits 3 enemies near you. Until 16, and for the last one, use Maul. |
+| F1 | Elune's Light (night-elf) | 10% more crit chance for 15 seconds, to kill the first one sooner. 3 minute wait. |
 
 **Between fights.** Your heals and your forms mean you hardly ever sit down.
 
@@ -364,6 +368,7 @@ Short steps for each role, in order. Playbook's How to Play screen shows the sam
 | 2 | Wrath | Your main spell, again and again. From about 33 (Eclipse), one Wrath makes your next two Starfires faster. |
 | 5 | Starfire | From about 33: two after each Wrath, then Wrath again. Before Eclipse it's too slow, so leave it alone. |
 |  | Clearcasting | From 20, when it shows, your next spell is free. Wrath doesn't use it up, so spend it on Starfire or Moonfire. |
+| F1 | Elune's Light (night-elf) | 10% more crit chance for 15 seconds. Best on a boss. 3 minute wait. |
 
 **A pack.** A pack is a group. How many are there, and will they live long enough?
 
@@ -426,6 +431,7 @@ Short steps for each role, in order. Playbook's How to Play screen shows the sam
 | 3 | Moonfire | From 4: a hit, then damage over time. Put it back when it runs out, if the enemy will live long enough. |
 | 5 | Starfire | From about 33 (Eclipse): one Wrath, then two of these, and again. Before that it's too slow: use Wrath all the time. |
 | R | Regrowth | From 12, when you're low. Root the enemy first, so nothing slows the heal. |
+| F1 | Elune's Light (night-elf) | 10% more crit chance for 15 seconds. For a strong enemy. 3 minute wait. |
 
 **Two or more, until 40.** Damage over time on all, then fight as a bear. Start with two, then try more.
 
@@ -545,6 +551,7 @@ Short steps for each role, in order. Playbook's How to Play screen shows the sam
 | 4 | Entangling Roots | From 8: it's stuck, so you can cast in peace. If it gets free, root it again. |
 | R | Regrowth | From 12, when you've lost a lot of health. It goes on healing for 21 seconds. |
 | E | Swiftmend | Until 30 it's Bear Form: low on mana? Finish the enemy as a bear, with Maul. From 30 it's Swiftmend: a big heal at once. |
+| F1 | Elune's Light (night-elf) | 10% more crit chance for 15 seconds. For a strong enemy. 3 minute wait. |
 
 **Two or more.** Hold one, fight the other, and keep your heals on yourself.
 
