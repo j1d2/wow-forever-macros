@@ -18,6 +18,9 @@ T.NOTE = "Spend your talent points in this order, from the top. +2 means put 2 p
 T.DONE_ALPHA = 0.5
 
 local P, ui, state -- Playbook's module, frames and state, from T.Build
+-- The Legacy trees (Professions, Adventure, Progression; LegacyConsts in the client). The game keeps them
+-- apart from the class talents; they're skipped here so their points never count as talents.
+local LEGACY_TREES = { [1187] = true, [1188] = true, [1189] = true }
 -- The ranks applied, { [configID] = { [nodeID] = rank } }, from the last read with nothing waiting
 -- for Apply. The game says which talents have points waiting, but not how many were there before.
 local appliedRanks = {}
@@ -116,7 +119,7 @@ function T.ReadGame()
     end
     local talents = {}
     for _, treeID in ipairs(config.treeIDs) do
-        for _, nodeID in ipairs(C_Traits.GetTreeNodes(treeID) or {}) do
+        for _, nodeID in ipairs(not LEGACY_TREES[treeID] and C_Traits.GetTreeNodes(treeID) or {}) do
             local node = C_Traits.GetNodeInfo(configID, nodeID)
             local talent = node and (node.ranksPurchased or 0) > 0 and NodeTalent(configID, node)
             if talent then

@@ -1385,7 +1385,7 @@ local function TalentTickChecks()
     C_Traits = {
         GetConfigInfo = function(configID)
             configs[#configs + 1] = configID
-            return { treeIDs = { 1 } }
+            return { treeIDs = { 1, 1188 } }
         end,
         ConfigHasStagedChanges = function() return staged end,
         GetStagedChanges = function()
@@ -1393,7 +1393,8 @@ local function TalentTickChecks()
                 return purchases, {}, {}
             end
         end,
-        GetTreeNodes = function() return { 1, 2, 3, 4, 5, 6 } end,
+        -- Tree 1188 is a Legacy tree: points there are never class talents.
+        GetTreeNodes = function(treeID) return treeID == 1188 and { 4 } or { 1, 2, 3, 4, 5, 6 } end,
         GetNodeInfo = function(_, nodeID) return nodes[nodeID] end,
         GetEntryInfo = function(_, entryID) return { definitionID = entryID + 100 } end,
         GetDefinitionInfo = function(definitionID) return definitions[definitionID] end,
