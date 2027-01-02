@@ -27,7 +27,7 @@ Keys easiest to press first. Keys 1, 2, 3, 4, 5, 6 are on the main action bar: t
 | ` | Shackle Undead, level 20 | Shackle Undead, level 20 |
 
 - **Smite** (3): Holy damage while the enemy still has a lot of health.
-- **Shoot** (1): Your wand: free damage, and mana keeps coming back while you shoot.
+- **Shoot** (1): Your wand: free damage, and mana keeps coming back while you shoot. Stand still for it.
 - **Fade** (E): In a dungeon and an enemy is on you? Fade drops your threat for 10 seconds.
 - **Shadow Word: Pain** (R): Dot up a pack: R, Tab, R, Tab, then wand the lowest with 1. Skip it when mana is short.
 - **Psychic Scream** (G): Emergency: enemies next to you run in fear. In a dungeon it can pull more.
@@ -145,7 +145,7 @@ Short steps for each role, in order. Playbook's How to Play screen shows the sam
 | Key | What | How |
 | --- | --- | --- |
 | 2 (Page 1) | Disc Main | Press it until your wand starts, then stop. Holy Fire opens from 20, and Penance from 30. |
-| 1 | Shoot | If your wand stops, press this once. It's free, and your mana comes back while you shoot. |
+| 1 | Shoot | Your wand stopped? Stand still and press this once. It's free, and your mana comes back while you shoot. |
 | 4 (Page 1) | Blast Penance | A longer fight: again whenever it's ready. From 30 it's Penance. |
 | 3 (Page 1) | Smite | Until 40, only when the enemy has a lot of health left, or you have no wand. After that, between Penances. |
 | R | Shadow Word: Pain | Is someone else after the same enemy? Start with this: it's instant, so the kill counts for you. |
@@ -316,7 +316,7 @@ Short steps for each role, in order. Playbook's How to Play screen shows the sam
 | Key | What | How |
 | --- | --- | --- |
 | 2 (Page 1) | Solo Main | Press it until your wand starts, then stop: a big spell, Shadow Word: Pain, Smite, wand. Holy Fire opens from 20. |
-| 1 | Shoot | If your wand stops, press this once. It's free, and your mana comes back while you shoot. |
+| 1 | Shoot | Your wand stopped? Stand still and press this once. It's free, and your mana comes back while you shoot. |
 | 4 (Page 1) | Mind Blast | A longer fight: again whenever it's ready. |
 | R | Shadow Word: Pain | Is someone else after the same enemy? Start with this: it's instant, so the kill counts for you. |
 | F | Renew | Losing health? Put it on yourself, then go on with your wand. |

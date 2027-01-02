@@ -956,7 +956,7 @@ function M.RacePage(race, macrosByClass, data)
     end
     out[#out + 1] = ""
     out[#out + 1] = "What each racial does is summed up from the Forever sections of "
-        .. "[warcraft.wiki.gg](https://warcraft.wiki.gg/wiki/World_of_Warcraft:_Forever) (CC BY-SA 4.0)."
+        .. "[warcraft.wiki.gg](https://warcraft.wiki.gg/wiki/World_of_Warcraft:_Forever) (CC BY-SA 4.0), and for some from Forever's own tooltips."
     out[#out + 1] = ""
     out[#out + 1] = "## Macros for this race"
     out[#out + 1] = ""

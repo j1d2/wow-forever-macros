@@ -108,4 +108,4 @@ World of Warcraft, WoW, Warcraft, Battle.net, and Blizzard are trademarks or reg
 
 [Apache License 2.0](LICENSE). A pull request is a contribution under that license.
 
-One exception: what each racial does (the effect column of `data/racials.txt`, and the racials tables in `races/`) is summed up from [warcraft.wiki.gg](https://warcraft.wiki.gg/wiki/World_of_Warcraft:_Forever) and shared under [CC BY-SA 4.0](https://creativecommons.org/licenses/by-sa/4.0/), as that site's text is. Spell and ability names are the game's own.
+One exception: what each racial does (the effect column of `data/racials.txt`, and the racials tables in `races/`) is summed up from [warcraft.wiki.gg](https://warcraft.wiki.gg/wiki/World_of_Warcraft:_Forever), and for some from Forever's own tooltips, and shared under [CC BY-SA 4.0](https://creativecommons.org/licenses/by-sa/4.0/), as that site's text is. Spell and ability names are the game's own.

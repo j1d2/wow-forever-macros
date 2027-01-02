@@ -66,7 +66,7 @@ step|elemental|Natural Grace|1|Your spells make 5% less threat, and this point o
 step|elemental|Mana Tide Totem|1|A totem that gives your party mana every 3 seconds for 12 seconds.
 step|elemental|Thundering Strikes|4|Your spells and melee attacks crit 4% more often.
 
-# Restoration follows Wowhead's Forever Restoration leveling guide (modified 2026-11-04, layout
+# Restoration follows Wowhead's Forever Restoration leveling guide (modified 2026-12-27, layout
 # vkndmh, build -0550301100002-1530023315013151): the Restoration tree down to Riptide at 31
 # points, then Enhancement for questing alone between groups. Icy Veins' newer build (2026-11-16)
 # stays in Restoration longer, with Improved Healing Wave 5 and Restorative Totems 5.

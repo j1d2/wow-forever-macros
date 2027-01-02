@@ -7,7 +7,10 @@
 # means no Forever text was found; Classic text isn't used in its place.
 # checked = "yes <build>" once someone has seen it in the game's spellbook, else "no".
 #
-# Read Leyline's effect is from its Forever tooltip (Wowhead spell 1259705, read 2026-12-31); the wiki said +100%.
+# From their Forever tooltips instead (Wowhead, read 2027-01-01), as the wiki had beta numbers or none: Read Leyline
+# (1259705), Walk on Air (1259416), Wind Blessed (1259710), Skysight (1259686), Command (20575), Endurance (20550),
+# Cultivation (20552) and Touch of the Grave (1260189, 1260201). Blizzard's notes of October 15 and 26 and December 8,
+# 2026 say the same, but for Skysight's time: 15 seconds in the notes, 30 in the tooltip.
 #
 # License: the effect text is summed up from warcraft.wiki.gg, whose text is CC BY-SA 4.0, so
 # this file's effect column is shared under CC BY-SA 4.0 too (see the README's License).
@@ -18,24 +21,24 @@
 # race|name|kind (active, passive, unknown)|checked|what it does (Forever)
 orc|Blood Fury|active|yes 1.60.1.71542|Attack Power and Spell Power +10% for 15 sec. 2 min cooldown.
 orc|Shatter Curse|active|yes 1.60.1.71542|Removes all Curses and Banes, and magic damage taken -5% for 8 sec. 3 min cooldown.
-orc|Command|passive|yes 1.60.1.71542|
+orc|Command|passive|yes 1.60.1.71542|Hunter and warlock pets do 5% more damage.
 orc|Hardiness|passive|yes 1.60.1.71542|Stuns on you last 20% less.
 tauren|War Stomp|active|yes 1.60.1.71542|Stuns up to 5 enemies within 8 yards for 2 sec. 0.5 sec cast, 1.5 min cooldown.
-tauren|Cultivation|active|yes 1.60.1.71542|Grows a copy of a nearby herb that you can gather without Herbalism.
+tauren|Cultivation|active|yes 1.60.1.71542|Grows a copy of a nearby herb that you can gather without Herbalism. 15 min cooldown.
 tauren|Plainsrunning|passive|yes 1.60.1.71542|Movement speed +2% every 5 sec spent moving, up to +60%.
-tauren|Endurance|passive|yes 1.60.1.71542|
+tauren|Endurance|passive|yes 1.60.1.71542|Health +5%.
 undead|Will of the Forsaken|active|yes 1.60.1.71542|Removes all Charm, Fear and Sleep effects. 2 min cooldown.
 undead|Cannibalize|active|yes 1.60.1.71542|Restores 7% of health and 7% of mana every 2 sec for 10 sec. 2 min cooldown.
-undead|Touch of the Grave|passive|yes 1.60.1.71542|Attacks can drain health from the target, up to 4% of your maximum health.
+undead|Touch of the Grave|passive|yes 1.60.1.71542|Attacks and spells can drain the target: up to 4% of your maximum health as damage, and 5% back to you. At most every 15 sec.
 undead|Underwater Breathing|passive|yes 1.60.1.71542|
-skyborne-high-order|Read Leyline|active|no|Health and mana regeneration +50% for 15 sec, twice that near a ley line. 2 min cooldown.
-skyborne-high-order|Walk on Air|active|no|Glide down for 10 sec, steering as you go. 2 min cooldown.
+skyborne-high-order|Read Leyline|active|no|Health and mana regeneration +50% for 15 sec. Used near a ley line, each use in the next hour gives +100%. 2 min cooldown.
+skyborne-high-order|Walk on Air|active|no|Glide down for 10 sec, steering as you go. 1.5 min cooldown.
 skyborne-high-order|Elemental Insight|passive|no|Damage against Elementals +5%.
-skyborne-high-order|Wind Blessed|passive|no|Haste +1%.
-skyborne-windshaper|Skysight|active|no|Movement and mounted speed +10% for 30 sec, or 15 min near an elemental convergence. 2 min cooldown.
-skyborne-windshaper|Walk on Air|active|no|Glide down for 10 sec, steering as you go. 2 min cooldown.
+skyborne-high-order|Wind Blessed|passive|no|Haste +2%.
+skyborne-windshaper|Skysight|active|no|Movement and mounted speed +15% for 30 sec. Used near an elemental convergence, each use in the next hour gives +30%. 2 min cooldown.
+skyborne-windshaper|Walk on Air|active|no|Glide down for 10 sec, steering as you go. 1.5 min cooldown.
 skyborne-windshaper|Elemental Insight|passive|no|Damage against Elementals +5%.
-skyborne-windshaper|Wind Blessed|passive|no|Haste +1%.
+skyborne-windshaper|Wind Blessed|passive|no|Haste +2%.
 dwarf|Stoneform|unknown|no|
 dwarf|Find Treasure|unknown|no|
 dwarf|Artisan's Precision|unknown|no|

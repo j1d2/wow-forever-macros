@@ -29,7 +29,7 @@ Keys easiest to press first. Keys 1, 2, 3, 4, 5, 6 are on the main action bar. P
 - **Frostbolt** (2): Your main spell: precast it, and keep casting while the mob runs at you (it slows).
 - **Frost Nova** (3): A mob got close? Freeze it, then step away during the global cooldown.
 - **Ice Lance** (4): Frost talent: four times the damage on a frozen target (300% more).
-- **Shoot** (1): Your wand: finish a mob, or keep fighting when out of mana.
+- **Shoot** (1): Your wand: finish a mob, or keep fighting when out of mana. Stand still for it.
 - **Fire Blast** (E): Instant: finish a mob, or hit it as it reaches you.
 - **Cone of Cold** (F): Slows everything in front of you; big damage on frozen targets.
 - **Evocation** (5): Refills your mana over 8 seconds: use it whenever you're low, in or out of a fight.

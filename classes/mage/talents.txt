@@ -9,7 +9,7 @@
 # none for Arcane or Fire). The why lines are ours. Icy Veins, Method, Timesaver and Warcraft Tavern
 # were compared (read 2026-12-27): all call Frost the leveling pick.
 #
-# Frost follows Wowhead's Forever Frost leveling guide (modified 2026-12-15, layout vkndmh, build
+# Frost follows Wowhead's Forever Frost leveling guide (modified 2026-12-30, layout vkndmh, build
 # 2032--053530333121331251): 7 Arcane, 44 Frost. Icy Veins' Frost build is the same split. Method
 # and Timesaver stop Frost at 33 and put 18 points in Arcane's mana talents instead.
 #

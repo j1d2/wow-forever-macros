@@ -12,12 +12,12 @@ Only an active racial can go in a macro. "Not yet" means nobody has checked it i
 
 | Racial | Kind | Checked in game | What it does |
 | --- | --- | --- | --- |
-| Skysight | active | Not yet | Movement and mounted speed +10% for 30 sec, or 15 min near an elemental convergence. 2 min cooldown. |
-| Walk on Air | active | Not yet | Glide down for 10 sec, steering as you go. 2 min cooldown. |
+| Skysight | active | Not yet | Movement and mounted speed +15% for 30 sec. Used near an elemental convergence, each use in the next hour gives +30%. 2 min cooldown. |
+| Walk on Air | active | Not yet | Glide down for 10 sec, steering as you go. 1.5 min cooldown. |
 | Elemental Insight | passive | Not yet | Damage against Elementals +5%. |
-| Wind Blessed | passive | Not yet | Haste +1%. |
+| Wind Blessed | passive | Not yet | Haste +2%. |
 
-What each racial does is summed up from the Forever sections of [warcraft.wiki.gg](https://warcraft.wiki.gg/wiki/World_of_Warcraft:_Forever) (CC BY-SA 4.0).
+What each racial does is summed up from the Forever sections of [warcraft.wiki.gg](https://warcraft.wiki.gg/wiki/World_of_Warcraft:_Forever) (CC BY-SA 4.0), and for some from Forever's own tooltips.
 
 ## Macros for this race
 

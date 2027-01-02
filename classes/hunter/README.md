@@ -34,7 +34,7 @@ Keys easiest to press first. Keys 1, 2, 3, 4, 5, 6 are on the main action bar. P
 - **Freezing Trap** (G): Freeze a second mob while you kill the first.
 - **Intimidation** (T): A talent, from 30: your pet's next hit stuns the enemy for 3 seconds. 1 minute wait.
 - **Serpent Sting** (6): Damage over 15 seconds. Put it back on a boss when it runs out.
-- **Volley** (`): From 40, on a pack the tank holds: arrows rain down on all of them.
+- **Volley** (`): From 40, on a pack the tank holds: arrows rain down on all of them. 30 second wait.
 
 **Marksmanship, for leveling with your own shots:** these keys change; the rest stay as above.
 
@@ -111,7 +111,7 @@ Short steps for each role, in order. Playbook's How to Play screen shows the sam
 | --- | --- | --- |
 | 3 | Multi-Shot | From 18, once the tank has them all: hits 3. It shares a wait with Aimed Shot, so use this one on packs. |
 |  | Explosive Trap | From 34: run in and drop it under the pack. It burns all within 10 yards, and can turn them to you, so not too early. |
-| ` | Volley | From 40, a big pack: arrows on the ground under them. Stand still for its 6 seconds. It costs a lot of mana. |
+| ` | Volley | From 40, a big pack: arrows on the ground under them. Stand still for its 6 seconds. 30 second wait. It costs a lot of mana. |
 | G | Freezing Trap | From 20: lay it where you stand. One enemy that walks onto it is stuck in ice for 10 seconds (20 at level 60). |
 |  | Don't break the ice | Any damage wakes a frozen enemy. No Multi-Shot, Volley or Explosive Trap near it, and keep your pet off it. |
 
@@ -143,7 +143,7 @@ Short steps for each role, in order. Playbook's How to Play screen shows the sam
 | Key | What | How |
 | --- | --- | --- |
 |  | Start from far away | Your shots reach 35 yards. Auto Shot first, and from 4 Serpent Sting. The enemy loses health while it walks to you. |
-| 2 | Solo Main | From 6: marks the enemy, stings it, then Arcane Shot each time it's ready. Auto Shot goes on by itself. |
+| 2 | Solo Main | From 6: marks the enemy, stings it, then Arcane Shot each time it's ready. Stand still: Auto Shot needs that. |
 | 4 | Concussive Shot | From 8, when it runs at you: half as fast for 4 seconds. Walk away from it, and shoot some more. |
 |  | Mind the 8 yards | Closer than 8 yards, your shots don't work. Step back if it's slowed. If not, step up to it and fight. |
 |  | Aspect of the Monkey | From 4: keep it on until 10, as you dodge more hits. At 10 you get Aspect of the Hawk. |
@@ -239,7 +239,7 @@ Short steps for each role, in order. Playbook's How to Play screen shows the sam
 | --- | --- | --- |
 | 3 | Multi-Shot | From 18, once the tank has them all: hits 3. It shares a wait with Aimed Shot, so use this one on packs. |
 |  | Explosive Trap | From 34: run in and drop it under the pack. It burns all within 10 yards, and can turn them to you, so not too early. |
-| ` | Volley | From 40, a big pack: arrows on the ground under them. Stand still for its 6 seconds. It costs a lot of mana. |
+| ` | Volley | From 40, a big pack: arrows on the ground under them. Stand still for its 6 seconds. 30 second wait. It costs a lot of mana. |
 | G | Freezing Trap | From 20: lay it where you stand. One enemy that walks onto it is stuck in ice for 10 seconds (20 at level 60). |
 |  | Don't break the ice | Any damage wakes a frozen enemy. No Multi-Shot, Volley or Explosive Trap near it, and keep your pet off it. |
 
@@ -302,7 +302,7 @@ Short steps for each role, in order. Playbook's How to Play screen shows the sam
 | --- | --- | --- |
 | 3 | Multi-Shot | From 18, once the tank has them all: hits 3. It shares a wait with Aimed Shot, so use this one on packs. |
 |  | Explosive Trap | From 34: run in and drop it under the pack. It burns all within 10 yards, and can turn them to you, so not too early. |
-| ` | Volley | From 40, a big pack: arrows on the ground under them. Stand still for its 6 seconds. It costs a lot of mana. |
+| ` | Volley | From 40, a big pack: arrows on the ground under them. Stand still for its 6 seconds. 30 second wait. It costs a lot of mana. |
 | G | Freezing Trap | From 20: lay it where you stand. One enemy that walks onto it is stuck in ice for 10 seconds (20 at level 60). |
 |  | Don't break the ice | Any damage wakes a frozen enemy. No Multi-Shot, Volley or Explosive Trap near it, and keep your pet off it. |
 
@@ -334,7 +334,7 @@ Short steps for each role, in order. Playbook's How to Play screen shows the sam
 | Key | What | How |
 | --- | --- | --- |
 |  | Start from far away | Your shots reach 35 yards. Auto Shot first, and from 4 Serpent Sting. The enemy loses health while it walks to you. |
-| 2 | Solo Main | From 6: marks the enemy, stings it, then Arcane Shot each time it's ready. Auto Shot goes on by itself. |
+| 2 | Solo Main | From 6: marks the enemy, stings it, then Arcane Shot each time it's ready. Stand still: Auto Shot needs that. |
 | 4 | Concussive Shot | From 8, when it runs at you: half as fast for 4 seconds. Walk away from it, and shoot some more. |
 |  | Mind the 8 yards | Closer than 8 yards, your shots don't work. Step back if it's slowed. If not, step up to it and fight. |
 |  | Aspect of the Monkey | From 4: keep it on until 10, as you dodge more hits. At 10 you get Aspect of the Hawk. |
@@ -401,7 +401,7 @@ Short steps for each role, in order. Playbook's How to Play screen shows the sam
 | Key | What | How |
 | --- | --- | --- |
 |  | Start from far away | Your shots reach 35 yards. Auto Shot first, and from 4 Serpent Sting. The enemy loses health while it walks to you. |
-| 2 | Solo Main | From 6: marks the enemy, stings it, then Arcane Shot each time it's ready. Auto Shot goes on by itself. |
+| 2 | Solo Main | From 6: marks the enemy, stings it, then Arcane Shot each time it's ready. Stand still: Auto Shot needs that. |
 | 4 | Concussive Shot | From 8, when it runs at you: half as fast for 4 seconds. Walk away from it, and shoot some more. |
 |  | Mind the 8 yards | Closer than 8 yards, your shots don't work. Step back if it's slowed. If not, step up to it and fight. |
 |  | Aspect of the Monkey | From 4: keep it on until 10, as you dodge more hits. At 10 you get Aspect of the Hawk. |
@@ -499,7 +499,7 @@ Short steps for each role, in order. Playbook's How to Play screen shows the sam
 | --- | --- | --- |
 | 3 | Multi-Shot | From 18, once the tank has them all, before you run in: hits 3. From 30 Strider Kick has to wait for it. |
 |  | Explosive Trap | From 34: run in and drop it under the pack. It burns all within 10 yards, and can turn them to you, so not too early. |
-|  | Volley | From 40, a big pack: arrows on the ground under them. Stand still for its 6 seconds. It costs a lot of mana. |
+|  | Volley | From 40, a big pack: arrows on the ground under them. Stand still for its 6 seconds. 30 second wait. It costs a lot of mana. |
 | G | Freezing Trap | From 20: lay it where you stand. One enemy that walks onto it is stuck in ice for 10 seconds (20 at level 60). |
 |  | Don't break the ice | Any damage wakes a frozen enemy. No Multi-Shot, Volley or Explosive Trap near it, and keep your pet off it. |
 
@@ -561,7 +561,7 @@ Short steps for each role, in order. Playbook's How to Play screen shows the sam
 | --- | --- | --- |
 | 3 | Multi-Shot | From 18, once the tank has them all, before you run in: hits 3. From 30 Strider Kick has to wait for it. |
 | T | Explosive Trap | From 34: run in and drop it under the pack. It burns all within 10 yards, and can turn them to you, so not too early. |
-| ` | Volley | From 40, a big pack: arrows on the ground under them. Stand still for its 6 seconds. It costs a lot of mana. |
+| ` | Volley | From 40, a big pack: arrows on the ground under them. Stand still for its 6 seconds. 30 second wait. It costs a lot of mana. |
 | G | Freezing Trap | From 20: lay it where you stand. One enemy that walks onto it is stuck in ice for 10 seconds (20 at level 60). |
 |  | Don't break the ice | Any damage wakes a frozen enemy. No Multi-Shot, Volley or Explosive Trap near it, and keep your pet off it. |
 
@@ -591,7 +591,7 @@ Short steps for each role, in order. Playbook's How to Play screen shows the sam
 | Key | What | How |
 | --- | --- | --- |
 |  | Start from far away | Your shots reach 35 yards. Auto Shot first, and from 4 Serpent Sting. The enemy loses health while it walks to you. |
-| 2 | Surv Main | From 6: marks the enemy, stings it, then Arcane Shot each time it's ready. Auto Shot goes on by itself. |
+| 2 | Surv Main | From 6: marks the enemy, stings it, then Arcane Shot each time it's ready. Stand still: Auto Shot needs that. |
 |  | Concussive Shot | From 8, when it runs at you: half as fast for 4 seconds. Walk away from it, and shoot some more. |
 |  | Mind the 8 yards | Closer than 8 yards, your shots don't work. Step back if it's slowed. If not, step up to it and fight. |
 |  | Aspect of the Monkey | From 4: keep it on until 10, as you dodge more hits. At 10 you get Aspect of the Hawk. |
@@ -658,7 +658,7 @@ Short steps for each role, in order. Playbook's How to Play screen shows the sam
 | Key | What | How |
 | --- | --- | --- |
 |  | Start from far away | Your shots reach 35 yards. Auto Shot first, and from 4 Serpent Sting. The enemy loses health while it walks to you. |
-| 2 | Surv Main | From 6: marks the enemy, stings it, then Arcane Shot each time it's ready. Auto Shot goes on by itself. |
+| 2 | Surv Main | From 6: marks the enemy, stings it, then Arcane Shot each time it's ready. Stand still: Auto Shot needs that. |
 |  | Concussive Shot | From 8, when it runs at you: half as fast for 4 seconds. Walk away from it, and shoot some more. |
 |  | Mind the 8 yards | Closer than 8 yards, your shots don't work. Step back if it's slowed. If not, step up to it and fight. |
 |  | Aspect of the Monkey | From 4: keep it on until 10, as you dodge more hits. At 10 you get Aspect of the Hawk. |
@@ -908,7 +908,7 @@ What to buy from your class trainer. Train buys every rank; skip leaves the spel
 | Explosive Trap | 34, 44, 54 | Train | -; Survival (group): Key T | Burns every mob near it: your area damage before Volley. Each rank hits harder. |
 | Viper Sting | 36, 46, 56 | Skip | - | Drains a caster's mana. Mostly a player-versus-player tool. |
 | Summon Hawk | 36, 48, 60 | Train (if your build takes the talent) | Key Q (Hawk); Marksmanship, Survival, Marksmanship (group): - | A talent in your plan: each rank's hawk hits harder. |
-| Volley | 40, 50, 58 | Train | Key `; Survival: - | Rains arrows on an area for 6 seconds: your area damage from 40. Each rank hits harder. |
+| Volley | 40, 50, 58 | Train | Key `; Survival: - | Rains arrows on an area for 6 seconds, every 30: your area damage from 40. Each rank hits harder. |
 | Aspect of the Pack | 40 | Skip | - | Cheetah for your whole group, but any hit dazes everyone. Not needed. |
 | Track Giants | 40 | Skip (Survival, Marksmanship (group), Survival (group): Train) | - | One more tracking spell; buy it if you like. Survival, Marksmanship (group), Survival (group): Improved Tracking adds damage against the kind of mob you track: worth one cheap rank. |
 | Aspect of the Wild | 46, 56 | Skip | - | Nature resistance for your group. Buy it later, for raids. |

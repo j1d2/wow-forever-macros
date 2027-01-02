@@ -13,7 +13,7 @@ role|dps|Damage|none
 key|ten|all|2|spell|Frostbolt|any|Your main spell: precast it, and keep casting while the mob runs at you (it slows).
 key|ten|all|3|spell|Frost Nova|any|A mob got close? Freeze it, then step away during the global cooldown.
 key|ten|all|4|spell|Ice Lance|any|Frost talent: four times the damage on a frozen target (300% more).
-key|ten|all|1|spell|Shoot|any|Your wand: finish a mob, or keep fighting when out of mana.
+key|ten|all|1|spell|Shoot|any|Your wand: finish a mob, or keep fighting when out of mana. Stand still for it.
 key|ten|all|E|spell|Fire Blast|any|Instant: finish a mob, or hit it as it reaches you.
 key|ten|all|F|spell|Cone of Cold|any|Slows everything in front of you; big damage on frozen targets.
 key|ten|all|Q|macro|blink|any|
