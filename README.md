@@ -88,7 +88,7 @@ To update by hand, quit the game and replace the folder. Your settings are kept.
 
 Something wrong, or know a better way to play your class? [Tell us](https://github.com/j1d2/wow-forever-macros/issues/new/choose).
 
-The design is in [docs/playbook-design.md](docs/playbook-design.md), and how a release is made is in [docs/releasing.md](docs/releasing.md).
+The design is in [docs/playbook-design.md](docs/playbook-design.md), how a release is made is in [docs/releasing.md](docs/releasing.md), and what Blizzard changed in Forever, by date, is in [docs/forever-changes.md](docs/forever-changes.md).
 
 ## What the macros do not do
 
