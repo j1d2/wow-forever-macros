@@ -44,7 +44,7 @@ key|ten|all|E|spell|Immolation Trap|any|In melee, drop it at your feet: it burns
 
 # Three more keys (2026-12-31): 6, T and `, as ten ran out while leveling. Nothing on the ten moved. They hold
 # long cooldowns, emergencies and spells no macro can fold in; 6 is on the main bar, so it can differ
-# per stance or page. Z, X, C, V and B stay with the game, and F1 to F4 are free. What each spell does is from its
+# per stance or page. Z, X, C, V and B stay with the game, and F1 to F4 are the last resort. What each spell does is from its
 # Forever tooltip; the levels of talents are from talents.txt.
 key|ten|all|T|spell|Intimidation|any|A talent, from 30: your pet's next hit stuns the enemy for 3 seconds. 1 minute wait.
 key|ten|all|6|spell|Serpent Sting|any|Damage over 15 seconds. Put it back on a boss when it runs out.

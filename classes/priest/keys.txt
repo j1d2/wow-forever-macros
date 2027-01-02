@@ -81,7 +81,7 @@ key|ten|heal|2|macro|renew-then-greater-heal|any||holy-group
 
 # Three more keys (2026-12-31): 6, T and `, as ten ran out while leveling. Nothing on the ten moved. They hold
 # long cooldowns, emergencies and spells no macro can fold in; 6 is on the main bar, so it can differ
-# per stance or page. Z, X, C, V and B stay with the game, and F1 to F4 are free. What each spell does is from its
+# per stance or page. Z, X, C, V and B stay with the game, and F1 to F4 are the last resort. What each spell does is from its
 # Forever tooltip; the levels of talents are from talents.txt.
 key|ten|all|T|spell|Desperate Prayer|dwarf|From 10: heals you at once, for no mana, when you're nearly dead. 10 minute wait.
 key|ten|all|T|spell|Silence|human,night-elf,gnome,troll,undead|A talent, close to 60: stops a caster's spell, and it can't cast for 5 seconds.|shadow,shadow-group

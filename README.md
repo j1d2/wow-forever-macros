@@ -47,7 +47,7 @@ Playbook puts these macros on your character in one click. Open it with `/playbo
 - A menu on the left: your class, **Party & raid** (pings, marks, pull timer, Drinking), and **Turned on** (everything on this character).
 - Tick a row to put the macro on this character; untick to delete it. **Put on bar** drops it on an action bar.
 - Anything you can't use yet is greyed with the reason: Level N, Train it, Quest, Talent, or another race's racial.
-- **Key Plans** shows which ability goes on which key, on a picture of your keyboard: up to 13 keys, with no Shift or Ctrl, plus F1 for a troll's, gnome's or night elf's damage racial. (F1 may already select your own character: give it to that bar button in the game's keybindings.) Change any key you like. The plan follows your talent build and your stance or bar page.
+- **Key Plans** shows which ability goes on which key, on a picture of your keyboard: up to 13 keys, with no Shift or Ctrl, plus F1 for a troll's, gnome's or night elf's damage racial. (Put it on a bar button, then give that button F1 in the game's keybindings. That replaces what F1 did before.) Change any key you like. The plan follows your talent build and your stance or bar page.
 - **Talents** has builds for your class, for leveling and for most specs also for groups, point by point, with why each talent is there. Pick the one you're playing.
 - **Trainer** lists what to buy at each level, and what to skip, for that build.
 - **How to Play** has short steps for your build: tank, healer, damage or solo, before the pull, on a pack, and when it goes wrong. Each step shows your own key for it. All nine classes have them.

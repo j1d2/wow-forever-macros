@@ -897,6 +897,28 @@ local pageFollowed = Picked(P.ui.roleDrop) == "Defensive" and P.ui.roleLabel:Get
 world.page = nil
 Fire("ACTIONBAR_PAGE_CHANGED")
 local pageDefault = Picked(P.ui.roleDrop) == "Battle"
+-- A key outside the plan's easy keys: a race's racial on F1 is drawn, and a click shows what it does.
+local planKeys = ns.Data.keyPlans.warrior.plans[1].keys
+local emptyF1 = not KeyButton("F1").icon:IsShown() and KeyButton("F1").name:GetText() == ""
+planKeys[#planKeys + 1] = { role = "all", key = "F1", kind = "spell", name = "Blood Fury", races = { "tauren" }, level = 1,
+    how = "Hit harder for a while." }
+P.Refresh()
+Click(KeyButton("F1"))
+local function Shows(text)
+    for _, widget in pairs(P.ui) do
+        local shown = type(widget) == "table" and type(widget.GetText) == "function" and widget:GetText()
+        if type(shown) == "string" and shown:find(text, 1, true) then
+            return true
+        end
+    end
+    return false
+end
+Check("key plans: a racial on F1 is drawn and explained", emptyF1
+    and (KeyButton("F1").icon:IsShown() or (KeyButton("F1").name:GetText() or ""):find("Blood Fury", 1, true) ~= nil)
+    and Shows("Hit harder for a while."))
+planKeys[#planKeys] = nil
+Click(KeyButton("F1"))
+P.Refresh()
 Click(P.ui.menu[1])
 local backToList = not P.ui.keys:IsShown() and P.ui.list:IsShown() and not P.ui.keyChange:IsShown()
 

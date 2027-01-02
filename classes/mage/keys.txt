@@ -75,7 +75,7 @@ key|ten|all|R|spell|Pyroblast|any|Talent from 23: a slow, big opener. From 28, c
 
 # Three more keys (2026-12-31): 6, T and `, as ten ran out while leveling. Nothing on the ten moved. They hold
 # long cooldowns, emergencies and spells no macro can fold in; 6 is on the main bar, so it can differ
-# per stance or page. Z, X, C, V and B stay with the game, and F1 to F4 are free. What each spell does is from its
+# per stance or page. Z, X, C, V and B stay with the game, and F1 to F4 are the last resort. What each spell does is from its
 # Forever tooltip; the levels of talents are from talents.txt.
 key|ten|all|T|macro|ice-block|any|
 key|ten|all|6|spell|Ice Barrier|any|A talent, from about 42: a shield that takes damage for you. Put it up before a hard fight.

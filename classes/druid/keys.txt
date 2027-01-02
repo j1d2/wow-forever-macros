@@ -71,7 +71,7 @@ key|ten|all|G|macro|buffs-or-hurricane|any||balance
 
 # Three more keys (2026-12-31): 6, T and `, as ten ran out while leveling. Nothing on the ten moved. They hold
 # long cooldowns, emergencies and spells no macro can fold in; 6 is on the main bar, so it can differ
-# per stance or page. Z, X, C, V and B stay with the game, and F1 to F4 are free. What each spell does is from its
+# per stance or page. Z, X, C, V and B stay with the game, and F1 to F4 are the last resort. What each spell does is from its
 # Forever tooltip; the levels of talents are from talents.txt.
 key|ten|cat|6|spell|Innervate|any|From 40: a lot of mana back in 20 seconds. Leave Cat Form first. 6 minute wait.|balance,restoration,restoration-group
 key|ten|cat|6|spell|Shifting Power|any|A talent, from about 40: mana into 40 energy, when you're under 50.
