@@ -9,8 +9,14 @@
 #
 # From their Forever tooltips instead (Wowhead, read 2027-01-01), as the wiki had beta numbers or none: Read Leyline
 # (1259705), Walk on Air (1259416), Wind Blessed (1259710), Skysight (1259686), Command (20575), Endurance (20550),
-# Cultivation (20552) and Touch of the Grave (1260189, 1260201). Blizzard's notes of October 15 and 26 and December 8,
+# Cultivation (20552), Underwater Breathing (5227) and Touch of the Grave (1260189, 1260201). Blizzard's notes of October 15 and 26 and December 8,
 # 2026 say the same, but for Skysight's time: 15 seconds in the notes, 30 in the tooltip.
+# So are all of the dwarf's, gnome's, human's, night elf's and troll's: Stoneform (20594), Find Treasure (2481),
+# Artisan's Precision (1259719), Big Game Hunter (1259721), Escape Artist (20589), Eureka! (1259812, 1259813, 1259817,
+# 1259821, 1259823: one per class), Expansive Mind (20591), Engineering Specialization (20593), Will to Survive
+# (1259718), Perception (20600), Ruthless (20597), The Human Spirit (20598), Shadowmeld (20580), Elune's Light
+# (1259799), Quickness (20582), Wisp Spirit (20585), Berserking (20554), Rapid Regeneration (1260270),
+# Regeneration (20555) and Beast Slaying (20557).
 #
 # License: the effect text is summed up from warcraft.wiki.gg, whose text is CC BY-SA 4.0, so
 # this file's effect column is shared under CC BY-SA 4.0 too (see the README's License).
@@ -30,7 +36,7 @@ tauren|Endurance|passive|yes 1.60.1.71542|Health +5%.
 undead|Will of the Forsaken|active|yes 1.60.1.71542|Removes all Charm, Fear and Sleep effects. 2 min cooldown.
 undead|Cannibalize|active|yes 1.60.1.71542|Restores 7% of health and 7% of mana every 2 sec for 10 sec. 2 min cooldown.
 undead|Touch of the Grave|passive|yes 1.60.1.71542|Attacks and spells can drain the target: up to 4% of your maximum health as damage, and 5% back to you. At most every 15 sec.
-undead|Underwater Breathing|passive|yes 1.60.1.71542|
+undead|Underwater Breathing|passive|yes 1.60.1.71542|You can hold your breath four times as long (300% longer).
 skyborne-high-order|Read Leyline|active|no|Health and mana regeneration +50% for 15 sec. Used near a ley line, each use in the next hour gives +100%. 2 min cooldown.
 skyborne-high-order|Walk on Air|active|no|Glide down for 10 sec, steering as you go. 1.5 min cooldown.
 skyborne-high-order|Elemental Insight|passive|no|Damage against Elementals +5%.
@@ -39,23 +45,23 @@ skyborne-windshaper|Skysight|active|no|Movement and mounted speed +15% for 30 se
 skyborne-windshaper|Walk on Air|active|no|Glide down for 10 sec, steering as you go. 1.5 min cooldown.
 skyborne-windshaper|Elemental Insight|passive|no|Damage against Elementals +5%.
 skyborne-windshaper|Wind Blessed|passive|no|Haste +2%.
-dwarf|Stoneform|unknown|no|
-dwarf|Find Treasure|unknown|no|
-dwarf|Artisan's Precision|unknown|no|
-dwarf|Big Game Hunter|unknown|no|
-gnome|Escape Artist|unknown|no|
-gnome|Eureka!|unknown|no|
-gnome|Expansive Mind|unknown|no|
-gnome|Engineering Specialization|unknown|no|
-human|Will to Survive|unknown|no|
-human|Perception|unknown|no|
-human|Ruthless|unknown|no|
-human|The Human Spirit|unknown|no|
-night-elf|Shadowmeld|unknown|no|
-night-elf|Elune's Light|unknown|no|
-night-elf|Quickness|unknown|no|
-night-elf|Wisp Spirit|unknown|no|
-troll|Berserking|unknown|no|
-troll|Rapid Regeneration|unknown|no|
-troll|Regeneration|unknown|no|
-troll|Beast Slaying|unknown|no|
+dwarf|Stoneform|active|no|Removes Bleeds, Poisons and Diseases and keeps them off, and physical damage taken -10%, for 8 sec. 3 min cooldown.
+dwarf|Find Treasure|active|no|Shows nearby treasure on the minimap until you turn it off. Chests can also hold more.
+dwarf|Artisan's Precision|passive|no|Chance to hit with attacks and spells +1%.
+dwarf|Big Game Hunter|passive|no|Damage against Beasts +5%.
+gnome|Escape Artist|active|no|Frees you from anything that slows or holds you, and keeps it off for 3 sec. 2 min cooldown.
+gnome|Eureka!|active|no|Damage abilities do 10% more and cost 10% less for 8 sec; a priest's heals too. 2 min cooldown.
+gnome|Expansive Mind|passive|no|Maximum mana +5%.
+gnome|Engineering Specialization|passive|no|Engineering devices fail or backfire 20% less often when you use them.
+human|Will to Survive|active|no|Removes all Stuns on you. 3 min cooldown.
+human|Perception|active|no|Much better at spotting enemies in stealth for 20 sec. 3 min cooldown.
+human|Ruthless|passive|no|Critical strike chance with attacks and spells +1%.
+human|The Human Spirit|passive|no|Spirit +10%.
+night-elf|Shadowmeld|active|no|Hides you until you move. In a fight, enemies are less keen to attack you. 10 sec cooldown, 2 min if used in a fight.
+night-elf|Elune's Light|active|no|Critical strike chance with attacks and spells +10% for 15 sec. 3 min cooldown.
+night-elf|Quickness|passive|no|Dodge +1% and movement speed +2%. Rogues and druids are harder to spot in stealth.
+night-elf|Wisp Spirit|passive|no|You become a wisp when you die, and move 75% faster.
+troll|Berserking|active|no|Attack and casting speed +10% for 15 sec. 3 min cooldown.
+troll|Rapid Regeneration|active|no|Restores 50% of your health over 6 sec. Moving, acting or taking damage stops it. 3 min cooldown.
+troll|Regeneration|passive|no|Health regeneration +20%, and 20% of it goes on in a fight.
+troll|Beast Slaying|passive|no|Damage against Beasts +5%.

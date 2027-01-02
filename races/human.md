@@ -12,10 +12,10 @@ Only an active racial can go in a macro. "Not yet" means nobody has checked it i
 
 | Racial | Kind | Checked in game | What it does |
 | --- | --- | --- | --- |
-| Will to Survive | unknown | Not yet | Not known yet. |
-| Perception | unknown | Not yet | Not known yet. |
-| Ruthless | unknown | Not yet | Not known yet. |
-| The Human Spirit | unknown | Not yet | Not known yet. |
+| Will to Survive | active | Not yet | Removes all Stuns on you. 3 min cooldown. |
+| Perception | active | Not yet | Much better at spotting enemies in stealth for 20 sec. 3 min cooldown. |
+| Ruthless | passive | Not yet | Critical strike chance with attacks and spells +1%. |
+| The Human Spirit | passive | Not yet | Spirit +10%. |
 
 What each racial does is summed up from the Forever sections of [warcraft.wiki.gg](https://warcraft.wiki.gg/wiki/World_of_Warcraft:_Forever) (CC BY-SA 4.0), and for some from Forever's own tooltips.
 
