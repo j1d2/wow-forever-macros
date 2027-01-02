@@ -137,9 +137,13 @@ Don't write a step's key: it's looked up in the key plan. The gate checks that e
 - `trainer/<class>.txt`: every rank a class trainer teaches, with its level, spell ID and icon, from Wowhead's Forever data (the talent calculator's spell list and its spell tooltips). A talent's spell starts at rank 2.
 - `spells/<class>.txt`: spell names, the level each is learned at, and how (trainer, quest, book, talent, pet), from warcraft.wiki.gg's "<Class> abilities (Forever)" pages. The gate fails a macro whose `level` is below a spell's learn level.
 
+**Check a source's date.** Before you take anything from a guide, compare the date it was last changed with the class's row in [docs/forever-changes.md](docs/forever-changes.md). Older than a change that matters? Check that part against the game's tooltip or a newer page, or leave it out. Write the date next to the source, as the `#` lines in `classes/` do.
+
 A line's `checked` column says `no` until someone has seen it in game, then `yes <build>`. To mark one checked, say in the PR how you saw it (a spellbook screenshot, `/dump`, or a macro that worked).
 
 ## After a Forever patch: run scripts/forever_audit.sh
+
+Start with [docs/forever-changes.md](docs/forever-changes.md): add what Blizzard changed since the "Covered" line, and search `classes/` for the spells it names.
 
 A patch can change talent trees, trainer levels or spell names. `scripts/forever_audit.sh` fetches Wowhead's Forever talent data file and the spell tooltips it needs into a cache outside the repo (`$HOME/tmp/claude/wow-forever-macros/forever-data` unless you give `--cache` or set `FOREVER_AUDIT_CACHE`), then runs `tools/forever_audit.lua`. It checks, for every class:
 
