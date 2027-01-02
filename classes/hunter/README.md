@@ -25,7 +25,7 @@ Keys easiest to press first. Keys 1, 2, 3, 4, 5, 6 are on the main action bar. P
 | T | Intimidation |
 | 6 | Serpent Sting, level 4 |
 | ` | Volley, level 40 |
-| F1 | Berserking (Troll), Elune's Light (Night Elf) |
+| F1 | Berserking (Troll), Elune's Light (Night Elf), Blood Fury (Orc) |
 
 - **Multi-Shot** (3): Several mobs: hits three. Shares its cooldown with Aimed Shot.
 - **Concussive Shot** (4): Slows a mob that runs at you or away.
@@ -38,6 +38,7 @@ Keys easiest to press first. Keys 1, 2, 3, 4, 5, 6 are on the main action bar. P
 - **Volley** (`): From 40, on a pack the tank holds: arrows rain down on all of them. 30 second wait.
 - **Berserking** (F1): You attack and cast 10% faster for 15 seconds. For a boss or a strong enemy. 3 minute wait.
 - **Elune's Light** (F1): 10% more crit chance for 15 seconds. For a boss or a strong enemy. 3 minute wait.
+- **Blood Fury** (F1): 10% more attack power for 15 seconds. For a boss or a strong enemy. 2 minute wait.
 
 **Marksmanship, for leveling with your own shots:** these keys change; the rest stay as above.
 
@@ -106,7 +107,7 @@ Short steps for each role, in order. Playbook's How to Play screen shows the sam
 | 5 | Bestial Wrath | A talent, from 40: your pet does 50% more damage for 18 seconds. Send your pet in first. 2 minute wait. |
 | 5 | Rapid Fire | From 26: 40% faster shots for 15 seconds. From 40 it goes with Bestial Wrath. 5 minute wait, and 3 from about 55. |
 | 6 | Serpent Sting | It lasts 15 seconds, and Solo Main is slow to put it back. So press this one when it's gone. |
-|  | Blood Fury (orc) | 10% more attack power for 15 seconds. Press it together with your other big ones. 2 minute wait. |
+| F1 | Blood Fury (orc) | 10% more attack power for 15 seconds. Press it together with your other big ones. 2 minute wait. |
 
 **A pack.** A pack is a group. Stay on Skull, and hit the rest only when the tank has them all.
 
@@ -194,7 +195,7 @@ Short steps for each role, in order. Playbook's How to Play screen shows the sam
 | 5 | Bestial Wrath | A talent, from 40: your pet does 50% more damage for 18 seconds. Once your pet is on it. 2 minute wait. |
 | 5 | Rapid Fire | From 26: 40% faster shots for 15 seconds. Give your pet a head start. From 40 it goes with Bestial Wrath. 5 minute wait. |
 | F | Pet | From 12: heal your pet early, not when it's nearly dead. If it dies, the enemy turns to you. |
-|  | Blood Fury (orc) | 10% more attack power for 15 seconds. Press it together with your other big ones. 2 minute wait. |
+| F1 | Blood Fury (orc) | 10% more attack power for 15 seconds. Press it together with your other big ones. 2 minute wait. |
 
 **An enemy is on you.** Give it back to your pet, or slow it down and step away.
 
@@ -234,7 +235,7 @@ Short steps for each role, in order. Playbook's How to Play screen shows the sam
 | --- | --- | --- |
 | 5 | Cheetah Rapid | In a fight, from 26, it's Rapid Fire: 40% faster shots for 15 seconds. 3 minute wait. |
 | 6 | Serpent Sting | It lasts 15 seconds, and Solo Main is slow to put it back. So press this one when it's gone. |
-|  | Blood Fury (orc) | 10% more attack power for 15 seconds. Press it together with your other big ones. 2 minute wait. |
+| F1 | Blood Fury (orc) | 10% more attack power for 15 seconds. Press it together with your other big ones. 2 minute wait. |
 
 **A pack.** A pack is a group. Stay on Skull, and hit the rest only when the tank has them all.
 
@@ -297,7 +298,7 @@ Short steps for each role, in order. Playbook's How to Play screen shows the sam
 | 5 | Cheetah Rapid | In a fight, from 26, it's Rapid Fire: 40% faster shots for 15 seconds. 3 minute wait. |
 | T | Sniper Shot | A talent, from 40: a very big shot, from up to 45 yards. Stand still for its 4 seconds. Ready again after 15. |
 | 6 | Serpent Sting | It lasts 15 seconds, and Solo Main is slow to put it back. So press this one when it's gone. |
-|  | Blood Fury (orc) | 10% more attack power for 15 seconds. Press it together with your other big ones. 2 minute wait. |
+| F1 | Blood Fury (orc) | 10% more attack power for 15 seconds. Press it together with your other big ones. 2 minute wait. |
 
 **A pack.** A pack is a group. Stay on Skull, and hit the rest only when the tank has them all.
 
@@ -385,7 +386,7 @@ Short steps for each role, in order. Playbook's How to Play screen shows the sam
 | --- | --- | --- |
 | 5 | Cheetah Rapid | In a fight, from 26, it's Rapid Fire: 40% faster shots for 15 seconds. Give your pet a head start. 3 minute wait. |
 | F | Pet | From 12: heal your pet early, not when it's nearly dead. If it dies, the enemy turns to you. |
-|  | Blood Fury (orc) | 10% more attack power for 15 seconds. Press it together with your other big ones. 2 minute wait. |
+| F1 | Blood Fury (orc) | 10% more attack power for 15 seconds. Press it together with your other big ones. 2 minute wait. |
 
 **An enemy is on you.** Give it back to your pet, or slow it down and step away.
 
@@ -453,7 +454,7 @@ Short steps for each role, in order. Playbook's How to Play screen shows the sam
 | 5 | Cheetah Rapid | In a fight, from 26, it's Rapid Fire: 40% faster shots for 15 seconds. Give your pet a head start. 3 minute wait. |
 | T | Sniper Shot | A talent, from 40: once your pet holds the enemy well, as it hits very hard. Stand still for its 4 seconds. |
 | F | Pet | From 12: heal your pet early, not when it's nearly dead. If it dies, the enemy turns to you. |
-|  | Blood Fury (orc) | 10% more attack power for 15 seconds. Press it together with your other big ones. 2 minute wait. |
+| F1 | Blood Fury (orc) | 10% more attack power for 15 seconds. Press it together with your other big ones. 2 minute wait. |
 
 **An enemy is on you.** Give it back to your pet, or slow it down and step away.
 
@@ -494,7 +495,7 @@ Short steps for each role, in order. Playbook's How to Play screen shows the sam
 | 5 | Rapid Fire | From 26: you attack 40% faster for 15 seconds, with shots and in melee. 5 minute wait. |
 | 6 | Serpent Sting | Gone after 15 seconds? From 30, Strider Kick makes you faster: run out 8 yards, sting, run back in. |
 | T | Counterattack | A talent. It lights up after you parry (block a hit with your weapon). Press it then: extra damage. |
-|  | Blood Fury (orc) | 10% more attack power for 15 seconds. Press it together with your other big ones. 2 minute wait. |
+| F1 | Blood Fury (orc) | 10% more attack power for 15 seconds. Press it together with your other big ones. 2 minute wait. |
 
 **A pack.** A pack is a group. Stay on Skull, and hit the rest only when the tank has them all.
 
@@ -556,7 +557,7 @@ Short steps for each role, in order. Playbook's How to Play screen shows the sam
 | --- | --- | --- |
 | 5 | Rapid Fire | From 26: you attack 40% faster for 15 seconds, with shots and in melee. 5 minute wait. |
 | 6 | Serpent Sting | Gone after 15 seconds? From 30, Strider Kick makes you faster: run out 8 yards, sting, run back in. |
-|  | Blood Fury (orc) | 10% more attack power for 15 seconds. Press it together with your other big ones. 2 minute wait. |
+| F1 | Blood Fury (orc) | 10% more attack power for 15 seconds. Press it together with your other big ones. 2 minute wait. |
 
 **A pack.** A pack is a group. Stay on Skull, and hit the rest only when the tank has them all.
 
@@ -643,7 +644,7 @@ Short steps for each role, in order. Playbook's How to Play screen shows the sam
 | 5 | Rapid Fire | From 26: you attack 40% faster for 15 seconds, with shots and in melee. Give your pet a head start. 5 minute wait. |
 | ` | Deterrence | A talent, from 20: for 10 seconds you dodge and parry 25% more. A dodge lights up Mongoose Bite. 5 minute wait. |
 | F | Pet | From 12: heal your pet early, not when it's nearly dead. If it dies, the enemy turns to you. |
-|  | Blood Fury (orc) | 10% more attack power for 15 seconds. Press it together with your other big ones. 2 minute wait. |
+| F1 | Blood Fury (orc) | 10% more attack power for 15 seconds. Press it together with your other big ones. 2 minute wait. |
 
 **When it goes wrong.** Close is fine for you, but leave before your health is gone.
 
@@ -709,7 +710,7 @@ Short steps for each role, in order. Playbook's How to Play screen shows the sam
 | --- | --- | --- |
 | 5 | Rapid Fire | From 26: you attack 40% faster for 15 seconds, with shots and in melee. Give your pet a head start. 5 minute wait. |
 | F | Pet | From 12: heal your pet early, not when it's nearly dead. If it dies, the enemy turns to you. |
-|  | Blood Fury (orc) | 10% more attack power for 15 seconds. Press it together with your other big ones. 2 minute wait. |
+| F1 | Blood Fury (orc) | 10% more attack power for 15 seconds. Press it together with your other big ones. 2 minute wait. |
 
 **When it goes wrong.** Close is fine for you, but leave before your health is gone.
 

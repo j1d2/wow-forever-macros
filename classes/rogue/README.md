@@ -25,7 +25,7 @@ Keys easiest to press first. Keys 1, 2, 3, 4, 5, 6 are on the main action bar, w
 | T | Kidney Shot, level 30 | Kidney Shot, level 30 |
 | 6 | Blind, level 34 | Free |
 | ` | [Blade Flurry, with Adrenaline Rush](#blade-flurry-with-adrenaline-rush), level 32 | [Blade Flurry, with Adrenaline Rush](#blade-flurry-with-adrenaline-rush), level 32 |
-| F1 | Berserking (Troll), Eureka! (Gnome), Elune's Light (Night Elf) | Berserking (Troll), Eureka! (Gnome), Elune's Light (Night Elf) |
+| F1 | Berserking (Troll), Eureka! (Gnome), Elune's Light (Night Elf), Blood Fury (Orc) | Berserking (Troll), Eureka! (Gnome), Elune's Light (Night Elf), Blood Fury (Orc) |
 
 - **Sinister Strike** (2): Your builder: spam it.
 - **Eviscerate** (3): Spend combo points when the mob is close to death.
@@ -44,6 +44,7 @@ Keys easiest to press first. Keys 1, 2, 3, 4, 5, 6 are on the main action bar, w
 - **Berserking** (F1): You attack 10% faster for 15 seconds. For a boss or a strong enemy. 3 minute wait.
 - **Eureka!** (F1): Your hits do 10% more and cost 10% less Energy for 8 seconds, but not your bleeds. Fill your Energy first. 2 minute wait.
 - **Elune's Light** (F1): 10% more crit chance for 15 seconds. For a boss or a strong enemy. 3 minute wait.
+- **Blood Fury** (F1): 10% more attack power for 15 seconds. For a boss or a strong enemy. 2 minute wait.
 
 **Assassination, for daggers and poisons (Mutilate at 40):** these keys change; the rest stay as above.
 
@@ -115,7 +116,7 @@ Short steps for each role, in order. Playbook's How to Play screen shows the sam
 | Key | What | How |
 | --- | --- | --- |
 | ` | Blade Flurry | A talent, from about 32: for 15 seconds you also hit a second enemy. Start it with a lot of Energy. 2 minute wait. |
-|  | Blood Fury (orc) | 10% more attack power for 15 seconds. Good with Blade Flurry, or on a boss. 2 minute wait. |
+| F1 | Blood Fury (orc) | 10% more attack power for 15 seconds. Good with Blade Flurry, or on a boss. 2 minute wait. |
 |  | Points stay behind | Combo points stay on the enemy you hit. Build on another one, and they're lost. So spend them before you switch. |
 | 4 | Slice and Dice | Skull is nearly dead, and the next one is healthy? Spend your points here: you stay fast for the next one. |
 |  | Don't wake the sapped one | Any damage ends a Sap or a sheep. No Blade Flurry when one of them is near you. |
@@ -179,7 +180,7 @@ Short steps for each role, in order. Playbook's How to Play screen shows the sam
 | Key | What | How |
 | --- | --- | --- |
 | ` | Blade Flurry | A talent, from about 32: for 15 seconds you also hit a second enemy. Start it with a lot of Energy. 2 minute wait. |
-|  | Blood Fury (orc) | 10% more attack power for 15 seconds. Good with Blade Flurry, or on a boss. 2 minute wait. |
+| F1 | Blood Fury (orc) | 10% more attack power for 15 seconds. Good with Blade Flurry, or on a boss. 2 minute wait. |
 |  | Points stay behind | Combo points stay on the enemy you hit. Build on another one, and they're lost. So spend them before you switch. |
 | 4 | Slice and Dice | Skull is nearly dead, and the next one is healthy? Spend your points here: you stay fast for the next one. |
 |  | Don't wake the sapped one | Any damage ends a Sap or a sheep. No Blade Flurry when one of them is near you. |
@@ -375,7 +376,7 @@ Short steps for each role, in order. Playbook's How to Play screen shows the sam
 
 | Key | What | How |
 | --- | --- | --- |
-|  | Blood Fury (orc) | 10% more attack power for 15 seconds. Good on a big pack, or on a boss. 2 minute wait. |
+| F1 | Blood Fury (orc) | 10% more attack power for 15 seconds. Good on a big pack, or on a boss. 2 minute wait. |
 |  | Points stay behind | Combo points stay on the enemy you hit. Build on another one, and they're lost. So spend them before you switch. |
 | 4 | Slice and Dice | Skull is nearly dead, and the next one is healthy? Spend your points here: you stay fast for the next one. |
 |  | Don't wake the sapped one | Any damage ends a Sap or a sheep. Leave it until the others are dead. |
@@ -504,7 +505,7 @@ Short steps for each role, in order. Playbook's How to Play screen shows the sam
 
 | Key | What | How |
 | --- | --- | --- |
-|  | Blood Fury (orc) | 10% more attack power for 15 seconds. Good on a big pack, or on a boss. 2 minute wait. |
+| F1 | Blood Fury (orc) | 10% more attack power for 15 seconds. Good on a big pack, or on a boss. 2 minute wait. |
 |  | Points stay behind | Combo points stay on the enemy you hit. Build on another one, and they're lost. So spend them before you switch. |
 | 4 | Slice Mark | Until 44, when Skull is nearly dead: spend your points here, and you stay fast for the next one. |
 | 3 | Eviscerate | From 44, when Skull is nearly dead: spend your points here. It's too late for Death Mark or Rupture then. |
@@ -570,7 +571,7 @@ Short steps for each role, in order. Playbook's How to Play screen shows the sam
 
 | Key | What | How |
 | --- | --- | --- |
-|  | Blood Fury (orc) | 10% more attack power for 15 seconds. Good on a big pack, or on a boss. 2 minute wait. |
+| F1 | Blood Fury (orc) | 10% more attack power for 15 seconds. Good on a big pack, or on a boss. 2 minute wait. |
 |  | Points stay behind | Combo points stay on the enemy you hit. Build on another one, and they're lost. So spend them before you switch. |
 | 4 | Slice Mark | Until 44, when Skull is nearly dead: spend your points here, and you stay fast for the next one. |
 | 3 | Eviscerate | From 44, when Skull is nearly dead: spend your points here. It's too late for Death Mark or Rupture then. |

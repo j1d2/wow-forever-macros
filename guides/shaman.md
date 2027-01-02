@@ -60,7 +60,7 @@ Restoration heals from the same bar page (see Talents above). Healing Wave is th
 
 ## Orc extras
 
-- **Blood Fury:** 10% more attack and spell power for 15 seconds, every 2 minutes.
+- **Blood Fury** (key F1): 10% more attack and spell power for 15 seconds, every 2 minutes.
 - **Shatter Curse:** removes curses and cuts magic damage taken for 8 seconds.
 - **Berserking** (troll, key F1): 10% faster attacks and casting for 15 seconds, every 3 minutes.
 - **Hardiness:** stuns on you are 20% shorter.

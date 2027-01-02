@@ -647,6 +647,7 @@ local RACE_CLASSES = {
     troll = { "hunter", "mage", "priest", "rogue", "shaman", "warlock", "warrior" },
     gnome = { "mage", "priest", "rogue", "warlock", "warrior" },
     ["night-elf"] = { "druid", "hunter", "priest", "rogue", "warrior" },
+    orc = { "hunter", "mage", "rogue", "shaman", "warlock", "warrior" },
 }
 local realNs = {}
 local real = assert(loadfile(here .. "/PlaybookData.lua"))("Playbook", realNs)
@@ -772,7 +773,12 @@ for _, want in ipairs({ { "NightElf", "Alliance", "Shadowmeld", "Elune's Light" 
 end
 
 -- A race's damage racial sits on F1, in every talent build and role of every class the race can be.
-for race, racial in pairs({ troll = "Berserking", gnome = "Eureka!", ["night-elf"] = "Elune's Light" }) do
+-- An orc warlock's Blood Fury was on 5 first, and stays there.
+local DAMAGE_RACIALS = { troll = "Berserking", gnome = "Eureka!", ["night-elf"] = "Elune's Light", orc = "Blood Fury" }
+local function RacialKey(race, class)
+    return race == "orc" and class == "warlock" and "5" or "F1"
+end
+for race, racial in pairs(DAMAGE_RACIALS) do
     local missing, seen = {}, 0
     for _, row in ipairs(real.races) do
         for _, class in ipairs(row[1] == race and RACE_CLASSES[race] or {}) do
@@ -780,7 +786,7 @@ for race, racial in pairs({ troll = "Berserking", gnome = "Eureka!", ["night-elf
             for _, build in ipairs(R.TalentBuilds(real, class)) do
                 local plan = R.KeyPlanForBuild(R.PlanFor(block), build.slug)
                 for _, role in ipairs(block.roles) do
-                    local entry = R.KeyMap(plan, role[1], race, {}).F1
+                    local entry = R.KeyMap(plan, role[1], race, {})[RacialKey(race, class)]
                     seen = seen + 1
                     if not (entry and entry.kind == "spell" and entry.name == racial) then
                         missing[#missing + 1] = class .. " " .. build.slug .. " " .. role[1]
@@ -789,7 +795,7 @@ for race, racial in pairs({ troll = "Berserking", gnome = "Eureka!", ["night-elf
             end
         end
     end
-    Check("real data: " .. racial .. " is on F1 for every " .. race, seen > 0 and #missing == 0)
+    Check("real data: " .. racial .. " is on its key for every " .. race, seen > 0 and #missing == 0)
 end
 
 if failures > 0 then

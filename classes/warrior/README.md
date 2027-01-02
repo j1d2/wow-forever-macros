@@ -25,7 +25,7 @@ Keys easiest to press first. Keys 1, 2, 3, 4, 5, 6 are on the main action bar, w
 | T | [Disarm, then Shield Slam](#disarm-then-shield-slam), level 18 | [Disarm, then Shield Slam](#disarm-then-shield-slam), level 18 | [Disarm, then Shield Slam](#disarm-then-shield-slam), level 18 |
 | 6 | Retaliation, level 20 | Last Stand | Free |
 | ` | Shield Wall, level 28 | Shield Wall, level 28 | Shield Wall, level 28 |
-| F1 | Berserking (Troll), Eureka! (Gnome), Elune's Light (Night Elf) | Berserking (Troll), Eureka! (Gnome), Elune's Light (Night Elf) | Berserking (Troll), Eureka! (Gnome), Elune's Light (Night Elf) |
+| F1 | Berserking (Troll), Eureka! (Gnome), Elune's Light (Night Elf), Blood Fury (Orc) | Berserking (Troll), Eureka! (Gnome), Elune's Light (Night Elf), Blood Fury (Orc) | Berserking (Troll), Eureka! (Gnome), Elune's Light (Night Elf), Blood Fury (Orc) |
 
 - **Heroic Strike** (3): Rage dump: only when rage is about 30 or more, as it replaces your next swing.
 - **Victory Rush** (1): From 20: lights up for 20 seconds after a kill. A free hit that heals you for 10% of your health.
@@ -38,6 +38,7 @@ Keys easiest to press first. Keys 1, 2, 3, 4, 5, 6 are on the main action bar, w
 - **Berserking** (F1): You attack 10% faster for 15 seconds. For a boss or a strong enemy. 3 minute wait.
 - **Eureka!** (F1): Your abilities hit 10% harder and cost 10% less rage for 8 seconds, but not Rend. Have some rage first. 2 minute wait.
 - **Elune's Light** (F1): 10% more crit chance for 15 seconds. For a boss or a strong enemy. 3 minute wait.
+- **Blood Fury** (F1): 10% more attack power for 15 seconds. For a boss or a strong enemy. 2 minute wait.
 
 **Arms, for leveling with a two-hander:** these keys change; the rest stay as above.
 

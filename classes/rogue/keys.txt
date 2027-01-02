@@ -70,3 +70,4 @@ key|ten|fight|6|spell|Gouge|any|From 6: the enemy stands still for 4 seconds, un
 key|ten|all|F1|spell|Berserking|troll|You attack 10% faster for 15 seconds. For a boss or a strong enemy. 3 minute wait.
 key|ten|all|F1|spell|Eureka!|gnome|Your hits do 10% more and cost 10% less Energy for 8 seconds, but not your bleeds. Fill your Energy first. 2 minute wait.
 key|ten|all|F1|spell|Elune's Light|night-elf|10% more crit chance for 15 seconds. For a boss or a strong enemy. 3 minute wait.
+key|ten|all|F1|spell|Blood Fury|orc|10% more attack power for 15 seconds. For a boss or a strong enemy. 2 minute wait.

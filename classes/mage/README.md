@@ -25,7 +25,7 @@ Keys easiest to press first. Keys 1, 2, 3, 4, 5, 6 are on the main action bar. P
 | T | [Ice Block](#ice-block), level 31 |
 | 6 | Ice Barrier |
 | ` | Cold Snap |
-| F1 | Berserking (Troll), Eureka! (Gnome) |
+| F1 | Berserking (Troll), Eureka! (Gnome), Blood Fury (Orc) |
 
 - **Frostbolt** (2): Your main spell: precast it, and keep casting while the mob runs at you (it slows).
 - **Frost Nova** (3): A mob got close? Freeze it, then step away during the global cooldown.
@@ -38,6 +38,7 @@ Keys easiest to press first. Keys 1, 2, 3, 4, 5, 6 are on the main action bar. P
 - **Cold Snap** (`): A talent: your Frost cooldowns are ready again at once. A second Frost Nova, Ice Barrier or Ice Block.
 - **Berserking** (F1): You cast 10% faster for 15 seconds. Press it just before a run of casts, on a boss or a big pack. 3 minute wait.
 - **Eureka!** (F1): Your damage spells hit 10% harder and cost 10% less mana for 8 seconds. For a boss or a big pack. 2 minute wait.
+- **Blood Fury** (F1): 10% more spell power for 15 seconds. For a boss or a big pack. 2 minute wait.
 
 **Frost, for dungeons and raids:** these keys change; the rest stay as above.
 
@@ -140,7 +141,7 @@ Short steps for each role, in order. Playbook's How to Play screen shows the sam
 |  | Two spells each time | Fingers of Frost counts for your next 2 spells. Use Cone of Cold and Ice Lance if they're ready, else Frostbolt. |
 | E | Fire Blast | Until you have Ice Lance: to finish an enemy. After that, leave it: using one makes you wait 8 seconds for both. |
 | ` | Cold Snap | A talent, from about 34: Cone of Cold is ready again at once, and so are your other Frost spells. 10 minute wait. |
-|  | Blood Fury (orc) | 10% more spell power for 15 seconds. Press it when Fingers of Frost lights up. 2 minute wait. |
+| F1 | Blood Fury (orc) | 10% more spell power for 15 seconds. Press it when Fingers of Frost lights up. 2 minute wait. |
 
 **A pack.** A pack is a group. Area spells cost a lot, so use them on 3 or more. On 1 or 2, stay on Skull.
 
@@ -203,7 +204,7 @@ Short steps for each role, in order. Playbook's How to Play screen shows the sam
 |  | Two spells each time | Fingers of Frost counts for your next 2 spells. Use Cone of Cold and Ice Lance if they're ready, else Frostbolt. |
 | F | Fire Blast | Until you have Ice Lance: to finish an enemy. After that, leave it: using one makes you wait 8 seconds for both. |
 |  | Cold Snap | A talent, from about 32: Cone of Cold is ready again at once, and so are your other Frost spells. 10 minute wait. |
-|  | Blood Fury (orc) | 10% more spell power for 15 seconds. Press it when Fingers of Frost lights up. 2 minute wait. |
+| F1 | Blood Fury (orc) | 10% more spell power for 15 seconds. Press it when Fingers of Frost lights up. 2 minute wait. |
 
 **A pack.** A pack is a group. Area spells cost a lot, so use them on 3 or more. On 1 or 2, stay on Skull.
 
@@ -267,7 +268,7 @@ Short steps for each role, in order. Playbook's How to Play screen shows the sam
 |  | Two spells each time | Fingers of Frost counts for your next 2 spells. Use Cone of Cold and Ice Lance if they're ready, else Frostbolt. |
 | F | Fire Blast | Until you have Ice Lance: to finish an enemy. After that, leave it: using one makes you wait 8 seconds for both. |
 | 6 | Cold Snap | A talent, from about 32: Cone of Cold is ready again at once, and so are your other Frost spells. 10 minute wait. |
-|  | Blood Fury (orc) | 10% more spell power for 15 seconds. Press it when Fingers of Frost lights up. 2 minute wait. |
+| F1 | Blood Fury (orc) | 10% more spell power for 15 seconds. Press it when Fingers of Frost lights up. 2 minute wait. |
 
 **A pack.** A pack is a group. Area spells cost a lot, so use them on 3 or more. On 1 or 2, stay on Skull.
 
@@ -557,7 +558,7 @@ Short steps for each role, in order. Playbook's How to Play screen shows the sam
 | Key | What | How |
 | --- | --- | --- |
 | ` | Arcane Explosion | From 14, once the tank has them all: stand next to the pack, and press it again and again. It reaches 10 yards. |
-|  | Blood Fury (orc) | 10% more spell power for 15 seconds. Good on a big pack, or a boss. 2 minute wait. |
+| F1 | Blood Fury (orc) | 10% more spell power for 15 seconds. Good on a big pack, or a boss. 2 minute wait. |
 
 **Helping the group.** Take one enemy out of the fight, and stop the spells that hurt.
 
@@ -617,7 +618,7 @@ Short steps for each role, in order. Playbook's How to Play screen shows the sam
 | --- | --- | --- |
 |  | Flamestrike | From 16, as the tank gathers them: it takes 3 seconds. It costs a lot, so only with plenty of mana. |
 | 4 | Arcane Explosion | From 14, once the tank has them all: stand next to the pack, and press it again and again. It reaches 10 yards. |
-|  | Blood Fury (orc) | 10% more spell power for 15 seconds. Good on a big pack, or a boss. 2 minute wait. |
+| F1 | Blood Fury (orc) | 10% more spell power for 15 seconds. Good on a big pack, or a boss. 2 minute wait. |
 
 **Helping the group.** Take one enemy out of the fight, and stop the spells that hurt.
 
@@ -774,7 +775,7 @@ Short steps for each role, in order. Playbook's How to Play screen shows the sam
 | ` | Arcane Missiles | Only when Missile Barrage lights up (a talent, from about 35): it's free and twice as fast. |
 | 2 | Fireball | Your main spell: cast it when nothing above fits. |
 | T | Combustion | A talent, from about 50: your big hits come more often, until you've had 3. For bosses. 3 minute wait. |
-|  | Blood Fury (orc) | 10% more spell power for 15 seconds. Best just before a fast Pyroblast. 2 minute wait. |
+| F1 | Blood Fury (orc) | 10% more spell power for 15 seconds. Best just before a fast Pyroblast. 2 minute wait. |
 
 **A pack.** A pack is a group. Area spells cost a lot, so use them on 3 or more. On 1 or 2, stay on Skull.
 
@@ -833,7 +834,7 @@ Short steps for each role, in order. Playbook's How to Play screen shows the sam
 | 1 | Wand Missiles | Only when mana is low: your wand, until 50. Then it's Arcane Missiles: only when Missile Barrage lights up. |
 | 2 | Fireball | Your main spell: cast it when nothing above fits. |
 | T | Combustion | A talent, from about 43: after 5 Scorches. Your big hits come more often, until you've had 3. 3 minute wait. |
-|  | Blood Fury (orc) | 10% more spell power for 15 seconds. Best just before a fast Pyroblast. 2 minute wait. |
+| F1 | Blood Fury (orc) | 10% more spell power for 15 seconds. Best just before a fast Pyroblast. 2 minute wait. |
 
 **A pack.** A pack is a group. Area spells cost a lot, so use them on 3 or more. On 1 or 2, stay on Skull.
 
