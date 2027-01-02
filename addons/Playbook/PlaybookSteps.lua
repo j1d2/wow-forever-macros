@@ -671,7 +671,7 @@ local steps = {
         { kind = "spell", name = "Shackle Undead", races = { }, text = "From 20: holds one undead enemy for 30 seconds, while you kill the other. Don't hit it." }, -- 48
         { kind = "avoid", name = "Fade", races = { }, text = "It's for groups. When you're alone, there's nobody else for them to go to." }, -- 49
         { kind = "spell", name = "Berserking", races = { "troll" }, text = "You cast 10% faster for 15 seconds, to kill the first one sooner. 3 minute wait." }, -- 50
-        { kind = "spell", name = "Eureka!", races = { "gnome" }, text = "Just before Mind Blast: direct hits do 10% more and cost 10% less for 8 seconds. Not your DoTs. 2 minute wait." }, -- 51
+        { kind = "spell", name = "Eureka!", races = { "gnome" }, text = "Direct spells, such as Smite and Mind Blast, do 10% more and cost 10% less for 8 seconds. Not your DoTs. 2 minute wait." }, -- 51
         { kind = "spell", name = "Elune's Light", races = { "night-elf" }, text = "10% more crit chance for 15 seconds, to kill the first one sooner. 3 minute wait." }, -- 52
         { kind = "do", name = "Drink at half mana", races = { }, text = "That's every fight or two. With no mana you can't shield, heal or fear. Always carry water." }, -- 53
         { kind = "spell", name = "Cannibalize", races = { "undead" }, text = "Next to a dead humanoid or undead: 10 seconds, and it brings back health and mana. 2 minute wait." }, -- 54
@@ -739,7 +739,7 @@ local steps = {
         { kind = "spell", name = "Slice and Dice", races = { }, text = "Skull is nearly dead, and the next one is healthy? Spend your points here: you stay fast for the next one." }, -- 16
         { kind = "do", name = "Don't wake the sapped one", races = { }, text = "Any damage ends a Sap or a sheep. No Blade Flurry when one of them is near you." }, -- 17
         { kind = "spell", name = "Berserking", races = { "troll" }, text = "You attack 10% faster for 15 seconds. Good on a big pack, or on a boss. 3 minute wait." }, -- 18
-        { kind = "spell", name = "Eureka!", races = { "gnome" }, text = "Your hits do 10% more and cost 10% less Energy for 8 seconds. Not your bleeds. Fill your Energy first. 2 minute wait." }, -- 19
+        { kind = "spell", name = "Eureka!", races = { "gnome" }, text = "Your abilities hit 10% harder and cost 10% less Energy for 8 seconds. Not your bleeds. Fill your Energy first. 2 minute wait." }, -- 19
         { kind = "spell", name = "Elune's Light", races = { "night-elf" }, text = "10% more crit chance for 15 seconds. Good on a big pack, or on a boss. 3 minute wait." }, -- 20
         { kind = "spell", name = "Kick", races = { }, text = "From 12, while an enemy casts: stops the spell, and that kind of magic for 5 seconds. Keep 25 Energy ready for it." }, -- 21
         { kind = "spell", name = "Gouge", races = { }, text = "Kick isn't ready? This stops a cast too. The enemy must face you. It then stands still for 4 seconds, if nobody hits it." }, -- 22
@@ -1146,7 +1146,7 @@ local steps = {
         { kind = "do", name = "Turn it around", races = { }, text = "Face the boss away from the group. Some hit everyone in front of them." }, -- 18
         { kind = "spell", name = "Blood Fury", races = { "orc" }, text = "10% more attack power for 15 seconds. More damage is more threat. 2 minute wait." }, -- 19
         { kind = "spell", name = "Berserking", races = { "troll" }, text = "You attack 10% faster for 15 seconds. More damage is more threat. 3 minute wait." }, -- 20
-        { kind = "spell", name = "Eureka!", races = { "gnome" }, text = "Your hits do 10% more and cost 10% less rage for 8 seconds. More damage is more threat. 2 minute wait." }, -- 21
+        { kind = "spell", name = "Eureka!", races = { "gnome" }, text = "Your abilities hit 10% harder and cost 10% less rage for 8 seconds. More damage is more threat. 2 minute wait." }, -- 21
         { kind = "spell", name = "Elune's Light", races = { "night-elf" }, text = "10% more crit chance for 15 seconds. More damage is more threat. 3 minute wait." }, -- 22
         { kind = "spell", name = "Taunt", races = { }, text = "One loose enemy: Taunt it, then hit it so it stays. Ready again after 8 seconds." }, -- 23
         { kind = "spell", name = "Challenging Shout", races = { }, text = "Many loose enemies: all within 10 yards attack you for 6 seconds. Use them to build threat. 10 minute wait." }, -- 24
@@ -1177,7 +1177,7 @@ local steps = {
         { kind = "spell", name = "Shield Wall", races = { }, text = "From 28, Defensive Stance: 60% less damage for 12 seconds. Press it at about half health." }, -- 49
         { kind = "spell", name = "Blood Fury", races = { "orc" }, text = "10% more attack power for 15 seconds, to end it sooner. 2 minute wait." }, -- 50
         { kind = "spell", name = "Berserking", races = { "troll" }, text = "You attack 10% faster for 15 seconds, to end it sooner. 3 minute wait." }, -- 51
-        { kind = "spell", name = "Eureka!", races = { "gnome" }, text = "Your hits do 10% more and cost 10% less rage for 8 seconds, but not Rend. Have some rage first. 2 minute wait." }, -- 52
+        { kind = "spell", name = "Eureka!", races = { "gnome" }, text = "Your abilities hit 10% harder and cost 10% less rage for 8 seconds, but not Rend. Have some rage first. 2 minute wait." }, -- 52
         { kind = "spell", name = "Elune's Light", races = { "night-elf" }, text = "10% more crit chance for 15 seconds, to end it sooner. 3 minute wait." }, -- 53
         { kind = "macro", name = "warrior/stance-swap", races = { }, text = "Until 25: back to Battle Stance, so you can Charge the next one." }, -- 54
         { kind = "do", name = "Go straight on", races = { }, text = "With enough health, Charge the next one at once: you keep your rage, and Victory Rush is still lit." }, -- 55

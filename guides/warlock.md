@@ -54,6 +54,9 @@ The key plan is built for Affliction. Pick Demonology or Destruction on the **Ta
 - **Blood Fury** (key 5): 10% more attack and spell power for 15 seconds, every 2 minutes.
 - **Command:** your demon deals 5% more damage.
 - **Shatter Curse:** removes your curses and banes and cuts magic damage taken for 8 seconds.
+
+## Troll and gnome extras
+
 - **Berserking** (troll, key F1): 10% faster casting for 15 seconds, every 3 minutes.
 - **Eureka!** (gnome, key F1): direct damage does 10% more and costs 10% less for 8 seconds, every 2 minutes. Not your DoTs.
 

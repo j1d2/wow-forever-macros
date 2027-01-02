@@ -37,7 +37,7 @@
 # there are three, no Fear in a dungeon (the guides only warn that it brings packs), and running back the
 # way you came. Pointing at the second enemy instead of selecting it comes from our own mouseover macros.
 # Damage racials (2027-01-01): what each does is from its tooltip. On a boss with the other long waits, and that Eureka!
-# doesn't help DoTs: Wowhead's rotation pages. So Affliction's wand and Drain Life build has no step for it.
+# doesn't help DoTs: Wowhead's rotation pages (modified 2026-12-22 to 24). So Affliction's wand and Drain Life build has no step for it.
 role|affliction-dps|Damage: dungeons|dps|affliction
 role|affliction-group-dps|Damage: dungeons|dps|affliction-group
 role|affliction-solo|Solo: leveling|dps|affliction

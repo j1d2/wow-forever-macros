@@ -97,7 +97,7 @@ tip|subtlety-dps,subtlety-group-dps|pack|spell|Eviscerate|any|From 44, when Skul
 tip|combat-dps,combat-group-dps|pack|do|Don't wake the sapped one|any|Any damage ends a Sap or a sheep. No Blade Flurry when one of them is near you.
 tip|assassination-dps,subtlety-dps,subtlety-group-dps|pack|do|Don't wake the sapped one|any|Any damage ends a Sap or a sheep. Leave it until the others are dead.
 tip|combat-dps,assassination-dps,subtlety-dps,combat-group-dps,subtlety-group-dps|pack|spell|Berserking|troll|You attack 10% faster for 15 seconds. Good on a big pack, or on a boss. 3 minute wait.
-tip|combat-dps,assassination-dps,subtlety-dps,combat-group-dps,subtlety-group-dps|pack|spell|Eureka!|gnome|Your hits do 10% more and cost 10% less Energy for 8 seconds. Not your bleeds. Fill your Energy first. 2 minute wait.
+tip|combat-dps,assassination-dps,subtlety-dps,combat-group-dps,subtlety-group-dps|pack|spell|Eureka!|gnome|Your abilities hit 10% harder and cost 10% less Energy for 8 seconds. Not your bleeds. Fill your Energy first. 2 minute wait.
 tip|combat-dps,assassination-dps,subtlety-dps,combat-group-dps,subtlety-group-dps|pack|spell|Elune's Light|night-elf|10% more crit chance for 15 seconds. Good on a big pack, or on a boss. 3 minute wait.
 
 # Dungeons: casters, trouble and rest
@@ -176,7 +176,7 @@ tip|subtlety-solo,subtlety-group-solo|many|do|Spend your points|any|Combo points
 tip|combat-solo,assassination-solo,subtlety-solo,combat-group-solo,subtlety-group-solo|many|spell|Gouge|any|On the second one: it stands still for 4 seconds, if you don't hit it. It must face you.
 tip|combat-solo,assassination-solo,subtlety-solo,combat-group-solo,subtlety-group-solo|many|spell|Blood Fury|orc|10% more attack power for 15 seconds. For two enemies, or one strong one. 2 minute wait.
 tip|combat-solo,assassination-solo,subtlety-solo,combat-group-solo,subtlety-group-solo|many|spell|Berserking|troll|You attack 10% faster for 15 seconds. For two enemies, or one strong one. 3 minute wait.
-tip|combat-solo,assassination-solo,subtlety-solo,combat-group-solo,subtlety-group-solo|many|spell|Eureka!|gnome|Your hits do 10% more and cost 10% less Energy for 8 seconds. Not your bleeds. Fill your Energy first. 2 minute wait.
+tip|combat-solo,assassination-solo,subtlety-solo,combat-group-solo,subtlety-group-solo|many|spell|Eureka!|gnome|Your abilities hit 10% harder and cost 10% less Energy for 8 seconds. Not your bleeds. Fill your Energy first. 2 minute wait.
 tip|combat-solo,assassination-solo,subtlety-solo,combat-group-solo,subtlety-group-solo|many|spell|Elune's Light|night-elf|10% more crit chance for 15 seconds. For two enemies, or one strong one. 3 minute wait.
 
 when|combat-solo,assassination-solo,subtlety-solo,combat-group-solo,subtlety-group-solo|rest|Between fights|You have no heal of your own, so always carry bandages and food.

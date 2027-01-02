@@ -60,7 +60,7 @@ tip|tank|boss|spell|Shield Wall|any|60% less damage for 12 seconds. Press it jus
 tip|tank|boss|do|Turn it around|any|Face the boss away from the group. Some hit everyone in front of them.
 tip|tank|boss|spell|Blood Fury|orc|10% more attack power for 15 seconds. More damage is more threat. 2 minute wait.
 tip|tank|boss|spell|Berserking|troll|You attack 10% faster for 15 seconds. More damage is more threat. 3 minute wait.
-tip|tank|boss|spell|Eureka!|gnome|Your hits do 10% more and cost 10% less rage for 8 seconds. More damage is more threat. 2 minute wait.
+tip|tank|boss|spell|Eureka!|gnome|Your abilities hit 10% harder and cost 10% less rage for 8 seconds. More damage is more threat. 2 minute wait.
 tip|tank|boss|spell|Elune's Light|night-elf|10% more crit chance for 15 seconds. More damage is more threat. 3 minute wait.
 
 when|tank|trouble|When it goes wrong|Get loose enemies off the healer first.
@@ -105,7 +105,7 @@ tip|arms-dps|one|spell|Execute|any|Under 20% health. In a group the kill is wort
 tip|arms-dps|one|spell|Recklessness|any|From 50, Berserker Stance: a boss's last 20%. You take 20% more damage, so tell the healer.
 tip|arms-dps|one|spell|Blood Fury|orc|10% more attack power for 15 seconds. On a boss, together with your other big ones. 2 minute wait.
 tip|arms-dps|one|spell|Berserking|troll|You attack 10% faster for 15 seconds. On a boss, together with your other big ones. 3 minute wait.
-tip|arms-dps|one|spell|Eureka!|gnome|Your hits do 10% more and cost 10% less rage for 8 seconds, but not Rend. Have some rage first. 2 minute wait.
+tip|arms-dps|one|spell|Eureka!|gnome|Your abilities hit 10% harder and cost 10% less rage for 8 seconds, but not Rend. Have some rage first. 2 minute wait.
 tip|arms-dps|one|spell|Elune's Light|night-elf|10% more crit chance for 15 seconds. On a boss, together with your other big ones. 3 minute wait.
 
 when|arms-solo|one|One enemy|Keep Rend on it, and save rage for the big hits.
@@ -126,7 +126,7 @@ tip|fury-dps|one|spell|Reckless Swings|any|A talent: more rage from your next 4 
 tip|fury-dps|one|spell|Death Wish|any|A talent: 20% more damage for 30 seconds. Best on a boss's last 20%.
 tip|fury-dps|one|spell|Blood Fury|orc|10% more attack power for 15 seconds. On a boss, together with Death Wish. 2 minute wait.
 tip|fury-dps|one|spell|Berserking|troll|You attack 10% faster for 15 seconds. On a boss, together with Death Wish. 3 minute wait.
-tip|fury-dps|one|spell|Eureka!|gnome|Your hits do 10% more and cost 10% less rage for 8 seconds, but not Rend. Have some rage first. 2 minute wait.
+tip|fury-dps|one|spell|Eureka!|gnome|Your abilities hit 10% harder and cost 10% less rage for 8 seconds, but not Rend. Have some rage first. 2 minute wait.
 tip|fury-dps|one|spell|Elune's Light|night-elf|10% more crit chance for 15 seconds. On a boss, together with Death Wish. 3 minute wait.
 
 when|fury-solo|one|One enemy|Charge in, keep hitting, and go straight to the next one.
@@ -175,7 +175,7 @@ tip|arms-solo|hard|spell|Recklessness|any|From 50, Berserker Stance: far more cr
 tip|fury-solo|hard|spell|Death Wish|any|A talent: 20% more damage for 30 seconds, and you can't be feared.
 tip|arms-solo,fury-solo,prot-solo|hard|spell|Blood Fury|orc|10% more attack power for 15 seconds, to end it sooner. 2 minute wait.
 tip|arms-solo,fury-solo,prot-solo|hard|spell|Berserking|troll|You attack 10% faster for 15 seconds, to end it sooner. 3 minute wait.
-tip|arms-solo,fury-solo,prot-solo|hard|spell|Eureka!|gnome|Your hits do 10% more and cost 10% less rage for 8 seconds, but not Rend. Have some rage first. 2 minute wait.
+tip|arms-solo,fury-solo,prot-solo|hard|spell|Eureka!|gnome|Your abilities hit 10% harder and cost 10% less rage for 8 seconds, but not Rend. Have some rage first. 2 minute wait.
 tip|arms-solo,fury-solo,prot-solo|hard|spell|Elune's Light|night-elf|10% more crit chance for 15 seconds, to end it sooner. 3 minute wait.
 
 when|arms-solo,fury-solo,prot-solo|rest|Between fights|Less sitting down is what makes a warrior fast.

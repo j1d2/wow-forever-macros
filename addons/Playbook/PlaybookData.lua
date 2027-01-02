@@ -2030,7 +2030,7 @@ ns.Data = {
                     { role = "all", key = "F", kind = "macro", name = "rogue/gouge-then-ghostly", races = { }, level = 6, how = nil, builds = { "subtlety-group" } },
                     { role = "fight", key = "6", kind = "spell", name = "Gouge", races = { }, level = 6, how = "From 6: the enemy stands still for 4 seconds, until something hurts it. It must face you.", builds = { "subtlety-group" } },
                     { role = "all", key = "F1", kind = "spell", name = "Berserking", races = { "troll" }, level = 1, how = "You attack 10% faster for 15 seconds. For a boss or a strong enemy. 3 minute wait." },
-                    { role = "all", key = "F1", kind = "spell", name = "Eureka!", races = { "gnome" }, level = 1, how = "Your hits do 10% more and cost 10% less Energy for 8 seconds, but not your bleeds. Fill your Energy first. 2 minute wait." },
+                    { role = "all", key = "F1", kind = "spell", name = "Eureka!", races = { "gnome" }, level = 1, how = "Your abilities do 10% more and cost 10% less Energy for 8 seconds, but not your bleeds. Fill your Energy first. 2 minute wait." },
                     { role = "all", key = "F1", kind = "spell", name = "Elune's Light", races = { "night-elf" }, level = 1, how = "10% more crit chance for 15 seconds. For a boss or a strong enemy. 3 minute wait." },
                     { role = "all", key = "F1", kind = "spell", name = "Blood Fury", races = { "orc" }, level = 1, how = "10% more attack power for 15 seconds. For a boss or a strong enemy. 2 minute wait." },
                 } },

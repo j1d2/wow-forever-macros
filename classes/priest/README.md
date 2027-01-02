@@ -169,7 +169,7 @@ Short steps for each role, in order. Playbook's How to Play screen shows the sam
 | ` | Shackle Undead | From 20: holds one undead enemy for 30 seconds, while you kill the other. Don't hit it. |
 |  | Don't: Fade | It's for groups. When you're alone, there's nobody else for them to go to. |
 | F1 | Berserking (troll) | You cast 10% faster for 15 seconds, to kill the first one sooner. 3 minute wait. |
-| F1 | Eureka! (gnome) | Just before Mind Blast: direct hits do 10% more and cost 10% less for 8 seconds. Not your DoTs. 2 minute wait. |
+| F1 | Eureka! (gnome) | Direct spells, such as Smite and Mind Blast, do 10% more and cost 10% less for 8 seconds. Not your DoTs. 2 minute wait. |
 | F1 | Elune's Light (night-elf) | 10% more crit chance for 15 seconds, to kill the first one sooner. 3 minute wait. |
 
 **Between fights.** A full mana bar is your best protection.
@@ -346,7 +346,7 @@ Short steps for each role, in order. Playbook's How to Play screen shows the sam
 | ` | Shackle Undead | From 20: holds one undead enemy for 30 seconds, while you kill the other. Don't hit it. |
 |  | Don't: Fade | It's for groups. When you're alone, there's nobody else for them to go to. |
 | F1 | Berserking (troll) | You cast 10% faster for 15 seconds, to kill the first one sooner. 3 minute wait. |
-| F1 | Eureka! (gnome) | Just before Mind Blast: direct hits do 10% more and cost 10% less for 8 seconds. Not your DoTs. 2 minute wait. |
+| F1 | Eureka! (gnome) | Direct spells, such as Smite and Mind Blast, do 10% more and cost 10% less for 8 seconds. Not your DoTs. 2 minute wait. |
 | F1 | Elune's Light (night-elf) | 10% more crit chance for 15 seconds, to kill the first one sooner. 3 minute wait. |
 
 **Between fights.** A full mana bar is your best protection.
@@ -449,7 +449,7 @@ Short steps for each role, in order. Playbook's How to Play screen shows the sam
 | ` | Shackle Undead | From 20: holds one undead enemy for 30 seconds, while you kill the other. Don't hit it. |
 |  | Don't: Fade | It's for groups. When you're alone, there's nobody else for them to go to. |
 | F1 | Berserking (troll) | You cast 10% faster for 15 seconds, to kill the first one sooner. 3 minute wait. |
-| F1 | Eureka! (gnome) | Just before Mind Blast: direct hits do 10% more and cost 10% less for 8 seconds. Not your DoTs. 2 minute wait. |
+| F1 | Eureka! (gnome) | Direct spells, such as Smite and Mind Blast, do 10% more and cost 10% less for 8 seconds. Not your DoTs. 2 minute wait. |
 | F1 | Elune's Light (night-elf) | 10% more crit chance for 15 seconds, to kill the first one sooner. 3 minute wait. |
 
 **Between fights.** A full mana bar is your best protection.

@@ -21,7 +21,7 @@
 # 8 yards; Aspect of the Monkey before 10); Timesaver (no spells on an enemy under 30% health; the pet quest at 10; ammo).
 # Passive pets still go where a macro sends them: Endgame Tools' macro page.
 # Growl on when solo: Method and its tooltip (a taunt).
-# Damage racials (2027-01-01): what each does is from its tooltip. Pressing them with Rapid Fire: Icy Veins' Survival guide. Dwarf Stoneform has no step yet.
+# Damage racials (2027-01-01): what each does is from its tooltip. Pressing them with Rapid Fire: Icy Veins' Survival guide (updated 2026-11-20). Dwarf Stoneform has no step yet.
 #
 # Where sources differ:
 # - Traps share one wait (Method, RankedBoost) or fire and frost traps each have their own (wcfinfo's macro

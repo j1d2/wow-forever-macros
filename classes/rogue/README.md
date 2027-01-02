@@ -42,7 +42,7 @@ Keys easiest to press first. Keys 1, 2, 3, 4, 5, 6 are on the main action bar, w
 - **Kidney Shot** (T): From 30: spends your combo points to stun an enemy, 1 second for each point.
 - **Blind** (6): From 34: an enemy wanders off for 10 seconds, until something hurts it. For a second one, or to get away.
 - **Berserking** (F1): You attack 10% faster for 15 seconds. For a boss or a strong enemy. 3 minute wait.
-- **Eureka!** (F1): Your hits do 10% more and cost 10% less Energy for 8 seconds, but not your bleeds. Fill your Energy first. 2 minute wait.
+- **Eureka!** (F1): Your abilities do 10% more and cost 10% less Energy for 8 seconds, but not your bleeds. Fill your Energy first. 2 minute wait.
 - **Elune's Light** (F1): 10% more crit chance for 15 seconds. For a boss or a strong enemy. 3 minute wait.
 - **Blood Fury** (F1): 10% more attack power for 15 seconds. For a boss or a strong enemy. 2 minute wait.
 
@@ -121,7 +121,7 @@ Short steps for each role, in order. Playbook's How to Play screen shows the sam
 | 4 | Slice and Dice | Skull is nearly dead, and the next one is healthy? Spend your points here: you stay fast for the next one. |
 |  | Don't wake the sapped one | Any damage ends a Sap or a sheep. No Blade Flurry when one of them is near you. |
 | F1 | Berserking (troll) | You attack 10% faster for 15 seconds. Good on a big pack, or on a boss. 3 minute wait. |
-| F1 | Eureka! (gnome) | Your hits do 10% more and cost 10% less Energy for 8 seconds. Not your bleeds. Fill your Energy first. 2 minute wait. |
+| F1 | Eureka! (gnome) | Your abilities hit 10% harder and cost 10% less Energy for 8 seconds. Not your bleeds. Fill your Energy first. 2 minute wait. |
 | F1 | Elune's Light (night-elf) | 10% more crit chance for 15 seconds. Good on a big pack, or on a boss. 3 minute wait. |
 
 **Stopping spells.** This is your best help to the group: fewer spells land, so there's less to heal.
@@ -188,7 +188,7 @@ Short steps for each role, in order. Playbook's How to Play screen shows the sam
 | 4 | Slice and Dice | Skull is nearly dead, and the next one is healthy? Spend your points here: you stay fast for the next one. |
 |  | Don't wake the sapped one | Any damage ends a Sap or a sheep. No Blade Flurry when one of them is near you. |
 | F1 | Berserking (troll) | You attack 10% faster for 15 seconds. Good on a big pack, or on a boss. 3 minute wait. |
-| F1 | Eureka! (gnome) | Your hits do 10% more and cost 10% less Energy for 8 seconds. Not your bleeds. Fill your Energy first. 2 minute wait. |
+| F1 | Eureka! (gnome) | Your abilities hit 10% harder and cost 10% less Energy for 8 seconds. Not your bleeds. Fill your Energy first. 2 minute wait. |
 | F1 | Elune's Light (night-elf) | 10% more crit chance for 15 seconds. Good on a big pack, or on a boss. 3 minute wait. |
 
 **Stopping spells.** This is your best help to the group: fewer spells land, so there's less to heal.
@@ -266,7 +266,7 @@ Short steps for each role, in order. Playbook's How to Play screen shows the sam
 | F | Gouge | On the second one: it stands still for 4 seconds, if you don't hit it. It must face you. |
 | F1 | Blood Fury (orc) | 10% more attack power for 15 seconds. For two enemies, or one strong one. 2 minute wait. |
 | F1 | Berserking (troll) | You attack 10% faster for 15 seconds. For two enemies, or one strong one. 3 minute wait. |
-| F1 | Eureka! (gnome) | Your hits do 10% more and cost 10% less Energy for 8 seconds. Not your bleeds. Fill your Energy first. 2 minute wait. |
+| F1 | Eureka! (gnome) | Your abilities hit 10% harder and cost 10% less Energy for 8 seconds. Not your bleeds. Fill your Energy first. 2 minute wait. |
 | F1 | Elune's Light (night-elf) | 10% more crit chance for 15 seconds. For two enemies, or one strong one. 3 minute wait. |
 
 **Between fights.** You have no heal of your own, so always carry bandages and food.
@@ -336,7 +336,7 @@ Short steps for each role, in order. Playbook's How to Play screen shows the sam
 | F | Gouge | On the second one: it stands still for 4 seconds, if you don't hit it. It must face you. |
 | F1 | Blood Fury (orc) | 10% more attack power for 15 seconds. For two enemies, or one strong one. 2 minute wait. |
 | F1 | Berserking (troll) | You attack 10% faster for 15 seconds. For two enemies, or one strong one. 3 minute wait. |
-| F1 | Eureka! (gnome) | Your hits do 10% more and cost 10% less Energy for 8 seconds. Not your bleeds. Fill your Energy first. 2 minute wait. |
+| F1 | Eureka! (gnome) | Your abilities hit 10% harder and cost 10% less Energy for 8 seconds. Not your bleeds. Fill your Energy first. 2 minute wait. |
 | F1 | Elune's Light (night-elf) | 10% more crit chance for 15 seconds. For two enemies, or one strong one. 3 minute wait. |
 
 **Between fights.** You have no heal of your own, so always carry bandages and food.
@@ -395,7 +395,7 @@ Short steps for each role, in order. Playbook's How to Play screen shows the sam
 | 4 | Slice and Dice | Skull is nearly dead, and the next one is healthy? Spend your points here: you stay fast for the next one. |
 |  | Don't wake the sapped one | Any damage ends a Sap or a sheep. Leave it until the others are dead. |
 | F1 | Berserking (troll) | You attack 10% faster for 15 seconds. Good on a big pack, or on a boss. 3 minute wait. |
-| F1 | Eureka! (gnome) | Your hits do 10% more and cost 10% less Energy for 8 seconds. Not your bleeds. Fill your Energy first. 2 minute wait. |
+| F1 | Eureka! (gnome) | Your abilities hit 10% harder and cost 10% less Energy for 8 seconds. Not your bleeds. Fill your Energy first. 2 minute wait. |
 | F1 | Elune's Light (night-elf) | 10% more crit chance for 15 seconds. Good on a big pack, or on a boss. 3 minute wait. |
 
 **Stopping spells.** This is your best help to the group: fewer spells land, so there's less to heal.
@@ -471,7 +471,7 @@ Short steps for each role, in order. Playbook's How to Play screen shows the sam
 | F | Gouge | On the second one: it stands still for 4 seconds, if you don't hit it. It must face you. |
 | F1 | Blood Fury (orc) | 10% more attack power for 15 seconds. For two enemies, or one strong one. 2 minute wait. |
 | F1 | Berserking (troll) | You attack 10% faster for 15 seconds. For two enemies, or one strong one. 3 minute wait. |
-| F1 | Eureka! (gnome) | Your hits do 10% more and cost 10% less Energy for 8 seconds. Not your bleeds. Fill your Energy first. 2 minute wait. |
+| F1 | Eureka! (gnome) | Your abilities hit 10% harder and cost 10% less Energy for 8 seconds. Not your bleeds. Fill your Energy first. 2 minute wait. |
 | F1 | Elune's Light (night-elf) | 10% more crit chance for 15 seconds. For two enemies, or one strong one. 3 minute wait. |
 
 **Between fights.** You have no heal of your own, so always carry bandages and food.
@@ -532,7 +532,7 @@ Short steps for each role, in order. Playbook's How to Play screen shows the sam
 | 3 | Eviscerate | From 44, when Skull is nearly dead: spend your points here. It's too late for Death Mark or Rupture then. |
 |  | Don't wake the sapped one | Any damage ends a Sap or a sheep. Leave it until the others are dead. |
 | F1 | Berserking (troll) | You attack 10% faster for 15 seconds. Good on a big pack, or on a boss. 3 minute wait. |
-| F1 | Eureka! (gnome) | Your hits do 10% more and cost 10% less Energy for 8 seconds. Not your bleeds. Fill your Energy first. 2 minute wait. |
+| F1 | Eureka! (gnome) | Your abilities hit 10% harder and cost 10% less Energy for 8 seconds. Not your bleeds. Fill your Energy first. 2 minute wait. |
 | F1 | Elune's Light (night-elf) | 10% more crit chance for 15 seconds. Good on a big pack, or on a boss. 3 minute wait. |
 
 **Stopping spells.** This is your best help to the group: fewer spells land, so there's less to heal.
@@ -601,7 +601,7 @@ Short steps for each role, in order. Playbook's How to Play screen shows the sam
 | 3 | Eviscerate | From 44, when Skull is nearly dead: spend your points here. It's too late for Death Mark or Rupture then. |
 |  | Don't wake the sapped one | Any damage ends a Sap or a sheep. Leave it until the others are dead. |
 | F1 | Berserking (troll) | You attack 10% faster for 15 seconds. Good on a big pack, or on a boss. 3 minute wait. |
-| F1 | Eureka! (gnome) | Your hits do 10% more and cost 10% less Energy for 8 seconds. Not your bleeds. Fill your Energy first. 2 minute wait. |
+| F1 | Eureka! (gnome) | Your abilities hit 10% harder and cost 10% less Energy for 8 seconds. Not your bleeds. Fill your Energy first. 2 minute wait. |
 | F1 | Elune's Light (night-elf) | 10% more crit chance for 15 seconds. Good on a big pack, or on a boss. 3 minute wait. |
 
 **Stopping spells.** This is your best help to the group: fewer spells land, so there's less to heal.
@@ -679,7 +679,7 @@ Short steps for each role, in order. Playbook's How to Play screen shows the sam
 | F | Gouge | On the second one: it stands still for 4 seconds, if you don't hit it. It must face you. |
 | F1 | Blood Fury (orc) | 10% more attack power for 15 seconds. For two enemies, or one strong one. 2 minute wait. |
 | F1 | Berserking (troll) | You attack 10% faster for 15 seconds. For two enemies, or one strong one. 3 minute wait. |
-| F1 | Eureka! (gnome) | Your hits do 10% more and cost 10% less Energy for 8 seconds. Not your bleeds. Fill your Energy first. 2 minute wait. |
+| F1 | Eureka! (gnome) | Your abilities hit 10% harder and cost 10% less Energy for 8 seconds. Not your bleeds. Fill your Energy first. 2 minute wait. |
 | F1 | Elune's Light (night-elf) | 10% more crit chance for 15 seconds. For two enemies, or one strong one. 3 minute wait. |
 
 **Between fights.** You have no heal of your own, so always carry bandages and food.
@@ -750,7 +750,7 @@ Short steps for each role, in order. Playbook's How to Play screen shows the sam
 | 6 | Gouge | On the second one: it stands still for 4 seconds, if you don't hit it. It must face you. |
 | F1 | Blood Fury (orc) | 10% more attack power for 15 seconds. For two enemies, or one strong one. 2 minute wait. |
 | F1 | Berserking (troll) | You attack 10% faster for 15 seconds. For two enemies, or one strong one. 3 minute wait. |
-| F1 | Eureka! (gnome) | Your hits do 10% more and cost 10% less Energy for 8 seconds. Not your bleeds. Fill your Energy first. 2 minute wait. |
+| F1 | Eureka! (gnome) | Your abilities hit 10% harder and cost 10% less Energy for 8 seconds. Not your bleeds. Fill your Energy first. 2 minute wait. |
 | F1 | Elune's Light (night-elf) | 10% more crit chance for 15 seconds. For two enemies, or one strong one. 3 minute wait. |
 
 **Between fights.** You have no heal of your own, so always carry bandages and food.
