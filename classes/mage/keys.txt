@@ -90,3 +90,7 @@ key|ten|all|T|spell|Combustion|any|A talent: your big hits come more often, unti
 key|ten|all|6|spell|Arcane Explosion|any|3 or more enemies close to you: instant hits all around you.|fire
 key|ten|all|`|spell|Arcane Missiles|any|Free and twice as fast when Missile Barrage lights up: cast it then.|fire
 key|ten|all|6|spell|Flamestrike|any|On a pack the tank holds: burns the ground under them.|fire-group
+# F1 is the race's damage racial, in every build (2027-01-01): a long cooldown to press by hand, and no class has a
+# key among the 13 that stays empty in every build. What each does is from its Forever tooltip (data/racials.txt).
+key|ten|all|F1|spell|Berserking|troll|You cast 10% faster for 15 seconds. Press it just before a run of casts, on a boss or a big pack. 3 minute wait.
+key|ten|all|F1|spell|Eureka!|gnome|Your damage spells hit 10% harder and cost 10% less mana for 8 seconds. For a boss or a big pack. 2 minute wait.

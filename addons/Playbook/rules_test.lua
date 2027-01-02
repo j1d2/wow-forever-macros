@@ -642,6 +642,12 @@ end
 
 -- The real generated data: every macro's class is known (or the group's), its races exist, and
 -- it gets a status for a character of its class who knows nothing yet and for one who knows it all.
+-- The classes each race with a damage racial can be (data/races.txt; the addon's data leaves them out).
+local RACE_CLASSES = {
+    troll = { "hunter", "mage", "priest", "rogue", "shaman", "warlock", "warrior" },
+    gnome = { "mage", "priest", "rogue", "warlock", "warrior" },
+    ["night-elf"] = { "druid", "hunter", "priest", "rogue", "warrior" },
+}
 local realNs = {}
 local real = assert(loadfile(here .. "/PlaybookData.lua"))("Playbook", realNs)
 for _, name in ipairs({ "PlaybookTalentData.lua", "PlaybookTrainerData.lua", "PlaybookSteps.lua" }) do
@@ -759,6 +765,27 @@ for _, want in ipairs({ { "NightElf", "Alliance", "Shadowmeld", "Elune's Light" 
         offered[choice.name] = choice.kind == "spell" and choice.ready
     end
     Check("real data: Key Plans offers a " .. race .. " both racials", offered[want[3]] == true and offered[want[4]] == true)
+end
+
+-- A race's damage racial sits on F1, in every talent build and role of every class the race can be.
+for race, racial in pairs({ troll = "Berserking", gnome = "Eureka!", ["night-elf"] = "Elune's Light" }) do
+    local missing, seen = {}, 0
+    for _, row in ipairs(real.races) do
+        for _, class in ipairs(row[1] == race and RACE_CLASSES[race] or {}) do
+            local block = R.KeyBlock(real, class)
+            for _, build in ipairs(R.TalentBuilds(real, class)) do
+                local plan = R.KeyPlanForBuild(R.PlanFor(block), build.slug)
+                for _, role in ipairs(block.roles) do
+                    local entry = R.KeyMap(plan, role[1], race, {}).F1
+                    seen = seen + 1
+                    if not (entry and entry.kind == "spell" and entry.name == racial) then
+                        missing[#missing + 1] = class .. " " .. build.slug .. " " .. role[1]
+                    end
+                end
+            end
+        end
+    end
+    Check("real data: " .. racial .. " is on F1 for every " .. race, seen > 0 and #missing == 0)
 end
 
 if failures > 0 then

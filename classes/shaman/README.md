@@ -25,6 +25,7 @@ Keys easiest to press first. Keys 1, 2, 3, 4, 5, 6 are on the main action bar. P
 | T | Frost Shock, level 20 |
 | 6 | Tremor Totem, level 18 |
 | ` | Cure Poison, level 16 |
+| F1 | Berserking (Troll) |
 
 - **Lightning Shield** (4): Keep it up, and recast it between pulls: your most mana-efficient spell.
 - **Flame Shock** (E): Pull with it instead of Lightning Bolt, or on a second mob.
@@ -34,6 +35,7 @@ Keys easiest to press first. Keys 1, 2, 3, 4, 5, 6 are on the main action bar. P
 - **Frost Shock** (T): From 20: slows an enemy by half for 8 seconds, for one that runs or that follows you.
 - **Tremor Totem** (6): From 18: frees your group from fear and sleep. Drop it before an enemy that does that.
 - **Cure Poison** (`): From 16: takes a poison off you or a friend.
+- **Berserking** (F1): You attack and cast 10% faster for 15 seconds. For a boss or a strong enemy. 3 minute wait.
 
 **Elemental, for dungeons, raids and area damage:** these keys change; the rest stay as above.
 

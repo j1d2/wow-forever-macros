@@ -104,3 +104,8 @@ key|ten|all|T|spell|Intimidating Shout|any|From 22: enemies next to you run in f
 key|ten|all|T|spell|Spearing Strike|any|A talent, from about 47, Battle Stance: a hit that gives you 15 rage. Press it when you're short of rage.|arms-group
 key|ten|defensive|6|spell|Disarm|any|From 18: takes an enemy's weapon away for 10 seconds, so it hits softer.|arms,arms-group,fury,fury-group
 key|ten|berserker|6|spell|Recklessness|any|From 50: double your crit chance for 15 seconds in a hard fight, but you take 20% more damage. Ready again after 30 minutes.|arms
+# F1 is the race's damage racial, in every build (2027-01-01): a long cooldown to press by hand, and no class has a
+# key among the 13 that stays empty in every build. What each does is from its Forever tooltip (data/racials.txt).
+key|ten|all|F1|spell|Berserking|troll|You attack 10% faster for 15 seconds. For a boss or a strong enemy. 3 minute wait.
+key|ten|all|F1|spell|Eureka!|gnome|Your abilities hit 10% harder and cost 10% less rage for 8 seconds, but not Rend. Have some rage first. 2 minute wait.
+key|ten|all|F1|spell|Elune's Light|night-elf|10% more crit chance for 15 seconds. For a boss or a strong enemy. 3 minute wait.

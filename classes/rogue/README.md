@@ -25,6 +25,7 @@ Keys easiest to press first. Keys 1, 2, 3, 4, 5, 6 are on the main action bar, w
 | T | Kidney Shot, level 30 | Kidney Shot, level 30 |
 | 6 | Blind, level 34 | Free |
 | ` | [Blade Flurry, with Adrenaline Rush](#blade-flurry-with-adrenaline-rush), level 32 | [Blade Flurry, with Adrenaline Rush](#blade-flurry-with-adrenaline-rush), level 32 |
+| F1 | Berserking (Troll), Eureka! (Gnome), Elune's Light (Night Elf) | Berserking (Troll), Eureka! (Gnome), Elune's Light (Night Elf) |
 
 - **Sinister Strike** (2): Your builder: spam it.
 - **Eviscerate** (3): Spend combo points when the mob is close to death.
@@ -40,6 +41,9 @@ Keys easiest to press first. Keys 1, 2, 3, 4, 5, 6 are on the main action bar, w
 - **Ambush** (5): A big opener from behind.
 - **Kidney Shot** (T): From 30: spends your combo points to stun an enemy, 1 second for each point.
 - **Blind** (6): From 34: an enemy wanders off for 10 seconds, until something hurts it. For a second one, or to get away.
+- **Berserking** (F1): You attack 10% faster for 15 seconds. For a boss or a strong enemy. 3 minute wait.
+- **Eureka!** (F1): Your hits do 10% more and cost 10% less Energy for 8 seconds, but not your bleeds. Fill your Energy first. 2 minute wait.
+- **Elune's Light** (F1): 10% more crit chance for 15 seconds. For a boss or a strong enemy. 3 minute wait.
 
 **Assassination, for daggers and poisons (Mutilate at 40):** these keys change; the rest stay as above.
 

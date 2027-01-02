@@ -56,3 +56,7 @@ key|ten|all|`|spell|Deterrence|any|A talent: you dodge and parry 25% more for 10
 # Shot. Survival takes Summon Hawk (Q, in a fight), not Counterattack or Deterrence: T is its other trap.
 key|ten|all|T|spell|Sniper Shot|any|A talent, from 40: a very big shot from up to 45 yards. Stand still for its 4 seconds. 15 second wait.|marksmanship-group
 key|ten|all|T|spell|Explosive Trap|any|From 34, in the middle of a pack: burns all within 10 yards. Your traps share one 30 second wait.|survival-group
+# F1 is the race's damage racial, in every build (2027-01-01): a long cooldown to press by hand, and no class has a
+# key among the 13 that stays empty in every build. What each does is from its Forever tooltip (data/racials.txt).
+key|ten|all|F1|spell|Berserking|troll|You attack and cast 10% faster for 15 seconds. For a boss or a strong enemy. 3 minute wait.
+key|ten|all|F1|spell|Elune's Light|night-elf|10% more crit chance for 15 seconds. For a boss or a strong enemy. 3 minute wait.

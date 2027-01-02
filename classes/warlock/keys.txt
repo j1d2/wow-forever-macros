@@ -21,8 +21,7 @@ key|ten|all|Q|spell|Immolate|any|On mobs with a lot of health, after your other 
 key|ten|all|R|spell|Health Funnel|any|Heals your demon. Between pulls a bandage or a new demon is often better.
 key|ten|all|G|macro|mouseover-corruption|any|
 key|ten|all|5|spell|Blood Fury|orc|More spell power for 15 seconds: use it on a tough mob.
-# For the other races 5 is a second escape. (Troll Berserking and the gnome's Eureka! raise damage too; they have no
-# key here yet.)
+# For the other races 5 is a second escape. (Troll Berserking and the gnome's Eureka! are on F1, so they keep it.)
 key|ten|all|5|spell|Howl of Terror|human,gnome,undead,troll|From 40: up to 5 enemies near you run for 10 seconds or more. The cast is 2 seconds. Then go, as they come back.
 
 # Keys for the other talent builds (talents.txt): a row ending in |<builds> replaces the usual row on
@@ -57,3 +56,7 @@ key|ten|all|R|macro|funnel-then-soul-fire|any||demonology-group
 # Bane. Corruption can't go in a cast sequence: Forever has an item with that name.
 key|ten|all|2|macro|bane-then-incinerate|any||destruction-group
 key|ten|all|G|macro|mouseover-corruption|any||destruction-group
+# F1 is the race's damage racial, in every build (2027-01-01): a long cooldown to press by hand, and no class has a
+# key among the 13 that stays empty in every build. What each does is from its Forever tooltip (data/racials.txt).
+key|ten|all|F1|spell|Berserking|troll|You cast 10% faster for 15 seconds. For a boss, or a run of Shadow Bolts. 3 minute wait.
+key|ten|all|F1|spell|Eureka!|gnome|Direct spells such as Shadow Bolt do 10% more and cost 10% less for 8 seconds. Not your DoTs. 2 minute wait.

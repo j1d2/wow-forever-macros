@@ -86,3 +86,8 @@ key|ten|heal|2|macro|renew-then-greater-heal|any||holy-group
 key|ten|all|T|spell|Desperate Prayer|dwarf|From 10: heals you at once, for no mana, when you're nearly dead. 10 minute wait.
 key|ten|all|T|spell|Silence|human,night-elf,gnome,troll,undead|A talent, close to 60: stops a caster's spell, and it can't cast for 5 seconds.|shadow,shadow-group
 key|ten|all|`|spell|Shackle Undead|any|From 20: holds one undead in place while the group kills the others. Damage frees it.
+# F1 is the race's damage racial, in every build (2027-01-01): a long cooldown to press by hand, and no class has a
+# key among the 13 that stays empty in every build. What each does is from its Forever tooltip (data/racials.txt).
+key|ten|all|F1|spell|Berserking|troll|You cast 10% faster for 15 seconds: damage, or heals when the tank is in trouble. 3 minute wait.
+key|ten|all|F1|spell|Eureka!|gnome|Direct damage and heals do 10% more and cost 10% less for 8 seconds. Not Pain or Renew. 2 minute wait.
+key|ten|all|F1|spell|Elune's Light|night-elf|10% more crit chance with your spells for 15 seconds. For a boss or a hard moment. 3 minute wait.

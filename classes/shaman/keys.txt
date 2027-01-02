@@ -73,3 +73,6 @@ key|ten|all|6|spell|Fire Nova|any|From 12, with a Fire totem down: hits every en
 key|ten|all|3|macro|interrupt-then-bolt|any||enhancement-group
 key|ten|all|G|macro|searing-then-magma|any||enhancement-group
 key|ten|all|T|macro|frost-shock-then-farseer|any||enhancement-group
+# F1 is the race's damage racial, in every build (2027-01-01): a long cooldown to press by hand, and no class has a
+# key among the 13 that stays empty in every build. What each does is from its Forever tooltip (data/racials.txt).
+key|ten|all|F1|spell|Berserking|troll|You attack and cast 10% faster for 15 seconds. For a boss or a strong enemy. 3 minute wait.

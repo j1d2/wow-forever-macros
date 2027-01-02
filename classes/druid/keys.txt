@@ -81,3 +81,6 @@ key|ten|all|`|spell|Travel Form|any|From 30, outside only: 40% faster, and it fr
 key|ten|all|T|spell|Lacerate|any|A talent, from 25, in Bear Form: a bleed with big threat. Up to 5 on a boss, and don't let them run out.|bear,bear-group
 key|ten|bear|6|spell|Challenging Roar|any|From 28: every enemy near you attacks you for 6 seconds. 10 minute wait.|bear,bear-group
 key|ten|all|`|spell|Rebirth|any|From 20: brings a dead friend back in the middle of a fight. 30 minute wait.|restoration,restoration-group
+# F1 is the race's damage racial, in every build (2027-01-01): a long cooldown to press by hand, and no class has a
+# key among the 13 that stays empty in every build. What each does is from its Forever tooltip (data/racials.txt).
+key|ten|all|F1|spell|Elune's Light|night-elf|10% more crit chance for 15 seconds. For a boss or a strong enemy. 3 minute wait.

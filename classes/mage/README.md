@@ -25,6 +25,7 @@ Keys easiest to press first. Keys 1, 2, 3, 4, 5, 6 are on the main action bar. P
 | T | [Ice Block](#ice-block), level 31 |
 | 6 | Ice Barrier |
 | ` | Cold Snap |
+| F1 | Berserking (Troll), Eureka! (Gnome) |
 
 - **Frostbolt** (2): Your main spell: precast it, and keep casting while the mob runs at you (it slows).
 - **Frost Nova** (3): A mob got close? Freeze it, then step away during the global cooldown.
@@ -35,6 +36,8 @@ Keys easiest to press first. Keys 1, 2, 3, 4, 5, 6 are on the main action bar. P
 - **Evocation** (5): Refills your mana over 8 seconds: use it whenever you're low, in or out of a fight.
 - **Ice Barrier** (6): A talent, from about 42: a shield that takes damage for you. Put it up before a hard fight.
 - **Cold Snap** (`): A talent: your Frost cooldowns are ready again at once. A second Frost Nova, Ice Barrier or Ice Block.
+- **Berserking** (F1): You cast 10% faster for 15 seconds. Press it just before a run of casts, on a boss or a big pack. 3 minute wait.
+- **Eureka!** (F1): Your damage spells hit 10% harder and cost 10% less mana for 8 seconds. For a boss or a big pack. 2 minute wait.
 
 **Frost, for dungeons and raids:** these keys change; the rest stay as above.
 

@@ -111,6 +111,8 @@ Pick **Fire, for dungeons and raids**. The keys around it are the same as Arcane
 - **Cannibalize:** health and mana after a kill, next to a humanoid or undead body. It has no key in the plan; put it on a spare one in Key Plans.
 - **Touch of the Grave:** a mage's version has a 30% chance to drain health from the target.
 - **Will of the Forsaken:** breaks fear, charm and sleep (no immunity after it in Forever).
+- **Berserking** (troll, key F1): 10% faster casting for 15 seconds, every 3 minutes.
+- **Eureka!** (gnome, key F1): damage spells do 10% more and cost 10% less for 8 seconds, every 2 minutes.
 
 ## Still to check in game
 

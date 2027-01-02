@@ -25,6 +25,7 @@ Keys easiest to press first. Keys 1, 2, 3, 4, 5, 6 are on the main action bar: t
 | T | Desperate Prayer (Dwarf), level 10 | Desperate Prayer (Dwarf), level 10 |
 | 6 | [Cure Disease (target or you)](#cure-disease-target-or-you), level 14 | [Cure Disease, then Prayer of Healing](#cure-disease-then-prayer-of-healing), level 14 |
 | ` | Shackle Undead, level 20 | Shackle Undead, level 20 |
+| F1 | Berserking (Troll), Eureka! (Gnome), Elune's Light (Night Elf) | Berserking (Troll), Eureka! (Gnome), Elune's Light (Night Elf) |
 
 - **Smite** (3): Holy damage while the enemy still has a lot of health.
 - **Shoot** (1): Your wand: free damage, and mana keeps coming back while you shoot. Stand still for it.
@@ -33,6 +34,9 @@ Keys easiest to press first. Keys 1, 2, 3, 4, 5, 6 are on the main action bar: t
 - **Psychic Scream** (G): Emergency: enemies next to you run in fear. In a dungeon it can pull more.
 - **Desperate Prayer** (T): From 10: heals you at once, for no mana, when you're nearly dead. 10 minute wait.
 - **Shackle Undead** (`): From 20: holds one undead in place while the group kills the others. Damage frees it.
+- **Berserking** (F1): You cast 10% faster for 15 seconds: damage, or heals when the tank is in trouble. 3 minute wait.
+- **Eureka!** (F1): Direct damage and heals do 10% more and cost 10% less for 8 seconds. Not Pain or Renew. 2 minute wait.
+- **Elune's Light** (F1): 10% more crit chance with your spells for 15 seconds. For a boss or a hard moment. 3 minute wait.
 
 **Holy, for leveling with friends:** these keys change; the rest stay as above.
 
