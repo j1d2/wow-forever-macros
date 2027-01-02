@@ -691,7 +691,11 @@ for class in pairs(real.play) do
         for _, role in ipairs(roles) do
             playRoles[class] = (playRoles[class] or 0) + 1
             for _, when in ipairs(role.whens) do
-                playOk = playOk and #when.tips >= 1 and #when.tips <= 7
+                for _, race in ipairs(real.races) do -- what one race sees, as the screen shows it
+                    local shown = #R.PlaySteps(real, { class = class, race = race[1], level = 60,
+                        known = function() return true end }, nil, role, when)
+                    playOk = playOk and shown >= 1 and shown <= 7
+                end
                 for _, tip in ipairs(when.tips) do
                     playOk = playOk and not (tip.kind == "spell" and skipped[tip.name])
                 end

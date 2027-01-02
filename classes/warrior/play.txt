@@ -5,7 +5,7 @@
 # role|slug|label|key roles|builds    what the player is doing; the keys.txt roles its keys are looked
 #                                     up in, first one first; and the talent builds it's for
 # when|roles|slug|label|goal          a situation, for one or more roles, and its goal in one sentence
-# tip|roles|when|kind|name|races|text one step, in order (1 to 7 for each situation)
+# tip|roles|when|kind|name|races|text one step, in order (1 to 7 for each situation and race)
 #   kind: macro (name = a .macro file here), spell (data/spells or a racial), avoid (a spell to leave
 #   alone) or do (name = a short title); races: any, or a list for a racial; text: 140 letters at most
 #

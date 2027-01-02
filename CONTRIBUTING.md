@@ -121,7 +121,7 @@ Short steps for a role and a situation: `classes/<class>/play.txt`. The class pa
 | `when` | roles, slug, label, goal | A situation, for one or more roles, and its goal in one sentence. |
 | `tip` | roles, when, kind, name, races, text | One step, in order. Kind is `macro` (a `.macro` file in the folder), `spell` (from `data/spells`, or a racial with its races), `avoid` (a spell to leave alone) or `do` (name is a short title). |
 
-Don't write a step's key: it's looked up in the key plan. The gate checks that every name exists, that every build of a role takes a talent its steps name, that every build has a role, that a situation has 1 to 7 steps, and that a step has 140 letters at most. Say in the file's header which Forever guides the steps come from, and which are your own advice. Write them in your own words.
+Don't write a step's key: it's looked up in the key plan. The gate checks that every name exists, that every build of a role takes a talent its steps name, that every build has a role, that a situation has 1 to 7 steps for each race (the ones for any race, plus that race's own), and that a step has 140 letters at most. Say in the file's header which Forever guides the steps come from, and which are your own advice. Write them in your own words.
 
 ## Data files
 
