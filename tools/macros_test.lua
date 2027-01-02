@@ -749,7 +749,8 @@ disk["r/data/talents/warrior.txt"] = TREE_TEXT
 files, printed = Files()
 Check("main: docs adds the talent plan", M.Main({ "docs", "r", "classes/warrior/charge.macro" }, files) == 0
     and disk["r/classes/warrior/README.md"]:find("## Talent plan", 1, true)
-    and disk["r/addons/Playbook/PlaybookTalentData.lua"]:find("name = \"Gamma\", spell = 103", 1, true))
+    and disk["r/addons/Playbook/PlaybookTalentData.lua"]:find("name = \"Gamma\", spell = 103", 1, true)
+    and disk["r/addons/Playbook/PlaybookTalentData.lua"]:find("{ \"Fury\", 201, \"Delta\" },", 1, true))
 disk["r/classes/warrior/talents.txt"] = "build|main|M\nstep|main|Omega|1|W.\n"
 files, printed = Files()
 Check("main: a bad talent plan fails with its path", M.Main({ "check", "r", "classes/warrior/charge.macro" }, files) == 1

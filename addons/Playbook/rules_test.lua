@@ -82,6 +82,8 @@ Check("owned: a different icon is Update, the same is On", R.Owned({ name = "Cha
     { mine }, "/cast Charge", 2).state == "update"
     and R.Owned({ name = "Charge", body = "/cast Charge", icon = 1 }, { mine }, "/cast Charge", 1).state == "on"
     and R.Owned(made, { mine }, "/cast Charge", 2).state == "on")
+Check("owned: a new name in the data is Update, and none when it isn't asked", R.Owned(made, { mine }, "/cast Charge", nil,
+    "Rush").state == "update" and R.Owned(made, { mine }, "/cast Charge", nil, "Charge").state == "on")
 Check("owned: newer data text is Update", R.Owned(made, { mine }, "/cast Charge\n/startattack").state == "update")
 local edited = { index = 122, name = "Charge", body = "/cast Charge\n/cheer" }
 Check("owned: same name, other text is Edited", R.Owned(made, { edited }, "/cast Charge").state == "edited"
@@ -217,6 +219,17 @@ Check("versions: the last step, nothing next", at20.body == "/cast Shield Block"
 local skipped = R.Current(grow, Who(16, { "Charge", "Shield Block" }))
 Check("versions: a step whose spell isn't trained is skipped for a later one", skipped.version == 16
     and skipped.body == "/cast Shield Block" and skipped.nextLevel == nil and skipped.nextSpell == nil)
+-- The Legacy talent Talented gives talent points up to 5 levels early, so a talent can be there before
+-- the level its version waits for. Only a version that adds a talent's spell comes early.
+local early = Macro({ key = "warrior/early", body = "/cast Charge", spells = { { "Charge", 4, "trainer" } },
+    steps = { { level = 30, body = "/cast Slam", spells = { { "Shield Slam", nil, "talent" }, { "Charge", 4, "trainer" } } },
+        { level = 40, body = "/cast Both", spells = { { "Shield Slam", nil, "talent" }, { "Charge", 4, "trainer" } } } } })
+Check("versions: a talent learned early brings its version early", R.Current(early, Who(25, { "Charge", "Shield Slam" })).version == 30
+    and R.Current(early, Who(24, { "Charge", "Shield Slam" })).version == nil
+    and R.Current(early, Who(29, { "Charge" })).version == nil
+    and R.Current(early, Who(39, { "Charge", "Shield Slam" })).version == 30
+    and R.Current(early, Who(40, { "Charge", "Shield Slam" })).version == 40)
+Check("versions: a trainer spell's version still waits for its level", R.Current(grow, Who(13, { "Charge", "Revenge" })).version == nil)
 Check("versions: the data macro isn't changed", grow.body == "/cast Charge" and grow.version == nil)
 Check("versions: a plain macro is itself", R.Current(DATA.macros[1], Who(60, { "Charge" })) == DATA.macros[1])
 local versioned = R.Versions({ macros = { grow, DATA.macros[1] }, classes = DATA.classes }, Who(15, { "Charge", "Revenge" }))
@@ -445,6 +458,22 @@ local odd = R.TalentProgress(PRIEST, { { spell = 1, name = "Inner Focus", rank =
     { spell = 1309957, name = "Holy Precision", rank = 3 }, { spell = 2, name = "Martyrdom", rank = 2 } })
 Check("ticks: matched by name, and points outside the build", odd.steps[6].done and odd.steps[3].done
     and odd.spent == 6 and odd.extra == 4 and odd.next == 1)
+-- Which talents those are: name, points past the plan, and the tree, by spell or else by name.
+local TREES = { { "Discipline", 2, "Martyrdom" }, { "Holy", 99, "Holy Precision" } }
+Check("ticks: the talents outside the build", #odd.outside == 2 and odd.outside[1].name == "Holy Precision"
+    and odd.outside[1].points == 2 and odd.outside[1].planned == 1 and odd.outside[2].name == "Martyrdom"
+    and odd.outside[2].points == 2 and odd.outside[2].planned == 0 and #mine.outside == 0)
+local outsideLines = R.OutsideLines(odd, TREES)
+Check("ticks: a line for each of them", #outsideLines == 2 and outsideLines[1] == "Holy Precision (Holy): 2 more than the plan's 1"
+    and outsideLines[2] == "Martyrdom (Discipline): 2"
+    and R.OutsideLines(odd, nil)[2] == "Martyrdom: 2" and #R.OutsideLines(nil, TREES) == 0
+    and R.OutsideLines({ outside = { { spell = 7, points = 1, planned = 0 } } }, TREES)[1] == "A talent with no name: 1")
+Check("ticks: what the details box says about them", R.OutsideText(odd, TREES)
+    == "Outside this plan: Holy Precision (Holy): 2 more than the plan's 1; Martyrdom (Discipline): 2."
+    and R.OutsideText(mine, TREES) == "" and R.OutsideText(nil, TREES) == ""
+    and R.OutsideText({ outside = { { name = "A", points = 1, planned = 0 }, { name = "B", points = 1, planned = 0 },
+        { name = "C", points = 1, planned = 0 }, { name = "D", points = 1, planned = 0 }, { name = "E", points = 1, planned = 0 },
+        { name = "F", points = 1, planned = 0 } } }, nil) == "Outside this plan: A: 1; B: 1; C: 1; D: 1; and 2 more talents.")
 local all = R.TalentProgress({ PRIEST[1] }, { { spell = 14524, name = "Wand Specialization", rank = 2 } })
 Check("ticks: every step done", all.next == nil)
 
@@ -502,6 +531,31 @@ Check("trainer: opens at the first row of the highest level reached", R.TrainerS
     and R.TrainerStart(TRAINER, 18) == 3 and R.TrainerStart(TRAINER, 20) == 5 and R.TrainerStart(TRAINER, 1) == 1
     and R.TrainerStart(TRAINER, 60) == 6 and R.TrainerStart({}, 30) == 1
     and R.TrainerStart({ { level = 4 } }, 2) == 1)
+-- Ranks the character has: the game's answer for each, and every rank under the highest one.
+local RANKS = { { level = 1, name = "Holy Light", rank = 1, spell = 1, how = "start" },
+    { level = 6, name = "Holy Light", rank = 2, spell = 2, how = "train" },
+    { level = 14, name = "Holy Light", rank = 3, spell = 3, how = "train" },
+    { level = 20, name = "Sense Undead", rank = 1, spell = 4, how = "skip" },
+    { level = 30, name = "Holy Shock", rank = 2, spell = 5, how = "train", talent = true },
+    { level = 34, name = "Divine Shield", rank = 1, spell = 6, how = "train" },
+    { level = 40, name = "Holy Light", rank = 4, spell = 7, how = "train" } }
+local function Has(...)
+    local set = {}
+    for _, id in ipairs({ ... }) do
+        set[id] = true
+    end
+    return function(id) return set[id] == true end
+end
+local learned = R.TrainerLearned(RANKS, Has(3, 4))
+Check("trainer: learned ranks, with the ones under them", learned[RANKS[1]] and learned[RANKS[2]] and learned[RANKS[3]]
+    and learned[RANKS[4]] and not learned[RANKS[5]] and not learned[RANKS[6]] and not learned[RANKS[7]])
+Check("trainer: what's left to train", R.TrainerStatus(RANKS, learned, 34) == "Your level: 34. 1 to train: Divine Shield."
+    and R.TrainerStatus(RANKS, R.TrainerLearned(RANKS, Has(1)), 34) == "Your level: 34. 3 to train, the first at level 6."
+    and R.TrainerStatus(RANKS, R.TrainerLearned(RANKS, Has(3, 6)), 34) == "Your level: 34. Nothing to train right now."
+    and R.TrainerStatus(RANKS, R.TrainerLearned(RANKS, Has(2, 6)), 34) == "Your level: 34. 1 to train: Holy Light, rank 3."
+    and R.TrainerStatus(RANKS, {}, 34) == "Your level: 34")
+Check("trainer: a learned row's name line", R.TrainerName(RANKS[3], true) == "Holy Light |cff888888Rank 3|r  "
+    .. R.DONE_MARK .. " |cff999999Learned|r")
 Check("trainer: name lines with rank and verdict", R.TrainerName(TRAINER[3]) == "Thunder Clap |cff888888Rank 2|r  |cff33dd33Train|r"
     and R.TrainerName(TRAINER[2]) == "Taunt  |cffffd100Class quest|r"
     and R.TrainerName(TRAINER[5]) == "Slam  |cff999999Skip|r"

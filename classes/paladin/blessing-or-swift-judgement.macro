@@ -1,12 +1,12 @@
 name: Blessing, or Swift Judgement in combat
-button: Blessing Swift
+button: Might or Taunt
 class: paladin
 races: any
 level: 4
 tree: protection
 use: leveling, dungeons
 status: untested
-about: Blessing of Might on your friend, else you. In a fight: Swift Judgement (a talent), a second taunt when Judgement waits.
+about: Blessing of Might on your friend, else you. In a fight: Swift Judgement (a talent), your emergency taunt when Judgement waits.
 ---
 #showtooltip Blessing of Might
 /cast [help,nodead][@player] Blessing of Might

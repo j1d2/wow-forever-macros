@@ -1121,7 +1121,7 @@ local function TrainerChecks()
     -- Level 12: it opens at the level 12 row, with the rows above it out of view.
     local trainerShown = P.ui.trainer:IsShown() and not P.ui.list:IsShown() and not P.ui.talents:IsShown()
         and not P.ui.keys:IsShown() and P.ui.trainerNote:IsShown() and not P.ui.talentNote:IsShown()
-        and P.ui.trainerLevel:GetText() == "Your level: 12"
+        and P.ui.trainerLevel:GetText() == "Your level: 12. 1 to train: Spell 12, rank 2."
         and P.ui.body:GetText():find("Click a spell", 1, true) ~= nil
     local opensAtLevel = P.state.trainerOffset == 2 and trows[1].level:GetText() == "12"
         and trows[1].name:GetText():find("Spell 12 |cff888888Rank 2|r", 1, true) ~= nil
@@ -1129,7 +1129,7 @@ local function TrainerChecks()
         and trows[1].alpha ~= ns.Trainer.LATER_ALPHA and trows[2].alpha == ns.Trainer.LATER_ALPHA
         and trows[3].name:GetText():find("Skip", 1, true) ~= nil
     ns.Trainer.Scroll(-100)
-    local topRows = trows[1].name:GetText():find("You start with it", 1, true) ~= nil
+    local topRows = trows[1].name:GetText():find("Learned", 1, true) ~= nil and trows[1].alpha == ns.Trainer.LATER_ALPHA
         and trows[2].name:GetText():find("Class quest", 1, true) ~= nil and trows[2].name:GetText():find("Rank", 1, true) == nil
         and trows[1].icon.texture ~= nil
     -- The talent's spell shows with the Protection build (it takes Shield Slam), not with Arms.
@@ -1146,7 +1146,7 @@ local function TrainerChecks()
         and lastRow.selected:IsShown()
     ns.Trainer.Scroll(-100)
     Click(trows[1])
-    local usedDetails = P.ui.body:GetText() == "Level 1: Heroic Strike\nYou start with it: Dump."
+    local usedDetails = P.ui.body:GetText() == "Level 1: Heroic Strike\nLearned: Dump."
         and P.ui.meta:GetText() == "Used by Key 3."
     Click(trows[2])
     local pickedProt = P.state.trainerSelected ~= nil
@@ -1175,7 +1175,15 @@ local function TrainerChecks()
     Fire("PLAYER_LEVEL_UP", 20)
     P.Refresh()
     local levelUp = P.state.trainerOffset == 6 and trows[1].level:GetText() == "20" and P.state.trainerSelected == nil
-        and P.ui.trainerLevel:GetText() == "Your level: 20"
+        and P.ui.trainerLevel:GetText() == "Your level: 20. 4 to train, the first at level 12."
+    -- Trained while it's open: the tick shows and the count goes down.
+    world.known["Spell 20"] = 5020
+    Fire("SPELLS_CHANGED")
+    local ticks = trows[1].name:GetText():find(ns.Rules.DONE_MARK .. " |cff999999Learned|r", 1, true) ~= nil
+        and trows[1].alpha == ns.Trainer.LATER_ALPHA
+        and P.ui.trainerLevel:GetText() == "Your level: 20. 3 to train, the first at level 12."
+    world.known["Spell 20"] = nil
+    Check("trainer: a spell just trained is ticked", ticks)
     -- Talents, then back to the list: each screen hides the others.
     Click(P.ui.menu[2])
     local swapped = P.ui.talents:IsShown() and not P.ui.trainer:IsShown() and not P.ui.trainerNote:IsShown()
@@ -1361,6 +1369,7 @@ local function TalentTickChecks()
     -- Playbook's window isn't made until it's first opened, but the game's talent window is there.
     Check("talent ticks: a point placed before Playbook was ever opened", (pcall(Fire, "TRAIT_NODE_CHANGED", 3)))
     ns.Data.talents = { warrior = { { slug = "prot", label = "Protection", steps = protSteps } } }
+    ns.Data.talentTrees = { warrior = { { "Arms", 777, "Outside" } } }
     -- Talent 1 1/1, Talent 2 1/2 (a node with two entries, the second picked), a node with no
     -- points, 2 points in a talent the plan never takes, and a node the game gives no spell.
     local nodes = {
@@ -1431,6 +1440,14 @@ local function TalentTickChecks()
         and rows[1].name:GetText() == "Talent 3 1/1  |cff888888Protection, total 5|r"
         and P.ui.talentStatus:GetText() == "Next: Talent 3.\nYou've spent 4 points.\n2 of them are outside this plan."
         and P.ui.talentStatus:IsShown()
+    -- The points outside the plan, by name: in the details box, and on the status line's tooltip.
+    local named = P.ui.meta:GetText():find("Outside this plan: ", 1, true) == 1
+        and P.ui.meta:GetText():find("Outside (Arms): 2", 1, true) ~= nil
+    P.ui.talentHover.scripts.OnEnter(P.ui.talentHover)
+    named = named and GameTooltip.shown and GameTooltip.lines[1] == "Points outside this plan"
+        and GameTooltip.lines[2] == "Outside (Arms): 2"
+    P.ui.talentHover.scripts.OnLeave(P.ui.talentHover)
+    Check("talents: points outside the plan are named", named and not GameTooltip.shown)
     ns.Talents.Scroll(-2)
     local ticked = rows[1].points:GetText() == ns.Rules.DONE_MARK and rows[1].alpha == ns.Talents.DONE_ALPHA
         and rows[1].name:GetText() == "Talent 1 1/1  |cff888888Protection, done|r"
@@ -1593,6 +1610,18 @@ local function RenameChecks()
     local keptName = Named("Mouseover Shield").body == taken.body and Named("Fade").body == "/cast Fade"
         and PlaybookCharDB.made["priest/shield"].name == "Mouseover Shield"
     Check("update: a renamed macro takes its new name, unless another macro has it", newName and keptName)
+
+    -- Only the name changed in the data: that's an Update too, unless another macro has the new name.
+    Login()
+    local bless = { key = "any/bless", button = "Might", body = "/cast B" }
+    world.character = { { name = "Old Might", body = "/cast B" } }
+    PlaybookCharDB.made["any/bless"] = { name = "Old Might", body = "/cast B" }
+    local renamed = P.OwnedFor(bless).state == "update"
+    P.Update(bless)
+    renamed = renamed and world.character[1].name == "Might" and P.OwnedFor(bless).state == "on"
+    world.character = { { name = "Old Might", body = "/cast B" }, { name = "Might", body = "/cast mine" } }
+    PlaybookCharDB.made["any/bless"] = { name = "Old Might", body = "/cast B" }
+    Check("update: a new name alone is an Update, not one another macro has", renamed and P.OwnedFor(bless).state == "on")
 
     -- The window open, and UPDATE_MACROS fired inside EditMacro: the refresh it runs must find the
     -- renamed macro as Playbook's, not forget it (seen in game: the row went off, and turning it on

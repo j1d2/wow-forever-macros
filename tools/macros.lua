@@ -2909,6 +2909,7 @@ function M.PlaybookTalentData(data, talentPlans)
         "-- scripts/macro_checks.sh docs.",
         "-- talents: per class, builds { slug, label, steps = { tree, name, spell, icon, from, to, max, first, why } }:",
         "--   a step raises a talent from one rank to another, first is its first point's number (classes/<class>/talents.txt)",
+        "-- talentTrees: per class, every talent { tree, spell, name } (data/talents/<class>.txt)",
         "local _, ns = ...",
         "ns = ns or {}",
         "ns.Data = ns.Data or {}",
@@ -2929,6 +2930,18 @@ function M.PlaybookTalentData(data, talentPlans)
                     lines[#lines + 1] = string.format("                why = %q },", step.why)
                 end
                 lines[#lines + 1] = "        } },"
+            end
+            lines[#lines + 1] = "    },"
+        end
+    end
+    lines[#lines + 1] = "}"
+    lines[#lines + 1] = "ns.Data.talentTrees = {"
+    for _, class in ipairs(data.classOrder) do
+        local plan = (talentPlans or {})[class]
+        if plan then
+            lines[#lines + 1] = string.format("    %s = {", class)
+            for _, talent in ipairs(plan.talentList or {}) do
+                lines[#lines + 1] = string.format("        { %q, %d, %q },", talent.treeName, talent.spell, talent.name)
             end
             lines[#lines + 1] = "    },"
         end
@@ -3118,7 +3131,7 @@ function M.TalentPlans(root, read, data, report)
             end
             if #problems == 0 then
                 -- Kept for the key plan check: a talent's spell on a key needs its build to take it.
-                plan.talentNames = {}
+                plan.talentNames, plan.talentList = {}, trees.list
                 for _, talent in pairs(trees.byName) do
                     plan.talentNames[talent.name] = true
                 end

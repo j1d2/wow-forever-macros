@@ -6,6 +6,17 @@ All notable changes to Playbook are listed here. The format follows
 
 ## [Unreleased]
 
+### Added
+
+- **Talents:** points outside the plan are now named, with their tree and how many, in the box under the list. Hover the line that counts them to see them all.
+- **Trainer:** spells you have get a tick, and the line at the top says how many are left to train at your level.
+
+### Changed
+
+- **Talents early:** with the Legacy talent Talented, a macro now gets its better version as soon as you have the talent, up to 5 levels sooner.
+- **Paladin:** the blessing buttons have clearer names: Might or Taunt, Might or Hammer and Might or Vigil. If you have one turned on, click Update to rename it.
+- **Paladin tank, How to Play:** Holy Shield comes first in a pack, Judgement has its own step, and Swift Judgement is now your emergency taunt for when an enemy gets to your healer.
+
 ## [0.6.0] - 2027-01-01
 
 The first release. Type `/pb` to open Playbook, or click its button on your screen.

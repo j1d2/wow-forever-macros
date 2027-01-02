@@ -84,7 +84,7 @@ Short steps for each role, in order. Playbook's How to Play screen shows the sam
 | --- | --- | --- |
 |  | Keep an aura on | Retribution Aura from 16: whatever hits your group gets hurt. Before that, Devotion Aura. It stays on until you change it. |
 |  | Blessing of Kings | From 20, for the tank and anyone you're not sure about: 10% more of every stat, for an hour. Healers can have Wisdom, from 14. |
-| G | Blessing Hammer | Blessing of Might, for you and friends who fight up close. Each friend can have only one blessing from you. |
+| G | Blessing of Might | For you and friends who fight up close: more attack power. Each friend can have only one blessing from you. |
 |  | Give the tank 3 seconds | Let the tank hit everything first. Hit early, and the enemies turn to you. |
 |  | Hit Skull | Attack the marked enemy, or the tank's target. That's the one the tank holds best. |
 
@@ -141,7 +141,7 @@ Short steps for each role, in order. Playbook's How to Play screen shows the sam
 | Key | What | How |
 | --- | --- | --- |
 |  | Keep an aura on | Retribution Aura from 16: it hurts whatever hits you. Before that, Devotion Aura. It stays on until you change it. |
-| G | Blessing Hammer | With no friend selected it's Blessing of Might on you, for an hour. Drinking a lot? Use Blessing of Wisdom, from 14. |
+| G | Blessing of Might | With no friend selected it goes on you, for an hour. Drinking a lot? Use Blessing of Wisdom, from 14. |
 | F | Seal of Command | A talent, from 20: put it on as you walk up. Until then, Seal of Righteousness. |
 
 **One enemy.** Seal up, main button when it's ready, and let your weapon do the rest.
@@ -205,7 +205,7 @@ Short steps for each role, in order. Playbook's How to Play screen shows the sam
 | F | Righteous Fury | From 10: 80% more threat, and more again from Holy damage. Threat keeps enemies on you. It lasts 30 minutes, so look often. |
 |  | Keep an aura on | Retribution Aura from 16: whatever hits your group gets hurt. Before that, Devotion Aura. It stays on until you change it. |
 |  | Blessing of Kings | From 20, for you and anyone you're not sure about: 10% more of every stat for an hour. Healers can have Wisdom, from 14. |
-| G | Blessing Swift | Blessing of Might, for friends who fight up close. Each friend can have only one blessing from you. |
+| G | Blessing of Might | For friends who fight up close: more attack power. Each friend can have only one blessing from you. |
 |  | Mark a target | Put Skull on the enemy that should die first: a healer or caster if there is one. The group hits that one. |
 | 3 | Seal of Fury | From 10, with your shield on, just before you go in. It lasts 30 seconds. With no seal up, Judgement is dark. |
 |  | Use a corner | Casters stay back and shoot. Step behind a corner, and they have to walk up to you. |
@@ -215,10 +215,10 @@ Short steps for each role, in order. Playbook's How to Play screen shows the sam
 | Key | What | How |
 | --- | --- | --- |
 | Q | Consecration | From 20, when they're all at your feet: Holy damage for 8 seconds, most of it to the first 4. It costs a lot of mana. |
-| 2 | Tank Main | Holy Strike and Judgement. Judgement makes that enemy attack you for 3 seconds, so Tab to one you could lose first. |
-| G | Swift Judgement | A talent: a second Judgement when the first isn't ready, so it taunts too, within 10 yards. 1 minute wait. |
+| 2 | Tank Main | Every time it's ready: Holy Shield first once you have it (a talent: block more, and each block hurts), then Holy Strike. |
+| 2 | Judgement | Also in Tank Main: it makes that enemy attack you for 3 seconds, within 10 yards. Tab to one you could lose first. |
 | 3 | Seal of Fury | Put it back when it runs out. Each of your hits also gives you a small shield that takes damage for you. |
-| 4 | Hammer of Justice | You can't interrupt (stop a spell with a hit), so stun the caster: 3 seconds, more later. 1 minute wait. |
+| 4 | Hammer of Justice | You can't interrupt (stop a spell with a hit), so stun a caster, or a loose enemy: 3 seconds, more later. 1 minute wait. |
 | E | Exorcism | From 20, only on Undead and Demons: a big Holy hit from up to 30 yards. Good for one that stays back. |
 |  | Watch the group | Look at who the enemies face, not only at your target. A loose one often runs to the healer. |
 
@@ -237,7 +237,7 @@ Short steps for each role, in order. Playbook's How to Play screen shows the sam
 | Key | What | How |
 | --- | --- | --- |
 | 2 | Tank Main | One left you? Select it, get within 10 yards, press: Judgement makes it attack you for 3 seconds. Then keep hitting it. |
-| 4 | Hammer of Justice | No Judgement ready? Stun the loose one, and stand next to it when it wakes up. |
+| G | Swift Judgement | A talent, for emergencies: Judgement isn't ready and one is on your healer? This taunts it too. 1 minute wait. |
 | Q | Consecration | Many loose ones at the healer? Go and stand there, and press it under them. |
 | 6 | Blessing of Protection | From 10: click the friend being hit, not yourself. Nothing physical hurts them for 6 seconds or more, but they can't attack. |
 | 5 | Bulwark | With the talent, before you're nearly dead. Until then it's Divine Protection: enemies leave you, so only as a last hope. |
@@ -260,7 +260,7 @@ Short steps for each role, in order. Playbook's How to Play screen shows the sam
 | Key | What | How |
 | --- | --- | --- |
 |  | Keep an aura on | Retribution Aura from 16: it hurts whatever hits you. Before that, Devotion Aura. It stays on until you change it. |
-| G | Blessing Swift | With no friend selected it's Blessing of Might on you, for an hour. Drinking a lot? Use Blessing of Wisdom, from 14. |
+| G | Blessing of Might | With no friend selected it goes on you, for an hour. Drinking a lot? Use Blessing of Wisdom, from 14. |
 | F | Righteous Fury | Alone, only with Improved Righteous Fury (a talent): then you take less damage while it's on. |
 | 3 | Seal of Fury | From 10: put it on as you walk up. With a shield on, each of your hits gives you a small shield that takes damage. |
 
@@ -323,7 +323,7 @@ Short steps for each role, in order. Playbook's How to Play screen shows the sam
 |  | Shield and one-hander | Blocks are how you live, and with Shield Specialization they give you mana. No shield, no farming. |
 | F | Righteous Fury | Once you have Improved Righteous Fury (a talent): you take less damage while it's on. It lasts 30 minutes. |
 |  | Retribution Aura | From 16: everything that hits you gets hurt. Hit too hard? Use Devotion Aura: more armor. |
-| G | Blessing Hammer | With no friend selected it's Blessing of Might on you. Drinking a lot? Use Blessing of Wisdom, from 14. |
+| G | Blessing of Might | With no friend selected it goes on you. Drinking a lot? Use Blessing of Wisdom, from 14. |
 | 3 | Seal of Fury | From 10, just before you go in: with a shield on, each of your hits gives you a small shield that takes damage. |
 
 **Bring them together.** Get them in front of you, then stand still.
@@ -371,7 +371,7 @@ Short steps for each role, in order. Playbook's How to Play screen shows the sam
 | F | Righteous Fury | From 10: 80% more threat, and more again from Holy damage. Threat keeps enemies on you. It lasts 30 minutes, so look often. |
 |  | Keep an aura on | Retribution Aura from 16: whatever hits your group gets hurt. Before that, Devotion Aura. It stays on until you change it. |
 |  | Blessing of Kings | From 20, for you and anyone you're not sure about: 10% more of every stat for an hour. Healers can have Wisdom, from 14. |
-| G | Blessing Hammer | Blessing of Might, for friends who fight up close. Each friend can have only one blessing from you. |
+| G | Blessing of Might | For friends who fight up close: more attack power. Each friend can have only one blessing from you. |
 |  | Mark a target | Put Skull on the enemy that should die first: a healer or caster if there is one. The group hits that one. |
 | 3 | Seal of Fury | From 10, with your shield on, just before you go in. It lasts 30 seconds. With no seal up, Judgement is dark. |
 |  | Use a corner | Casters stay back and shoot. Step behind a corner, and they have to walk up to you. |
@@ -381,9 +381,10 @@ Short steps for each role, in order. Playbook's How to Play screen shows the sam
 | Key | What | How |
 | --- | --- | --- |
 | Q | Consecration | From 20, when they're all at your feet: Holy damage for 8 seconds, most of it to the first 4. It costs a lot of mana. |
-| 2 | Tank Main | Holy Strike and Judgement. Judgement makes that enemy attack you for 3 seconds, so Tab to one you could lose first. |
+| 2 | Tank Main | Every time it's ready: Holy Shield first once you have it (a talent: block more, and each block hurts), then Holy Strike. |
+| 2 | Judgement | Also in Tank Main: it makes that enemy attack you for 3 seconds, within 10 yards. Tab to one you could lose first. |
 | 3 | Seal of Fury | Put it back when it runs out. Each of your hits also gives you a small shield that takes damage for you. |
-| 4 | Hammer of Justice | You can't interrupt (stop a spell with a hit), so stun the caster: 3 seconds, more later. 1 minute wait. |
+| 4 | Hammer of Justice | You can't interrupt (stop a spell with a hit), so stun a caster, or a loose enemy: 3 seconds, more later. 1 minute wait. |
 | E | Exorcism | From 20, only on Undead and Demons: a big Holy hit from up to 30 yards. Good for one that stays back. |
 |  | Watch the group | Look at who the enemies face, not only at your target. A loose one often runs to the healer. |
 
@@ -425,7 +426,7 @@ Short steps for each role, in order. Playbook's How to Play screen shows the sam
 | Key | What | How |
 | --- | --- | --- |
 |  | Keep an aura on | Retribution Aura from 16: it hurts whatever hits you. Before that, Devotion Aura. It stays on until you change it. |
-| G | Blessing Hammer | With no friend selected it's Blessing of Might on you, for an hour. Drinking a lot? Use Blessing of Wisdom, from 14. |
+| G | Blessing of Might | With no friend selected it goes on you, for an hour. Drinking a lot? Use Blessing of Wisdom, from 14. |
 | F | Righteous Fury | Alone, only with Improved Righteous Fury (a talent): then you take less damage while it's on. |
 | 3 | Seal of Fury | From 10: put it on as you walk up. With a shield on, each of your hits gives you a small shield that takes damage. |
 
@@ -486,7 +487,7 @@ Short steps for each role, in order. Playbook's How to Play screen shows the sam
 | --- | --- | --- |
 |  | Keep an aura on | Retribution Aura from 16: whatever hits your group gets hurt. Is the group dying a lot? Use Devotion Aura: more armor. |
 |  | Blessing of Kings | From 20, for the tank and anyone you're not sure about: 10% more of every stat, for an hour. For casters, Wisdom, from 14. |
-| G | Vigil | Before the fight it's Blessing of Might, for friends who fight up close. Each friend can have one blessing from you. |
+| G | Blessing of Might | Before the fight, for friends who fight up close. Each friend can have one blessing from you. |
 |  | Oath of Light | A talent, from about 37: on the tank. Your heals on the tank are bigger, for an hour. |
 |  | Select the tank | Click the tank's party frame once, and leave it selected. All your heal keys then go to the tank. |
 
@@ -507,7 +508,7 @@ Short steps for each role, in order. Playbook's How to Play screen shows the sam
 | --- | --- | --- |
 |  | Click who you heal | Click the hurt player's frame, heal, then click the tank's frame again. |
 | R | Flash of Light | From 20, for one friend at a time. Then go back to the tank. |
-| G | Vigil | From about 52, in a fight, it's Light's Vigil: put it on one friend, best just before everyone gets hurt. |
+| G | Might or Vigil | From about 52, in a fight, it's Light's Vigil: put it on one friend, best just before everyone gets hurt. |
 | E | Shock | On the friend with Light's Vigil, within 30 seconds: Holy Shock now heals their whole party. |
 | Q | Cleanse | From 8: takes a poison and a disease off a friend. From 42 it takes off magic too. |
 
@@ -540,7 +541,7 @@ Short steps for each role, in order. Playbook's How to Play screen shows the sam
 | Key | What | How |
 | --- | --- | --- |
 |  | Keep an aura on | Retribution Aura from 16: it hurts whatever hits you. Before that, Devotion Aura. It stays on until you change it. |
-| G | Vigil | With no friend selected it's Blessing of Might on you, for an hour. Drinking a lot? Use Blessing of Wisdom, from 14. |
+| G | Blessing of Might | With no friend selected it goes on you, for an hour. Drinking a lot? Use Blessing of Wisdom, from 14. |
 | 3 | Seal of Righteousness | Put it on as you walk up: more damage with every hit. It lasts 30 seconds. |
 
 **One enemy.** You fight with your weapon, and heal when you need to.
@@ -636,7 +637,7 @@ Spend your talent points in this order. Playbook's Talents screen shows the same
 | +1 | Templar's Bulwark 1/1 | 23 | Protection | An instant shield that absorbs as much damage as your full health for 8 seconds. |
 | +2 | Shield Specialization 2/2 | 25 | Protection | Your shield blocks 30% more, and a block gives back 4% of your mana (at most every 3 seconds). |
 | +2 | Toughness 2/5 | 27 | Protection | 4% more armor from your gear. |
-| +1 | Swift Judgement 1/1 | 28 | Protection | A second Judgement with its own cooldown: more damage and threat, and your seal stays up. |
+| +1 | Swift Judgement 1/1 | 28 | Protection | An emergency taunt: a second Judgement for when the first isn't ready. 1 minute wait. |
 | +3 | Improved Righteous Fury 3/3 | 31 | Protection | While Righteous Fury is on, you take 12% less damage from everything. |
 | +1 | Toughness 3/5 | 32 | Protection | 6% more armor from your gear in all. |
 | +1 | Holy Shield 1/1 | 33 | Protection | 30% more block for 10 seconds; each block hits the attacker with Holy damage and extra threat. |
@@ -687,7 +688,7 @@ Spend your talent points in this order. Playbook's Talents screen shows the same
 | +1 | Templar's Bulwark 1/1 | 11 | Protection | An instant shield that absorbs as much damage as your full health for 8 seconds. |
 | +2 | Shield Specialization 2/2 | 13 | Protection | Your shield blocks 30% more, and a block gives back 4% of your mana (at most every 3 seconds). |
 | +2 | Toughness 2/5 | 15 | Protection | 4% more armor from your gear. |
-| +1 | Swift Judgement 1/1 | 16 | Protection | A second Judgement with its own cooldown: more damage and threat, and your seal stays up. |
+| +1 | Swift Judgement 1/1 | 16 | Protection | An emergency taunt: a second Judgement for when the first isn't ready. 1 minute wait. |
 | +3 | Improved Righteous Fury 3/3 | 19 | Protection | While Righteous Fury is on, you take 12% less damage from everything. |
 | +1 | Toughness 3/5 | 20 | Protection | 6% more armor from your gear in all. |
 | +1 | Holy Shield 1/1 | 21 | Protection | 30% more block for 10 seconds; each block hits the attacker with Holy damage and extra threat. |
@@ -737,7 +738,7 @@ What to buy from your class trainer. Train buys every rank; skip leaves the spel
 | Devotion Aura | 1, 10, 20, 30, 40, 50, 60 | Skip | - | Armor for your party. Retribution Aura does more while you level; the first rank is plenty. |
 | Holy Light | 1, 6, 14, 22, 30, 38, 46, 54, 60 | Train | Key 1 (Holy Light) | Your big heal: top yourself up between pulls instead of eating. Each rank heals more. |
 | Seal of Righteousness | 1, 10, 18, 26, 34, 42, 50, 58 | Train | Key 3; Protection, Protection (group), Protection (aoe): - | Your seal until 20, and still the better one with a fast weapon or a shield. Each rank hits harder. |
-| Blessing of Might | 4, 12, 22, 32, 42, 52, 60 | Train | Key G (Blessing Hammer), Blessing; Protection, Protection (group): Key G (Blessing Swift), Blessing; Holy: Key G (Vigil), Blessing | More attack power for you or a melee friend for an hour. Each rank adds more. |
+| Blessing of Might | 4, 12, 22, 32, 42, 52, 60 | Train | Key G (Might or Hammer), Blessing; Protection, Protection (group): Key G (Might or Taunt), Blessing; Holy: Key G (Might or Vigil), Blessing | More attack power for you or a melee friend for an hour. Each rank adds more. |
 | Judgement | 4 | Train | Key 2 (Solo Main); Protection, Protection (group), Protection (aoe): Key 2 (Tank Main) | Unleashes your seal on the target without using it up. Use it every time it's ready. |
 | Divine Protection | 6, 18 | Train | Key 5 (Bubble); Protection, Protection (group), Protection (aoe): Key 5 (Bulwark) | Immune to all damage for a few seconds when a pull goes wrong; heal yourself while it lasts. |
 | Holy Strike | 6, 12, 20, 28, 36, 44, 52, 60 | Train | Key 2 (Solo Main); Protection, Protection (group), Protection (aoe): Key 2 (Tank Main) | New in Forever: an instant weapon strike with extra Holy damage. Use it every time it's ready. |
@@ -771,10 +772,10 @@ What to buy from your class trainer. Train buys every rank; skip leaves the spel
 | Holy Shock | 40, 48, 56 | Train (if your build takes the talent) | -; Holy: Key E (Shock) | Your Holy talent: each rank heals and hits harder. |
 | Holy Shield | 40, 50, 60 | Train (if your build takes the talent) | -; Protection, Protection (group), Protection (aoe): Key 2 (Tank Main) | Your Protection talent: each rank does more Holy damage on each block. |
 | Cleanse | 42 | Train | -; Holy: Key Q (Cleanse) | Removes a poison, a disease and a magic effect from a friend. The first rank does it all. |
-| Hammer of Wrath | 44, 52, 60 | Train | Key G (Blessing Hammer); Protection, Holy, Protection (group): - | Your finisher: a big Holy hit on a mob at 20% health or less. |
+| Hammer of Wrath | 44, 52, 60 | Train | Key G (Might or Hammer); Protection, Holy, Protection (group): - | Your finisher: a big Holy hit on a mob at 20% health or less. |
 | Blessing of Sacrifice | 46, 54 | Skip | - | Moves some of a friend's damage onto you. Rarely needed while leveling. |
 | Holy Wrath | 50, 60 | Skip (Protection, Protection (group), Protection (aoe): Train) | - | Hits only Undead and Demons around you. Consecration does the job on other packs. Protection, Protection (group), Protection (aoe): Hits every Undead and Demon around you: for packs of them while you tank. |
-| Light's Vigil | 50, 60 | Train (if your build takes the talent) | -; Holy: Key G (Vigil) | Your Holy capstone talent: each rank heals your party more. |
+| Light's Vigil | 50, 60 | Train (if your build takes the talent) | -; Holy: Key G (Might or Vigil) | Your Holy capstone talent: each rank heals your party more. |
 | Greater Blessing of Might | 52, 60 | Skip | - | Needs a reagent: a blessing for a whole raid. The single blessing does while leveling. |
 | Greater Blessing of Wisdom | 54, 60 | Skip | - | Needs a reagent: a blessing for a whole raid. The single blessing does while leveling. |
 | Greater Blessing of Kings | 60 | Skip | - | Needs a reagent: a blessing for a whole raid. The single blessing does while leveling. |
@@ -796,7 +797,7 @@ Level 4 and up, for leveling and dungeons. Name in game: Blessing. Not tested in
 
 Blessing of Might on your friend, else you. In a fight, from 44: Hammer of Wrath, once the enemy has 20% health or less.
 
-Level 4 and up, for leveling and dungeons. For the Retribution tree. Name in game: Blessing Hammer. Upgrades in place at level 44. Not tested in game yet.
+Level 4 and up, for leveling and dungeons. For the Retribution tree. Name in game: Might or Hammer. Upgrades in place at level 44. Not tested in game yet.
 
 ```text
 #showtooltip Blessing of Might
@@ -814,7 +815,7 @@ From level 44:
 
 Blessing of Might. In combat from 52: Light's Vigil on friend, enemy's target or you; then Shock on them heals their party.
 
-Level 4 and up, for leveling and dungeons. For the Holy tree. Name in game: Vigil. Upgrades in place at level 52. Not tested in game yet.
+Level 4 and up, for leveling and dungeons. For the Holy tree. Name in game: Might or Vigil. Upgrades in place at level 52. Not tested in game yet.
 
 ```text
 #showtooltip Blessing of Might
@@ -830,9 +831,9 @@ From level 52:
 
 ### Blessing, or Swift Judgement in combat
 
-Blessing of Might on your friend, else you. In a fight: Swift Judgement (a talent), a second taunt when Judgement waits.
+Blessing of Might on your friend, else you. In a fight: Swift Judgement (a talent), your emergency taunt when Judgement waits.
 
-Level 4 and up, for leveling and dungeons. For the Protection tree. Name in game: Blessing Swift. Upgrades in place at level 25. Not tested in game yet.
+Level 4 and up, for leveling and dungeons. For the Protection tree. Name in game: Might or Taunt. Upgrades in place at level 25. Not tested in game yet.
 
 ```text
 #showtooltip Blessing of Might

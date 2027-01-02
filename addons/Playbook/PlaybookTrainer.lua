@@ -1,6 +1,7 @@
 --- Playbook's Trainer screen: what to buy from the class trainer, one row per rank in level
 -- order, each with train or skip and why. It opens at the character's level, and ranks above it
--- are dimmed. Hover a row for the game's own tooltip of that rank. A talent's spell shows only
+-- are dimmed. Ranks the character has are ticked and dimmed, and the line over the list says what's left
+-- to train. Hover a row for the game's own tooltip of that rank. A talent's spell shows only
 -- when the character's talent build takes it. It only shows the list: Playbook never trains.
 -- The list comes from classes/<class>/trainer.txt, checked by tools/macros.lua.
 local _, ns = ...
@@ -10,9 +11,9 @@ local T = {}
 ns.Trainer = T
 
 T.NOTE = "What to buy from your class trainer, by level. The list opens at your level.\n\n"
-    .. "Train buys every rank; Skip leaves the spell.\n\nHover a spell to see the game's own tooltip for it."
+    .. "Train buys every rank; Skip leaves the spell. A tick means you have it.\n\nHover a spell to see the game's own tooltip for it."
 
--- How much a rank above the character's level is dimmed.
+-- How much a rank above the character's level, or one it has, is dimmed.
 T.LATER_ALPHA = 0.5
 
 local P, ui, state -- Playbook's module, frames and state, from T.Build
@@ -36,6 +37,13 @@ end
 function T.Icon(row)
     local texture = C_Spell.GetSpellTexture and C_Spell.GetSpellTexture(row.spell)
     return texture or P.IconFile(row.icon) or P.ICON
+end
+
+--- Whether the character has a rank of a spell.
+-- @param spell the rank's spell ID
+-- @return true when it does
+local function IsKnown(spell)
+    return C_SpellBook.IsSpellKnown(spell) == true
 end
 
 --- Move the list by some rows (negative moves up).
@@ -171,7 +179,8 @@ end
 
 --- Draw the details box for the selected row.
 -- @param rows the rows shown
-local function RenderDetails(rows)
+-- @param learned the ranks the character has, from R.TrainerLearned
+local function RenderDetails(rows, learned)
     local row = state.trainerSelected and rows[state.trainerSelected]
     if not row then
         ui.body:SetText("Click a spell to see why. Hover it for the game's tooltip.")
@@ -180,7 +189,7 @@ local function RenderDetails(rows)
     end
     local how = R.TRAINER_HOW[row.how] or R.TRAINER_HOW.skip
     ui.body:SetText(string.format("Level %d: %s%s\n%s: %s", row.level, row.name,
-        row.rank > 1 and string.format(", rank %d", row.rank) or "", how.label, row.why))
+        row.rank > 1 and string.format(", rank %d", row.rank) or "", learned[row] and "Learned" or how.label, row.why))
     ui.meta:SetText(row.uses ~= "" and "Used by " .. row.uses .. "." or "")
 end
 
@@ -204,7 +213,8 @@ function T.Render()
         state.trainerSelected, state.trainerCount = nil, total
     end
     state.trainerOffset = math.max(0, math.min(state.trainerOffset, total - P.ROW_COUNT))
-    ui.trainerLevel:SetText(string.format("Your level: %d", level))
+    local learned = R.TrainerLearned(rows, IsKnown)
+    ui.trainerLevel:SetText(R.TrainerStatus(rows, learned, level))
     for i, frame in ipairs(ui.trainerRows) do
         local index = state.trainerOffset + i
         local row = rows[index]
@@ -213,14 +223,14 @@ function T.Render()
         if row then
             frame.level:SetText(tostring(row.level))
             frame.icon:SetTexture(T.Icon(row))
-            frame.name:SetText(R.TrainerName(row))
+            frame.name:SetText(R.TrainerName(row, learned[row]))
             frame.why:SetText(row.why)
             frame.selected:SetShown(state.trainerSelected == index)
-            frame:SetAlpha(row.level > level and T.LATER_ALPHA or 1)
+            frame:SetAlpha((row.level > level or learned[row]) and T.LATER_ALPHA or 1)
         end
     end
     SetScroll(total)
-    RenderDetails(rows)
+    RenderDetails(rows, learned)
 end
 
 return T

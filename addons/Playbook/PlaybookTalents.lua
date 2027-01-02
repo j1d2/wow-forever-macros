@@ -141,6 +141,29 @@ function T.Icon(step)
     return texture or P.IconFile(step.icon) or P.ICON
 end
 
+--- The class's talents and their trees, to say where a point outside the plan is.
+-- @return list of { tree, spell, name }, or nil
+local function Trees()
+    return state.who and state.data and (state.data.talentTrees or {})[state.who.class]
+end
+
+--- The status line's tooltip: every talent with points outside the plan. None when there are none.
+-- @param frame the frame over the status line
+function T.ShowOutside(frame)
+    local build = T.Current()
+    local lines = build and R.OutsideLines(R.TalentProgress(build.steps, (T.ReadGame())), Trees()) or {}
+    if #lines == 0 then
+        return
+    end
+    GameTooltip:SetOwner(frame, "ANCHOR_RIGHT")
+    GameTooltip:AddLine("Points outside this plan")
+    for _, line in ipairs(lines) do
+        GameTooltip:AddLine(line, 1, 1, 1, true)
+    end
+    GameTooltip:AddLine("Not wrong, just not in this build. Another build may fit your points better.", 0.4, 0.8, 1, true)
+    GameTooltip:Show()
+end
+
 --- Move the list by some rows (negative moves up).
 -- @param rows how many
 function T.Scroll(rows)
@@ -266,6 +289,15 @@ function T.Build(playbook, frame)
     ui.talentStatus:SetWidth(P.WIDTH - P.PANE_LEFT - 4 - 40 - 6 - 260 - 12 - 16)
     ui.talentStatus:SetJustifyH("LEFT")
 
+    local hover = CreateFrame("Frame", nil, frame) -- a text can't be hovered, so a frame over it is
+    hover:SetAllPoints(ui.talentStatus)
+    hover:EnableMouse(true)
+    hover:SetScript("OnEnter", T.ShowOutside)
+    hover:SetScript("OnLeave", function()
+        GameTooltip:Hide()
+    end)
+    ui.talentHover = hover
+
     ui.talentNote = frame:CreateFontString(nil, "OVERLAY", "GameFontHighlightSmall")
     ui.talentNote:SetPoint("TOPLEFT", frame, "TOPLEFT", 16, -(62 + P.MENU_ROW * P.MENU_COUNT + 12))
     ui.talentNote:SetWidth(P.MENU_WIDTH - 8)
@@ -277,7 +309,7 @@ end
 --- The screen's frames, for showing or hiding them together.
 -- @return list of frames
 local function Frames()
-    return { ui.talents, ui.buildLabel, ui.buildDrop, ui.talentNote, ui.talentStatus }
+    return { ui.talents, ui.buildLabel, ui.buildDrop, ui.talentNote, ui.talentStatus, ui.talentHover }
 end
 
 --- Hide the screen (another menu line is picked).
@@ -307,7 +339,7 @@ local function RenderDetails(build, progress)
     local step = state.talentSelected and build.steps[state.talentSelected]
     if not step then
         ui.body:SetText("Click a talent to see why it's in the plan. Hover it for the game's tooltip.")
-        ui.meta:SetText("")
+        ui.meta:SetText(R.OutsideText(progress, Trees()))
         return
     end
     local mine = progress and progress.steps[state.talentSelected]

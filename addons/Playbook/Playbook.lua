@@ -84,6 +84,14 @@ function P.Known(name, how)
     return C_SpellBook.FindSpellBookSlotForSpell(name, true, true, false, true) ~= nil
 end
 
+--- The name a macro should have now: the data's, unless another macro has it.
+-- @param macro a data macro
+-- @param names every macro name in the game, from P.ReadMacros
+-- @return the name, or nil when it's taken
+local function WantedName(macro, names)
+    return not R.NameInUse(macro.button, names) and macro.button or nil
+end
+
 --- Who is playing: class, race, level, and the spell check.
 -- @return the who table, or nil for a class Playbook has no data for
 function P.Who()
@@ -105,9 +113,9 @@ function P.Refresh()
         return
     end
     local who = P.Who()
-    local macros, _, count, total = P.ReadMacros()
+    local macros, names, count, total = P.ReadMacros()
     local function OwnedFor(macro)
-        local owned = R.Owned(charDB.made[macro.key], macros, macro.body, P.MacroIcon(macro))
+        local owned = R.Owned(charDB.made[macro.key], macros, macro.body, P.MacroIcon(macro), WantedName(macro, names))
         if owned == nil and total > 0 then
             -- Deleted in the macro window: forget it, so a macro the player later gives that
             -- name is never taken for Playbook's. Not while the game reports no macros at all,
@@ -382,8 +390,8 @@ end
 -- @param macro a data macro
 -- @return the R.Owned result, or nil
 local function Resolve(macro)
-    local macros = P.ReadMacros()
-    return R.Owned(charDB.made[macro.key], macros, macro.body, P.MacroIcon(macro))
+    local macros, names = P.ReadMacros()
+    return R.Owned(charDB.made[macro.key], macros, macro.body, P.MacroIcon(macro), WantedName(macro, names))
 end
 P.OwnedFor = Resolve
 

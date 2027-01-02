@@ -446,7 +446,7 @@ local steps = {
     paladin = {
         { kind = "do", name = "Keep an aura on", races = { }, text = "Retribution Aura from 16: whatever hits your group gets hurt. Before that, Devotion Aura. It stays on until you change it." }, -- 1
         { kind = "spell", name = "Blessing of Kings", races = { }, text = "From 20, for the tank and anyone you're not sure about: 10% more of every stat, for an hour. Healers can have Wisdom, from 14." }, -- 2
-        { kind = "macro", name = "paladin/blessing-or-hammer", races = { }, text = "Blessing of Might, for you and friends who fight up close. Each friend can have only one blessing from you." }, -- 3
+        { kind = "spell", name = "Blessing of Might", races = { }, text = "For you and friends who fight up close: more attack power. Each friend can have only one blessing from you." }, -- 3
         { kind = "do", name = "Give the tank 3 seconds", races = { }, text = "Let the tank hit everything first. Hit early, and the enemies turn to you." }, -- 4
         { kind = "do", name = "Hit Skull", races = { }, text = "Attack the marked enemy, or the tank's target. That's the one the tank holds best." }, -- 5
         { kind = "spell", name = "Seal of the Crusader", races = { }, text = "A boss: use it first, and press Solo Main once. The boss takes more Holy damage. Then put your usual seal on." }, -- 6
@@ -471,7 +471,7 @@ local steps = {
         { kind = "do", name = "Drink", races = { }, text = "Whenever you're not near full. Say so in chat, and the tank will wait." }, -- 25
         { kind = "spell", name = "Cannibalize", races = { "undead" }, text = "Next to a dead humanoid or undead: 10 seconds, and it brings back health and mana. 2 minute wait." }, -- 26
         { kind = "do", name = "Keep an aura on", races = { }, text = "Retribution Aura from 16: it hurts whatever hits you. Before that, Devotion Aura. It stays on until you change it." }, -- 27
-        { kind = "macro", name = "paladin/blessing-or-hammer", races = { }, text = "With no friend selected it's Blessing of Might on you, for an hour. Drinking a lot? Use Blessing of Wisdom, from 14." }, -- 28
+        { kind = "spell", name = "Blessing of Might", races = { }, text = "With no friend selected it goes on you, for an hour. Drinking a lot? Use Blessing of Wisdom, from 14." }, -- 28
         { kind = "spell", name = "Seal of Command", races = { }, text = "A talent, from 20: put it on as you walk up. Until then, Seal of Righteousness." }, -- 29
         { kind = "spell", name = "Seal of Command", races = { }, text = "A talent, from 20. Get the slowest two-hander you can find: slow, big hits work best with it." }, -- 30
         { kind = "spell", name = "Hammer of Justice", races = { }, text = "With Seal of Command up, stun first: Judgement then hits twice as hard. 1 minute wait." }, -- 31
@@ -500,15 +500,15 @@ local steps = {
         { kind = "do", name = "Run early", races = { }, text = "Run back the way you came, where the enemies are dead already. Not deeper in." }, -- 54
         { kind = "spell", name = "Righteous Fury", races = { }, text = "From 10: 80% more threat, and more again from Holy damage. Threat keeps enemies on you. It lasts 30 minutes, so look often." }, -- 55
         { kind = "spell", name = "Blessing of Kings", races = { }, text = "From 20, for you and anyone you're not sure about: 10% more of every stat for an hour. Healers can have Wisdom, from 14." }, -- 56
-        { kind = "macro", name = "paladin/blessing-or-swift-judgement", races = { }, text = "Blessing of Might, for friends who fight up close. Each friend can have only one blessing from you." }, -- 57
+        { kind = "spell", name = "Blessing of Might", races = { }, text = "For friends who fight up close: more attack power. Each friend can have only one blessing from you." }, -- 57
         { kind = "do", name = "Mark a target", races = { }, text = "Put Skull on the enemy that should die first: a healer or caster if there is one. The group hits that one." }, -- 58
         { kind = "spell", name = "Seal of Fury", races = { }, text = "From 10, with your shield on, just before you go in. It lasts 30 seconds. With no seal up, Judgement is dark." }, -- 59
         { kind = "do", name = "Use a corner", races = { }, text = "Casters stay back and shoot. Step behind a corner, and they have to walk up to you." }, -- 60
         { kind = "spell", name = "Consecration", races = { }, text = "From 20, when they're all at your feet: Holy damage for 8 seconds, most of it to the first 4. It costs a lot of mana." }, -- 61
-        { kind = "macro", name = "paladin/tank-main", races = { }, text = "Holy Strike and Judgement. Judgement makes that enemy attack you for 3 seconds, so Tab to one you could lose first." }, -- 62
-        { kind = "spell", name = "Swift Judgement", races = { }, text = "A talent: a second Judgement when the first isn't ready, so it taunts too, within 10 yards. 1 minute wait." }, -- 63
+        { kind = "macro", name = "paladin/tank-main", races = { }, text = "Every time it's ready: Holy Shield first once you have it (a talent: block more, and each block hurts), then Holy Strike." }, -- 62
+        { kind = "spell", name = "Judgement", races = { }, text = "Also in Tank Main: it makes that enemy attack you for 3 seconds, within 10 yards. Tab to one you could lose first." }, -- 63
         { kind = "spell", name = "Seal of Fury", races = { }, text = "Put it back when it runs out. Each of your hits also gives you a small shield that takes damage for you." }, -- 64
-        { kind = "spell", name = "Hammer of Justice", races = { }, text = "You can't interrupt (stop a spell with a hit), so stun the caster: 3 seconds, more later. 1 minute wait." }, -- 65
+        { kind = "spell", name = "Hammer of Justice", races = { }, text = "You can't interrupt (stop a spell with a hit), so stun a caster, or a loose enemy: 3 seconds, more later. 1 minute wait." }, -- 65
         { kind = "spell", name = "Exorcism", races = { }, text = "From 20, only on Undead and Demons: a big Holy hit from up to 30 yards. Good for one that stays back." }, -- 66
         { kind = "do", name = "Watch the group", races = { }, text = "Look at who the enemies face, not only at your target. A loose one often runs to the healer." }, -- 67
         { kind = "spell", name = "Seal of Fury", races = { }, text = "Keep it up the whole fight. Judgement doesn't use it up, so you only press it every 30 seconds." }, -- 68
@@ -517,7 +517,7 @@ local steps = {
         { kind = "macro", name = "paladin/bulwark", races = { }, text = "With the talent, just before the big hits: for 8 seconds it takes as much damage as your full health. 5 minute wait." }, -- 71
         { kind = "do", name = "Turn it around", races = { }, text = "Face the boss away from the group. Some hit everyone in front of them." }, -- 72
         { kind = "macro", name = "paladin/tank-main", races = { }, text = "One left you? Select it, get within 10 yards, press: Judgement makes it attack you for 3 seconds. Then keep hitting it." }, -- 73
-        { kind = "spell", name = "Hammer of Justice", races = { }, text = "No Judgement ready? Stun the loose one, and stand next to it when it wakes up." }, -- 74
+        { kind = "spell", name = "Swift Judgement", races = { }, text = "A talent, for emergencies: Judgement isn't ready and one is on your healer? This taunts it too. 1 minute wait." }, -- 74
         { kind = "spell", name = "Consecration", races = { }, text = "Many loose ones at the healer? Go and stand there, and press it under them." }, -- 75
         { kind = "spell", name = "Blessing of Protection", races = { }, text = "From 10: click the friend being hit, not yourself. Nothing physical hurts them for 6 seconds or more, but they can't attack." }, -- 76
         { kind = "macro", name = "paladin/bulwark", races = { }, text = "With the talent, before you're nearly dead. Until then it's Divine Protection: enemies leave you, so only as a last hope." }, -- 77
@@ -526,83 +526,81 @@ local steps = {
         { kind = "do", name = "Drink first", races = { }, text = "Your mana is your threat. Below about half? Say so in chat, and drink before you pull." }, -- 80
         { kind = "macro", name = "paladin/flash-of-light", races = { }, text = "From 20: a cheap heal for you or a friend while the healer drinks. Then drink too." }, -- 81
         { kind = "spell", name = "Righteous Fury", races = { }, text = "Look if it's still on: it ends after 30 minutes. Without it, enemies leave you for the others." }, -- 82
-        { kind = "macro", name = "paladin/blessing-or-swift-judgement", races = { }, text = "With no friend selected it's Blessing of Might on you, for an hour. Drinking a lot? Use Blessing of Wisdom, from 14." }, -- 83
-        { kind = "spell", name = "Righteous Fury", races = { }, text = "Alone, only with Improved Righteous Fury (a talent): then you take less damage while it's on." }, -- 84
-        { kind = "spell", name = "Seal of Fury", races = { }, text = "From 10: put it on as you walk up. With a shield on, each of your hits gives you a small shield that takes damage." }, -- 85
-        { kind = "macro", name = "paladin/tank-main", races = { }, text = "Holy Strike and Judgement, whenever they're ready. Once you have Holy Shield, that's the first press, so press again." }, -- 86
-        { kind = "spell", name = "Seal of Fury", races = { }, text = "Keep it up. Judgement doesn't use it up. With no seal, Judgement is dark." }, -- 87
-        { kind = "do", name = "Shield or two-hander?", races = { }, text = "Until about 20, a two-hander kills faster. After that use a one-hander and shield: you can fight more at once." }, -- 88
-        { kind = "do", name = "Press, then wait", races = { }, text = "Your mana starts to come back 5 seconds after your last spell. So use things close together, then only swing." }, -- 89
-        { kind = "spell", name = "Consecration", races = { }, text = "From 20, when they're all next to you. The first 4 take the most damage. Leave it out when you're low on mana." }, -- 90
-        { kind = "macro", name = "paladin/tank-main", races = { }, text = "Keep pressing it. Once you have Holy Shield it adds that: more blocks, and each one hurts the enemy you block." }, -- 91
-        { kind = "spell", name = "Seal of Fury", races = { }, text = "Keep it up: small shields for you with every hit." }, -- 92
-        { kind = "do", name = "Up to 4, up close", races = { }, text = "With Shield Specialization your blocks give you mana, so pick enemies that hit you. Casters give you no blocks." }, -- 93
-        { kind = "macro", name = "paladin/flash-of-light", races = { }, text = "From 20: a quick heal for you when they've taken a bit off." }, -- 94
-        { kind = "macro", name = "paladin/bulwark", races = { }, text = "With the talent: takes as much damage as your full health, for 8 seconds. Keep hitting. Until then, heal up inside it." }, -- 95
-        { kind = "macro", name = "paladin/bulwark", races = { }, text = "Run while it holds: 8 seconds with the talent. Until then it's 6 or 8 seconds when nothing can hurt you." }, -- 96
-        { kind = "do", name = "Up close only", races = { }, text = "Casters and shooters stay out of your circle, and you can't block a spell. Leave them, or kill them alone first." }, -- 97
-        { kind = "do", name = "Shield and one-hander", races = { }, text = "Blocks are how you live, and with Shield Specialization they give you mana. No shield, no farming." }, -- 98
-        { kind = "spell", name = "Righteous Fury", races = { }, text = "Once you have Improved Righteous Fury (a talent): you take less damage while it's on. It lasts 30 minutes." }, -- 99
-        { kind = "do", name = "Retribution Aura", races = { }, text = "From 16: everything that hits you gets hurt. Hit too hard? Use Devotion Aura: more armor." }, -- 100
-        { kind = "macro", name = "paladin/blessing-or-hammer", races = { }, text = "With no friend selected it's Blessing of Might on you. Drinking a lot? Use Blessing of Wisdom, from 14." }, -- 101
-        { kind = "spell", name = "Seal of Fury", races = { }, text = "From 10, just before you go in: with a shield on, each of your hits gives you a small shield that takes damage." }, -- 102
-        { kind = "do", name = "One more, then back up", races = { }, text = "Hit the one on the outside, pick up the next, and walk backward until all of them are in front of you." }, -- 103
-        { kind = "do", name = "Never turn your back", races = { }, text = "You can't block, parry or dodge what's behind you. Look at them, even while you move." }, -- 104
-        { kind = "do", name = "Start with two", races = { }, text = "Healthy and with mana left at the end? Take one more next time. Most of what you do works on up to 4." }, -- 105
-        { kind = "spell", name = "Consecration", races = { }, text = "From 20, when the last one is in and you stand still. The first 4 take the most. Again only if they'll live through it." }, -- 106
-        { kind = "macro", name = "paladin/tank-main", races = { }, text = "Again and again: Holy Strike and Judgement. Once you have Holy Shield, that comes first: each block hurts the enemy." }, -- 107
-        { kind = "spell", name = "Seal of Fury", races = { }, text = "Back on when it runs out, every 30 seconds." }, -- 108
-        { kind = "spell", name = "Hammer of Justice", races = { }, text = "On one that runs away, before it brings friends. Or for a heal that nobody slows. 1 minute wait." }, -- 109
-        { kind = "do", name = "Only one left? Just swing", races = { }, text = "No more Consecration for a single one. Keep that mana for a heal." }, -- 110
-        { kind = "macro", name = "paladin/bulwark", races = { }, text = "With the talent: takes as much damage as your full health, for 8 seconds. 5 minute wait, or 4 with Sacred Duty." }, -- 111
-        { kind = "macro", name = "paladin/holy-light", races = { }, text = "Your big heal, 2.5 seconds. Cast it while Bulwark takes the hits for you." }, -- 112
-        { kind = "spell", name = "Lay on Hands", races = { }, text = "From 10, last of all: fills your health, and takes the mana you have left. 20 minute wait." }, -- 113
-        { kind = "do", name = "Or run early", races = { }, text = "Back the way you came, where they're dead already. You run faster with Pursuit of Justice, a talent." }, -- 114
-        { kind = "macro", name = "paladin/flash-of-light", races = { }, text = "From 20: heal yourself with the mana you have left, then drink it back." }, -- 115
-        { kind = "do", name = "A full drink each time?", races = { }, text = "Then take fewer, or use Consecration once. Healthy but out of mana means too much Consecration." }, -- 116
-        { kind = "do", name = "Look at your shield", races = { }, text = "Blocks wear it out fast. Repair before you start, or carry a second one." }, -- 117
-        { kind = "do", name = "Green names? Move on", races = { }, text = "When their names turn green, they give less experience. Find the next place at your level." }, -- 118
-        { kind = "macro", name = "paladin/blessing-or-hammer", races = { }, text = "Blessing of Might, for friends who fight up close. Each friend can have only one blessing from you." }, -- 119
-        { kind = "do", name = "Keep an aura on", races = { }, text = "Retribution Aura from 16: whatever hits your group gets hurt. Is the group dying a lot? Use Devotion Aura: more armor." }, -- 120
-        { kind = "spell", name = "Blessing of Kings", races = { }, text = "From 20, for the tank and anyone you're not sure about: 10% more of every stat, for an hour. For casters, Wisdom, from 14." }, -- 121
-        { kind = "macro", name = "paladin/blessing-or-vigil", races = { }, text = "Before the fight it's Blessing of Might, for friends who fight up close. Each friend can have one blessing from you." }, -- 122
-        { kind = "spell", name = "Oath of Light", races = { }, text = "A talent, from about 37: on the tank. Your heals on the tank are bigger, for an hour." }, -- 123
-        { kind = "do", name = "Select the tank", races = { }, text = "Click the tank's party frame once, and leave it selected. All your heal keys then go to the tank." }, -- 124
-        { kind = "macro", name = "paladin/flash-of-light", races = { }, text = "From 20, your main heal: small, quick and cheap. Cast it again and again." }, -- 125
-        { kind = "macro", name = "paladin/holy-light", races = { }, text = "Your only heal until 20. After that, for big damage: a lot of health, but slow and expensive, so start early." }, -- 126
-        { kind = "do", name = "A fast Holy Light", races = { }, text = "From about 40, a crit from Flash of Light makes Holy Light 1 second faster, for 15 seconds. That's the time to use it." }, -- 127
-        { kind = "macro", name = "paladin/exorcism-then-holy-shock", races = { }, text = "From about 42 it's Holy Shock: heals at once, but costs a lot. When a slower heal would be too late." }, -- 128
-        { kind = "spell", name = "Divine Favor", races = { }, text = "A talent, from about 38: your next heal is a sure crit. Then Holy Light. 2 minute wait." }, -- 129
-        { kind = "do", name = "Stop a heal you don't need", races = { }, text = "Is the tank full before your cast ends? Take a step: the cast stops, and you keep the mana." }, -- 130
-        { kind = "do", name = "Click who you heal", races = { }, text = "Click the hurt player's frame, heal, then click the tank's frame again." }, -- 131
-        { kind = "macro", name = "paladin/flash-of-light", races = { }, text = "From 20, for one friend at a time. Then go back to the tank." }, -- 132
-        { kind = "macro", name = "paladin/blessing-or-vigil", races = { }, text = "From about 52, in a fight, it's Light's Vigil: put it on one friend, best just before everyone gets hurt." }, -- 133
-        { kind = "macro", name = "paladin/exorcism-then-holy-shock", races = { }, text = "On the friend with Light's Vigil, within 30 seconds: Holy Shock now heals their whole party." }, -- 134
-        { kind = "macro", name = "paladin/cleanse", races = { }, text = "From 8: takes a poison and a disease off a friend. From 42 it takes off magic too." }, -- 135
-        { kind = "do", name = "Stop casting for 5 seconds", races = { }, text = "That's when all your mana starts to come back. From about 16 a talent lets 30% of it come back while you cast, too." }, -- 136
-        { kind = "macro", name = "paladin/seal-of-light-then-wisdom", races = { }, text = "From 30, then select the enemy and press Solo Main. Hits on it can heal your friends, or give mana from 38." }, -- 137
-        { kind = "macro", name = "paladin/solo-main", races = { }, text = "With that seal up, once, within 10 yards: its Judgement stays on the enemy for 40 seconds, and your own swings keep it there." }, -- 138
-        { kind = "do", name = "Drink between pulls", races = { }, text = "Whenever you're not near full. Say so in chat, and the tank will wait. Fill your bags with water before you go in." }, -- 139
-        { kind = "spell", name = "Redemption", races = { }, text = "From a class quest at 12: brings a dead friend back, but only after the fight." }, -- 140
-        { kind = "do", name = "Walk to the tank", races = { }, text = "An enemy on you? Bring it to the tank. If you run away, the tank can't reach it." }, -- 141
-        { kind = "spell", name = "Hammer of Justice", races = { }, text = "From 8: stuns the enemy on you, so you can finish a heal. It also stops a dangerous spell. 1 minute wait." }, -- 142
-        { kind = "macro", name = "paladin/bubble", races = { }, text = "Nothing can hurt you for 6 to 8 seconds, or 10 to 12 from 34, and you can still heal. Enemies on you go to someone else." }, -- 143
-        { kind = "do", name = "Who to save first", races = { }, text = "The tank, then yourself, then the others. With no tank or no healer, everyone dies." }, -- 144
-        { kind = "spell", name = "Lay on Hands", races = { }, text = "From 10, when your mana is gone and the tank is dying: a huge heal at once. 20 minute wait." }, -- 145
-        { kind = "macro", name = "paladin/blessing-or-vigil", races = { }, text = "With no friend selected it's Blessing of Might on you, for an hour. Drinking a lot? Use Blessing of Wisdom, from 14." }, -- 146
-        { kind = "spell", name = "Seal of Righteousness", races = { }, text = "Put it on as you walk up: more damage with every hit. It lasts 30 seconds." }, -- 147
-        { kind = "macro", name = "paladin/solo-main", races = { }, text = "Holy Strike and Judgement, whenever they're ready. With no seal up, Judgement is dark." }, -- 148
-        { kind = "macro", name = "paladin/seal-of-light-then-wisdom", races = { }, text = "From 30, instead of your damage seal: your hits can heal you. From 38 it's Wisdom: they can give you mana." }, -- 149
-        { kind = "macro", name = "paladin/exorcism-then-holy-shock", races = { }, text = "From 20 it's Exorcism: only Undead and Demons. From about 42 it's Holy Shock: heals you at once." }, -- 150
-        { kind = "spell", name = "Hammer of Justice", races = { }, text = "Losing health? Stun it for 3 seconds. That's time for one Holy Light that nothing slows down." }, -- 151
-        { kind = "macro", name = "paladin/holy-light", races = { }, text = "Right after the stun. It takes 2.5 seconds. With an enemy hitting you, it heals you." }, -- 152
-        { kind = "spell", name = "Hammer of Justice", races = { }, text = "Stun one, and heal or hit the other in that time. 1 minute wait." }, -- 153
-        { kind = "macro", name = "paladin/flash-of-light", races = { }, text = "From 20: takes 1.5 seconds, so it's easier to finish while they hit you. Use it early." }, -- 154
-        { kind = "macro", name = "paladin/seal-of-light-then-wisdom", races = { }, text = "A long fight: from 30 your hits can heal you, from 38 they can give you mana." }, -- 155
-        { kind = "spell", name = "Consecration", races = { }, text = "From 20, for 3 or more, with plenty of mana: Holy damage to all around you for 8 seconds." }, -- 156
-        { kind = "macro", name = "paladin/bubble", races = { }, text = "Too many? Press it and heal to full inside. From 34 it's 10 to 12 seconds. 5 minute wait." }, -- 157
-        { kind = "macro", name = "paladin/holy-light", races = { }, text = "While it's stunned, or inside your bubble. From about 14 your talent also helps: hits often don't slow it." }, -- 158
-        { kind = "macro", name = "paladin/exorcism-then-holy-shock", races = { }, text = "From about 42 it's Holy Shock: heals you at once, even while you run." }, -- 159
+        { kind = "spell", name = "Righteous Fury", races = { }, text = "Alone, only with Improved Righteous Fury (a talent): then you take less damage while it's on." }, -- 83
+        { kind = "spell", name = "Seal of Fury", races = { }, text = "From 10: put it on as you walk up. With a shield on, each of your hits gives you a small shield that takes damage." }, -- 84
+        { kind = "macro", name = "paladin/tank-main", races = { }, text = "Holy Strike and Judgement, whenever they're ready. Once you have Holy Shield, that's the first press, so press again." }, -- 85
+        { kind = "spell", name = "Seal of Fury", races = { }, text = "Keep it up. Judgement doesn't use it up. With no seal, Judgement is dark." }, -- 86
+        { kind = "do", name = "Shield or two-hander?", races = { }, text = "Until about 20, a two-hander kills faster. After that use a one-hander and shield: you can fight more at once." }, -- 87
+        { kind = "do", name = "Press, then wait", races = { }, text = "Your mana starts to come back 5 seconds after your last spell. So use things close together, then only swing." }, -- 88
+        { kind = "spell", name = "Consecration", races = { }, text = "From 20, when they're all next to you. The first 4 take the most damage. Leave it out when you're low on mana." }, -- 89
+        { kind = "macro", name = "paladin/tank-main", races = { }, text = "Keep pressing it. Once you have Holy Shield it adds that: more blocks, and each one hurts the enemy you block." }, -- 90
+        { kind = "spell", name = "Seal of Fury", races = { }, text = "Keep it up: small shields for you with every hit." }, -- 91
+        { kind = "do", name = "Up to 4, up close", races = { }, text = "With Shield Specialization your blocks give you mana, so pick enemies that hit you. Casters give you no blocks." }, -- 92
+        { kind = "macro", name = "paladin/flash-of-light", races = { }, text = "From 20: a quick heal for you when they've taken a bit off." }, -- 93
+        { kind = "macro", name = "paladin/bulwark", races = { }, text = "With the talent: takes as much damage as your full health, for 8 seconds. Keep hitting. Until then, heal up inside it." }, -- 94
+        { kind = "macro", name = "paladin/bulwark", races = { }, text = "Run while it holds: 8 seconds with the talent. Until then it's 6 or 8 seconds when nothing can hurt you." }, -- 95
+        { kind = "do", name = "Up close only", races = { }, text = "Casters and shooters stay out of your circle, and you can't block a spell. Leave them, or kill them alone first." }, -- 96
+        { kind = "do", name = "Shield and one-hander", races = { }, text = "Blocks are how you live, and with Shield Specialization they give you mana. No shield, no farming." }, -- 97
+        { kind = "spell", name = "Righteous Fury", races = { }, text = "Once you have Improved Righteous Fury (a talent): you take less damage while it's on. It lasts 30 minutes." }, -- 98
+        { kind = "do", name = "Retribution Aura", races = { }, text = "From 16: everything that hits you gets hurt. Hit too hard? Use Devotion Aura: more armor." }, -- 99
+        { kind = "spell", name = "Blessing of Might", races = { }, text = "With no friend selected it goes on you. Drinking a lot? Use Blessing of Wisdom, from 14." }, -- 100
+        { kind = "spell", name = "Seal of Fury", races = { }, text = "From 10, just before you go in: with a shield on, each of your hits gives you a small shield that takes damage." }, -- 101
+        { kind = "do", name = "One more, then back up", races = { }, text = "Hit the one on the outside, pick up the next, and walk backward until all of them are in front of you." }, -- 102
+        { kind = "do", name = "Never turn your back", races = { }, text = "You can't block, parry or dodge what's behind you. Look at them, even while you move." }, -- 103
+        { kind = "do", name = "Start with two", races = { }, text = "Healthy and with mana left at the end? Take one more next time. Most of what you do works on up to 4." }, -- 104
+        { kind = "spell", name = "Consecration", races = { }, text = "From 20, when the last one is in and you stand still. The first 4 take the most. Again only if they'll live through it." }, -- 105
+        { kind = "macro", name = "paladin/tank-main", races = { }, text = "Again and again: Holy Strike and Judgement. Once you have Holy Shield, that comes first: each block hurts the enemy." }, -- 106
+        { kind = "spell", name = "Seal of Fury", races = { }, text = "Back on when it runs out, every 30 seconds." }, -- 107
+        { kind = "spell", name = "Hammer of Justice", races = { }, text = "On one that runs away, before it brings friends. Or for a heal that nobody slows. 1 minute wait." }, -- 108
+        { kind = "do", name = "Only one left? Just swing", races = { }, text = "No more Consecration for a single one. Keep that mana for a heal." }, -- 109
+        { kind = "macro", name = "paladin/bulwark", races = { }, text = "With the talent: takes as much damage as your full health, for 8 seconds. 5 minute wait, or 4 with Sacred Duty." }, -- 110
+        { kind = "macro", name = "paladin/holy-light", races = { }, text = "Your big heal, 2.5 seconds. Cast it while Bulwark takes the hits for you." }, -- 111
+        { kind = "spell", name = "Lay on Hands", races = { }, text = "From 10, last of all: fills your health, and takes the mana you have left. 20 minute wait." }, -- 112
+        { kind = "do", name = "Or run early", races = { }, text = "Back the way you came, where they're dead already. You run faster with Pursuit of Justice, a talent." }, -- 113
+        { kind = "macro", name = "paladin/flash-of-light", races = { }, text = "From 20: heal yourself with the mana you have left, then drink it back." }, -- 114
+        { kind = "do", name = "A full drink each time?", races = { }, text = "Then take fewer, or use Consecration once. Healthy but out of mana means too much Consecration." }, -- 115
+        { kind = "do", name = "Look at your shield", races = { }, text = "Blocks wear it out fast. Repair before you start, or carry a second one." }, -- 116
+        { kind = "do", name = "Green names? Move on", races = { }, text = "When their names turn green, they give less experience. Find the next place at your level." }, -- 117
+        { kind = "spell", name = "Hammer of Justice", races = { }, text = "No Judgement ready? Stun the loose one, and stand next to it when it wakes up." }, -- 118
+        { kind = "do", name = "Keep an aura on", races = { }, text = "Retribution Aura from 16: whatever hits your group gets hurt. Is the group dying a lot? Use Devotion Aura: more armor." }, -- 119
+        { kind = "spell", name = "Blessing of Kings", races = { }, text = "From 20, for the tank and anyone you're not sure about: 10% more of every stat, for an hour. For casters, Wisdom, from 14." }, -- 120
+        { kind = "spell", name = "Blessing of Might", races = { }, text = "Before the fight, for friends who fight up close. Each friend can have one blessing from you." }, -- 121
+        { kind = "spell", name = "Oath of Light", races = { }, text = "A talent, from about 37: on the tank. Your heals on the tank are bigger, for an hour." }, -- 122
+        { kind = "do", name = "Select the tank", races = { }, text = "Click the tank's party frame once, and leave it selected. All your heal keys then go to the tank." }, -- 123
+        { kind = "macro", name = "paladin/flash-of-light", races = { }, text = "From 20, your main heal: small, quick and cheap. Cast it again and again." }, -- 124
+        { kind = "macro", name = "paladin/holy-light", races = { }, text = "Your only heal until 20. After that, for big damage: a lot of health, but slow and expensive, so start early." }, -- 125
+        { kind = "do", name = "A fast Holy Light", races = { }, text = "From about 40, a crit from Flash of Light makes Holy Light 1 second faster, for 15 seconds. That's the time to use it." }, -- 126
+        { kind = "macro", name = "paladin/exorcism-then-holy-shock", races = { }, text = "From about 42 it's Holy Shock: heals at once, but costs a lot. When a slower heal would be too late." }, -- 127
+        { kind = "spell", name = "Divine Favor", races = { }, text = "A talent, from about 38: your next heal is a sure crit. Then Holy Light. 2 minute wait." }, -- 128
+        { kind = "do", name = "Stop a heal you don't need", races = { }, text = "Is the tank full before your cast ends? Take a step: the cast stops, and you keep the mana." }, -- 129
+        { kind = "do", name = "Click who you heal", races = { }, text = "Click the hurt player's frame, heal, then click the tank's frame again." }, -- 130
+        { kind = "macro", name = "paladin/flash-of-light", races = { }, text = "From 20, for one friend at a time. Then go back to the tank." }, -- 131
+        { kind = "macro", name = "paladin/blessing-or-vigil", races = { }, text = "From about 52, in a fight, it's Light's Vigil: put it on one friend, best just before everyone gets hurt." }, -- 132
+        { kind = "macro", name = "paladin/exorcism-then-holy-shock", races = { }, text = "On the friend with Light's Vigil, within 30 seconds: Holy Shock now heals their whole party." }, -- 133
+        { kind = "macro", name = "paladin/cleanse", races = { }, text = "From 8: takes a poison and a disease off a friend. From 42 it takes off magic too." }, -- 134
+        { kind = "do", name = "Stop casting for 5 seconds", races = { }, text = "That's when all your mana starts to come back. From about 16 a talent lets 30% of it come back while you cast, too." }, -- 135
+        { kind = "macro", name = "paladin/seal-of-light-then-wisdom", races = { }, text = "From 30, then select the enemy and press Solo Main. Hits on it can heal your friends, or give mana from 38." }, -- 136
+        { kind = "macro", name = "paladin/solo-main", races = { }, text = "With that seal up, once, within 10 yards: its Judgement stays on the enemy for 40 seconds, and your own swings keep it there." }, -- 137
+        { kind = "do", name = "Drink between pulls", races = { }, text = "Whenever you're not near full. Say so in chat, and the tank will wait. Fill your bags with water before you go in." }, -- 138
+        { kind = "spell", name = "Redemption", races = { }, text = "From a class quest at 12: brings a dead friend back, but only after the fight." }, -- 139
+        { kind = "do", name = "Walk to the tank", races = { }, text = "An enemy on you? Bring it to the tank. If you run away, the tank can't reach it." }, -- 140
+        { kind = "spell", name = "Hammer of Justice", races = { }, text = "From 8: stuns the enemy on you, so you can finish a heal. It also stops a dangerous spell. 1 minute wait." }, -- 141
+        { kind = "macro", name = "paladin/bubble", races = { }, text = "Nothing can hurt you for 6 to 8 seconds, or 10 to 12 from 34, and you can still heal. Enemies on you go to someone else." }, -- 142
+        { kind = "do", name = "Who to save first", races = { }, text = "The tank, then yourself, then the others. With no tank or no healer, everyone dies." }, -- 143
+        { kind = "spell", name = "Lay on Hands", races = { }, text = "From 10, when your mana is gone and the tank is dying: a huge heal at once. 20 minute wait." }, -- 144
+        { kind = "spell", name = "Seal of Righteousness", races = { }, text = "Put it on as you walk up: more damage with every hit. It lasts 30 seconds." }, -- 145
+        { kind = "macro", name = "paladin/solo-main", races = { }, text = "Holy Strike and Judgement, whenever they're ready. With no seal up, Judgement is dark." }, -- 146
+        { kind = "macro", name = "paladin/seal-of-light-then-wisdom", races = { }, text = "From 30, instead of your damage seal: your hits can heal you. From 38 it's Wisdom: they can give you mana." }, -- 147
+        { kind = "macro", name = "paladin/exorcism-then-holy-shock", races = { }, text = "From 20 it's Exorcism: only Undead and Demons. From about 42 it's Holy Shock: heals you at once." }, -- 148
+        { kind = "spell", name = "Hammer of Justice", races = { }, text = "Losing health? Stun it for 3 seconds. That's time for one Holy Light that nothing slows down." }, -- 149
+        { kind = "macro", name = "paladin/holy-light", races = { }, text = "Right after the stun. It takes 2.5 seconds. With an enemy hitting you, it heals you." }, -- 150
+        { kind = "spell", name = "Hammer of Justice", races = { }, text = "Stun one, and heal or hit the other in that time. 1 minute wait." }, -- 151
+        { kind = "macro", name = "paladin/flash-of-light", races = { }, text = "From 20: takes 1.5 seconds, so it's easier to finish while they hit you. Use it early." }, -- 152
+        { kind = "macro", name = "paladin/seal-of-light-then-wisdom", races = { }, text = "A long fight: from 30 your hits can heal you, from 38 they can give you mana." }, -- 153
+        { kind = "spell", name = "Consecration", races = { }, text = "From 20, for 3 or more, with plenty of mana: Holy damage to all around you for 8 seconds." }, -- 154
+        { kind = "macro", name = "paladin/bubble", races = { }, text = "Too many? Press it and heal to full inside. From 34 it's 10 to 12 seconds. 5 minute wait." }, -- 155
+        { kind = "macro", name = "paladin/holy-light", races = { }, text = "While it's stunned, or inside your bubble. From about 14 your talent also helps: hits often don't slow it." }, -- 156
+        { kind = "macro", name = "paladin/exorcism-then-holy-shock", races = { }, text = "From about 42 it's Holy Shock: heals you at once, even while you run." }, -- 157
     },
     priest = {
         { kind = "do", name = "Select the tank", races = { }, text = "Click the tank's party frame once, and leave it selected. All your heal keys then go to the tank." }, -- 1
@@ -1679,81 +1677,81 @@ ns.Data.play = {
         } },
         { slug = "prot-solo", label = "Solo: leveling", keyRoles = { "solo" }, builds = { "protection", "protection-group" }, whens = {
             { slug = "pull", label = "Before each fight", goal = "You can't fight from far away, so be ready before you walk up.",
-                tips = { steps.paladin[27], steps.paladin[83], steps.paladin[84], steps.paladin[85] } },
+                tips = { steps.paladin[27], steps.paladin[28], steps.paladin[83], steps.paladin[84] } },
             { slug = "one", label = "One enemy", goal = "Slow and safe. One enemy takes a while, so save your mana.",
-                tips = { steps.paladin[86], steps.paladin[87], steps.paladin[33], steps.paladin[88], steps.paladin[89] } },
+                tips = { steps.paladin[85], steps.paladin[86], steps.paladin[33], steps.paladin[87], steps.paladin[88] } },
             { slug = "many", label = "Two or more", goal = "This is what you're good at. More hits on you mean more blocks, and blocks help you.",
-                tips = { steps.paladin[90], steps.paladin[91], steps.paladin[92], steps.paladin[93], steps.paladin[94] } },
+                tips = { steps.paladin[89], steps.paladin[90], steps.paladin[91], steps.paladin[92], steps.paladin[93] } },
             { slug = "hard", label = "A hard one, or a caster", goal = "Start full, and use your long waits: that's what they're for.",
-                tips = { steps.paladin[41], steps.paladin[42], steps.paladin[95], steps.paladin[44], steps.paladin[45] } },
+                tips = { steps.paladin[41], steps.paladin[42], steps.paladin[94], steps.paladin[44], steps.paladin[45] } },
             { slug = "rest", label = "Between fights", goal = "Heal with your mana, then drink. You hardly need food.",
                 tips = { steps.paladin[46], steps.paladin[47], steps.paladin[48], steps.paladin[26], steps.paladin[50] } },
             { slug = "trouble", label = "Getting away", goal = "You have more ways to live than most. Use one before you're nearly dead.",
-                tips = { steps.paladin[51], steps.paladin[96], steps.paladin[53], steps.paladin[54] } },
+                tips = { steps.paladin[51], steps.paladin[95], steps.paladin[53], steps.paladin[54] } },
         } },
         { slug = "farm", label = "AoE farming", keyRoles = { "solo" }, builds = { "protection-aoe" }, whens = {
             { slug = "pull", label = "Pick the right ones", goal = "Ones that fight up close, and no higher level than you. Two at a time from 20.",
-                tips = { steps.paladin[97], steps.paladin[98], steps.paladin[99], steps.paladin[100], steps.paladin[101], steps.paladin[102] } },
+                tips = { steps.paladin[96], steps.paladin[97], steps.paladin[98], steps.paladin[99], steps.paladin[100], steps.paladin[101] } },
             { slug = "gather", label = "Bring them together", goal = "Get them in front of you, then stand still.",
-                tips = { steps.paladin[103], steps.paladin[104], steps.paladin[105] } },
+                tips = { steps.paladin[102], steps.paladin[103], steps.paladin[104] } },
             { slug = "fight", label = "They're all on you", goal = "Press Consecration once, then hit until it's over.",
-                tips = { steps.paladin[106], steps.paladin[107], steps.paladin[108], steps.paladin[109], steps.paladin[110] } },
+                tips = { steps.paladin[105], steps.paladin[106], steps.paladin[107], steps.paladin[108], steps.paladin[109] } },
             { slug = "trouble", label = "Too many", goal = "Use one big button early, and heal behind it.",
-                tips = { steps.paladin[111], steps.paladin[112], steps.paladin[113], steps.paladin[114] } },
+                tips = { steps.paladin[110], steps.paladin[111], steps.paladin[112], steps.paladin[113] } },
             { slug = "rest", label = "Before the next ones", goal = "Time you sit and drink counts too. Smaller and faster often wins.",
-                tips = { steps.paladin[115], steps.paladin[116], steps.paladin[117], steps.paladin[118] } },
+                tips = { steps.paladin[114], steps.paladin[115], steps.paladin[116], steps.paladin[117] } },
         } },
         { slug = "aoe-tank", label = "Tank: dungeons", keyRoles = { "solo" }, builds = { "protection-aoe" }, whens = {
             { slug = "pull", label = "Before the pull", goal = "Turn everything on first, then bring the enemies to you.",
-                tips = { steps.paladin[55], steps.paladin[1], steps.paladin[56], steps.paladin[119], steps.paladin[58], steps.paladin[59], steps.paladin[60] } },
+                tips = { steps.paladin[55], steps.paladin[1], steps.paladin[56], steps.paladin[57], steps.paladin[58], steps.paladin[59], steps.paladin[60] } },
             { slug = "pack", label = "Holding a pack", goal = "A pack is a group of enemies. Get them close together, and hit every one of them early.",
-                tips = { steps.paladin[61], steps.paladin[62], steps.paladin[64], steps.paladin[65], steps.paladin[66], steps.paladin[67] } },
+                tips = { steps.paladin[61], steps.paladin[62], steps.paladin[63], steps.paladin[64], steps.paladin[65], steps.paladin[66], steps.paladin[67] } },
             { slug = "boss", label = "Boss", goal = "Keep your seal up, hit whenever you can, and don't run out of mana.",
                 tips = { steps.paladin[68], steps.paladin[69], steps.paladin[70], steps.paladin[71], steps.paladin[72] } },
             { slug = "trouble", label = "When it goes wrong", goal = "Get the loose enemy back first, then look after yourself.",
-                tips = { steps.paladin[73], steps.paladin[74], steps.paladin[75], steps.paladin[76], steps.paladin[77], steps.paladin[78], steps.paladin[79] } },
+                tips = { steps.paladin[73], steps.paladin[118], steps.paladin[75], steps.paladin[76], steps.paladin[77], steps.paladin[78], steps.paladin[79] } },
             { slug = "rest", label = "Between pulls", goal = "You need mana to hold enemies, so don't start without it.",
                 tips = { steps.paladin[80], steps.paladin[81], steps.paladin[82], steps.paladin[26] } },
         } },
         { slug = "aoe-solo", label = "Solo: leveling", keyRoles = { "solo" }, builds = { "protection-aoe" }, whens = {
             { slug = "pull", label = "Before each fight", goal = "You can't fight from far away, so be ready before you walk up.",
-                tips = { steps.paladin[27], steps.paladin[28], steps.paladin[84], steps.paladin[85] } },
+                tips = { steps.paladin[27], steps.paladin[28], steps.paladin[83], steps.paladin[84] } },
             { slug = "one", label = "One enemy", goal = "Slow and safe. One enemy takes a while, so save your mana.",
-                tips = { steps.paladin[86], steps.paladin[87], steps.paladin[33], steps.paladin[88], steps.paladin[89] } },
+                tips = { steps.paladin[85], steps.paladin[86], steps.paladin[33], steps.paladin[87], steps.paladin[88] } },
             { slug = "many", label = "Two or more", goal = "This is what you're good at. More hits on you mean more blocks, and blocks help you.",
-                tips = { steps.paladin[90], steps.paladin[91], steps.paladin[92], steps.paladin[93], steps.paladin[94] } },
+                tips = { steps.paladin[89], steps.paladin[90], steps.paladin[91], steps.paladin[92], steps.paladin[93] } },
             { slug = "hard", label = "A hard one, or a caster", goal = "Start full, and use your long waits: that's what they're for.",
-                tips = { steps.paladin[41], steps.paladin[42], steps.paladin[95], steps.paladin[44], steps.paladin[45] } },
+                tips = { steps.paladin[41], steps.paladin[42], steps.paladin[94], steps.paladin[44], steps.paladin[45] } },
             { slug = "rest", label = "Between fights", goal = "Heal with your mana, then drink. You hardly need food.",
                 tips = { steps.paladin[46], steps.paladin[47], steps.paladin[48], steps.paladin[26], steps.paladin[50] } },
             { slug = "trouble", label = "Getting away", goal = "You have more ways to live than most. Use one before you're nearly dead.",
-                tips = { steps.paladin[51], steps.paladin[96], steps.paladin[53], steps.paladin[54] } },
+                tips = { steps.paladin[51], steps.paladin[95], steps.paladin[53], steps.paladin[54] } },
         } },
         { slug = "holy-heal", label = "Healer: dungeons", keyRoles = { "solo" }, builds = { "holy" }, whens = {
             { slug = "pull", label = "Before the pull", goal = "Start with full mana, and give the tank a head start.",
-                tips = { steps.paladin[120], steps.paladin[121], steps.paladin[122], steps.paladin[123], steps.paladin[124] } },
+                tips = { steps.paladin[119], steps.paladin[120], steps.paladin[121], steps.paladin[122], steps.paladin[123] } },
             { slug = "tank", label = "The tank is taking hits", goal = "This is your main job. Small, cheap heals first, and big ones when they're needed.",
-                tips = { steps.paladin[125], steps.paladin[126], steps.paladin[127], steps.paladin[128], steps.paladin[129], steps.paladin[130] } },
+                tips = { steps.paladin[124], steps.paladin[125], steps.paladin[126], steps.paladin[127], steps.paladin[128], steps.paladin[129] } },
             { slug = "group", label = "Others are hurt too", goal = "Keep the tank alive first, then whoever is closest to dying.",
-                tips = { steps.paladin[131], steps.paladin[132], steps.paladin[133], steps.paladin[134], steps.paladin[135] } },
+                tips = { steps.paladin[130], steps.paladin[131], steps.paladin[132], steps.paladin[133], steps.paladin[134] } },
             { slug = "calm", label = "Everyone is healthy", goal = "Save your mana now, so you have it when things get hard.",
-                tips = { steps.paladin[136], steps.paladin[137], steps.paladin[138], steps.paladin[139], steps.paladin[26], steps.paladin[140] } },
+                tips = { steps.paladin[135], steps.paladin[136], steps.paladin[137], steps.paladin[138], steps.paladin[26], steps.paladin[139] } },
             { slug = "trouble", label = "When it goes wrong", goal = "You're tough for a healer. Stay near the tank, and keep healing.",
-                tips = { steps.paladin[141], steps.paladin[142], steps.paladin[143], steps.paladin[144], steps.paladin[18], steps.paladin[145] } },
+                tips = { steps.paladin[140], steps.paladin[141], steps.paladin[142], steps.paladin[143], steps.paladin[18], steps.paladin[144] } },
         } },
         { slug = "holy-solo", label = "Solo: leveling", keyRoles = { "solo" }, builds = { "holy" }, whens = {
             { slug = "pull", label = "Before each fight", goal = "You can't fight from far away, so be ready before you walk up.",
-                tips = { steps.paladin[27], steps.paladin[146], steps.paladin[147] } },
+                tips = { steps.paladin[27], steps.paladin[28], steps.paladin[145] } },
             { slug = "one", label = "One enemy", goal = "You fight with your weapon, and heal when you need to.",
-                tips = { steps.paladin[148], steps.paladin[149], steps.paladin[150], steps.paladin[151], steps.paladin[152], steps.paladin[89] } },
+                tips = { steps.paladin[146], steps.paladin[147], steps.paladin[148], steps.paladin[149], steps.paladin[150], steps.paladin[88] } },
             { slug = "many", label = "Two or more", goal = "You kill slowly, so two is a lot. Stay healthy, and take them one by one.",
-                tips = { steps.paladin[153], steps.paladin[154], steps.paladin[155], steps.paladin[156], steps.paladin[157] } },
+                tips = { steps.paladin[151], steps.paladin[152], steps.paladin[153], steps.paladin[154], steps.paladin[155] } },
             { slug = "hard", label = "A hard one, or a caster", goal = "Start full, and use your long waits: that's what they're for.",
-                tips = { steps.paladin[41], steps.paladin[42], steps.paladin[43], steps.paladin[158], steps.paladin[45] } },
+                tips = { steps.paladin[41], steps.paladin[42], steps.paladin[43], steps.paladin[156], steps.paladin[45] } },
             { slug = "rest", label = "Between fights", goal = "Heal with your mana, then drink. You hardly need food.",
                 tips = { steps.paladin[46], steps.paladin[47], steps.paladin[48], steps.paladin[26], steps.paladin[50] } },
             { slug = "trouble", label = "Getting away", goal = "You have more ways to live than most. Use one before you're nearly dead.",
-                tips = { steps.paladin[51], steps.paladin[52], steps.paladin[159], steps.paladin[53], steps.paladin[54] } },
+                tips = { steps.paladin[51], steps.paladin[52], steps.paladin[157], steps.paladin[53], steps.paladin[54] } },
         } },
     },
     priest = {

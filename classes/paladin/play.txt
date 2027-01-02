@@ -22,7 +22,8 @@
 #
 # Where sources differ:
 # - Judgement and Swift Judgement don't use the global cooldown (the endgame macro page), so from 37 one
-#   press of a shared macro would spend both. They're on two keys, so Swift Judgement is a second taunt.
+#   press of a shared macro would spend both. They're on two keys, so Swift Judgement is an emergency taunt: for when
+#   Judgement waits and an enemy is on the healer or a damage dealer (a paladin tank's advice, 2027-01-01).
 # - Righteous Fury is 80% more threat (tooltip), not 33% (Overgear), and comes at 10, not 16 (Wowhead's
 #   level 20 page, from the beta).
 # - Holy Shock and Holy Shield open at 30 and Light's Vigil at 40, but our builds take them at about 42, 42 and 52.
@@ -48,18 +49,17 @@ when|tank,aoe-tank|pull|Before the pull|Turn everything on first, then bring the
 tip|tank,aoe-tank|pull|spell|Righteous Fury|any|From 10: 80% more threat, and more again from Holy damage. Threat keeps enemies on you. It lasts 30 minutes, so look often.
 tip|tank,aoe-tank|pull|do|Keep an aura on|any|Retribution Aura from 16: whatever hits your group gets hurt. Before that, Devotion Aura. It stays on until you change it.
 tip|tank,aoe-tank|pull|spell|Blessing of Kings|any|From 20, for you and anyone you're not sure about: 10% more of every stat for an hour. Healers can have Wisdom, from 14.
-tip|tank|pull|macro|blessing-or-swift-judgement|any|Blessing of Might, for friends who fight up close. Each friend can have only one blessing from you.
-tip|aoe-tank|pull|macro|blessing-or-hammer|any|Blessing of Might, for friends who fight up close. Each friend can have only one blessing from you.
+tip|tank,aoe-tank|pull|spell|Blessing of Might|any|For friends who fight up close: more attack power. Each friend can have only one blessing from you.
 tip|tank,aoe-tank|pull|do|Mark a target|any|Put Skull on the enemy that should die first: a healer or caster if there is one. The group hits that one.
 tip|tank,aoe-tank|pull|spell|Seal of Fury|any|From 10, with your shield on, just before you go in. It lasts 30 seconds. With no seal up, Judgement is dark.
 tip|tank,aoe-tank|pull|do|Use a corner|any|Casters stay back and shoot. Step behind a corner, and they have to walk up to you.
 
 when|tank,aoe-tank|pack|Holding a pack|A pack is a group of enemies. Get them close together, and hit every one of them early.
 tip|tank,aoe-tank|pack|spell|Consecration|any|From 20, when they're all at your feet: Holy damage for 8 seconds, most of it to the first 4. It costs a lot of mana.
-tip|tank,aoe-tank|pack|macro|tank-main|any|Holy Strike and Judgement. Judgement makes that enemy attack you for 3 seconds, so Tab to one you could lose first.
-tip|tank|pack|spell|Swift Judgement|any|A talent: a second Judgement when the first isn't ready, so it taunts too, within 10 yards. 1 minute wait.
+tip|tank,aoe-tank|pack|macro|tank-main|any|Every time it's ready: Holy Shield first once you have it (a talent: block more, and each block hurts), then Holy Strike.
+tip|tank,aoe-tank|pack|spell|Judgement|any|Also in Tank Main: it makes that enemy attack you for 3 seconds, within 10 yards. Tab to one you could lose first.
 tip|tank,aoe-tank|pack|spell|Seal of Fury|any|Put it back when it runs out. Each of your hits also gives you a small shield that takes damage for you.
-tip|tank,aoe-tank|pack|spell|Hammer of Justice|any|You can't interrupt (stop a spell with a hit), so stun the caster: 3 seconds, more later. 1 minute wait.
+tip|tank,aoe-tank|pack|spell|Hammer of Justice|any|You can't interrupt (stop a spell with a hit), so stun a caster, or a loose enemy: 3 seconds, more later. 1 minute wait.
 tip|tank,aoe-tank|pack|spell|Exorcism|any|From 20, only on Undead and Demons: a big Holy hit from up to 30 yards. Good for one that stays back.
 tip|tank,aoe-tank|pack|do|Watch the group|any|Look at who the enemies face, not only at your target. A loose one often runs to the healer.
 
@@ -72,7 +72,8 @@ tip|tank,aoe-tank|boss|do|Turn it around|any|Face the boss away from the group. 
 
 when|tank,aoe-tank|trouble|When it goes wrong|Get the loose enemy back first, then look after yourself.
 tip|tank,aoe-tank|trouble|macro|tank-main|any|One left you? Select it, get within 10 yards, press: Judgement makes it attack you for 3 seconds. Then keep hitting it.
-tip|tank,aoe-tank|trouble|spell|Hammer of Justice|any|No Judgement ready? Stun the loose one, and stand next to it when it wakes up.
+tip|tank|trouble|spell|Swift Judgement|any|A talent, for emergencies: Judgement isn't ready and one is on your healer? This taunts it too. 1 minute wait.
+tip|aoe-tank|trouble|spell|Hammer of Justice|any|No Judgement ready? Stun the loose one, and stand next to it when it wakes up.
 tip|tank,aoe-tank|trouble|spell|Consecration|any|Many loose ones at the healer? Go and stand there, and press it under them.
 tip|tank,aoe-tank|trouble|spell|Blessing of Protection|any|From 10: click the friend being hit, not yourself. Nothing physical hurts them for 6 seconds or more, but they can't attack.
 tip|tank,aoe-tank|trouble|macro|bulwark|any|With the talent, before you're nearly dead. Until then it's Divine Protection: enemies leave you, so only as a last hope.
@@ -90,7 +91,7 @@ tip|tank,aoe-tank|rest|spell|Cannibalize|undead|Next to a dead humanoid or undea
 when|ret-dps|pull|Before the pull|Bless the group, then let the tank go first.
 tip|ret-dps|pull|do|Keep an aura on|any|Retribution Aura from 16: whatever hits your group gets hurt. Before that, Devotion Aura. It stays on until you change it.
 tip|ret-dps|pull|spell|Blessing of Kings|any|From 20, for the tank and anyone you're not sure about: 10% more of every stat, for an hour. Healers can have Wisdom, from 14.
-tip|ret-dps|pull|macro|blessing-or-hammer|any|Blessing of Might, for you and friends who fight up close. Each friend can have only one blessing from you.
+tip|ret-dps|pull|spell|Blessing of Might|any|For you and friends who fight up close: more attack power. Each friend can have only one blessing from you.
 tip|ret-dps|pull|do|Give the tank 3 seconds|any|Let the tank hit everything first. Hit early, and the enemies turn to you.
 tip|ret-dps|pull|do|Hit Skull|any|Attack the marked enemy, or the tank's target. That's the one the tank holds best.
 
@@ -129,10 +130,10 @@ tip|ret-dps|rest|spell|Cannibalize|undead|Next to a dead humanoid or undead: 10 
 
 when|ret-solo,prot-solo,holy-solo,aoe-solo|pull|Before each fight|You can't fight from far away, so be ready before you walk up.
 tip|ret-solo,prot-solo,holy-solo,aoe-solo|pull|do|Keep an aura on|any|Retribution Aura from 16: it hurts whatever hits you. Before that, Devotion Aura. It stays on until you change it.
-tip|ret-solo|pull|macro|blessing-or-hammer|any|With no friend selected it's Blessing of Might on you, for an hour. Drinking a lot? Use Blessing of Wisdom, from 14.
-tip|prot-solo|pull|macro|blessing-or-swift-judgement|any|With no friend selected it's Blessing of Might on you, for an hour. Drinking a lot? Use Blessing of Wisdom, from 14.
-tip|aoe-solo|pull|macro|blessing-or-hammer|any|With no friend selected it's Blessing of Might on you, for an hour. Drinking a lot? Use Blessing of Wisdom, from 14.
-tip|holy-solo|pull|macro|blessing-or-vigil|any|With no friend selected it's Blessing of Might on you, for an hour. Drinking a lot? Use Blessing of Wisdom, from 14.
+tip|ret-solo|pull|spell|Blessing of Might|any|With no friend selected it goes on you, for an hour. Drinking a lot? Use Blessing of Wisdom, from 14.
+tip|prot-solo|pull|spell|Blessing of Might|any|With no friend selected it goes on you, for an hour. Drinking a lot? Use Blessing of Wisdom, from 14.
+tip|aoe-solo|pull|spell|Blessing of Might|any|With no friend selected it goes on you, for an hour. Drinking a lot? Use Blessing of Wisdom, from 14.
+tip|holy-solo|pull|spell|Blessing of Might|any|With no friend selected it goes on you, for an hour. Drinking a lot? Use Blessing of Wisdom, from 14.
 tip|prot-solo,aoe-solo|pull|spell|Righteous Fury|any|Alone, only with Improved Righteous Fury (a talent): then you take less damage while it's on.
 tip|ret-solo|pull|spell|Seal of Command|any|A talent, from 20: put it on as you walk up. Until then, Seal of Righteousness.
 tip|prot-solo,aoe-solo|pull|spell|Seal of Fury|any|From 10: put it on as you walk up. With a shield on, each of your hits gives you a small shield that takes damage.
@@ -213,7 +214,7 @@ tip|ret-solo,prot-solo,holy-solo,aoe-solo|trouble|do|Run early|any|Run back the 
 when|holy-heal|pull|Before the pull|Start with full mana, and give the tank a head start.
 tip|holy-heal|pull|do|Keep an aura on|any|Retribution Aura from 16: whatever hits your group gets hurt. Is the group dying a lot? Use Devotion Aura: more armor.
 tip|holy-heal|pull|spell|Blessing of Kings|any|From 20, for the tank and anyone you're not sure about: 10% more of every stat, for an hour. For casters, Wisdom, from 14.
-tip|holy-heal|pull|macro|blessing-or-vigil|any|Before the fight it's Blessing of Might, for friends who fight up close. Each friend can have one blessing from you.
+tip|holy-heal|pull|spell|Blessing of Might|any|Before the fight, for friends who fight up close. Each friend can have one blessing from you.
 tip|holy-heal|pull|spell|Oath of Light|any|A talent, from about 37: on the tank. Your heals on the tank are bigger, for an hour.
 tip|holy-heal|pull|do|Select the tank|any|Click the tank's party frame once, and leave it selected. All your heal keys then go to the tank.
 
@@ -257,7 +258,7 @@ tip|farm|pull|do|Up close only|any|Casters and shooters stay out of your circle,
 tip|farm|pull|do|Shield and one-hander|any|Blocks are how you live, and with Shield Specialization they give you mana. No shield, no farming.
 tip|farm|pull|spell|Righteous Fury|any|Once you have Improved Righteous Fury (a talent): you take less damage while it's on. It lasts 30 minutes.
 tip|farm|pull|do|Retribution Aura|any|From 16: everything that hits you gets hurt. Hit too hard? Use Devotion Aura: more armor.
-tip|farm|pull|macro|blessing-or-hammer|any|With no friend selected it's Blessing of Might on you. Drinking a lot? Use Blessing of Wisdom, from 14.
+tip|farm|pull|spell|Blessing of Might|any|With no friend selected it goes on you. Drinking a lot? Use Blessing of Wisdom, from 14.
 tip|farm|pull|spell|Seal of Fury|any|From 10, just before you go in: with a shield on, each of your hits gives you a small shield that takes damage.
 when|farm|gather|Bring them together|Get them in front of you, then stand still.
 tip|farm|gather|do|One more, then back up|any|Hit the one on the outside, pick up the next, and walk backward until all of them are in front of you.
