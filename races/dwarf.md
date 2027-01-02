@@ -12,10 +12,10 @@ Only an active racial can go in a macro. "Not yet" means nobody has checked it i
 
 | Racial | Kind | Checked in game | What it does |
 | --- | --- | --- | --- |
-| Stoneform | unknown | Not yet | Not known yet. |
-| Find Treasure | unknown | Not yet | Not known yet. |
-| Artisan's Precision | unknown | Not yet | Not known yet. |
-| Big Game Hunter | unknown | Not yet | Not known yet. |
+| Stoneform | active | Not yet | Removes Bleeds, Poisons and Diseases and keeps them off, and physical damage taken -10%, for 8 sec. 3 min cooldown. |
+| Find Treasure | active | Not yet | Shows nearby treasure on the minimap until you turn it off. Chests can also hold more. |
+| Artisan's Precision | passive | Not yet | Chance to hit with attacks and spells +1%. |
+| Big Game Hunter | passive | Not yet | Damage against Beasts +5%. |
 
 What each racial does is summed up from the Forever sections of [warcraft.wiki.gg](https://warcraft.wiki.gg/wiki/World_of_Warcraft:_Forever) (CC BY-SA 4.0), and for some from Forever's own tooltips.
 

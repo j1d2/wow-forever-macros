@@ -33,7 +33,7 @@
 # - Fire Nova on one enemy: whenever it's ready (Wowhead's level 20 and 30 pages, Method) or not at all (its leveling
 #   guides' single-target lists). It costs a lot, so we say only with mana to spare.
 # - The level 20 and 30 pages are from the beta. Nothing is taken from them that a newer page or tooltip contradicts.
-# Troll Berserking and dwarf Stoneform have no step: data/racials.txt marks both "unknown", so the gate refuses them.
+# Troll Berserking and dwarf Stoneform have no step yet.
 #
 # Our own advice, from no guide: selecting the tank, clicking who you heal, stopping a heal, who to save first,
 # healing yourself at about half health, waiting 3 seconds, not standing in front of a boss, waiting to stand up

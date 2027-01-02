@@ -15,5 +15,5 @@ owners. This project is not affiliated with, endorsed by, or sponsored by
 Blizzard Entertainment or Microsoft. It does not include their logos,
 client files, interface code, or written game content. Spell and ability
 names are the game's own. The racial descriptions in data/racials.txt and
-races/ are summed up from warcraft.wiki.gg (CC BY-SA 4.0). The license
-covers this project's own macros and code.
+races/ are summed up from warcraft.wiki.gg (CC BY-SA 4.0), and some from the
+game's own tooltips. The license covers this project's own macros and code.

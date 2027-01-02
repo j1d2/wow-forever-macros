@@ -10,6 +10,7 @@ All notable changes to Playbook are listed here. The format follows
 
 - **Talents:** points outside the plan are now named, with their tree and how many, in the box under the list. Hover the line that counts them to see them all.
 - **Trainer:** spells you have get a tick, and the line at the top says how many are left to train at your level.
+- **Key Plans:** dwarves, gnomes, humans, night elves and trolls can now put their racials on a key, such as Stoneform, Eureka!, Will to Survive, Elune's Light and Berserking.
 
 ### Changed
 

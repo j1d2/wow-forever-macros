@@ -1157,6 +1157,17 @@ end
 Check("repo data: 10 races, 9 classes, 4 racials each, classes all known", allKnown)
 Check("repo data: commands and conditions load", real.commands["/cast"] ~= nil and real.conditionals.combat ~= nil
     and real.units.partyN ~= nil)
+-- Each race has two racials to press and two that are always on, and the pages say what each does.
+for _, race in ipairs(real.raceOrder) do
+    local active, passive, described = 0, 0, true
+    for _, racial in ipairs(real.racials[race] or {}) do
+        active = active + (racial.kind == "active" and 1 or 0)
+        passive = passive + (racial.kind == "passive" and 1 or 0)
+        described = described and racial.effect ~= ""
+    end
+    Check("repo data: " .. race .. " has two active and two passive racials", active == 2 and passive == 2)
+    Check("repo data: what each racial of " .. race .. " does", described)
+end
 Check("repo data: missing file", not pcall(M.LoadData, "no-such-folder", M.ReadFile))
 
 -- How to play: play.txt read, checked, on the class page, in Playbook's data. In its own function:

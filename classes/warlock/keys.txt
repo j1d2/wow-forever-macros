@@ -21,7 +21,8 @@ key|ten|all|Q|spell|Immolate|any|On mobs with a lot of health, after your other 
 key|ten|all|R|spell|Health Funnel|any|Heals your demon. Between pulls a bandage or a new demon is often better.
 key|ten|all|G|macro|mouseover-corruption|any|
 key|ten|all|5|spell|Blood Fury|orc|More spell power for 15 seconds: use it on a tough mob.
-# The other races have no racial for damage here, so 5 is a second escape.
+# For the other races 5 is a second escape. (Troll Berserking and the gnome's Eureka! raise damage too; they have no
+# key here yet.)
 key|ten|all|5|spell|Howl of Terror|human,gnome,undead,troll|From 40: up to 5 enemies near you run for 10 seconds or more. The cast is 2 seconds. Then go, as they come back.
 
 # Keys for the other talent builds (talents.txt): a row ending in |<builds> replaces the usual row on
