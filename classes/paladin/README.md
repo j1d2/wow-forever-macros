@@ -498,7 +498,7 @@ Short steps for each role, in order. Playbook's How to Play screen shows the sam
 | R | Flash of Light | From 20, your main heal: small, quick and cheap. Cast it again and again. |
 | 1 | Holy Light | Your only heal until 20. After that, for big damage: a lot of health, but slow and expensive, so start early. |
 |  | A fast Holy Light | From about 40, a crit from Flash of Light makes Holy Light 1 second faster, for 15 seconds. That's the time to use it. |
-| E | Shock | From about 42 it's Holy Shock: heals at once, but costs a lot. When a slower heal would be too late. |
+| E | Shock | From about 42 it's Holy Shock: an instant heal, bigger than Flash of Light. Press it when it's ready and the tank is hurt. 10 second wait. |
 |  | Divine Favor | A talent, from about 38: your next heal is a sure crit. Then Holy Light. 2 minute wait. |
 |  | Stop a heal you don't need | Is the tank full before your cast ends? Take a step: the cast stops, and you keep the mana. |
 

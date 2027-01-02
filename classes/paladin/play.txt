@@ -26,6 +26,8 @@
 #   Judgement waits and an enemy is on the healer or a damage dealer (a paladin tank's advice, 2027-01-01).
 # - Righteous Fury is 80% more threat (tooltip), not 33% (Overgear), and comes at 10, not 16 (Wowhead's
 #   level 20 page, from the beta).
+# - Holy Shock was for emergencies in the guides, as it cost a lot for what it healed. Blizzard doubled its healing on
+#   2026-12-15: by the tooltips (read 2027-01-01) it now heals as much per mana as Flash of Light, so we use it on cooldown.
 # - Holy Shock and Holy Shield open at 30 and Light's Vigil at 40, but our builds take them at about 42, 42 and 52.
 # - Wowhead's Holy guides also use Holy Shock for damage. The macro on the key only heals, so the steps do too.
 # - The level 20 and 30 pages are from the beta. Nothing is taken from them that a newer page or tooltip contradicts.
@@ -222,7 +224,7 @@ when|holy-heal|tank|The tank is taking hits|This is your main job. Small, cheap 
 tip|holy-heal|tank|macro|flash-of-light|any|From 20, your main heal: small, quick and cheap. Cast it again and again.
 tip|holy-heal|tank|macro|holy-light|any|Your only heal until 20. After that, for big damage: a lot of health, but slow and expensive, so start early.
 tip|holy-heal|tank|do|A fast Holy Light|any|From about 40, a crit from Flash of Light makes Holy Light 1 second faster, for 15 seconds. That's the time to use it.
-tip|holy-heal|tank|macro|exorcism-then-holy-shock|any|From about 42 it's Holy Shock: heals at once, but costs a lot. When a slower heal would be too late.
+tip|holy-heal|tank|macro|exorcism-then-holy-shock|any|From about 42 it's Holy Shock: an instant heal, bigger than Flash of Light. Press it when it's ready and the tank is hurt. 10 second wait.
 tip|holy-heal|tank|spell|Divine Favor|any|A talent, from about 38: your next heal is a sure crit. Then Holy Light. 2 minute wait.
 tip|holy-heal|tank|do|Stop a heal you don't need|any|Is the tank full before your cast ends? Take a step: the cast stops, and you keep the mana.
 

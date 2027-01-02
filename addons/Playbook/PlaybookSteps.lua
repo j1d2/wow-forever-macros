@@ -570,7 +570,7 @@ local steps = {
         { kind = "macro", name = "paladin/flash-of-light", races = { }, text = "From 20, your main heal: small, quick and cheap. Cast it again and again." }, -- 124
         { kind = "macro", name = "paladin/holy-light", races = { }, text = "Your only heal until 20. After that, for big damage: a lot of health, but slow and expensive, so start early." }, -- 125
         { kind = "do", name = "A fast Holy Light", races = { }, text = "From about 40, a crit from Flash of Light makes Holy Light 1 second faster, for 15 seconds. That's the time to use it." }, -- 126
-        { kind = "macro", name = "paladin/exorcism-then-holy-shock", races = { }, text = "From about 42 it's Holy Shock: heals at once, but costs a lot. When a slower heal would be too late." }, -- 127
+        { kind = "macro", name = "paladin/exorcism-then-holy-shock", races = { }, text = "From about 42 it's Holy Shock: an instant heal, bigger than Flash of Light. Press it when it's ready and the tank is hurt. 10 second wait." }, -- 127
         { kind = "spell", name = "Divine Favor", races = { }, text = "A talent, from about 38: your next heal is a sure crit. Then Holy Light. 2 minute wait." }, -- 128
         { kind = "do", name = "Stop a heal you don't need", races = { }, text = "Is the tank full before your cast ends? Take a step: the cast stops, and you keep the mana." }, -- 129
         { kind = "do", name = "Click who you heal", races = { }, text = "Click the hurt player's frame, heal, then click the tank's frame again." }, -- 130

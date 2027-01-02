@@ -12,7 +12,7 @@ Only an active racial can go in a macro. "Not yet" means nobody has checked it i
 
 | Racial | Kind | Checked in game | What it does |
 | --- | --- | --- | --- |
-| Skysight | active | Not yet | Movement and mounted speed +15% for 30 sec. Used near an elemental convergence, it's +30% for the next hour. 2 min cooldown. |
+| Skysight | active | Not yet | Movement and mounted speed +15% for 30 sec. Used near an elemental convergence, each use in the next hour gives +30%. 2 min cooldown. |
 | Walk on Air | active | Not yet | Glide down for 10 sec, steering as you go. 1.5 min cooldown. |
 | Elemental Insight | passive | Not yet | Damage against Elementals +5%. |
 | Wind Blessed | passive | Not yet | Haste +2%. |

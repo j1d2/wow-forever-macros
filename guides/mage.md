@@ -117,4 +117,4 @@ Pick **Fire, for dungeons and raids**. The keys around it are the same as Arcane
 - That Fingers of Frost lets Ice Lance hit a boss as if it were frozen.
 - That Buffs casts Arcane Intellect on a selected party member and your armor with no friend picked.
 
-Sources: Wowhead's Forever mage guides above (Frost leveling modified 2026-12-30, mage leveling 2026-11-24; read 2026-12-22; Frost, Arcane and Fire builds and rotations read 2026-12-28), Wowhead Forever spell tooltips and talent data, and warcraft.wiki.gg's Mage abilities (Forever) page.
+Sources: Wowhead's Forever mage guides above (Frost leveling modified 2026-12-30, mage leveling 2026-11-24; read 2026-12-22, and Frost again 2027-01-01; Frost, Arcane and Fire builds and rotations read 2026-12-28), Wowhead Forever spell tooltips and talent data, and warcraft.wiki.gg's Mage abilities (Forever) page.
