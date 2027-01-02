@@ -10,7 +10,7 @@ It lists the changes that can alter a macro, a key, a talent pick, a training ch
 
 | Part | Source |
 | --- | --- |
-| Live game, from November 5 | Blizzard's [WoW: Forever Hotfixes](https://worldofwarcraft.blizzard.com/en-us/news/24315281/). One page, newest day first, edited in place. The same list is on the [US forum](https://us.forums.blizzard.com/en/wow/t/2403040) and the [EU forum](https://eu.forums.blizzard.com/en/wow/t/639885), where each day is also its own reply. |
+| Live game, from November 5 | Blizzard's [WoW: Forever Hotfixes](https://worldofwarcraft.blizzard.com/en-us/news/24315281/). One page, newest day first, edited in place. The [US forum](https://us.forums.blizzard.com/en/wow/t/2403040) and [EU forum](https://eu.forums.blizzard.com/en/wow/t/639885) posts have the same days, but start at November 13 and November 11; earlier days are replies under them. |
 | Beta, October 1 to November 4 | Blizzard's "WoW Forever Beta Development Notes". The forum thread is gone, so we read [Seramate's copy](https://seramate.com/forever/blue-tracker/wow-forever-beta-development-notes-updated-november-2-26a0f2b4) of Blizzard's posts. |
 | Test realm | [Patch 1.60.2](https://us.forums.blizzard.com/en/wow/t/2453136) opened on December 15, and got the Hardcore ruleset on December 16. It had no class changes when this was written. |
 
@@ -23,9 +23,9 @@ On December 18 Blizzard [wrote](https://us.forums.blizzard.com/en/wow/t/2455660)
 | Class | Last big change | What an older source gets wrong |
 | --- | --- | --- |
 | Druid | December 7 | Bear threat per ability; before November 25, the Balance tree |
-| Hunter | December 4 | Arcane Shot and Hunter's Mark strength, Volley without a cooldown |
+| Hunter | December 8 | Pet health and damage; before December 4, Arcane Shot and Hunter's Mark strength, and Volley without a cooldown |
 | Mage | December 14 | Winter's Chill with low ranks of Frostbolt; before November 2, the Frost tree |
-| Paladin | December 15 | Holy healing and its costs; before December 7, tank threat and damage |
+| Paladin | December 15 | Holy healing and its costs (Holy Shock only for emergencies); before December 7, tank threat and damage |
 | Priest | December 15 | Cost of Power Word: Shield, strength of Penance |
 | Rogue | December 7 | How strong poisons, bleeds, Mutilate and Hemorrhage are |
 | Shaman | December 15 | Riptide, healing costs and cast times; before November 10, Enhancement |
@@ -83,7 +83,7 @@ The first big tuning of the live game.
 
 - **Druid:** Bear threat from Maul, Lacerate and Primal Bite went down. Lacerate hits twice as hard per stack. Natural Reaction's dodge doubled, and Thick Hide gives more armor.
 - **Paladin:** Righteous Fury gives 80% more threat (was 33%). Seal of Fury, its Judgement and Holy Shield do about 18% less damage, but all of Seal of Fury's damage becomes a shield (was half). Improved Righteous Fury cuts damage taken by up to 12% (was 9%). Holy Shock and Oath of Light heal more.
-- **Priest:** Shadow Weaving is 3% per stack (was 2%). Improved Mind Flay went up. Blizzard's note says 18/25%, but the game's talent data says 18/35%.
+- **Priest:** Shadow Weaving is 3% per stack (was 2%). Improved Mind Flay went up. Blizzard's note says 18/25%. Wowhead's Forever talent data says 18/35%, and its spell tooltip 20%. We use the talent data, as it's the only one that lists each rank.
 - **Rogue:** Eviscerate, Garrote, Rupture and both damage poisons hit harder. Mutilate does 100% weapon damage and 50% more to a poisoned target. Aggression goes up to 30%. Hemorrhage hits much harder and adds 40% to your Rupture and Garrote. Boot Knife also takes 10 Energy off the next finishing move.
 - **Shaman:** Call of Thunder halves the mana cost of Lightning Bolt and Chain Lightning. Lightning Mastery comes back in 2 minutes (was 3). Maelstrom Weapon adds spell hit and Lightning Bolt damage.
 - **Priest and hunter:** some early talents that shouldn't have been there were removed and their points given back.
@@ -189,7 +189,7 @@ Repeated in the November 2 list.
 - **Orc:** Command, 5% pet damage, replaces Savage. Blood Fury every 2 minutes.
 - **Troll:** Berserking lasts 15 seconds (was 10).
 - **Undead:** Touch of the Grave can happen every 15 seconds (was 25).
-- **Skyborne:** Wind Blessed 2% haste (was 3%). Read Leyline 50%, or 100% near a ley line, and that bonus stays for an hour. Skysight 15%, or 30% near a convergence, for an hour too. The note says Skysight lasts 15 seconds; its tooltip said 30 on January 1, 2027.
+- **Skyborne:** Wind Blessed 2% haste (was 3%). Read Leyline 50%, and Skysight 15%. Use one near a ley line or a convergence, and each use in the next hour counts double. The note says Skysight lasts 15 seconds; its tooltip said 30 on January 1, 2027.
 
 ### October 15
 
@@ -204,7 +204,7 @@ Repeated in the November 2 list.
 ### October 8
 
 - **You can swap more than one weapon in one global cooldown,** so a macro can go from a two-hander to a sword and shield.
-- **Warrior and druid:** rage from being hit was fixed, and is higher for most.
+- **Warrior and druid:** rage from being hit was fixed, and is higher for most. Damage a shield absorbs counts as if there were no shield, so Power Word: Shield doesn't cost a tank rage.
 - **Warrior and druid:** Demoralizing Shout and Demoralizing Roar make threat.
 - The macro window no longer shows general macros among your character's own.
 
@@ -221,4 +221,4 @@ Repeated in the November 2 list.
 1. Open [Blizzard's hotfix page](https://worldofwarcraft.blizzard.com/en-us/news/24315281/) and look for days newer than the "Covered" line above. Check the forum for a new patch too.
 2. Add each day that changes how a class plays, in your own words, and update the table and the "Covered" line.
 3. Run `scripts/forever_audit.sh`, as [CONTRIBUTING.md](../CONTRIBUTING.md#after-a-forever-patch-run-scriptsforever_auditsh) says, and search `classes/` for the spells named.
-4. A note and a tooltip disagree? Use the tooltip, and write both down here.
+4. A note and a tooltip disagree? Use the tooltip, and write both down here. For a talent with ranks, use the talent data: a spell tooltip may show only one value.
